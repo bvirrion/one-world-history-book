@@ -1,0 +1,46 @@
+town,year,expected,answer,verdict
+Carthage,-300,Carthage,none,sea
+Alexandria,-100,Ptolemies,Ptolemaic Kingdom,right
+Babylon,-550,Babylon,Neo-Babylonian Empire,right
+Pataliputra,-250,Maurya,Maurya Empire,right
+Antioch,100,Rome,Roman Empire,right
+Jerusalem,1150,Kingdom of Jerusalem,Kingdom of Jerusalem,right
+Jerusalem,1195,Ayyubids,Ayyubid Sultanate,right
+Toledo,1000,Caliphate of Cordoba,Caliphate of Córdoba,right
+Toledo,1090,Castile,Kingdom of Castile,right
+Constantinople,1210,Latin Empire,none,sea
+Baghdad,1000,Buyids,Buyid Dynasty,right
+Baghdad,1260,Mongols,Mongol Empire,right
+Kaifeng,1100,Song,Northern Song,right
+Kaifeng,1130,Jin,Northern Song,wrong
+Delhi,1250,Sultanate of Delhi,Mamluk Dynasty,right
+Delhi,1600,Mughals,Mughal Empire,right
+Timbuktu,1350,Mali,Mali Empire,right
+Timbuktu,1500,Songhai,Songhai Empire,right
+Cuzco,1500,Incas,Inca Empire,right
+Cuzco,1600,Spain,Spanish Empire,right
+Tenochtitlan,1500,Aztecs,Aztec Triple Alliance,right
+Granada,1480,Emirate of Granada,Emirate of Granada,right
+Lwow,1700,Poland-Lithuania,Polish-Lithuanian Commonwealth,right
+Lwow,1800,Habsburgs,Habsburg Monarchy,right
+Strasbourg,1700,France,Kingdom of France,right
+Strasbourg,1900,Germany,German Empire,right
+Vilnius,1850,Russia,Russian Empire,right
+Manila,1850,Spain,Spanish Empire,right
+Manila,1905,United States,United States of America,right
+Cape Town,1700,Dutch,Dutch Cape Colony,right
+Cape Town,1850,British,British Cape Colony,right
+Algiers,1700,Ottomans,Ottoman Empire,right
+Algiers,1850,France,French Africa,right
+Luanda,1700,Portugal,Portuguese Empire,right
+Bogota,1825,Gran Colombia,Gran Colombia,right
+San Francisco,1840,Mexico,Centralist Republic of Mexico,right
+San Francisco,1860,United States,United States of America,right
+Salonica,1900,Ottomans,Ottoman Empire,right
+Salonica,1914,Greece,Kingdom of Greece,right
+Seoul,1920,Japan,Empire of Japan,right
+Harbin,1935,Manchukuo,Empire of Japan,name
+Danzig,1930,Free City,Free City of Danzig,right
+Jerusalem,1930,British mandate of Palestine,British Africa,name
+Leopoldville,1900,Congo Free State,Belgian Congo,name
+Kiev,1960,Soviet Union,Union of Soviet Socialist Republics,right

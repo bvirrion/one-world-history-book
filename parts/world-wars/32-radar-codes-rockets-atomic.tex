@@ -1,0 +1,318 @@
+\chapter{Radar, codes, rockets and the atomic bomb}\label{ch:war:radar-codes-rockets-atomic}
+
+% ledger: war:rc-trinity, war:rc-plants, war:rc-maud, war:rc-secret
+At half past five on the morning of 16 July 1945 a steel tower in the desert of New Mexico turned to vapour. The bomb on top of it had set free as much energy as \num{21000} tons of explosive. Four years earlier it had been a British report on paper. About \num{130000} people had worked on it at the peak, and most of them learned from the radio what they had made. This war was the first in which weapons that did not exist at the
+beginning were in use at the end. This chapter follows four of them: \omterm{def:war:radar-codes-rockets-atomic:radar}{radar}, code machines, rockets and the bomb.
+
+\begin{recall}
+In December 1938 chemists in Berlin split the nucleus of uranium: \emph{nuclear fission} (\cref{ch:war:relativity-quantum-nucleus}). If the freed \omterm{def:war:relativity-quantum-nucleus:neutron}{neutrons} split more nuclei, there is a \emph{\omterm{def:war:relativity-quantum-nucleus:chain}{chain reaction}}. In the Atlantic, ships sailed in \emph{\omterm{def:war:war-outside-europe:convoy}{convoys}} against submarines directed by radio (\cref{ch:war:war-sea-africa-pacific}).
+\end{recall}
+
+\begin{timebars}{1938}{1946}{1}{Four inventions, 1938--1946}
+  \timebar[omDef]{1938.7}{1946}{\omterm{def:war:radar-codes-rockets-atomic:radar}{radar}: the British coastal chain}
+  \timebar[omProp]{1940.6}{1945.4}{Enigma read with bombes}
+  \timebar[omProp]{1944.1}{1945.4}{Colossus}
+  \timebar[omThm]{1943.65}{1945.27}{Dora: the rocket tunnels}
+  \timebar[omExo]{1942.6}{1945.6}{Manhattan Project}
+  \timemark{1940.2}{memorandum on a ``super-bomb''}
+  \timemark{1945.54}{first atomic explosion}
+\end{timebars}
+
+\section{Radar: seeing by echo}
+
+% ledger: war:rc-chain, war:rc-ch
+On 3 September 1939 twenty tall radio stations were on watch along the south and east coasts of Britain. Each sent out short bursts of radio waves and listened. An aircraft sends a little of the burst back.
+
+\begin{definition}[Radar]\label{def:war:radar-codes-rockets-atomic:radar}
+\emph{Radar}\index{radar} finds objects at a distance by sending out radio pulses and measuring the time until an echo returns. Radio waves travel \num{300000} kilometres a second. The echo has gone there and back, so the distance is half of what the wave has travelled.
+\end{definition}
+
+\begin{center}
+\begin{tikzpicture}[font=\small]
+  \draw[thick] (0,0) -- (0.35,1.6) -- (0.7,0); \draw[thick] (0.12,0.55) -- (0.58,0.55); \draw[thick] (0.23,1.05) -- (0.47,1.05);
+  \node[anchor=north] at (0.35,-0.05) {station};
+  \draw[omDef, thick, ->] (0.8,1.55) -- node[above, sloped] {pulse out} (6.9,2.15);
+  \draw[omThm, thick, ->, dashed] (6.9,1.8) -- node[below, sloped] {echo back} (0.8,1.2);
+  \draw[thick, fill=black!15] (7.1,1.95) -- (8.1,2.05) -- (8.25,2.35) -- (8.35,2.05) -- (8.6,1.98) -- (8.35,1.9) -- cycle;
+  \node[anchor=north] at (7.85,1.8) {aircraft};
+  \begin{scope}[shift={(9.6,0.4)}]
+    \draw[thick] (0,0) rectangle (3.6,1.9);
+    \draw[omDef, thick] (0.15,0.7) -- (0.4,0.7) -- (0.5,1.7) -- (0.6,0.7) -- (2.5,0.7) -- (2.6,1.2) -- (2.7,0.7) -- (3.45,0.7);
+    \draw[<->] (0.5,0.4) -- node[below, inner sep=2pt] {1 ms: 150 km} (2.6,0.4);
+    \node[anchor=north] at (1.8,-0.05) {screen};
+  \end{scope}
+\end{tikzpicture}
+
+\small An echo that comes back after one thousandth of a second (1 ms) has travelled 300 kilometres. The aircraft is 150 kilometres away.
+\end{center}
+
+% ledger: war:rc-ch, war:rc-chain
+Other countries had \omterm{def:war:radar-codes-rockets-atomic:radar}{radar} too, Germany among them. The British gain lay in the use. Reports went by telephone to one headquarters, were plotted on large maps, and came back to the fighter squadrons as orders. Fighters could wait on the ground until they were needed (\cref{ch:war:war-europe-1939-1945}). The sets were crude. They used waves about ten metres long, saw up to 320 kilometres out to sea, and saw badly near the water; a second
+chain for low flyers was not yet ready.
+
+\omrecon{images/book7/ai/war-radar-codes-rockets-atomic-receiver-hut.jpg}{0.62\linewidth}{Night watch at a coastal \omterm{def:war:radar-codes-rockets-atomic:radar}{radar} station in Britain, 1940. The notch in the bright line is an echo.}
+
+% ledger: war:rc-magnetron
+Long waves need tall masts. To fit \omterm{def:war:radar-codes-rockets-atomic:radar}{radar} into an aircraft or a small ship one needed waves of a few centimetres, sent with great power. In 1940 two physicists at Birmingham, John Randall and Harry Boot, built a source that a man could hold in his hand.
+
+\begin{definition}[Cavity magnetron]\label{def:war:radar-codes-rockets-atomic:magnetron}
+A \emph{cavity magnetron}\index{cavity magnetron} is a copper block with a ring of holes in which electrons, whirled round by a magnet, set up strong radio waves of a few centimetres.
+\end{definition}
+
+% ledger: war:rc-magnetron, war:rc-sband
+Britain lacked the factories, and offered the secret to the United States in the summer when it stood nearly alone, in return for help with production. An American historian called it ``the most valuable cargo ever brought to our shores''. By early 1941 sets with the magnetron were made in series. At sea they came into general use early in 1943. German submarines could detect the older sets, but not yet the new
+ones, and were surprised on the surface at night.
+
+\section{Codes: reading by calculation}
+
+% ledger: war:rc-enigma
+Radio reaches everybody, the enemy included. So orders were sent in \omterm{def:war:radar-codes-rockets-atomic:cipher}{cipher}. The German forces used Enigma, a machine like a typewriter: a letter was pressed, a current ran through turning wheels and a board of plugs, and another letter lit up.
+
+\begin{definition}[Cipher and key]\label{def:war:radar-codes-rockets-atomic:cipher}
+A \emph{cipher}\index{cipher} replaces each letter of a message by another according to a rule. The \emph{key}\index{key of a cipher} is the setting of the rule for that day or that message. Whoever has the same machine and the same key can read the text.
+\end{definition}
+
+\begin{measure}[150 million million plugboards]
+% ledger: war:rc-enigma
+Ten cables joined twenty of the 26 letters in pairs. They can be placed in $26!/(6!\times10!\times2^{10})=\num{150738274937250}$ ways. Three wheels chosen from five and put in order give $5\times4\times3=60$ ways, and their starting positions $26^3=\num{17576}$. Together this makes about $1.6\times10^{20}$ \omterm{def:war:radar-codes-rockets-atomic:cipher}{keys}. A million people who each tried a million \omterm{def:war:radar-codes-rockets-atomic:cipher}{keys} a second would need five years. The number is correct and misleads. Nobody
+tried them all: the codebreakers looked for ways round the plugboard.
+\end{measure}
+
+% ledger: war:rc-poles, war:rc-turing, war:rc-crib
+The first way was found in Warsaw. Marian Rejewski, a young mathematician, worked out the wiring of the wheels with the help of papers that a German \omterm{def:war:radar-codes-rockets-atomic:cipher}{cipher} clerk had passed to the French, and on 31 December 1932 the Poles read their first message. With Henryk Zygalski and Jerzy R\'o\.zycki he built machines to find the daily \omterm{def:war:radar-codes-rockets-atomic:cipher}{key}. In July 1939, five weeks before the invasion, they gave everything to the French and the British. Alan Turing met them in Paris
+in January 1940 and designed a stronger machine, the \emph{bombe}\index{bombe}. It tested a guess: a stock phrase such as ``nothing to report'', or a weather report, that was likely to stand in the message. German habits did what mathematics alone could not.
+
+% ledger: war:rc-colossus
+The high command used another machine, the Lorenz, for messages by teleprinter. Against it the Post Office engineers in London built Colossus, with \num{2500} electronic valves. The first was at work in February 1944, ten at the end of the war. The museum that rebuilt it calls it the first digital electronic computer; it could be programmed, within limits. It was kept secret until 1975.
+
+\omphoto{images/book7/war-radar-codes-rockets-atomic-colossus.jpg}{0.6\linewidth}{Two operators at a Colossus machine, Bletchley Park. The punched tape with the enemy message runs over the wheels on the right.}{UK government, public domain, via Wikimedia Commons}
+
+\begin{definition}[Ultra]\label{def:war:radar-codes-rockets-atomic:ultra}
+\emph{Ultra}\index{Ultra} was the British name for the intelligence won from enemy \omterm{def:war:radar-codes-rockets-atomic:cipher}{ciphers} of high grade. It went to a few commanders only, and was disguised so that the enemy would not change his machines.
+\end{definition}
+
+% ledger: war:rc-purple, war:rc-cipher3
+The Allies were not alone. The German navy read the Allied \omterm{def:war:radar-codes-rockets-atomic:cipher}{cipher} for \omterm{def:war:war-outside-europe:convoy}{convoys} until June 1943. In Washington a small army team had worked for a year on the machine \omterm{def:war:radar-codes-rockets-atomic:cipher}{cipher} of Japanese diplomats. On 20 September 1940 Genevieve Grotjan, a statistician of 27, saw a pattern in it. A week later the first two messages lay
+open.
+
+\begin{debate}[Did Ultra shorten the war?]
+% ledger: war:rc-copeland
+\textbf{By years.} Some historians say by two to four years. Jack Copeland, who directs an archive on Turing, sets out the reasoning. Without \omterm{def:war:radar-codes-rockets-atomic:ultra}{Ultra} the submarines would have been beaten later. The landing in France would then have slipped by a year or more, and Hitler would have used the time to strengthen the coast.
+% ledger: war:rc-ferris, war:rc-cipher3
+\textbf{Less than is thought.} John Ferris, who was given the files of the British code-breaking service to write its history, answers: ``Bletchley is not the war winner that a lot of Brits think it is.'' In the first years the Germans were the better code-breakers. American output and the Red Army would have weighed the same.
+\textbf{What the dispute turns on.} Nobody can rerun the war. What is known is that \omterm{def:war:radar-codes-rockets-atomic:ultra}{Ultra} counted most at sea, and that it worked only where there were ships, aircraft and men to use it. % prose-ok: compares arguments
+\end{debate}
+
+\section{Rockets out of a mountain}
+
+% ledger: war:rc-firsts, war:rc-v1, war:rc-v2set, war:rc-v2
+Germany was first with jet fighters, with the V-1, a pilotless aircraft full of explosive, and with the V-2. At 6.40 in the evening of 8 September 1944 a V-2 fired near The Hague fell on Chiswick in the west of London and killed three people. No siren had sounded: the rocket came faster than its own noise.
+
+\begin{definition}[Ballistic missile]\label{def:war:radar-codes-rockets-atomic:missile}
+A \emph{ballistic missile}\index{ballistic missile} is a rocket that is driven and steered only at the start of its flight. After that it flies on like a thrown stone and falls on its target.
+\end{definition}
+
+\begin{ommap}{The V-2: tested at Peenem\"unde and, after the air raid of August 1943, in Poland; built in the tunnels near Nordhausen; fired from the Dutch coast. Coasts and rivers only.}{Natural Earth; places after B.~Collier}
+\input{figdata/world-wars/32-radar-codes-rockets-atomic/out/rockets.tex}
+\route[omExo, dashed]{(13.77,54.14) (12.5,52.8) (10.75,51.55)}
+\route[omDef]{(10.75,51.55) (8,52.1) (4.4,52.12)}
+\route[omThm]{(4.3,52.1) (2.2,52.2) (0,51.55)}
+\route[omThm]{(4.45,52.05) (4.7,51.7) (4.42,51.28)}
+\place{13.77}{54.14}{right}{Peenem\"unde}
+\place{10.75}{51.53}{right}{Nordhausen (Dora)}
+\place{21.6}{50.2}{below}{Blizna (tests)}
+\place{4.3}{52.08}{above}{The Hague}
+\place{-0.12}{51.5}{below}{London}
+\place{4.4}{51.22}{right}{Antwerp}
+\sea{4}{54.5}{North Sea}
+\end{ommap}
+
+% ledger: war:rc-v2, war:rc-v2month, war:rc-v2set
+More than \num{1100} reached Britain in seven months. Aimed at London, fewer than four in ten hit any part of the capital's wide region. They killed \num{2754} civilians there and in the counties around. From October Antwerp, the main port of the Allied armies, was the other target.
+
+\begin{omchart}{V-2 rockets that fell on land in the United Kingdom, by month. Dark: the London region. Light: elsewhere.}{B.~Collier (1957), appendix XLIX}
+\begin{tikzpicture}
+\begin{axis}[ybar stacked, bar width=17pt, width=0.8\linewidth, height=5.2cm, ymin=0, ymax=260, xmin=0.4, xmax=7.6, xtick={1,2,3,4,5,6,7}, xticklabels={Sept.\ 1944,Oct.,Nov.,Dec.,Jan.\ 1945,Feb.,March}, x tick label style={font=\footnotesize}, ytick={0,50,100,150,200,250}, ymajorgrids, axis lines=left, xtick style={draw=none}]
+\addplot[fill=omThm, draw=omThm] table[col sep=comma, x=month, y=london] {figdata/world-wars/32-radar-codes-rockets-atomic/out/v2.csv};
+\addplot[fill=omThm!30, draw=omThm!30] table[col sep=comma, x=month, y=elsewhere] {figdata/world-wars/32-radar-codes-rockets-atomic/out/v2.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+% ledger: war:rc-dora
+The rockets were built by prisoners. After a British raid on the test centre at Peenem\"unde in August 1943, Hitler, Speer and Himmler moved the work underground. On 28 August trucks brought 107 prisoners from the camp of Buchenwald to a store in the Harz mountains. They were to turn it into a factory. Thousands followed: Soviet, Polish, French, German, Belgian and Italian. They dug by day and night and slept in the tunnels on straw, in dust and
+fumes, with halved oil barrels for toilets; some saw no daylight for months. By April 1944 nearly \num{6000} were dead. The camp, called Dora, grew into a system of forty. More than \num{20000} of its prisoners died, over \num{8000} of them when the SS drove them away in April 1945. The plant made about \num{6000} rockets.
+
+\begin{measure}[What the rocket cost and what it did]
+% ledger: war:rc-v2, war:rc-v2set, war:rc-dora, war:rc-v2money, war:rc-vsites
+A V-2 weighed 12 tons and carried one ton of explosive. The \num{1403} fired at Britain thus sent about \num{1400} tons in seven months. British and American bombers dropped some \num{119000} tons on V-weapon sites alone. The programme cost about two billion marks. Fewer people were killed by V-2s in Britain than died digging the factory. But the enemy could not shoot the rocket down, and the bombs spent on its sites did not fall elsewhere.
+\end{measure}
+
+\section{From a memorandum to a bomb}
+
+% ledger: war:rc-fp
+Physicists knew that the common kind of uranium would not explode. In March 1940 two refugees from Hitler's Europe, Otto Frisch and Rudolf Peierls, then in Birmingham, asked what would happen with the rare light kind, uranium-235, if it could be had pure.
+
+\begin{definition}[Critical mass and enrichment]\label{def:war:radar-codes-rockets-atomic:critical}
+The \emph{critical mass}\index{critical mass} is the smallest amount of a material in which a \omterm{def:war:relativity-quantum-nucleus:chain}{chain reaction} keeps itself going; in a smaller lump too many \omterm{def:war:relativity-quantum-nucleus:neutron}{neutrons} escape. \emph{Enrichment}\index{enrichment of uranium} raises the share of uranium-235, which is only 0.7 per cent of natural uranium.
+\end{definition}
+
+\begin{source}{A memorandum by two refugees}{O.~R.~Frisch and R.~Peierls, ``On the Construction of a `Super-bomb'\,'', March 1940}
+% rights: two sentences of a wartime memorandum to the British government (authors d. 1979 and 1995)
+``The energy liberated by a 5 kilograms bomb would be equivalent to that of several thousand tons of dynamite, while that of a 1 kilograms bomb, though about 500 times less, would still be formidable. [\ldots] Effective protection is hardly possible.''
+\end{source}
+
+% ledger: war:rc-fp, war:rc-maud
+The text is written as physics: it assumes, calculates and gives a number. The number was wrong. Their \omterm{def:war:radar-codes-rockets-atomic:critical}{critical mass} of 600 grams was many times too small, because the needed measurements had not been made. A British committee known as MAUD made it ten kilograms the next year. But the main point stood. The amount was kilograms and not tons, so an aircraft could carry it. The authors also saw what the first bombs would do besides burning
+and crushing: a cloud of radioactive matter that kills later. They wrote for the British government, not for print.
+
+\subsection*{A factory the size of an industry}
+
+% ledger: war:rc-maud, war:rc-cp1
+The MAUD report reached Washington in the summer of 1941. It said that a bomb could be made in about two years. The United States had the money, the power and no bombers overhead. In 1942 the army took charge, under General Leslie Groves, and the project got the name of an office in Manhattan. On 2 December 1942, on a squash court of the University of Chicago, Enrico Fermi's team let the first \omterm{def:war:relativity-quantum-nucleus:chain}{chain reaction} run in a pile of almost 400 tons of
+graphite with uranium in it. A man stood by with an axe, to cut the rope of an emergency rod.
+
+\begin{definition}[Plutonium]\label{def:war:radar-codes-rockets-atomic:plutonium}
+\emph{Plutonium}\index{plutonium} is an element made in a reactor when common uranium takes up \omterm{def:war:relativity-quantum-nucleus:neutron}{neutrons}. It can feed a bomb as uranium-235 can, and it can be separated from uranium by chemistry.
+\end{definition}
+
+\begin{ommap}{Main sites of the Manhattan Project. Many universities, firms and mines in the United States and Canada had a part.}{Natural Earth; sites after the US Department of Energy}
+\input{figdata/world-wars/32-radar-codes-rockets-atomic/out/sites.tex}
+\place{-119.5}{46.6}{right}{Hanford: \omterm{def:war:radar-codes-rockets-atomic:plutonium}{plutonium}}
+\place{-106.3}{35.9}{left}{Los Alamos: the bombs}
+\place{-106.5}{33.7}{right}{Trinity: the test}
+\place{-84.3}{36}{above}{Oak Ridge: uranium-235}
+\place{-87.6}{41.8}{left}{Chicago: first \omterm{def:war:relativity-quantum-nucleus:chain}{chain reaction}}
+\place{-122.27}{37.87}{right}{Berkeley}
+\place{-74}{40.7}{below}{New York}
+\end{ommap}
+
+% ledger: war:rc-plants, war:rc-cost, war:rc-implosion
+Nobody knew which way would work, so all were tried at once. At Oak Ridge three huge plants enriched uranium by three methods, and in the end were run one behind the other. At Hanford reactors made \omterm{def:war:radar-codes-rockets-atomic:plutonium}{plutonium}. Los Alamos, on a high plain in New Mexico, designed the bombs under the physicist Robert Oppenheimer. In July 1944 it turned out that the simple gun design, one piece shot into another, could not work with \omterm{def:war:radar-codes-rockets-atomic:plutonium}{plutonium}. The laboratory was
+turned over to a harder one, in which explosives press a ball together from all sides.
+
+\begin{omchart}{Cost of the Manhattan Project to the end of 1945, million dollars. In all: \num{1890} million.}{Hewlett and Anderson, in \emph{Atomic Audit} (Brookings)}
+\begin{tikzpicture}
+\begin{axis}[xbar, bar width=8pt, width=0.62\linewidth, height=6.4cm, xmin=0, xmax=560, ymin=0.4, ymax=8.6, ytick={1,2,3,4,5,6,7,8}, yticklabels={everything else,research at universities,Los Alamos: the bombs,special materials,Oak Ridge: town and power,Hanford: plutonium,Oak Ridge: magnets (Y-12),Oak Ridge: gas diffusion (K-25)}, y tick label style={font=\small}, xtick={0,100,200,300,400,500}, xmajorgrids, axis lines=left, ytick style={draw=none}]
+\addplot[fill=omDef, draw=omDef] table[col sep=comma, x=cost, y=row] {figdata/world-wars/32-radar-codes-rockets-atomic/out/cost.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+% ledger: war:rc-cost
+The chart shows where the difficulty lay. More than four fifths of the money went into Oak Ridge and Hanford, which made the uranium and the \omterm{def:war:radar-codes-rockets-atomic:plutonium}{plutonium}. The laboratory that turned the metal into weapons took four per cent.
+
+% ledger: war:rc-trinity
+The uranium bomb was thought safe enough to use without a trial. The \omterm{def:war:radar-codes-rockets-atomic:plutonium}{plutonium} bomb was tested, near Alamogordo, in the hour before sunrise. The scientists had made bets on the result; most had guessed far too low. ``Trinity'' equalled \num{21000} tons of explosive. Germany had surrendered ten weeks before. What was done with the bombs is told in \cref{ch:war:end-war-aftermath}.
+
+\omphoto{images/book7/war-radar-codes-rockets-atomic-trinity.jpg}{0.56\linewidth}{The ``Trinity'' explosion, New Mexico, 16 July 1945, a fraction of a second after it began.}{Berlyn Brixner, Los Alamos National Laboratory, via Wikimedia Commons}
+
+\subsection*{The race that was not run, and the one that was}
+
+% ledger: war:rc-germany, war:rc-farm
+Fear of a German bomb had set the work going. Germany had discovered fission, held uranium and the largest heavy water plant, in Norway, and had a military uranium group from 1939. Yet its scientists never got a \omterm{def:war:relativity-quantum-nucleus:chain}{chain reaction}. American teams that searched Europe behind the front learned in November 1944 how little there was.
+
+\begin{debate}[Why was there no German bomb?]
+% ledger: war:rc-germany, war:rc-heis, war:rc-farm
+\textbf{Because they would not.} After the war Werner Heisenberg and others let it be understood that they had not pushed hard. When Armaments Minister Speer offered money in June 1942 and expected to hear of millions of marks, a colleague asked for \num{40000}.
+\textbf{Because they could not.} The American official history points to a wrong measurement on graphite, a scattered effort and bombing. A country that fought on three fronts had no second industry to spare. Mark Walker, a historian of the project, treats the scientists' later stories as a legend.
+\textbf{Because they did not know.} Manfred Popp, a physicist, reads the army's report of February 1942: it planned a reactor first and shows no correct theory of a bomb. A \omterm{def:war:radar-codes-rockets-atomic:plutonium}{plutonium} bomb, he holds, was within Germany's means.
+\textbf{What the dispute turns on.} Motives cannot be read from results. The talks of ten captured scientists, recorded in secret at Farm Hall in 1945, are quoted by all sides. % prose-ok: names the positions
+\end{debate}
+
+% ledger: war:rc-soviet
+The other race was with an ally. The Soviet project began in February 1943 under Igor Kurchatov, small and short of uranium. It knew what the Americans were doing. Klaus Fuchs, a physicist in the British team, passed on secrets from late 1941, and later the design of the \omterm{def:war:radar-codes-rockets-atomic:plutonium}{plutonium} bomb from Los Alamos itself. A second physicist there, Theodore Hall, offered his services in November 1944. Both were communists by conviction. The first Soviet bomb was tested in August 1949. Estimates of the time that
+spying saved run from six months to two years.
+
+\section{How do we know?}
+
+% ledger: war:rc-colossus, war:rc-smyth, war:rc-farm, war:rc-secret
+The secrecy of the war lasted longer than the war. The American government published a report on the bomb within days of its use, with the parts that it would not tell left out on purpose. The British kept silent on Colossus until 1975; histories written before the secret was out explain victories in the Atlantic and in Africa without their hidden half. The Farm Hall talks came out in 1992. % after1991-ok: date of a publication
+Such late openings are a warning about every account of the war, including this one.
+
+% ledger: war:rc-v2kent, war:rc-v2, war:rc-trinity
+Numbers also change with their purpose. The V-2 killed \num{2754} people in Britain, or \num{2855}; the first figure leaves out men and women in uniform. The American energy department itself has printed \num{18600} and \num{21000} tons for ``Trinity''. Inventors, too, have a stake in the story. The plainest pattern in this chapter is that an invention changed the war when somebody paid for the factories and trained people to use it.
+
+\begin{beforeafter}
+Before: the new physics and the scientists who fled (\cref{ch:war:relativity-quantum-nucleus}). Beside: war factories (\cref{ch:war:war-economies}), \omterm{def:war:africas-colonial-economies:forced}{forced labour} (\cref{ch:war:occupation-collaboration-resistance}). After: the use of the bomb (\cref{ch:war:end-war-aftermath}); jet aircraft, computers, rockets into space and nuclear power in Book~8.
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:war:radar-codes-rockets-atomic:order}
+Put in order and date: the first \omterm{def:war:relativity-quantum-nucleus:chain}{chain reaction} in Chicago; the first Enigma message read in Warsaw; the first V-2 on London; Trinity; the Frisch--Peierls memorandum; the first Colossus.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:war:radar-codes-rockets-atomic:echo}
+(a) An echo returns after 0.4 thousandths of a second. How far away is the aircraft? (b) It flies towards the coast at 360 kilometres an hour. How much time is left until it arrives? (c) Why was the telephone as important as the mast?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:war:radar-codes-rockets-atomic:maps}
+Use the two maps. (a) Describe the way of a V-2 from the factory to London. (b) Why was the factory put in the middle of Germany? (c) What do Hanford, Los Alamos and Oak Ridge have in common? Give two reasons for such a choice.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:war:radar-codes-rockets-atomic:enigma}
+(a) A cable joins two letters. In how many ways can a single cable be placed on a board of 26 letters? (b) The plugboard gives far more settings than the wheels. Which of the two did the enemy still have to know after capturing a machine? (c) Explain why the phrase ``nothing to report'' was dangerous for its sender. (d) Give two reasons why the British did not tell their own allies everything they read.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:war:radar-codes-rockets-atomic:v2}
+% ledger: war:rc-v1, war:rc-v2
+Of \num{10492} flying bombs (V-1), \num{3957} were shot down and \num{2419} reached the London region; they killed \num{6184} civilians. Of \num{1359} rockets (V-2) aimed at London, 517 fell in the region; all V-2s in Britain killed \num{2754}. (a) What share of each kind reached the London region? (b) Compute the deaths for each weapon launched, using \num{1403} V-2s in all. (c) Which weapon frightened planners more, and why? (d) What do the figures leave out?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:war:radar-codes-rockets-atomic:cost}
+% ledger: war:rc-cost, war:rc-plants, war:rc-costwar
+Use the cost chart. The total was \num{1890} million dollars. (a) What share went to Oak Ridge, \num{1188} million in all? (b) In dollars of 1996 the project cost 20 billion to August 1945, all American tanks 64 billion and the whole war \num{3300} billion. What share of the cost of the war was the bomb? % after1991-ok: unit of account
+(c) Why did the project build three kinds of plant at Oak Ridge? (d) What did a country without this margin have to do?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:war:radar-codes-rockets-atomic:farmhall}
+Ten German scientists hear on 6 August 1945 that a bomb has been dropped. British officers record them without their knowledge. (a) Why is this a better source than their memoirs? (b) In what way is it still a poor one? (c) They suspect nothing, but they talk to each other. What may each want the others to believe? (d) Which other documents would you ask for?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:war:radar-codes-rockets-atomic:plan}
+Plan an answer in three parts: ``The Second World War was won in laboratories.'' Discuss.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[What did science change?]\label{pb:war:radar-codes-rockets-atomic:papers}
+Five documents of 1939--2020 on what science gave to the war, and at what price. % after1991-ok: date of document 5
+
+\begin{source}{Document 1. A letter to the President}{Albert Einstein to F.~D.~Roosevelt, 2 August 1939}
+% rights: four sentences of a letter (author d. 1955)
+``[\ldots] it may be possible to set up a nuclear \omterm{def:war:relativity-quantum-nucleus:chain}{chain reaction} in a large mass of uranium, by which vast amounts of power and large quantities of new radium-like elements would be generated. Now it appears almost certain that this could be achieved in the immediate future. This new phenomenon would also lead to the construction of bombs, and it is conceivable---though much less certain---that extremely powerful bombs of this type may thus be constructed. A single bomb of this type, carried by boat and exploded in a port, might very well destroy the whole port together with some of the surrounding territory.''
+\end{source}
+
+% ledger: war:rc-sband
+\textbf{Document 2.} US Navy, report on antisubmarine warfare, 1946. ``S-band \omterm{def:war:radar-codes-rockets-atomic:radar}{radar} was introduced early in 1943, and the number of sightings and attacks soared. During May, 37 U-boats were sunk in the Atlantic, 11 of them in the Bay of Biscay.'' (S-band: waves of about ten centimetres.)
+
+% ledger: war:rc-v2month, war:rc-dora
+\textbf{Document 3.} Figures on the Dora camp, put together for this book from the pages of the US Holocaust Memorial Museum. Prisoners dead by the beginning of April 1944: nearly \num{6000}. Rockets finished by then: production had begun in the last days of December 1943 and rose slowly. From September 1944: 600 to 700 rockets a month. In all: about \num{6000} rockets, over \num{20000} dead.
+
+\begin{source}{Document 4. A report for citizens}{H.~D.~Smyth, \emph{Atomic Energy for Military Purposes}, preface, 1 July 1945}
+% rights: US government report, public domain
+``The ultimate responsibility for our nation's policy rests on its citizens and they can discharge such responsibilities wisely only if they are informed. The average citizen cannot be expected to understand clearly how an atomic bomb is constructed or how it works but there is in this country a substantial group of engineers and scientific men who can understand such things and who can explain the potentialities of atomic bombs to their fellow
+citizens. [\ldots] Secrecy requirements have affected both the detailed content and general emphasis so that many interesting developments have been omitted.''
+\end{source}
+
+% ledger: war:rc-copeland, war:rc-ferris
+\textbf{Document 5.} Two judgements on \omterm{def:war:radar-codes-rockets-atomic:ultra}{Ultra}. Jack Copeland, 2012: ``Some historians estimate that Bletchley Park's massive codebreaking operation (especially the breaking of U-boat Enigma) shortened the war in Europe by as many as two to four years.'' John Ferris, 2020: ``Bletchley is not the war winner that a lot of Brits think it is.'' % after1991-ok: dates of the two judgements
+
+\begin{enumerate}
+\item Document 1: what does Einstein think certain, and what only possible?
+\item Why does he imagine a boat? Which later calculation made the boat unnecessary?
+\item Einstein had not worked on uranium; other physicists had asked him to sign. Why this name?
+\item Document 2: what does the report claim, and what does it only suggest?
+\item Name two other causes of the losses of May 1943 (\cref{ch:war:war-sea-africa-pacific}).
+\item Why could the submarines not simply listen for the new \omterm{def:war:radar-codes-rockets-atomic:radar}{radar}?
+\item Document 3: how many prisoners died for each rocket built?
+\item How many people did a V-2 fired at Britain kill on average? Compare the two figures, and say what the comparison leaves out.
+\item Were the engineers of the rocket able to know the conditions in the tunnels? What would you look for to find out?
+\item Document 4: on what date was the preface signed, and what had not yet happened?
+\item Smyth wants citizens to be informed and says that things have been left out. Is this a contradiction?
+\item Who, outside the United States, would read this report with care?
+\item Document 5: do the two judgements contradict each other? What would one have to know to check the first?
+\item Write a plan in three parts: ``Which of the inventions of this chapter changed the course of the war, and which only the years after it?''
+\end{enumerate}
+\end{problem}

@@ -1,0 +1,357 @@
+\chapter{The war outside Europe}\label{ch:war:war-outside-europe}
+
+On 25~November 1918, two weeks after the guns had stopped in France, a column marched into Abercorn, a small post near the southern end of Lake Tanganyika. It laid down its rifles before a British general.
+There were 155~Germans, \num{1168} African soldiers, \num{1522} porters and 819 women. % ledger: war:lettow-end
+Their war had begun four years earlier and some \num{7000}~kilometres from the trenches of France. News of its end had reached them late: they had no telegraph, no wireless and no post.
+How did a quarrel between European governments come to be fought here, and who paid for it?
+
+\begin{recall}
+By 1914 seven European states ruled nearly all of Africa. Britain also governed India, with some 300~million people, and held bases on every sea route; France held Indochina, and Germany had colonies in Africa and the Pacific.
+Japan had beaten Russia in 1905 and was Britain's ally. The Ottoman Empire still held Syria, Palestine and Mesopotamia. In Europe the front in the west had been fixed since November 1914, so both sides looked for a decision elsewhere and for more men, ships and food.
+\end{recall}
+
+\begin{chronology}{The war outside Europe}
+\event{Aug.\ 1914}{Togo falls to British and French troops; Japan declares war on Germany}
+\event{Nov.\ 1914}{Qingdao surrenders to Japan; an Indian division lands at Basra; British defeat at Tanga}
+\event{Jan.\ 1915}{Chilembwe's rising in Nyasaland; Japan's Twenty-One Demands on China}
+\event{Apr.\ 1915}{Allied landing at Gallipoli, given up in January 1916}
+\event{July 1915}{German South West Africa surrenders to South Africa}
+\event{Apr.\ 1916}{\num{13000} men surrender to the Ottomans at Kut}
+\event{May 1916}{Battle of Jutland (to 1~June)}
+\event{July 1916}{Revolt in Russian Central Asia against labour service}
+\event{Feb.\ 1917}{Germany begins unrestricted submarine warfare; Baghdad taken in March}
+\event{Nov.\ 1918}{Last German force in Africa lays down its arms}
+\end{chronology}
+
+\section{The sea: blockade against submarine}
+
+Britain had the larger fleet, and Germany lay behind it. From the first month the Royal Navy closed the Channel and the gap between Scotland and Norway. It did this from a distance, with patrols of cruisers and armed liners, since ships that waited
+close to the German coast could be sunk by mines and submarines. German merchant ships vanished from the oceans. The few German warships abroad were hunted down: the main squadron, which had crossed the Pacific, was destroyed off the Falkland Islands on 8~December 1914. % ledger: war:falkland
+
+What about neutral ships, Dutch, American or Norwegian? The old law of the sea let a country at war stop some of their goods.
+
+\begin{definition}[Contraband]\label{def:war:war-outside-europe:contraband}
+\emph{Contraband}\index{contraband} is cargo that a country at war may seize even on a neutral ship, because it would help the enemy to fight. The London Declaration of 1909 made three lists: \emph{absolute contraband}, such as guns;
+\emph{conditional contraband}, such as food and fuel, which could be taken only if meant for the enemy's army or state; and goods that were always free, such as cotton, ores and fertiliser. % ledger: war:contraband
+\end{definition}
+
+The Declaration had been signed but never came into force, and in a war of factories its lists made little sense. Cotton went into explosives, fertiliser was the raw material of gunpowder, and the German state took control of grain. Britain moved one article after another to the
+first list. In March 1915 it went further and stopped everything bound for Germany, or coming from it. It gave as its reason the German announcement, a month before, that submarines would sink any British merchant ship around the British Isles. % ledger: war:oic1915
+Germany called the blockade an attempt to starve women and children; Britain called the submarines murder. Each government presented its own step as an answer to its enemy's breach of the law.
+
+A submarine fought under a handicap. The rules told a warship to stop a merchant ship, search it and bring the crew to safety before sinking it. A small submarine had no room for a crew, and on the surface one shell could finish it. If it obeyed it was in danger, and if it struck from under water people drowned. On
+7~May 1915 a submarine sank the British liner \emph{Lusitania}, with nearly \num{1200}~dead, among them 128~Americans. % ledger: war:lusitania
+After American protests Germany held its boats back.
+
+The two battle fleets met once, off Jutland in Denmark, on 31~May and 1~June 1916. Britain lost 14~ships and \num{6094}~men, Germany 11~ships and \num{2551}. % ledger: war:jutland
+Germany had done the greater damage, yet its fleet went home and the blockade went on. By the winter its cities were hungry, and in December Admiral von Holtzendorff, the chief of the naval staff, wrote that submarines freed from every restriction would force Britain to ask for peace in five months. % ledger: war:holtz
+
+\begin{definition}[Unrestricted submarine warfare]\label{def:war:war-outside-europe:unrestricted}
+\emph{Unrestricted submarine warfare}\index{submarine warfare, unrestricted} is the sinking without warning, in an announced zone, of every ship, enemy or neutral.
+\end{definition}
+
+It began on 1~February 1917. In April alone the world lost \num{867000}~tons of shipping, more than twice the figure of January. % ledger: war:ton-17
+In that same month the United States came into the war, largely because of it.
+
+\begin{omchart}{Merchant ships of all allied and neutral countries sunk by enemy action, thousand gross tons a month.}{Salter, 1921}
+\begin{tikzpicture}
+\begin{axis}[ybar interval, xmin=1914.5, xmax=1919, ymin=0, ymax=950, width=0.94\linewidth, height=5.8cm, ylabel={thousand tons}, axis lines*=left, x tick label style={/pgf/number format/1000 sep={}},
+  xtick={1915,1916,1917,1918,1919}, x tick label as interval=false, xticklabels={1915,1916,1917,1918,1919}, grid=none]
+\addplot[ybar, bar width=4.6pt, fill=omDef!45, draw=omDef] table[x=t, y=tons] {figdata/world-wars/02-war-outside-europe/out/tonnage.csv};
+\draw[omThm, thick, densely dashed] (axis cs:1917.083,0) -- (axis cs:1917.083,900);
+\node[font=\footnotesize, text=omThm, anchor=east, align=right] at (axis cs:1917.05,820) {unrestricted warfare,\\1 February 1917};
+\node[font=\footnotesize, anchor=west, align=left] at (axis cs:1917.65,700) {convoys, from\\summer 1917};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+\begin{definition}[Convoy]\label{def:war:war-outside-europe:convoy}
+A \emph{convoy}\index{convoy} is a group of merchant ships that sail together under the escort of warships.
+\end{definition}
+
+Many naval officers had resisted the idea: a \omterm{def:war:war-outside-europe:convoy}{convoy} moves at the speed of its slowest ship, and it seemed to offer the enemy a crowd of targets. The figures decided. Before \omterm{def:war:war-outside-europe:convoy}{convoys} about one ship in ten was lost on the dangerous voyages. In \omterm{def:war:war-outside-europe:convoy}{convoy}, with every kind of accident included, it was less than one in a hundred. % ledger: war:ton-conv
+The sea is wide, and thirty ships together are hardly easier to find than one; when a submarine did find them, destroyers were waiting. From the spring of 1918 the shipyards of Britain and America built more than was lost. % ledger: war:ton-1918
+The war at sea had cost some 12.5~million tons of ships and the lives of about \num{15000}~British merchant seamen. The promised five months had passed, and more than two million American soldiers reached Europe; not one American troopship was lost on the way there. % ledger: war:ton-14, war:ton-15, war:ton-16, war:ton-17, war:ton-18, war:ustroops
+
+\section{Africa: a war of porters}
+
+Germany's colonies mattered to the Allies for a precise reason. They had harbours and wireless stations, and from these a few cruisers could be directed against ships on every ocean. The station at Kamina in Togo passed Germany's orders to its ships, and Togo was taken within the month of August 1914. % ledger: war:kamina, war:togo
+In Cameroon about \num{1000}~Germans and \num{3000}~African soldiers held out in the forests and hills until February 1916. South Africa was asked to take South West Africa. Its government agreed, and some \num{12000}~Afrikaners, who had fought the British twelve years before, rose in
+arms against serving them. The prime minister, Louis Botha, himself an Afrikaner general of that war, put the rising down. Then he led \num{60000}~men across the desert against \num{6000}; the Germans surrendered on 9~July 1915. % ledger: war:swa
+
+\begin{ommap}{Africa in 1914. Red-brown: German colonies; blue: British, French and Belgian possessions. Arrow: the retreat of the German force from the northern railway to Abercorn, 1916--1918 (schematic). Borders are approximate.}{Cliopatria; Natural Earth}
+  \input{figdata/world-wars/02-war-outside-europe/out/africa1914.tex}
+  \region{-6}{20}{French\\West Africa}
+  \region{22.5}{-2}{Belgian\\Congo}
+  \region{17}{-23.5}{South West\\Africa}
+  \region{25}{-31}{South Africa}
+  \region{31}{7}{Sudan}
+  \place{1.1}{7.6}{above}{Kamina}
+  \place{9.7}{4.05}{below}{Douala}
+  \place{39.1}{-5.1}{right}{Tanga}
+  \place{39.3}{-6.8}{right}{Dar es Salaam}
+  \place{31.4}{-8.85}{below left}{Abercorn}
+  \place{36.8}{-1.3}{above right}{Nairobi}
+  \place{35.75}{-6.2}{left}{Dodoma}
+  \route{(38.2,-5.0) (37,-7.5) (38.5,-10) (38,-14.5) (36,-12.5) (33.5,-10) (31.8,-9.0)}
+  \sea{-8}{-12}{Atlantic\\Ocean}
+  \sea{54}{-13}{Indian\\Ocean}
+\end{ommap}
+
+East Africa was different. The German commander there, Paul von Lettow-Vorbeck, knew that he could not win. He wanted to draw as many enemy troops as possible away from Europe and to keep them busy. At Tanga in November 1914 his small force threw a much larger landing of Indian and British troops back into
+their boats. He never had more than about \num{14000}~soldiers, \num{3000}~Germans and \num{11000} \emph{askari}, as African soldiers were called. % ledger: war:eaf
+From 1916 armies from British East Africa, South Africa, India, Nigeria, the Gold Coast and the Belgian Congo pushed him south. He gave ground, crossed into Mozambique, lived on captured stores and was still in the field at the \omterm{def:war:first-world-war-europe:armistice}{armistice}.
+
+There were two railways in a country nearly twice the size of Germany, and the tsetse fly killed horses and oxen within weeks. Everything an army ate, fired or wore went on somebody's head.
+
+\begin{definition}[Carrier]\label{def:war:war-outside-europe:carrier}
+A \emph{carrier}\index{carrier (porter)}, or porter, is a man who carries an army's loads on foot, usually 20 to 25~kilograms on his head or shoulders. The East African command had a Carrier Corps, with its own officers, camps and number discs.
+\end{definition}
+
+A man who walks all day under a load needs about a kilogram of flour. If the camp is ten days from the railhead, he eats most of a load of 25~kilograms himself, going and returning. The further the front moved, the more men were needed merely to feed other men. Britain enlisted some \num{690000} \omterm{def:war:war-outside-europe:carrier}{carriers} in East Africa, twelve for each soldier raised in East Africa, besides hundreds of
+thousands of hirings for a few days or weeks. % ledger: war:car-all
+At first there were volunteers for the pay. From 1915 chiefs were given numbers to supply, and men were taken by force. On the German side too porters were usually seized in their villages, and those who ran away were often shot. % ledger: war:eaf-ger
+
+\omrecon{images/book7/ai/war-war-outside-europe-carriers.jpg}{0.74\linewidth}{A column of \omterm{def:war:war-outside-europe:carrier}{carriers} of the British force on a track in German East Africa, 1917, in the rainy season. The loads are sacks of maize meal, ammunition boxes and rolled tents.}
+
+They died mostly of dysentery, malaria and pneumonia. Men from the cool highlands had never met the malaria of the coast. They marched and slept in the rain, in a climate strange to them, overworked and badly fed. The troops suffered as well: for each man lost in battle the Allies lost thirty to sickness. % ledger: war:eaf
+But worn-out South African and Indian units were sent home, and African soldiers took their place. For the \omterm{def:war:war-outside-europe:carrier}{carriers} there was mostly no such relief.
+
+\begin{omchart}{Carriers enlisted in British service in East Africa and dead, by territory of origin, in thousands. The percentage is the share that died.}{Hay and Burke, 2025}
+\begin{tikzpicture}
+\begin{axis}[xbar, bar width=6.5pt, xmin=0, xmax=235, ymin=0.4, ymax=5.6, width=0.72\linewidth, height=6cm, xlabel={thousands of men}, axis lines*=left, legend style={at={(0.98,0.03)}, anchor=south east}, legend cell align=left, reverse legend,
+  ytick={5,4,3,2,1}, yticklabel style={align=right}, yticklabels={British East Africa\\(Kenya), Uganda, German East Africa\\(Tanzania), Nyasaland (Malawi), Northern Rhodesia\\(Zambia)}]
+\addplot[fill=omThm!60, draw=omThm] table[x=dead, y=pos] {figdata/world-wars/02-war-outside-europe/out/carriers.csv};
+\addplot[fill=omDef!30, draw=omDef] table[x=enlisted, y=pos] {figdata/world-wars/02-war-outside-europe/out/carriers.csv};
+\legend{dead, enlisted}
+\node[font=\footnotesize, anchor=west, text=omThm] at (axis cs:34,4.82) {17.1\,\%};
+\node[font=\footnotesize, anchor=west, text=omThm] at (axis cs:8,3.82) {8.5\,\%};
+\node[font=\footnotesize, anchor=west, text=omThm] at (axis cs:30,2.82) {13.4\,\%};
+\node[font=\footnotesize, anchor=west, text=omThm] at (axis cs:8,1.82) {4.0\,\%};
+\node[font=\footnotesize, anchor=west, text=omThm] at (axis cs:7,0.82) {5.3\,\%};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: war:car-bea, war:car-uga, war:car-gea, war:car-nya, war:car-nrh
+
+Villages lost their young men, their cattle and their grain, first to one army and then to the next. In the dry country around Dodoma a famine followed that the Gogo people call \emph{Mtunya}, ``the Scramble''. Between 1917 and 1920 it killed about \num{30000} of \num{150000}~people. % ledger: war:mtunya
+
+Some refused. In January 1915 John Chilembwe, a Baptist minister in Nyasaland who had studied in the United States, led about 200~followers in a rising. They killed the manager of an estate known for its harsh treatment of workers and two other white men; Chilembwe was shot while fleeing towards Mozambique. Two months earlier
+he had asked in a letter to a newspaper why Africans were invited to die in a war that was not theirs. % ledger: war:chil
+In French West Africa the hunt for recruits set off a real war between the Bani and Volta rivers in 1915 and 1916. The villages there swore not to put down their arms until the last European had left, and the French needed columns with artillery to subdue them. % ledger: war:volta
+
+\begin{debate}[Did Lettow-Vorbeck's war help Germany?]
+\textbf{Yes.} Lettow-Vorbeck himself, in his memoirs of 1920, put the question in these words: could he ``prevent considerable numbers of the enemy from intervening in Europe''? He answered yes. From English reports he took a figure of about \num{300000}~enemy soldiers in all, twenty times his own, though he thought such figures ``rather exaggerated''. \textbf{Hardly.} The military historian Hew Strachan finds the plan
+largely without effect: the South African troops used against him would hardly have been sent anywhere else. Strachan adds that he went on seeking a decisive battle and never tried a real guerrilla war. \textbf{What would decide it}: the shipping and the men used in East Africa, set beside what the Allies
+lacked in France in the same month. Neither side of this debate counts the cost to the people of the country, which was the same whichever is right. % ledger: war:lettow, war:kamina, war:eaf
+\end{debate}
+
+\section{The Ottoman fronts}
+
+The Ottoman Empire entered the war in the autumn of 1914 beside Germany. It threatened the Suez Canal, Britain's route to East Africa and India, and Britain's oil supplies at the head of the Persian Gulf. % ledger: war:ottoman-entry-aims
+The fighting in the Caucasus and the fate of the empire's own peoples are told in \cref{ch:war:end-ottoman-empire}.
+
+\begin{ommap}{The war outside Europe: places named in the chapter, and the main troop movements by sea to Europe and the Middle East (schematic).}{Natural Earth}
+  \input{figdata/world-wars/02-war-outside-europe/out/world.tex}
+  \route[omDef]{(72.8,18.9) (58,14) (44.5,11.8) (34,27) (31,32.5) (15,36) (5.4,43)}
+  \route[omDef]{(72.8,18.9) (62,24) (50,29.5)}
+  \route[omDef]{(150,-35) (130,-38) (113,-34) (81,5) (58,11)}
+  \route[omDef]{(-17.4,14.7) (-19,28) (-11,36) (3,40.5)}
+  \route[omDef]{(-72,41) (-45,46) (-9,48.5)}
+  \battle{6}{56.7}{above}{Jutland}
+  \battle{-57}{-51}{above}{Falklands}
+  \battle{26.3}{40.2}{above}{Gallipoli}
+  \battle{45.8}{32.5}{above right}{Kut}
+  \battle{120.3}{36.1}{above}{Qingdao}
+  \battle{152.2}{-4.3}{above}{Rabaul}
+  \battle{38.5}{-6}{right}{East Africa}
+  \battle{103.8}{1.3}{right}{Singapore}
+  \battle{76}{43}{above}{Semirechye}
+  \battle{32.5}{30}{left}{Suez}
+  \battle{12}{5}{left}{Cameroon}
+  \battle{17}{-23}{left}{South West Africa}
+\end{ommap}
+
+An Ottoman force crossed the Sinai desert and reached the canal in February 1915, but Indian troops held the bank. % ledger: war:egypt
+Two months later came the largest Allied attempt to break the deadlock of the west. The plan was to seize the Dardanelles, take Constantinople and open the way to Russia. Warships alone failed against mines and forts, and warned the defenders. On 25~April British, Australian, New Zealand, Indian and French troops landed on the peninsula of
+Gallipoli below steep hills. The Ottoman divisions there, one of them under Mustafa Kemal, stopped them within a few kilometres of the beaches. After eight months the Allies withdrew. Of nearly \num{500000}~men they had lost more than \num{220000}, dead, wounded and sick, and Ottoman losses were almost as high. % ledger: war:gallip
+
+In Mesopotamia, today's Iraq, an Indian division landed at Basra in November 1914 to protect the oil. It then marched up the Tigris, further from its base with each success, until it was beaten near Baghdad and shut up in Kut. On 29~April 1916 the garrison of \num{13000} surrendered from hunger. About a third of them died as prisoners.
+The columns sent to save them had lost \num{23000}~men. % ledger: war:mesop
+A new command first built what the first had lacked: quays, river steamers, a railway, hospitals. Baghdad fell in March 1917.
+
+In Sinai too the army advanced at the speed of a pipeline. From 1916 it laid a railway and a water main across the desert, while \num{170000}~Egyptians, volunteers according to the British army's museum, carried supplies with \num{72500}~camels. % ledger: war:egypt
+Jerusalem was taken in December 1917, and in September 1918 the Ottoman army in Palestine broke.
+
+\section{East and Central Asia, the Pacific}
+
+Japan entered the war within three weeks. Its alliance with Britain did not oblige it to do so, but the moment was good: the European powers were busy. Some \num{20000}~Japanese soldiers with \num{1500} British besieged the German base of Qingdao (then written Tsingtao), in the Chinese province of Shandong, and took it on 7~November 1914. % ledger: war:tsing
+The Japanese navy occupied Germany's islands north of the equator, while Australia took New Guinea and New Zealand took Samoa. % ledger: war:guinea, war:samoa
+China was neutral, and the fighting took place on its soil without its consent.
+
+In January 1915 Japan handed the Chinese president Yuan Shikai a list of Twenty-One Demands. They would have given Japan Germany's rights in Shandong, leases of 99~years in Manchuria and, in a fifth group, Japanese advisers in the Chinese government and Japanese officers in parts of its police. China let the terms leak out, and Britain and America protested against the fifth group.
+Japan then put it off, and in May it sent an ultimatum for the rest. China accepted within two days. % ledger: war:demands
+In Chinese cities the date of the acceptance was kept as a day of national humiliation, and Japanese goods were boycotted. China joined the war in 1917 in the hope of getting Shandong back at the peace table (\cref{ch:war:china-between-empire-communism}).
+
+The war also shook colonial rule in Asia. On 15~February 1915 half of an Indian regiment at Singapore mutinied. Its men were Muslims who believed that they were to be sent against the Ottoman sultan, and their letters show how frightened they were of France. They killed officers, soldiers and passers-by, 44~people in all; and 47~mutineers were later shot in public. % ledger: war:singapore
+
+Far more people died in Russian Central Asia. Its Muslims had been free of military service. On 25~June 1916 (8~July in the western calendar) the government called up the men for labour behind the front, at harvest time and with no reliable registers of births. Local officials drew up the lists, and it was said that a man with a hundred gold roubles could stay off them. Crowds attacked the officials. In Semirechye, today in Kazakhstan
+and Kyrgyzstan, Kazakh and Kyrgyz herders had lost much of their best pasture to Russian farmers, and there the revolt became a war between neighbours. More than \num{3000} settlers were killed. Troops and settlers armed by the state then killed the herders or drove them over the high passes to China, where many died of cold and hunger. One historian of the region estimates at least \num{150000}~dead and \num{100000} who fled. % ledger: war:casia
+By the measure of lives it was the costliest rising in any empire during the war.
+
+\section{Men from the empires}
+
+European armies had used colonial soldiers before, mostly in the colonies. Now they came to Europe itself. At the end of September 1914 ten West African battalions, \num{8000}~men, went into action in Picardy. Indian troops followed in the autumn. % ledger: war:bts-1914
+
+\begin{omfigure}
+\centering
+\omphoto{images/book7/war-war-outside-europe-indian-cyclists.jpg}{0.8\linewidth}{Indian bicycle troops at a crossroads on the Somme, July 1916.}{Imperial War Museums, Q~3983; public domain}
+\end{omfigure}
+
+\begin{measure}[Who came, and how]
+Men supplied to the armies of Britain and France from outside Europe, 1914--1918. % ledger: war:emp-men, war:emp-dead, war:fr-afr, war:fr-alg, war:fr-indo, war:chin-lab, war:consc
+\begin{center}\small
+\begin{tabular}{@{}l>{\raggedleft\arraybackslash}p{2.1cm}>{\raggedright\arraybackslash}p{7.6cm}@{}}
+\toprule
+ & men & how recruited; dead where a figure exists\\
+\midrule
+India & \num{1440000} & volunteers in law; quotas for districts, set through local notables; \num{47700} dead\\
+Canada & \num{629000} & volunteers, conscription decided in 1917; \num{56100} dead\\
+Australia & \num{413000} & volunteers only: two referendums refused conscription; \num{58500} dead\\
+New Zealand & \num{129000} & volunteers, then conscription; \num{16100} dead\\
+South Africa & \num{136000} & volunteers; \num{6900} dead\\
+French West and Equatorial Africa & \num{183000} & quotas laid on chiefs, conscription; \num{29000} killed or missing\\
+Algeria & \num{170000} & \num{80000}~conscripts, \num{57000}~volunteers, \num{33000} already serving\\
+Indochina & \num{92000} & \num{43000}~riflemen, mostly used for labour, and \num{49000}~workers\\
+China & about \num{140000} & labourers on contract, not soldiers; nearly \num{2000} dead\\
+\bottomrule
+\end{tabular}
+\end{center}
+The War Office's total for the British Empire is \num{8586202} recruits, two thirds of them from the British Isles. A footnote under its table of losses says that African followers are left out.
+\end{measure}
+
+Of the \num{1096000}~Indians sent overseas, 62~per cent went to Mesopotamia and 13~per cent to France. % ledger: war:ind-sent
+Regular pay was one reason to enlist. Village pride, a family's tradition of service and the hope of a grant of irrigated land were others. When these were not enough, landowners and officials who wanted the government's favour competed in finding
+men. There was no law of conscription in India, and by 1918 there was a good deal of pressure. % ledger: war:punjab
+In West Africa the pressure was open. In 1918 the French prime minister Clemenceau sent Blaise Diagne, the first African deputy in the French parliament, to recruit again. Diagne, who presented service as a claim to rights, came back with more than \num{70000}~men. In all, the men recruited in West Africa were 1.3~per cent of the population. % ledger: war:fr-afr
+
+Diagne was not alone in expecting that service would be paid with rights. What came of these hopes belongs to the years after 1918, and to \cref{ch:war:india-between-wars}. % ledger: war:fr-afr
+
+\begin{debate}[How free was the choice to enlist?]
+\textbf{A bargain.} Studies of the Punjab show a trade: the state wanted men, local leaders wanted patronage, and families wanted pay and standing. Many units kept filling up with brothers and cousins of men already serving, which force alone does not explain. \textbf{Compulsion.} Algeria's own figures count more conscripts than volunteers. East African \omterm{def:war:war-outside-europe:carrier}{carriers} were
+taken by chiefs' retainers, and whole districts of West Africa rose rather than give up their sons. \textbf{What helps to decide}: to ask place by place and year by year. Early recruits in regions with a military tradition were mostly volunteers. Late ones, and \omterm{def:war:war-outside-europe:carrier}{carriers} almost everywhere, mostly were not. % ledger: war:punjab, war:fr-alg, war:volta
+\end{debate}
+
+\section{How do we know?}
+
+How many \omterm{def:war:war-outside-europe:carrier}{carriers} died? The question was put in the House of Commons seven months after the war.
+
+\begin{source}{No figures of deaths since October 1917}{House of Commons, ``Native \omterm{def:war:war-outside-europe:carrier}{Carrier} Corps'', written answer of 3~June 1919}
+% rights: UK parliamentary report, Open Parliament Licence; text of 1919
+``I have no figures showing the total number of African natives enrolled in the \omterm{def:war:war-outside-europe:carrier}{Carrier} Corps during the East African campaign. The largest number on the strength at any one time was about \num{137000}. From the beginning of operations up to the end of October, 1917, the deaths from disease or accident amongst `Followers' were: Indian, 243; East African, \num{28830}; South African, \num{1214}; West African, 793;
+Seychelles, 246. I have no figures of deaths subsequent to October, 1917, but I understand the death rate showed a falling off from January, 1918. I have no knowledge of any inquiry into the cause of the number of deaths.'' % ledger: war:car-hansard
+\end{source}
+
+Read it closely. The minister gives the figure for each group to the last man, which sounds exact, and admits in the same breath that he does not know how many served, that the last year is missing and that nobody has asked why. The count comes from an army office; it holds the men that this office knew of, and only those dead ``from disease or accident''. % ledger: war:car-hansard
+Men who died on the way home, or after desertion, are nowhere.
+
+Later counts climbed. In 1922 the War Office put \num{42318}~dead followers in a footnote. % ledger: war:car-wo
+In 1978 the historian Geoffrey Hodges reached \num{100000}, and this round number went from book to book. In 2025 two historians of the war graves commission, George Hay and John Burke, went back to his papers. They found that he had treated \num{42476}~men with unclaimed pay as ``missing, presumed dead'', though the document only said that nobody had come for the money. % ledger: war:car-hodges
+They started instead from the recorded deaths, about \num{51000}~\omterm{def:war:war-outside-europe:carrier}{carriers}. To these they added what the records leave out, by rules that they state: a part of the missing and the deserted, at the death rate of the others (\num{19000}), and the unreported dead of the influenza of 1918. % ledger: war:car-build
+This gives \num{79297}~\omterm{def:war:war-outside-europe:carrier}{carriers} and \num{5125}~soldiers from East Africa, and \num{88285} with the dead of uncertain origin. % ledger: war:car-all
+The new total, soldiers included, is lower than the usual \num{100000} by about \num{12000}. Its strength is that each part can be checked. It leaves out those who served the German side, for whom the records are poorer still, and the civilians.
+
+\begin{beforeafter}
+\textbf{Before:} in 1914 Europe's empires seemed able to settle a war among themselves and carry the rest of the world with them. \textbf{After:} Germany and the Ottomans lost their overseas and Arab lands, which were shared out as ``mandates'' (\cref{ch:war:peace-settlements-league}). Japan was the strongest power in East Asia. The
+United States had the ships and the money. In India, China, Egypt and Africa people who had paid for the war asked what they would get for it. How the war was paid for at home is the subject of \cref{ch:war:societies-war-1914-1918}.
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:war:war-outside-europe:order}
+Put in order, with month and year: the surrender of Kut; the start of unrestricted submarine warfare; the fall of Qingdao; the landing at Gallipoli; the battle of Jutland; the surrender at Abercorn; Chilembwe's rising.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:war:war-outside-europe:map}
+Use the map of Africa and the text. (a) Name the four German colonies on the mainland and say when each was lost. (b) Could any of them receive help by land from another German territory? (c) Why was Kamina, which has no harbour, one of the first targets of the war?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:war:war-outside-europe:contraband}
+A Danish steamer sails from New York in April 1914, and again in April 1915, for Hamburg. It carries rifles, wheat and raw cotton. (a) Which cargo is absolute \omterm{def:war:war-outside-europe:contraband}{contraband} under the London Declaration, which conditional, which free? (b) What happens to each of them in April 1915? (c) What could happen to the ship in April 1917 near the British coast, and why does the law no longer help it?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:war:war-outside-europe:tonnage}
+The table behind the first chart gives these losses in tons: 1916, \num{2305569}; 1917, \num{6078125}; January 1918 to November 1918, \num{2528082}; April 1917, \num{866610}; whole war, \num{12543392}. (a) What share of the whole war's losses fell in 1917, and in April 1917 alone? (b) If the rate of April had lasted a year, how much would have been lost? (c) In the third quarter of 1918, \num{916000}~tons were lost from all causes and \num{1384000} built. Why does this
+matter more than the losses alone? (d) Give one other reason, besides \omterm{def:war:war-outside-europe:convoy}{convoys}, for the fall in losses.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:war:war-outside-europe:load}
+A \omterm{def:war:war-outside-europe:carrier}{carrier} carries 25~kg of flour and eats 1~kg a day, on the way out and on the way back. He walks 20~km a day. (a) How much does he deliver to a post 100~km from the railhead? 200~km? (b) At what distance does he deliver nothing? (c) How many \omterm{def:war:war-outside-europe:carrier}{carriers} must set out each day to feed \num{1000}~men, at 1~kg each, at 200~km? How many are on the road at one time? (d) Which facts of the East African campaign does this calculation explain?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:war:war-outside-europe:rates}
+Use the chart of \omterm{def:war:war-outside-europe:carrier}{carriers}. (a) Which two territories have the highest death rates? (b) Propose two explanations that the chapter suggests, and say what information would test them. (c) Of the soldiers from East Africa in British service \num{5125} of \num{55925} died, of the \omterm{def:war:war-outside-europe:carrier}{carriers} \num{79297} of \num{692506}. Compare the rates and comment.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:war:war-outside-europe:counts}
+Four figures for dead \omterm{def:war:war-outside-europe:carrier}{carriers} in British service in East Africa: \num{28830} (1919), \num{42318} (1922), \num{100000} (1978), \num{79297} (2025). % after1991-ok: the date of a count, not of an event of the story
+(a) For each, say what was counted and what was left out or assumed. (b) Why did the figure of 1978 become the usual one? (c) ``The dead were first hidden, then exaggerated.'' Is this a fair summary? (d) How should a textbook print the number?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:war:war-outside-europe:sideshow}
+British officers called every front except the western one a ``sideshow''. Write a paragraph in favour of the word and one against it, each with three facts from this chapter. Then say for whom each paragraph is true.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Rules, demands and the uncounted, 1914--1922]\label{pb:war:war-outside-europe:documents}
+\textbf{Document 1.} British Order in Council, 11~March 1915. ``Whereas the German Government has issued certain orders which, in violation of the usages of war, purport to declare the waters surrounding the United Kingdom a military area, in which all British and allied merchant vessels will be destroyed irrespective of the safety of the lives of passengers and crew \dots; and whereas such attempts on the part of the enemy give to His Majesty
+an unquestionable right of retaliation; and whereas His Majesty has therefore decided to adopt further measures in order to prevent commodities of any kind from reaching or leaving Germany, though such measures will be enforced without risk to neutral ships or to neutral or non-combatant life \dots\ 1.~No merchant vessel which sailed from her port of departure after the 1st March 1915 shall be allowed to proceed on her voyage to any German port.'' % ledger: war:oic1915
+
+\textbf{Document 2.} The German ambassador in Washington to the American government, 31~January 1917. ``Since two years and a half England is using her naval power for a criminal attempt to force Germany into submission by starvation \dots\ Under these circumstances Germany will meet the illegal measures of her enemies by forcibly preventing after February~1, 1917, in a zone around Great Britain, France, Italy, and in the eastern Mediterranean all navigation, that of neutrals included \dots\
+All ships met within that zone will be sunk.'' % ledger: war:sub1917
+
+\textbf{Document 3.} From the demands that Japan presented to China in January 1915, group~V: ``The Chinese Central Government to engage influential Japanese as political, financial, and military advisers.'' From China's reply to the ultimatum, 8~May 1915: ``The Chinese Government with a view to preserving the peace of the Far East hereby accepts, with the exception of those five articles of Group~V postponed for later negotiations, all the articles of Groups I, II, III, and~IV.'' % ledger: war:demands
+
+\textbf{Document 4.} John Chilembwe, letter to a Nyasaland newspaper, November 1914 (extracts as a modern biography prints them). ``We understand that we have been invited to shed our innocent blood in this world's war \dots\ [But] will there be any good prospects for the natives after \dots\ the war? \dots\ We are imposed upon more than any other nationality under the sun.'' % ledger: war:chil
+
+\textbf{Document 5.} The War Office's table of the empire's contribution, published in 1922. A note says that the deaths ``exclude \num{44262}~African native followers, \emph{i.e.}, died and killed, \num{42318}; wounded, \num{1322}; missing, 622''. % ledger: war:emp-men, war:emp-dead, war:car-wo
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+ & recruited & killed or died\\
+\midrule
+British Isles & \num{5704416} & \num{662083}\\
+Canada & \num{628964} & \num{56119}\\
+Australia & \num{412953} & \num{58460}\\
+New Zealand & \num{128525} & \num{16132}\\
+South Africa & \num{136070} & \num{6928}\\
+India & \num{1440437} & \num{47746}\\
+Other colonies & \num{134837} & \num{3649}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{enumerate}
+\item On what ground does Document~1 justify stopping all trade with Germany? Which goods would the London Declaration have let through?
+\item What does Document~1 promise about lives? Why could a surface fleet keep this promise more easily than a submarine?
+\item What ground does Document~2 give for sinking all ships? Which group of ships is included that Document~1 says it will spare?
+\item Both documents call the enemy's act illegal and their own a reply. Explain why each government wrote in this way, and to whom it was really speaking.
+\item Which month of the chart shows the effect of Document~2 best? What did Germany gain and lose by it in the first six months?
+\end{enumerate}
+Now use Document~3.
+\begin{enumerate}[resume]
+\item What would Group~V have meant for China's independence?
+\item What does China accept, and what not? Which words show that it does not accept freely?
+\item Why did Japan choose the year 1915?
+\end{enumerate}
+Now use Documents~4 and~5.
+\begin{enumerate}[resume]
+\item Which complaint does Chilembwe make about the war, and which about ordinary times?
+\item The letter is printed only in extracts. What does the sign ``\dots'' oblige a careful reader to do?
+\item Calculate the share of recruits who died for the British Isles, Australia and India.
+\item Why is the share for Australia so much higher than for India? Use the theatres of war and the kinds of men recruited.
+\item What changes in the table if the followers of the note are put in it? Why, do you think, are they in a note?
+\item Plan an essay in three parts: ``Was the war of 1914--1918 a world war, or a European war fought partly elsewhere?'' Give each part a title, two arguments and the documents or figures you would use.
+\end{enumerate}
+\end{problem}

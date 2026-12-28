@@ -1,0 +1,369 @@
+% Book 4B, chapter 12. Ledger: sources/ledger/book4B.md
+\chapter{Lords, vassals and peasants}\label{ch:med:lords-vassals-peasants}
+
+In 1279 royal clerks wrote down who held what in the village of Alwalton, in the English Midlands. The \omterm{def:med:lords-vassals-peasants:vassal}{lord} was the abbot of Peterborough. Hugh Miller held a house and twenty-five acres from him. For these he paid 3~shillings and a penny a year, a bushel of wheat, eighteen
+sheaves of oats, three hens, a cock and five eggs, and he worked on the abbot's own fields three days in every week, except at Christmas, Easter and Whitsun. To marry off a daughter he had to pay. Seventeen other families, two of them headed by women, owed exactly the
+same. % ledger: med:alwalton
+The abbot in turn held Alwalton from the king. This chapter is about these two kinds of tie: between fighting men and their \omterm{def:med:lords-vassals-peasants:vassal}{lords}, and between \omterm{def:med:lords-vassals-peasants:vassal}{lords} and the people who grew the food. It asks how the ties were made, what each side got, and why the peasants' bondage grew and then loosened.
+
+\begin{recall}
+When the Frankish empire broke up, kings lost control of counts, and counts of the men who held forts (\cref{ch:med:successor-kingdoms-charlemagne}). Raiders arrived faster than royal armies (\cref{ch:med:vikings-magyars-rus}).
+\end{recall}
+
+\section{Lords and their men}
+
+\textbf{A ceremony at Bruges.} In March 1127 Count Charles of Flanders was murdered at prayer. The next month his knights came before the new count, William, one after another. ``The count asked if he was willing to become completely his man, and the other replied, `I am willing'; and with clasped hands,
+surrounded by the hands of the count, they were bound together by a kiss.'' Each then promised faith, swore on relics, and was touched with a rod, by which he received again the land he had held from the dead man. A notary of the town, Galbert, wrote it down within
+weeks. % ledger: med:bruges1127
+
+\begin{definition}[Vassal, homage]\label{def:med:lords-vassals-peasants:vassal}
+\emph{Homage}\index{homage} was the act by which a free man knelt, placed his hands between those of another and became his ``man''. The one who did it was a \emph{vassal}\index{vassal}; the man who received it was his \emph{lord}\index{lord}. An oath of fealty, that is, of faithfulness, went with it.
+\end{definition}
+
+\begin{ommap}{Princes of the kingdom of France and their neighbours in 1100, approximate borders. The king of the French was lord of the counts, but ruled directly only a small area round Paris and Orl\'eans. The places are those of the chapter's documents.}{Cliopatria; Natural Earth}
+  \input{figdata/medieval/12-lords-vassals-peasants/out/lords1100.tex}
+  \region{-1.6}{52.9}{England}  \region{0.1}{49.05}{Normandy}
+  \region{3.75}{50.75}{\scriptsize Flanders}
+  \region{1.35}{47.6}{\scriptsize Blois}
+  \region{-3}{48.1}{Brittany}
+  \region{0.3}{45.4}{Aquitaine}
+  \region{2.1}{43.75}{Toulouse}
+  \region{4.6}{48.5}{Champagne}
+  \region{-0.2}{47.3}{Anjou}
+  \region{1.5}{41.85}{Barcelona}
+  \region{7.3}{50.6}{Empire}
+  \place{-0.32}{52.54}{right}{Alwalton}
+  \place{0.44}{50.86}{above}{Bernehorne}
+  \place{3.22}{51.21}{above}{Bruges}
+  \place{2.33}{48.85}{right}{Paris}
+  \place{1.49}{48.45}{below}{Chartres}
+  \place{2.83}{42.67}{right}{Toulouges}
+  \place{2.5}{47.89}{below right}{Lorris}
+\end{ommap}
+
+\begin{definition}[Fief]\label{def:med:lords-vassals-peasants:fief}
+A \emph{fief}\index{fief} was land, or an office or income, that a man held from a \omterm{def:med:lords-vassals-peasants:vassal}{lord} in return for loyal service, usually as a mounted soldier.
+\end{definition}
+
+\textbf{What each side owed.} The \omterm{def:med:lords-vassals-peasants:vassal}{vassal} owed counsel, attendance at the \omterm{def:med:lords-vassals-peasants:vassal}{lord}'s court and service in war. By custom in France this came to forty days a year at his own cost; after that the \omterm{def:med:lords-vassals-peasants:vassal}{lord} paid, or the man went home. % ledger: med:forty-days
+He also paid at set moments: an \emph{aid} when the \omterm{def:med:lords-vassals-peasants:vassal}{lord}'s eldest son was knighted, when his eldest daughter married or when he was held to ransom; and a \emph{relief} when an heir took over the \omterm{def:med:lords-vassals-peasants:fief}{fief}. If the heir was a child, the \omterm{def:med:lords-vassals-peasants:vassal}{lord} ran the land and kept the
+profits; in Normandy an heiress married with his consent. % ledger: med:norman-aids
+The \omterm{def:med:lords-vassals-peasants:vassal}{lord} owed protection, justice in his court and a peaceful hold on the land. Both sides could break faith, and \omterm{def:med:lords-vassals-peasants:vassal}{vassals} often did.
+
+\omterm{def:med:lords-vassals-peasants:vassal}{Vassals} had \omterm{def:med:lords-vassals-peasants:vassal}{vassals} of their own. A knight could hold one field from a count, another from an abbot and a third from the count's enemy; lawyers had to work out whom he should follow. After 1066 King William of England imposed the system from above: he gave land to his followers for
+a fixed number of knights, counted in tens. His quota did not depend on the size of the estate. % ledger: med:knight-service
+When service in person became less useful than cash, both sides turned it into a tax. By the thirteenth century most ``feudal'' dues were money.
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\footnotesize, x=1cm, y=1cm,
+  bx/.style={draw=#1, fill=#1!12, rounded corners=2pt, minimum width=3.1cm, minimum height=0.75cm, align=center}]
+  \node[bx=omProp] (k) at (0,4.8) {king};
+  \node[bx=omDef] (c) at (0,3.2) {count, baron, abbot};
+  \node[bx=omDef] (n) at (0,1.6) {knight};
+  \node[bx=omMeth] (p) at (0,0) {peasant family};
+  \foreach \a/\b/\l/\r in {k/c/{land, justice}/{counsel, knights, aids}, c/n/{fief or keep, protection}/{service on horse, relief},
+    n/p/{house, strips of land, court}/{labour, rent, fees}} {
+    \draw[->, thick] ([xshift=-7mm]\a.south) -- node[left=6pt]{\l} ([xshift=-7mm]\b.north);
+    \draw[->, thick] ([xshift=7mm]\b.north) -- node[right=6pt]{\r} ([xshift=7mm]\a.south);
+  }
+\end{tikzpicture}\par\smallskip
+{\small Who gave what to whom, in outline. Many people do not fit: free farmers with no \omterm{def:med:lords-vassals-peasants:vassal}{lord}, townspeople, and knights with several \omterm{def:med:lords-vassals-peasants:vassal}{lords}. Peasants often held directly from a king or an abbey.}
+\end{omfigure}
+
+\section{Castles, knights and the peace}
+
+About the year 1000 a new kind of building spread over western Europe. A description of one, at Merchem in Flanders, explains how it was made: rich men ``heap up a mound as high as they are able, and dig round it as broad a ditch as they can''; on top they set a palisade and a house ``which
+looks down on the whole neighbourhood''. % ledger: med:merchem
+Such a mound is a \emph{motte}\index{motte} (the word is French), and the fenced yard beside it a \emph{bailey}\index{bailey}.
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\footnotesize, x=1cm, y=1cm]
+  \fill[brown!25] (-6,-0.9) -- (-6,0) -- (-4.9,0) -- (-4.6,-0.55) -- (-4.2,-0.55) -- (-3.9,0) -- (-2.9,2.1) -- (-1.5,2.1) -- (-0.5,0) -- (-0.2,-0.55) -- (0.2,-0.55) -- (0.5,0.05)
+    -- (0.7,0.35) -- (1.0,0.35) -- (1.3,0) -- (4.5,0) -- (4.8,0.35) -- (5.1,0.35) -- (5.4,-0.55) -- (5.8,-0.55) -- (6.1,0) -- (6.5,0) -- (6.5,-0.9) -- cycle;
+  \draw[brown!60!black, thick] (-6,0) -- (-4.9,0) -- (-4.6,-0.55) -- (-4.2,-0.55) -- (-3.9,0) -- (-2.9,2.1) -- (-1.5,2.1) -- (-0.5,0) -- (-0.2,-0.55) -- (0.2,-0.55) -- (0.5,0.05)
+    -- (0.7,0.35) -- (1.0,0.35) -- (1.3,0) -- (4.5,0) -- (4.8,0.35) -- (5.1,0.35) -- (5.4,-0.55) -- (5.8,-0.55) -- (6.1,0) -- (6.5,0);
+  \foreach \x in {-2.85,-1.62} \draw[line width=2pt, brown!70!black] (\x,2.1) -- (\x,2.6);
+  \draw[fill=omExo!15, draw=omExo] (-2.6,2.1) rectangle (-1.8,3.4);
+  \draw[fill=omExo!30, draw=omExo] (-2.7,3.4) -- (-2.2,3.85) -- (-1.7,3.4) -- cycle;
+  \foreach \x in {0.85,4.95} \draw[line width=2pt, brown!70!black] (\x,0.35) -- (\x,0.95);
+  \draw[fill=omMeth!15, draw=omMeth] (1.7,0) rectangle (2.9,0.6); \draw[fill=omMeth!30, draw=omMeth] (1.6,0.6) -- (2.3,1.05) -- (3.0,0.6) -- cycle;
+  \draw[fill=omMeth!15, draw=omMeth] (3.3,0) rectangle (4.1,0.45); \draw[fill=omMeth!30, draw=omMeth] (3.2,0.45) -- (3.7,0.8) -- (4.2,0.45) -- cycle;
+  \draw[line width=1.6pt, brown!70!black] (0.85,0.6) -- (-1.35,2.15);
+  \node[right] at (-1.4,3.1) {tower and palisade};
+  \node[left] at (-3.5,1.4) {motte, 6 to 30 m};
+  \node at (3.5,1.45) {hall, stable, stores: the bailey};
+  \node[right] at (-0.35,1.8) {bridge};
+  \draw[->] (-5.4,-1.35) node[below]{ditch} -- (-4.45,-0.65);
+\end{tikzpicture}\par\smallskip
+{\small A castle of earth and timber, cut across; schematic.}
+\end{omfigure}
+
+It needed no quarry and no mason, only labour. William's men fortified Dover in eight days in 1066, says his chaplain. Written sources name 84 castles in England before 1100, and 71 of these had a motte; many more were never written down. % ledger: med:castles84, med:dover8
+Townspeople paid for some with their homes: 166 houses came down for the castle at Lincoln and 113 for that at Norwich. % ledger: med:castle-houses
+Stone followed from the later eleventh century. A castle turned a landlord into a ruler: from it he could judge, tax, sell protection and defy his own \omterm{def:med:lords-vassals-peasants:vassal}{lord}.
+
+\textbf{Paying for a knight.} A horseman needed a mail coat, a sword, a helmet and a warhorse, and years of practice from boyhood. Hence the grant of land with peasants on it. Not every knight had one; many lived in a \omterm{def:med:lords-vassals-peasants:vassal}{lord}'s household and ate at his table. Nor was every knight free: in Germany kings, bishops and princes raised and armed men of servile birth, the \emph{ministeriales}\index{ministeriales}, who guarded castles and ran estates, and whose descendants
+passed for nobles. % ledger: med:ministeriales
+ By the twelfth century the
+Church blessed swords, poets praised courtesy and generosity, and knighthood, once a job, became a rank to which sons were born.
+
+\textbf{The peace of God.} Where kings were weak, others tried to limit private war. From 989 bishops in southern France gathered crowds, relics and \omterm{def:med:lords-vassals-peasants:vassal}{lords}, and declared some people and things off limits. A council at Toulouges in the eleventh century forbade anyone ``to kill, to beat, or to wound a
+peasant or \omterm{def:med:lords-vassals-peasants:serf}{serf}, or the wife of either'', to burn their houses, or to take their ploughs. It also stopped all fighting from Wednesday sunset to Monday sunrise, and through Advent and Lent. % ledger: med:toulouges
+The penalty was exile or excommunication. The rules left about 120 days a year for war, and were often broken; but they gave victims a court to complain to, and princes a programme to take over.
+
+\section{The manor}
+
+\begin{definition}[Manor, demesne]\label{def:med:lords-vassals-peasants:manor}
+A \emph{manor}\index{manor} was an estate under one \omterm{def:med:lords-vassals-peasants:vassal}{lord} with its own court. Part of the land, the \emph{demesne}\index{demesne}, was farmed for the \omterm{def:med:lords-vassals-peasants:vassal}{lord}; the rest was held by tenants, who owed him rents, services or both.
+\end{definition}
+
+\textbf{An early example.} About 820 the abbot Irminon of Saint-Germain, by Paris, had his lands described village by village. The book names each tenant with his wife, counts the children, and lists fields, vines and dues. A tenant called Bodo owed among other things
+two days of ploughing or carting and one day of handwork in each week. % ledger: med:bodo
+For the abbey this was labour without wages, in a world short of coins. For the tenant it was the price of a house, land, meadow and a share in a mill.
+
+\begin{omchart}{People counted in Domesday Book, England 1086, in thousands: the seven largest rural and landholding classes. Each entry is normally the head of a household; slaves may have been counted one by one.}{H. Ellis, 1833, from Domesday Book. ``\omterm{def:med:lords-vassals-peasants:vassal}{Lords}'' joins \num{1400} tenants of the king and \num{7871} under-tenants}
+% ledger: med:domesday-classes
+\begin{tikzpicture}
+\begin{axis}[omrecord, xbar, bar width=9pt, width=0.72\linewidth, height=6cm, xmin=0, xmax=125, ymin=0.4, ymax=7.6,
+  ytick={1,2,3,4,5,6,7}, yticklabels={lords and their tenants, free men, sokemen, slaves, cottagers, bordars, villeins},
+  xlabel={thousands}, ymajorgrids=false, nodes near coords, nodes near coords style={font=\footnotesize}]
+\addplot[fill=omMeth!45, draw=omMeth] table[x=thousand, y=y] {figdata/medieval/12-lords-vassals-peasants/out/domesday.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+\textbf{England counted.} In 1086 William's officers asked of every \omterm{def:med:lords-vassals-peasants:manor}{manor} who held it, how many ploughs it had, what it was worth, and who lived there. \emph{\omterm{def:med:lords-vassals-peasants:serf}{Villeins}} (villagers) held perhaps fifteen to thirty acres; \emph{bordars} and cottagers had a few acres or a garden, and worked for others.
+Sokemen and free men, most of them in the east, owed little beyond attendance at a court. The \num{25156} slaves, one person counted in eleven, ploughed the \omterm{def:med:lords-vassals-peasants:manor}{demesne} or kept house. % ledger: med:domesday-classes
+The same commissioners noted ploughs, meadow, mills and fishponds: to them a village was a list of things that yielded money. In the north
+they found places laid waste. In 1069 rebels and a Danish fleet had stormed York and killed the garrison; William's army then burned corn, cattle and
+ploughs beyond the Humber, and the monk Orderic wrote that more than \num{100000} people died of hunger, a number
+that nobody had counted. % ledger: med:harrying
+
+\omphoto{images/book4/med-lords-vassals-peasants-domesday.jpg}{0.33\linewidth}{A page of Domesday Book for Warwickshire. The scribe wrote in two columns of shortened Latin; Birmingham is listed in the first.}{Wikimedia Commons, public domain.}
+
+\begin{measure}[From entries to people]
+Domesday lists \num{283242} people. If each stands for a household of five, that is 1.4~million. The survey leaves out London, Winchester and the far north, and few wives, children, monks or garrisons are named. Adding them, a team led by Stephen Broadberry estimates 1.71~million, inside a range of 1.6 to
+1.9~million. % ledger: med:domesday-total, med:engpop1086
+The result depends most on the size of a household, which no source gives.
+\end{measure}
+
+\textbf{How the work was organised.} Tenants chose, or had to accept, one of themselves as \emph{reeve}, who set the tasks. Walter of Henley, who wrote on farming about 1280, told \omterm{def:med:lords-vassals-peasants:vassal}{lords} to have the ploughmen watched, ``because customary servants neglect their work''. % ledger: med:walter-neglect
+Work owed was also worth less than it looked. In 1307 the tenant John of Cayworth, at Bernehorne in Sussex, had to harrow for two days, a service valued at 4~pence; but the \omterm{def:med:lords-vassals-peasants:vassal}{lord} had to give him meals worth 5~pence. ``Thus his harrowing is of no value.'' % ledger: med:bernehorne
+\omterm{def:med:lords-vassals-peasants:vassal}{Lords} noticed. Many took money instead and hired labourers.
+
+\omrecon{images/book4/ai/med-lords-vassals-peasants-manor.jpg}{0.66\linewidth}{An English \omterm{def:med:lords-vassals-peasants:manor}{manor} about 1200: tenants reap the \omterm{def:med:lords-vassals-peasants:vassal}{lord}'s \omterm{def:med:lords-vassals-peasants:manor}{demesne} while the reeve looks on; the timber hall, the barn and the church stand behind.}
+
+\section{Free, serf, slave}
+
+\begin{definition}[Serf]\label{def:med:lords-vassals-peasants:serf}
+A \emph{serf}\index{serf} was a peasant bound by birth to a \omterm{def:med:lords-vassals-peasants:vassal}{lord} or to a holding of land. He could not leave without permission and owed labour or payments that marked his condition; but he kept a family, a house and, in
+practice, his goods, and was seldom sold apart from the land. In England he was called a \emph{villein}\index{villein}.
+\end{definition}
+
+A slave was property. A \omterm{def:med:lords-vassals-peasants:serf}{serf} was a person with an owner's claim on him, and between the two lay many local cases: in some regions \omterm{def:med:lords-vassals-peasants:vassal}{lords} exchanged \omterm{def:med:lords-vassals-peasants:serf}{serfs} or divided the children of a
+mixed marriage. English law let a \omterm{def:med:lords-vassals-peasants:vassal}{lord} sell a \omterm{def:med:lords-vassals-peasants:serf}{villein}. Glastonbury Abbey sold one Philip Hardyng for 20 shillings; but such sales were
+rare. % ledger: med:villein-sold
+
+\begin{center}\small
+\begin{tabular}{llll}
+\toprule
+ & Free tenant & \omterm{def:med:lords-vassals-peasants:serf}{Serf} or \omterm{def:med:lords-vassals-peasants:serf}{villein} & Slave (England, 1086)\\
+\midrule
+Leaves the land & yes & with leave, for a fee & no\\
+Owes & rent, court & labour, rent, fees & any work\\
+Marries a daughter & freely & after paying \emph{merchet} & as the owner allows\\
+At death & heir pays relief & best animal (\emph{heriot}) & owns nothing in law\\
+Can be sold & no & in law yes, seldom done & yes\\
+Court & royal courts & the \omterm{def:med:lords-vassals-peasants:vassal}{lord}'s court & none of his own\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: med:bernehorne, med:alwalton, med:maitland-serfs, med:villein-sold
+
+\textbf{Two roads into serfdom.} Some \omterm{def:med:lords-vassals-peasants:serf}{serfs} came from slaves whom owners had settled on plots; slaves were costly to feed and guard, and the Church counted freeing them as a good deed. Others came from free farmers who gave up land to a stronger neighbour and took it back with duties, because of debt, hunger or
+fear, or because he had the power to insist. By the thirteenth century English lawyers used \emph{servus} and \emph{villanus} for the same man, and slaves in the older sense had gone from the countryside. % ledger: med:maitland-serfs
+
+\textbf{How many?} In England about 1300 roughly half the rural population was unfree. On the estates of lay \omterm{def:med:lords-vassals-peasants:vassal}{lords} \omterm{def:med:lords-vassals-peasants:serf}{villeins} held about 40~per cent of the peasants' land, but yielded 57~per cent of the income from tenants. % ledger: med:unfree-half, med:campbell-manors
+Elsewhere the share varied from region to region. In mountain valleys, on newly drained land and in much of Italy free peasants were common.
+
+\textbf{Custom as a shield.} On paper a \omterm{def:med:lords-vassals-peasants:serf}{villein} held ``at the will of the \omterm{def:med:lords-vassals-peasants:vassal}{lord}''. In practice his dues were written down and read out in the \omterm{def:med:lords-vassals-peasants:manor}{manor} court, where the jurors were villagers. A study of four counties in 1279 finds that custom, more than the \omterm{def:med:lords-vassals-peasants:vassal}{lord}'s power, fixed the level of dues, and that \omterm{def:med:lords-vassals-peasants:serf}{villeins} often paid less
+than the free rent of the same land. On church estates in Huntingdonshire, though, \omterm{def:med:lords-vassals-peasants:vassal}{lords} imposed heavy services. % ledger: med:kanzaka
+The court also fined people for brewing bad ale, for trespass, and, as at Cressingham in 1329, for ``marrying without leave'': Alice Attenewhouse paid 3~pence. % ledger: med:cressingham
+Peasants bargained, sued, worked slowly, hid goods and ran away.
+
+\textbf{Women.} The law of the \omterm{def:med:lords-vassals-peasants:manor}{manor} treated the husband as the tenant, yet widows held land in their own names. At Alwalton Emma at Pertre and Eda, Ralph's widow, each answered for a full holding and its three days a week, which a son or a hired man must have worked. Several of the cottagers were widows with a garden and a few pence of rent. % ledger: med:alwalton
+Harvest brought wages to women as well: a farming manual of the thirteenth century reckons with bands of five reapers, ``men or women'', at 1\textonehalf\ to 2~pence a day. % ledger: med:harvest-wage
+
+\begin{debate}[Was serfdom a bargain or a power?]
+\textbf{A bargain.} In 1971 Douglass North and Robert Thomas described the \omterm{def:med:lords-vassals-peasants:manor}{manor} as a contract: with few markets and much danger, labour was the easiest way to pay for protection and justice, and custom kept both sides to it. The study of 1279 above, where custom held dues below a free rent, points the same way. \textbf{A power.} Stefano Fenoaltea replied in 1975 that nothing shows peasants
+free to choose; the \omterm{def:med:lords-vassals-peasants:vassal}{lord} sold protection from dangers of which he was one. Robert Brenner (1976) made the balance of force between \omterm{def:med:lords-vassals-peasants:vassal}{lords} and villages the key to when serfdom ended. \textbf{Scarce labour.} Evsey Domar (1970) argued that where land is plentiful and hands are few, landowners gain
+from tying workers down, if a government lets them. \textbf{What the evidence says:} dues did buy something, custom did bind \omterm{def:med:lords-vassals-peasants:vassal}{lords}, and people paid high prices to be free. Neither side has a survey of what \omterm{def:med:lords-vassals-peasants:serf}{serfs} would have chosen. % ledger: med:serfdom-debate, med:kanzaka
+\end{debate}
+
+\section{Buying freedom}
+
+\begin{timebars}{800}{1400}{50}{Ties of land and labour, 800 to 1400}
+\timebar[omMeth]{820}{1200}{\omterm{def:med:lords-vassals-peasants:manor}{demesne} worked by labour services}
+\timebar[omThm]{1000}{1150}{castles of earth and wood}
+\timebar[omDef]{1080}{1350}{castles of stone}
+\timebar[omProp]{989}{1095}{peace councils}
+\timebar[omExo]{1150}{1350}{charters, freedom for money}
+\timemark{1086}{Domesday Book}
+\timemark{1155}{customs of Lorris}
+\timemark{1315}{Louis X's letters}
+\end{timebars}
+
+From about 1100 population grew, markets multiplied and coins became common (\cref{ch:med:farming-mills-population}). A \omterm{def:med:lords-vassals-peasants:vassal}{lord} who wanted settlers for a new village had to offer terms. The customs of Lorris, confirmed by Louis~VII of France in 1155, fixed the rent of a house at sixpence a year, cut labour to carting the king's wine twice a year,
+and left in peace anyone who had lived there for a year and a day unclaimed by a \omterm{def:med:lords-vassals-peasants:vassal}{lord}. Its people owed no tallage, and could sell up and go. % ledger: med:lorris
+A town gave a runaway wages and walls; so the villages near it had to ease their terms.
+
+\omterm{def:med:lords-vassals-peasants:vassal}{Lords} also sold freedom. In 1278 the abbot of Peterborough freed William of Wythington ``with his whole progeny'' for a rent of 40~shillings a year. % ledger: med:manumission1278
+In July 1315 King Louis~X, short of money for a war in Flanders, offered liberty to every \omterm{def:med:lords-vassals-peasants:serf}{serf} of the royal domain, ``as by the law of nature each must be born free'', on payment of a suitable sum. Few were eager, and the offer was made again in 1318. % ledger: med:louisx
+Many French villages had bought their freedom already, and from the thirteenth century royal courts heard peasants' appeals against their \omterm{def:med:lords-vassals-peasants:vassal}{lords}; but \omterm{def:med:lords-vassals-peasants:vassal}{lords} kept their own courts, a mill where all must grind, and tolls. % ledger: med:munro-serfdom
+
+
+\textbf{Catalonia's road.} Bondage could also be made by statute. In the uplands of old Catalonia, east of the river Llobregat, castle \omterm{def:med:lords-vassals-peasants:vassal}{lords} had taken over courts and dues in the troubled years between 1020 and 1060. In 1202 the nobles made the king agree that their peasants could not bring complaints of ill-treatment to his courts; in 1283 a law fixed the
+\emph{remen\c{c}a}, the fine without which a peasant might not leave. Those west of the river, on land newly taken from Muslim rulers, were free, because settlers had to be attracted. Some \omterm{def:med:lords-vassals-peasants:vassal}{lords} had doubts: in 1240 Bernat de Clariana gave up his ``bad customs'' for nothing, for the good of his soul. The rest held on, and in the fifteenth century
+the peasants of the uplands rose twice, in 1462 and 1484. King Ferdinand's sentence of 1486 ended their bondage in return for a payment, collected by unions of villages. It is a rare case of \omterm{def:med:lords-vassals-peasants:serf}{serfs} who won, by war, by long
+bargaining and with the king's help. % ledger: med:remences
+
+\textbf{England} moved more slowly. Its \omterm{def:med:lords-vassals-peasants:serf}{villeins} were still about half the villagers in 1300, but fewer worked week by week for the \omterm{def:med:lords-vassals-peasants:vassal}{lord}. After the plague of 1348 their bondage dissolved within two or three generations (\cref{ch:med:black-death}). East of the river Elbe settlers had come in as free men on good terms; there
+serfdom hardened late, in the fifteenth and sixteenth centuries. % ledger: med:east-serfdom
+That falling population went with freedom in western Europe and with bondage in the east is one of the strongest arguments that numbers alone do not decide.
+
+\section{How do we know?}
+
+\omterm{def:med:lords-vassals-peasants:vassal}{Lords} wrote; peasants, with few exceptions, did not. We have surveys, court rolls, charters, and the ground itself: mounds, field ridges, bones. Letters between great men show what they thought they had promised.
+
+\begin{source}{What a vassal owes, 1020}{Fulbert, bishop of Chartres, to Duke William of Aquitaine; translated by F. A. Ogg, 1908.}
+% rights: public domain (Ogg d. 1951)
+``He who takes the oath of fealty to his \omterm{def:med:lords-vassals-peasants:vassal}{lord} ought always to keep in mind these six things: what is harmless, safe, honorable, useful, easy, and practicable. Harmless, which means that he ought not to injure his \omterm{def:med:lords-vassals-peasants:vassal}{lord} in his body; safe, that he should not injure him by betraying his confidence or the defenses upon which he
+depends for security; honorable, that he should not injure him in his justice [\dots]; useful, that he should not injure him in his property [\dots]. However, while it is proper that the faithful \omterm{def:med:lords-vassals-peasants:vassal}{vassal} avoid these injuries, it is not for doing this alone that he deserves his holding [\dots]. It remains,
+therefore, that in the same six things referred to above he should faithfully advise and aid his \omterm{def:med:lords-vassals-peasants:vassal}{lord} [\dots]. The \omterm{def:med:lords-vassals-peasants:vassal}{lord} also ought to act toward his faithful \omterm{def:med:lords-vassals-peasants:vassal}{vassal} in the same manner in all these things. And if he fails to do this, he will be rightfully regarded as guilty of bad faith.''
+\end{source}
+
+Read what comes first. Fulbert's list begins with harm: do not wound, do not betray the castle. A duke needs such a letter because his men do these things. Service comes second and is not measured: no days, no number of knights. Land appears once, in the word ``holding'', as something to be deserved. The duty runs both ways. Nothing here is a
+``system'' with ranks; it is a bishop's advice, taken, he says, from books, on how to make men trust one another when no judge stands above them. % ledger: med:fulbert
+
+\begin{definition}[Feudalism]\label{def:med:lords-vassals-peasants:feudalism}
+\emph{Feudalism}\index{feudalism} is a word made by lawyers and historians of later centuries for the ties of \omterm{def:med:lords-vassals-peasants:vassal}{lords}, \omterm{def:med:lords-vassals-peasants:vassal}{vassals} and \omterm{def:med:lords-vassals-peasants:fief}{fiefs}; some use it also for the rule of \omterm{def:med:lords-vassals-peasants:vassal}{lords} over peasants.
+\end{definition}
+
+\begin{debate}[Is ``feudalism'' a useful word?]
+No one in the Middle Ages used it.
+\textbf{Drop it.} Elizabeth Brown called it in 1974 the ``tyranny of a construct''. Susan Reynolds (1994) went through the charters and found no regular link between \omterm{def:med:lords-vassals-peasants:vassal}{vassals} and \omterm{def:med:lords-vassals-peasants:fief}{fiefs} before 1100; the neat scheme came from law professors of the twelfth century and their readers in the sixteenth. Dominique Barth\'elemy denies that society
+was turned over about 1000 at all. \textbf{Keep it, with care.} Fran\c{c}ois Ganshof used it for the ties between \omterm{def:med:lords-vassals-peasants:vassal}{lord} and \omterm{def:med:lords-vassals-peasants:vassal}{vassal}; Marc Bloch for a whole society of dependence. Thomas Bisson still finds in castles and new exactions a real break about 1000. Reviewers of Reynolds praised her attack and asked what should replace the
+word. \textbf{In this book} the things have their own names: \omterm{def:med:lords-vassals-peasants:vassal}{homage}, \omterm{def:med:lords-vassals-peasants:fief}{fief}, \omterm{def:med:lords-vassals-peasants:manor}{manor}, \omterm{def:med:lords-vassals-peasants:serf}{serf}. % ledger: med:feudalism-debate
+\end{debate}
+
+\begin{beforeafter}
+\textbf{Before:} tenants tied to the land in the late Roman Empire (Book~3, chapter on the end of the Western Empire); Frankish benefices (\cref{ch:med:successor-kingdoms-charlemagne}). \textbf{After:} kings use \omterm{def:med:lords-vassals-peasants:vassal}{homage} and courts to rebuild their power (\cref{ch:med:kings-law-parliaments}); knights go east (\cref{ch:med:crusades}); plague changes the price of
+labour (\cref{ch:med:black-death}).
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:med:lords-vassals-peasants:words}
+Match each word with its meaning: \omterm{def:med:lords-vassals-peasants:vassal}{homage}, relief, \omterm{def:med:lords-vassals-peasants:manor}{demesne}, merchet, heriot, reeve. Meanings: a payment by an heir to a \omterm{def:med:lords-vassals-peasants:fief}{fief}; the land farmed for the \omterm{def:med:lords-vassals-peasants:vassal}{lord}; the act of becoming a \omterm{def:med:lords-vassals-peasants:vassal}{lord}'s man; a villager who organises the work; the best animal of a dead tenant; a payment for a daughter's marriage.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:med:lords-vassals-peasants:map}
+Use the map. (a) Name four princes' lands inside the kingdom of France. (b) Which duke, a \omterm{def:med:lords-vassals-peasants:vassal}{vassal} of the French king, was also a king from 1066? (c) Why would the king of the French find it hard to command him?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:med:lords-vassals-peasants:castle}
+From the figure and the text, give two advantages and two weaknesses of a castle of earth and timber.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:med:lords-vassals-peasants:domesday}
+Domesday lists \num{283242} people. (a) What share are \omterm{def:med:lords-vassals-peasants:serf}{villeins}, and what share slaves? (b) Bordars and cottagers together number \num{88922}. What does it mean for the \omterm{def:med:lords-vassals-peasants:vassal}{lords}' labour supply that nearly a third of people had almost no land? (c) Work out the population with households of 4.5 and of 5, and add the same \num{200000} people for places and
+groups left out. What does the difference show?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:med:lords-vassals-peasants:alwalton}
+At Alwalton 18 \omterm{def:med:lords-vassals-peasants:serf}{villeins} owed three days' work a week each and 5 others half as much, for 49 weeks. (a) How many days of work a week and a year did the abbot receive? (b) A virgate there is 25 acres; the \omterm{def:med:lords-vassals-peasants:manor}{demesne} was 7.5 virgates and half a virgate. How many acres? How many days per acre? (c) Hugh had 25 acres of his own. How might he manage?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:med:lords-vassals-peasants:peace}
+The truce of Toulouges covers Wednesday sunset to Monday sunrise. (a) How many full days of each week are left for war? (b) Why did bishops need \omterm{def:med:lords-vassals-peasants:vassal}{lords} to swear, and \omterm{def:med:lords-vassals-peasants:vassal}{lords} perhaps want to? (c) What evidence would show whether the truce worked?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:med:lords-vassals-peasants:bargain}
+Take the three explanations of serfdom in the debate box. For each, say what it predicts when (a) population falls sharply, (b) a strong king opens his courts to \omterm{def:med:lords-vassals-peasants:serf}{villeins}. Which facts of the chapter fit each one, and which do not?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:med:lords-vassals-peasants:word}
+A classmate writes: ``In the feudal system the king owned all the land and everyone below him obeyed his \omterm{def:med:lords-vassals-peasants:vassal}{lord}.'' Correct the sentence with four facts from the chapter, and say what remains true in it.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[What did a peasant owe?]\label{pb:med:lords-vassals-peasants:owe}
+Three tenants and a king, over five centuries.
+
+\begin{source}{Document A: Bodo, about 820}{Survey of the lands of Saint-Germain by Abbot Irminon, VII, 4; Latin text, A. Longnon, 1886; \omourtranslation.}
+% rights: public domain (ninth century; our translation)
+``Bodo, a \emph{colonus}, and his wife, a \emph{colona}, by name Ermentrude, people of Saint Germain, have with them three children. He holds one free farm, having eight \emph{bunuaria} and two \emph{antsingae} of plough land, two \emph{aripenni} of vines and seven of meadow. He pays two \emph{solidi} of silver for the army, and two measures of wine for the
+grazing of pigs; every third year a hundred shingles; three perches of fence. He ploughs four perches for the winter corn and two for the spring corn. In each week, two labour services and one day of handwork. Three hens, fifteen eggs; and carting, where he is ordered. And he has half of a mill, for which he pays two \emph{solidi} of silver.''
+\end{source}
+
+\begin{enumerate}
+\item What does Bodo receive, and what does he owe? Sort his dues into produce, money and work.
+\item He is a \emph{colonus} on a ``free'' farm. Which lines show that he is nevertheless not free to use his time?
+\item Who wrote this, and for what use? What does it not tell us about Ermentrude and the children?
+\end{enumerate}
+
+\begin{source}{Document B: Hugh Miller, 1279}{Hundred Rolls, \omterm{def:med:lords-vassals-peasants:manor}{manor} of Alwalton; translated by E. P. Cheyney, 1896.}
+% rights: public domain (Cheyney d. 1947)
+``Hugh Miller holds 1 virgate of land in villenage by paying thence to the said abbot 3s.\ 1d. Likewise the same Hugh works through the whole year except 1 week at Christmas, 1 week at Easter, and 1 at Whitsuntide, that is in each week 3 days, each day with 1 man, and in autumn each day with 2 men, performing the said works at the will of the said abbot as in plowing and other work. [\dots] He gives also merchet and
+heriot, and is tallaged at the feast of St.\ Michael, at the will of the said abbot.''
+\end{source}
+
+\begin{enumerate}[resume]
+\item What has changed since Bodo, and what has not?
+\item Which words come twice in Document B, and what do they leave open? What limits them in the same text?
+\item Why does the abbot ask for two men in autumn?
+\end{enumerate}
+
+\textbf{Document C: John of Cayworth, Bernehorne, 1307.} He holds a house and thirty acres. The survey values each service, in pence. % ledger: med:bernehorne
+
+\begin{center}\small
+\begin{tabular}{lrrr}
+\toprule
+Service & Work & Meals & Clear value\\
+\midrule
+Carting manure, 2 days & 8 & 5 & 3\\
+Mowing the meadow, 2 days & 9 & 5 & 4\\
+Gathering the hay & 3 & 1\textonehalf & 1\textonehalf\\
+Carting the hay, 1 day & 6 & 2\textonehalf & 3\textonehalf\\
+Carting beans or oats, 2 days & 12 & 5 & 7\\
+Carting wood, 2 days & 9 & 5 & 4\\
+Carting heath & 5 & 2\textonehalf & 2\textonehalf\\
+Carrying grain to Battle, twice & 4 & 2 & 2\\
+\bottomrule
+\end{tabular}
+\end{center}
+He also pays 2~shillings and poultry worth 4~pence a year. The survey says of him and his neighbours that they cannot ``give their daughters in marriage, nor cause their sons to be tonsured'', nor cut timber, without leave.
+
+\begin{enumerate}[resume]
+\item Add up the clear value of the works. Express it in shillings and pence (12~pence make a shilling), and compare it with his money rent.
+\item What share of the value of the work goes back to him as food?
+\item A reaper about 1300 earned about 1\textonehalf\ pence a day. What does the table suggest the \omterm{def:med:lords-vassals-peasants:vassal}{lord} should prefer: John's work, or his money? Why might he keep the work?
+\item Why would a \omterm{def:med:lords-vassals-peasants:vassal}{lord} care whether a son was ``tonsured'', that is, became a cleric?
+\end{enumerate}
+
+\begin{source}{Document D: freedom for sale, 1315}{Letters of Louis~X for the district of Senlis, 3 July 1315; \emph{Ordonnances des rois de France}, I; \omourtranslation.}
+% rights: public domain (fourteenth century; our translation)
+``As by the law of nature each must be born free, and as by certain usages or customs, introduced and kept in our kingdom from great antiquity until now, and perhaps for the misdeeds of their forefathers, many persons of our common people have fallen into the bonds of servitude [\dots], which greatly displeases us; considering that our kingdom is called and
+named the kingdom of the Franks, and wishing that the thing should truly agree with the name [\dots], we have ordered that [\dots] such servitudes be brought back to freedom [\dots]. We commit and command you to go into the district of Senlis [\dots], and with all the places, towns, communities and single persons who shall ask you for the said freedom, to treat
+and agree on certain settlements, by which sufficient compensation be made to us for the revenues which from the said servitudes could come to us and our successors.''
+\end{source}
+
+\begin{enumerate}[resume]
+\item Which two reasons does the king give for freeing the \omterm{def:med:lords-vassals-peasants:serf}{serfs}? Which third purpose appears at the end?
+\item To whom does the offer apply, and to whom not?
+\item Louis was at war and short of money. Does that make his first words insincere? How could one tell?
+\item Compare the four documents: who speaks in each, and whose voice is missing?
+\item Plan an essay: ``Between 820 and 1315, did the condition of western European peasants improve?''
+\end{enumerate}
+\end{problem}

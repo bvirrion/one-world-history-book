@@ -1,0 +1,363 @@
+% Book 6A, chapter 1.
+\chapter{The French Revolution, 1789--1794}\label{ch:nin:french-revolution-1789-1794}
+\chaptermark{The French Revolution}
+
+In March 1788 the king of France had his accounts printed. They showed that the state would spend \num{160737492}~livres more than it received that year. % ledger: nin:deficit-1788
+Interest on old loans took 205~million, a third of all spending and more than the army and the navy together. % ledger: nin:debt-1788
+Six years later the king was dead, France was a republic at war with most of its neighbours, and its courts had sentenced more than \num{16000} of its own people to death. % ledger: nin:terror-sentences
+This chapter asks how that debt led to those sentences, step by step, and what each side in the struggle wanted.
+
+\begin{recall}
+France before 1789 was ruled by a king without a parliament. Its people belonged to three orders: clergy, nobility and everyone else, the Third Estate. Most peasants owed dues to a lord and a tithe to the
+Church. Writers of the Enlightenment had asked for equal laws and free speech. From 1778 to 1783 France had fought Britain beside the American rebels, on borrowed money. The volume on the early modern
+world treats all of these.
+\end{recall}
+
+\begin{ommap}{France and its neighbours in 1789; approximate borders. Hatched: the country of the Vendée rising of 1793, drawn after printed descriptions.}{Cliopatria; Natural Earth}
+  \input{figdata/nineteenth/01-french-revolution-1789-1794/out/france.tex}
+  \place{2.35}{48.86}{above right}{Paris}
+  \place{2.12}{48.8}{left}{Versailles}
+  \place{4.77}{49.08}{below}{Valmy}
+  \place{5.03}{49.23}{right}{Varennes}
+  \place{4.55}{50.48}{right}{Fleurus}
+  \place{-0.36}{49.18}{below}{Caen}
+  \place{0.2}{48.0}{right}{Le Mans}
+  \place{-1.55}{47.22}{above}{Nantes}
+  \place{-0.88}{47.06}{right}{Cholet}
+  \place{-0.58}{44.84}{right}{Bordeaux}
+  \place{4.84}{45.76}{right}{Lyon}
+  \place{5.37}{43.3}{left}{Marseille}
+  \place{5.93}{43.12}{right}{Toulon}
+\end{ommap}
+
+\begin{chronology}{From the Estates-General to the fall of Robespierre} % ledger: nin:chronology-1789
+  \event{5 May 1789}{The \omterm{def:nin:french-revolution-1789-1794:estates-general}{Estates-General} open at Versailles.}
+  \event{14 July 1789}{A Paris crowd takes the Bastille.}
+  \event{August 1789}{The Assembly ends dues, tithes and privileges.}
+  \event{12 July 1790}{Civil Constitution of the Clergy.}
+  \event{21 June 1791}{The king, in flight, is stopped at Varennes.}
+  \event{20 April 1792}{France declares war on Austria.}
+  \event{10 August 1792}{The Tuileries palace is stormed; the king is suspended.}
+  \event{21 January 1793}{Execution of Louis~XVI.}
+  \event{March 1793}{Rising in the Vendée.}
+  \event{Sept. 1793}{Law of Suspects.}
+  \event{4 February 1794}{Slavery abolished in the colonies.}
+  \event{27--28 July 1794}{Fall and execution of Robespierre.}
+\end{chronology}
+
+\section{A king who could no longer borrow}\label{sec:nin:french-revolution-1789-1794:debt}
+
+The debt came mostly from wars. When a loan fell due the treasury paid it with a new one, and by 1788 half of its receipts were advances on the taxes of later years. % ledger: nin:debt-1788
+Raising taxes was hard, because they were not the same for all. The nobility and the clergy were free of the main tax on land, the taille; whole provinces and many towns had bargains of their own. The minister Calonne told an assembly
+of notables in 1787 that the yearly deficit had reached 115~million livres, and asked for a land tax without exemptions. The notables asked for savings and for a full account first. % ledger: nin:notables-1787
+The high courts, the parlements, refused to register new taxes and said
+that only the \omterm{def:nin:french-revolution-1789-1794:estates-general}{Estates-General} could grant them. On 16~August 1788 the treasury stopped paying some of its creditors in coin. The king recalled the banker Necker, and called the Estates. % ledger: nin:aug-1788, nin:tax-orders
+
+\begin{definition}[Estates-General]\label{def:nin:french-revolution-1789-1794:estates-general}
+The \emph{Estates-General}\index{Estates-General} was an assembly of deputies of the three orders of France, called by the king when he chose to, to give advice and to agree to taxes. It had not met since 1614. % ledger: nin:estates-1614
+\end{definition}
+
+The same summer the harvest failed, after floods, spring rains and hail. At Paris a four-pound loaf cost 9~sous in August 1788 and 14.5~sous in February 1789, although the government spent money to keep the price down. A trade treaty with Britain had already cut the
+sales of French cloth, and many weavers were out of work. % ledger: nin:bread-price, nin:harvest-1788
+In the four months before July 1789 more than 300~riots broke out in the provinces. Most were about grain or bread. % ledger: nin:riots-1789
+
+In the spring of 1789 the voters of every parish met, chose delegates and wrote down their complaints in a notebook, the \emph{cahier}. Nobles, priests and commoners alike asked for a constitution, for Estates that met regularly and for taxes voted by them. Most nobles accepted equal taxes but wanted to keep
+their dues, their rank and a vote by order. The notebooks of the villages were the sharpest against the lords. % ledger: nin:cahiers
+
+\begin{omchart}{What a Paris family of two adults and two or three children had to spend on bread in the spring of 1789, as a share of the father's pay, spread over working days and days off. Earnings of women and children are not known and not counted.}{K. Derejski (2024), table 1}
+\begin{tikzpicture}
+\begin{axis}[omrecord, xbar, bar width=9pt, xmin=0, xmax=100, ymin=0.4, ymax=7.6, width=0.68\linewidth, height=0.42\linewidth, xlabel={per cent of daily income},
+  ytick={1,2,3,4,5,6,7}, yticklabels={goldsmith, master mason, journeyman locksmith, journeyman carpenter, building labourer, wallpaper factory hand, baker's assistant}]
+\addplot[fill=omDef!45, draw=omDef] table[x=share, y=row] {figdata/nineteenth/01-french-revolution-1789-1794/out/bread.csv}; % ledger: nin:bread-share
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+\omphoto{images/book6/nin-french-revolution-1789-1794-three-orders.jpg}{0.33\linewidth}{A print of 1789: a peasant carries a priest and a noble on his back. The title says, in the spelling of the countryside, ``Let us hope that this game will soon be over''.}{Anonyme, graveur, Wikimedia Commons, CC0}
+
+\section{1789: the orders disappear}\label{sec:nin:french-revolution-1789-1794:year}
+
+On 5~May 1789 the deputies met at Versailles: 291 for the clergy, 285 for the nobility and 578 for the Third Estate. % ledger: nin:estates-1789
+The king had given the Third Estate twice as many seats as either of the others. He had not said how votes would be counted. By order, two orders could always outvote the third; by head, the Third Estate and a few allies would win every vote. For six weeks nothing
+else was discussed. On 17~June the deputies of the Third Estate declared themselves the National Assembly. Three days later, finding their hall locked, they swore in a tennis court not to separate before France had a constitution. % ledger: nin:assembly-1789, nin:tennis-court
+
+Louis~XVI answered on 23~June with a programme of his own. There would be no taxes or loans without the consent of the Estates, the accounts would be published every year, and the tax privileges would end as soon as the nobles and clergy gave them up. But the three orders would remain, and tithes and dues would be
+protected as property. % ledger: nin:tax-orders
+The Third Estate refused to leave the hall. The king gave way on the vote, then moved regiments towards Paris and, on 11~July, dismissed Necker. Parisians feared an attack and looked for weapons. % ledger: nin:necker-dismissed
+
+On 14~July a crowd took muskets from the Invalides and went on to the Bastille, an old fortress used as a prison, to find powder. Its garrison was 82~pensioned soldiers and 32~Swiss. After some hours of shooting the governor, de Launay, surrendered on the promise that his men would live. About a hundred of the attackers had been shot. The crowd killed the governor on the way to the town hall, with several of
+his men, and that evening Flesselles, the head of the city's merchants; some days later it hanged Foullon, who had supplied the troops around Paris, and his son-in-law Berthier. % ledger: nin:bastille, nin:necker-dismissed, nin:bastille-attackers
+The king saw that he could not rely on the army, and gave way. % ledger: nin:necker-dismissed
+
+In the countryside rumours spread that brigands paid by the nobles were coming to cut the green corn. Peasants armed themselves, and many went to the lord's house to burn the papers in which their dues were written. In the hills north of Lyon they set fire to 72~country houses. In Alsace they attacked Jewish traders as well, and hundreds of
+Jews fled to Basel. The new National Guards of the towns fired on the peasants, killed about 120 of them in two clashes near Cluny, and a court at Mâcon sentenced twenty to death. % ledger: nin:great-fear
+On the night of 4~August, to stop the burning, nobles and clergy in the Assembly stood up one after another to give up their rights.
+The decrees that followed ended at once the dues that came from serfdom; the others were to be bought out by the peasants. They also ended the tithe, the sale of judges' posts and the privileges of towns and provinces. % ledger: nin:august-1789
+Many peasants never paid again, bought out or not. In July 1793 the last dues were abolished without compensation. % ledger: nin:dues-1793
+
+The Declaration of the Rights of Man and of the Citizen, voted on 26~August, set the principles of the new order. People ``are born and remain free and equal in rights''. The source of all authority is the nation. No one may be arrested except under a law, and property is ``an inviolable and sacred right''. % ledger: nin:declaration
+
+When the Assembly then debated whether the king could refuse a law, those who wanted a strong king sat on the right of its president and those who wanted a weak one on the left. % ledger: nin:left-right
+
+\begin{definition}[Left and right]\label{def:nin:french-revolution-1789-1794:left-right}
+In politics the \emph{left}\index{left and right} and the \emph{right} are the two sides of an assembly, named after the seats taken in the French National Assembly in September 1789. What each side defends has changed with every
+question: in 1789 the question was the power of the king.
+\end{definition}
+
+Bread stayed dear. On 5~October several thousand women, followed by the National Guard of Paris, walked to Versailles to ask for it. Next morning some of the crowd broke into the palace and killed two of the king's guards. The king and the Assembly moved to Paris that day, and worked from then on within reach of its crowds. % ledger: nin:october-days
+
+\begin{debate}[Why did the monarchy fall in 1789?]
+\textbf{A rising middle class.} Albert Mathiez wrote in 1922 that merchants, lawyers and manufacturers had grown rich for a century, while the law still ranked people by birth; the Revolution brought the law into line with wealth. Georges Lefebvre and Albert Soboul made it the great explanation of the next forty years. Evidence: the growth of trade, the complaints of the \emph{cahiers}, the end of privileges.
+\textbf{A breakdown of authority.} Alfred Cobban, using Lefebvre's own research, and later François Furet answered that the deputies were mostly officials and lawyers, few of them manufacturers; that nobles too invested in mines and trade; and that the peasants, not the townsmen, brought down the dues. For them the crown first lost its power to be obeyed, and others took its place.
+\textbf{Bad public finance.} Thomas Sargent and François Velde stress that the state had promised more to its creditors than its taxes could pay, and could not change the taxes without asking the taxpayers. % ledger: nin:causes-1789
+All three use some of the same facts. They differ on which would have been enough without the others.
+\end{debate}
+
+\section{A new order, paid for with paper}\label{sec:nin:french-revolution-1789-1794:order}
+
+The Assembly rebuilt the country in two years. It replaced the old provinces with 83~departments, each run by elected councils. It placed everyone under the same courts and taxes, and in its last days, in September 1791, it made the Jews of eastern France citizens like the others. % ledger: nin:jews-1791
+ It freed the grain trade inside the country and closed the guilds, so that anyone could enter any trade.
+A decree of June 1791, named after the deputy Le Chapelier, also forbade workers and employers to form associations or to agree together on wages. % ledger: nin:internal-trade, nin:le-chapelier
+
+It could not collect taxes. People had stopped paying the old ones, and the new ones came in slowly. In September 1789 Necker expected to be 160~million livres short. The Assembly refused to go bankrupt, because the debt was owed to thousands of French families and it had promised to honour it. On 2~November it put the
+property of the Church ``at the disposal of the nation'', which would in return pay the priests and care for the poor. % ledger: nin:church-land
+
+\begin{definition}[Assignat]\label{def:nin:french-revolution-1789-1794:assignat}
+The \emph{assignat}\index{assignat} was a paper bond of the French state, issued from December 1789, that its holder could exchange for confiscated land. From April 1790 it was legal money.
+\end{definition}
+
+The plan was sound on paper: the state would pay its creditors in \omterm{def:nin:french-revolution-1789-1794:assignat}{assignats}, the creditors would buy land with them, and the \omterm{def:nin:french-revolution-1789-1794:assignat}{assignats} that came back would be burned. But each time money ran short the Assembly printed more: 400~million at first, a limit of \num{1200}~million in September 1790, and \num{2700}~million issued by September 1792. % ledger: nin:assignat-issue
+Those who took part in the sales, peasants with savings, townsmen and some nobles, now had a reason to fear the return of the old order. Those paid in \omterm{def:nin:french-revolution-1789-1794:assignat}{assignats} watched them lose their value.
+
+\omphoto{images/book6/nin-french-revolution-1789-1794-assignat.jpg}{0.38\linewidth}{An \omterm{def:nin:french-revolution-1789-1794:assignat}{assignat} of 400~livres, created on 21~November 1792 and secured on the national lands. The margins say: ``The law punishes the forger with death'' and ``The nation rewards the informer''.}{Designer: Nicolas-Marie Gatteaux; image by Godot13, Wikimedia Commons, CC BY-SA 3.0}
+
+\begin{omchart}{What an assignat of 100~livres was worth in coin at Paris, month by month, January 1791 to September 1795. The value rose twice for long: in 1792, and in the winter of 1793--1794, while the Maximum and the penalties of the Terror were in force and the armies were winning.}{Official table of the department of the Seine, 1797}
+\begin{tikzpicture}
+\begin{axis}[omrecord, omtime, xmin=1791, xmax=1796, ymin=0, ymax=100, width=0.9\linewidth, height=0.37\linewidth, ylabel={livres in coin}, xtick={1791,1792,1793,1794,1795,1796}]
+\addplot[omDef, thick] table[x=t, y=value] {figdata/nineteenth/01-french-revolution-1789-1794/out/assignat.csv}; % ledger: nin:assignat-1791, nin:assignat-1792, nin:assignat-1793, nin:assignat-1794, nin:assignat-1795
+\draw[omExo, densely dashed] (axis cs:1792.30,0) -- (axis cs:1792.30,84) node[above, font=\footnotesize] {war};
+\draw[omExo, densely dashed] (axis cs:1793.74,0) -- (axis cs:1793.74,64) node[above, font=\footnotesize] {Maximum};
+\draw[omExo, densely dashed] (axis cs:1794.98,0) -- (axis cs:1794.98,46) node[above, font=\footnotesize] {Maximum repealed};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+Taking the land of the Church meant paying its priests, and the Assembly decided to reorganise what it paid for. The Civil Constitution of the Clergy of July 1790 cut the number of bishops to one for each department. The same voters who elected officials would elect bishops and parish priests. A new bishop could not ask the pope to confirm him. % ledger: nin:civil-constitution
+In November the Assembly asked every priest with a parish to swear an oath to the constitution. All the bishops but a handful refused. So did about half of the parish priests, according to Mathiez, and two thirds according to Hippolyte Taine, who also counted those who swore with reservations. Refusals were few in the south-east and the centre, and many in Flanders, Alsace, Brittany and the
+Vendée. % ledger: nin:oath, nin:oath-region
+The pope condemned the law, and the king signed it against his conscience. % ledger: nin:pope-condemns
+Many villages now had two priests: one paid by the state and one whom many families still followed. For the first time a large number of ordinary people had a reason to oppose the Revolution.
+
+On the night of 20~June 1791 the king left Paris in disguise with his family, to join loyal troops near the eastern border. He left a paper that took back his consent to the laws passed since October 1789. He was recognised and stopped at Varennes. % ledger: nin:varennes
+The Assembly kept him on the throne, because it feared a republic more than a king it could not trust. When a crowd gathered on the Champ de Mars in July to sign a petition against him, some of its members killed two men found hiding under the platform. The town declared martial law; stones and shots were answered by the National Guard, which killed several people. % ledger: nin:champ-de-mars
+
+\begin{definition}[Émigré]\label{def:nin:french-revolution-1789-1794:emigre}
+An \emph{émigré}\index{emigre@émigré} is a person who leaves a country for political reasons. In the French Revolution the word meant those who left France from July 1789, among them nobles, priests and officers, but also peasants and artisans. Laws of 1792 and 1793 took their property and punished their return with death. % ledger: nin:emergency-laws
+\end{definition}
+
+\section{War, republic, civil war}\label{sec:nin:french-revolution-1789-1794:war}
+
+By the spring of 1792 nearly everyone in power wanted war, for opposite reasons. Brissot and his friends saw in it the simplest way to bring down the king. La Fayette and his friends wanted it to give the monarchy back its authority. The emperor had called on the other kings to help Louis~XVI, and protested against the loss of the rights of German princes in Alsace. On 20~April France declared war on Austria; Prussia joined the Austrians.
+The declaration promised that France would never fight ``with a view to making conquests''. % ledger: nin:war-1792, nin:war-motives
+
+The first battles were lost. In July the Duke of Brunswick, who commanded the invading army, announced that Paris would be handed over to ``complete destruction'' if anyone harmed the royal family. % ledger: nin:brunswick
+On 10~August volunteers and armed citizens of Paris stormed the Tuileries palace. The king had already taken refuge with the Assembly. His Swiss guards fired until he ordered them to withdraw; the crowd killed those it found in the palace. About a thousand men died on the two sides. % ledger: nin:august-10, nin:swiss-guards
+The Assembly suspended the king and called an election for a new one, the Convention.
+
+At the start of September, as Prussian troops took Verdun, a rumour ran through Paris that the prisoners would break out and kill the families of the volunteers. From 2 to 6~September bands of men went from prison to prison, held short hearings and killed between \num{1100} and \num{1400}~people: priests who had refused the oath, Swiss guards, nobles, and a majority of ordinary convicts,
+including at least 35~women and 43~boys. Members of the city government went into the prisons and encouraged the killers; its watch committee, with Marat, signed a letter that asked the departments to do the same. For the \work{Cambridge Modern History} of 1904 this committee bears the chief blame. Danton, the minister of justice, did not stop it. Prisoners were also killed at Versailles, Lyon, Meaux and Reims. % ledger: nin:september-massacres, nin:september-blame
+
+That summer the Assembly had also turned on the priests who refused the oath. A law of 26~August gave them fifteen days to leave France. From 1793 those who stayed were to be shipped to Guiana, and those who came back put to death within twenty-four hours. Taine's figure for those banished is about \num{40000}. % ledger: nin:priests-banished
+
+On 20~September the French army held its ground at Valmy, and the Prussians turned back. Next day the Convention abolished the monarchy. % ledger: nin:valmy
+In December and January it tried the king for conspiring against the nation, and found him guilty almost without opposition. On the penalty 361 of 721 deputies voted for death without condition, one more than half; 26 others voted for death but asked for a debate on delay. % ledger: nin:king-trial
+A proposal to let the people decide had been refused by 424~votes to 284. % ledger: nin:king-appeal
+Louis~XVI was executed on 21~January 1793.
+
+French armies had meanwhile entered Belgium, Savoy and the Rhineland. The Convention offered help to all peoples who wanted freedom. A month later, short of money, it decreed that the countries it freed would pay for the army and accept French laws. % ledger: nin:december-1792
+On 1~February 1793 it declared war on Britain and the Dutch Republic, and on 24~February it called up \num{300000}~men. % ledger: nin:war-1793
+
+The call for soldiers set the west alight. In the country south of the lower Loire peasants paid more in tax than before 1789. Townsmen had bought most of the church land. The priests who had refused the oath were hunted, and now the officials who applied the law were themselves exempt from the draft. % ledger: nin:vendee-causes
+In the second week of March 1793 crowds attacked the recruiting officers. At Machecoul the rebels held the town for weeks and killed its supporters of the Republic, tied together in lines and shot: nearly 400, wrote the republican general who found the graves, and about 500 according to a modern count. % ledger: nin:machecoul
+Peasants went to fetch nobles with military experience to lead them, and a ``Catholic and Royal Army'' took Saumur in June. It failed before Nantes with \num{30000}~men on 29~June. % ledger: nin:vendee-war
+
+In Paris the Convention was split. The Girondins, strong in the provinces, wanted to limit the power of the capital. The Montagnards, who sat on the high benches, relied on it. On 2~June 1793 the National Guard of Paris surrounded the Convention with cannon until it put twenty-nine Girondin deputies under arrest. % ledger: nin:june-1793
+Lyon, Marseille, Bordeaux and Caen rose in protest, and in August Toulon handed its harbour and the Mediterranean fleet to the British. % ledger: nin:federalism
+In the summer of 1793 the Convention had foreign armies on its northern, eastern and southern borders, and two civil wars.
+
+\section{Government by terror}\label{sec:nin:french-revolution-1789-1794:terror}
+
+The Convention built its answer law by law between March and October 1793: a tribunal in Paris for political crimes, without appeal; a watch committee in every commune; a \omterm{def:nin:french-revolution-1789-1794:committee}{Committee of Public Safety} to direct everything. On 10~October it declared that the government would be ``revolutionary until the peace'', and set aside the constitution it had just written. % ledger: nin:emergency-laws
+
+\begin{definition}[Committee of Public Safety]\label{def:nin:french-revolution-1789-1794:committee}
+The \emph{Committee of Public Safety}\index{Committee of Public Safety} was the group of about ten deputies chosen by the Convention from April 1793 to direct the war and the government. Its best-known member, from July 1793, was Maximilien Robespierre.
+\end{definition}
+
+The first task was the army.
+
+\begin{definition}[Levy en masse]\label{def:nin:french-revolution-1789-1794:levee}
+The \emph{levy en masse}\index{levy en masse} was the decree of 23~August 1793 that placed all French people at the service of the armies ``until the enemy has been driven from the territory of the Republic'': unmarried men of 18 to 25 to fight, married men to make weapons, women to sew tents and nurse the wounded. % ledger: nin:levee
+\end{definition}
+
+The state set up nine factories in Paris, which came to make a thousand muskets a day. It sent citizens to scrape saltpetre for gunpowder from cellar walls, had church bells cast into cannon, and took horses and grain where it found them. % ledger: nin:arms-1794
+ In the year that began in September 1793 more than \num{700000}~men were under arms, more than any European state had ever kept. % ledger: nin:army-1794
+Three things paid for them: \omterm{def:nin:french-revolution-1789-1794:assignat}{assignats}, goods taken at a price that the buyer fixed, and what the armies seized abroad. To stop the fall of the \omterm{def:nin:french-revolution-1789-1794:assignat}{assignat} the Convention made it a crime to refuse one, or to take it below its face value. On 29~September 1793 the Maximum set prices of necessities at the level of 1790 plus a third, and wages at the level of 1790 plus a half. % ledger: nin:maximum
+A ``Revolutionary Army'' of Paris militants searched farms for the grain that farmers would not sell at that price. % ledger: nin:maximum
+
+\begin{definition}[The Terror]\label{def:nin:french-revolution-1789-1794:terror}
+\emph{The Terror}\index{Terror, the (France, 1793--1794)} is the name given, after it ended, to the period from 1793 to July 1794 when the French Republic used special courts, mass arrest and execution as means of government. Those who governed used the word themselves: ``Let us lead the people by reason, and the enemies of the people by terror,'' said Robespierre. % ledger: nin:robespierre-speech
+\end{definition}
+
+The Law of Suspects of 17~September ordered the arrest of whole kinds of people, without a charge. At least \num{300000} were locked up. % ledger: nin:suspects-number
+In October the tribunal in Paris condemned Queen Marie-Antoinette and twenty-one Girondins. % ledger: nin:girondins
+ In the provinces deputies sent by the Convention had full powers. At Lyon, retaken in October, the courts they set up had about \num{1800}~people executed, many of them shot in groups. At Toulon, retaken in December, there were about 800 more, and hundreds at Marseille and Bordeaux. % ledger: nin:lyon, nin:toulon
+At Nantes, where \num{3000} of \num{13000} prisoners died of fever in two months, % ledger: nin:nantes-prisons
+ the deputy Carrier had prisoners loaded on barges and sunk in the Loire. Ninety priests died on the first night. At least \num{1500}~people were drowned in all, and possibly many more. % ledger: nin:nantes
+
+Churches were closed as well. In November the bishop of Paris gave up his office, Notre-Dame was given to the worship of Reason, and the city closed all its other churches. Within twenty days \num{2486}~churches in France had been made ``temples of Reason''. Robespierre, joined by Danton, turned against the campaign in the Jacobin Club. % ledger: nin:dechristianisation
+
+The Vendée army crossed the Loire in October in search of a port and British help, with its families behind it: \num{30000} to \num{40000}~people, of whom at most \num{15000} could fight. The Republic's troops caught it at Le Mans on 12~December, where they killed fighters, wounded and women in the streets, and destroyed it at Savenay on 23~December. % ledger: nin:lemans, nin:vendee-war
+In January 1794, with the main army gone, General Turreau sent twelve columns across the country with orders to burn villages and farms and to bayonet everyone found with arms or guilty of having carried them, women included. Many columns killed all whom they met. He wrote to Paris twice for approval. The Committee replied on 6~February that his measures ``appear good'', and added:
+``Exterminate the brigands to the last man, that is your duty.'' % ledger: nin:turreau-order, nin:turreau-reply
+Republican officers and officials in the region protested. One wrote that the columns had ``swelled the army of Charette'', a rebel leader. % ledger: nin:turreau-critic
+The rebels took up arms again in the spring, and the war went on until 1796.
+
+On 4~February 1794 the same Convention abolished slavery in all the French colonies; \cref{ch:nin:haitian-revolution} tells why. % ledger: nin:slavery-1794
+In March and April Robespierre and the Committee had two groups of rivals executed: Hébert's friends, who wanted harsher measures, and Danton's, who wanted milder ones. % ledger: nin:factions
+The law of 10~June (22~Prairial in the new calendar) took lawyers and most witnesses away from the accused and left the jury two answers, acquittal or death. In the seven weeks that followed the Paris tribunal sentenced \num{1366}~people to death, four out of five of those it tried. % ledger: nin:prairial
+
+By then the danger from abroad had passed: on 26~June the French beat the Austrians at Fleurus and entered Belgium again. % ledger: nin:fleurus
+Deputies who feared that they would be next stopped Robespierre from speaking in the Convention on 27~July (9~Thermidor). He was executed the next day with 21~others, and more than seventy of his supporters followed them. % ledger: nin:thermidor
+His enemies had been terrorists themselves; they had not planned to end the Terror. But the prisons were opened, the committees lost their powers, and in December the Maximum was repealed. Carrier was tried and guillotined.
+
+\begin{debate}[What drove the Terror?]
+\textbf{The war.} The Committee itself said that severity was the price of victory, and Peter McPhee still reads the laws of 1793 as measures to win a war abroad and a war at home, passed when foreign troops stood on French soil. Against this, the Paris tribunal was busiest in June and July 1794, when the armies were winning, and the \emph{Cambridge Modern History} of 1904 held that the victories came ``not because but in spite of the Terror''.
+\textbf{An idea.} Taine looked to a belief: if the people is one and good, those who disagree are its enemies. Evidence: the vague words of the laws, and speeches such as Robespierre's of February 1794. Against this, the same ideas were in the air in 1789 and 1791.
+\textbf{Civil war and local power.} The American historian Donald Greer counted the sentences: they were very unevenly spread, with none in six departments and most where there had been a rising. About three quarters of the condemned were accused of having borne arms. Against this, the courts were created and praised from Paris.
+\textbf{A tool of rule.} Patrice Gueniffey sees a policy: the rivals for power each needed enemies, and each killing made it more dangerous to stop. % ledger: nin:terror-causes, nin:terror-regions
+\end{debate}
+
+\section{How do we know?}\label{sec:nin:french-revolution-1789-1794:know}
+
+The Revolution kept its papers: laws, votes, court registers, prices, letters of generals. So did its enemies. The difficulty is seldom a lack of papers; it is to know what a word such as ``suspect'' or ``brigand'' covered.
+
+\begin{source}{The decree on suspects, 17 September 1793, articles 1, 2 and 7}{Duvergier, \emph{Collection complète des lois}, vol.~VI; \omourtranslation. Articles shortened.}
+% rights: public domain (law of 1793), our translation from the French
+% ledger: nin:suspects
+``Immediately after the publication of this decree, all suspected persons who are in the territory of the Republic, and who are still at liberty, shall be put under arrest. Are held to be suspected persons: first, those who, by their conduct, by their connections, by their words or their writings, have shown themselves partisans of tyranny or
+federalism and enemies of liberty; second, those who cannot give proof \dots\ of their means of existence and of the fulfilment of their civic duties; third, those who have been refused certificates of good citizenship; \dots\ fifth, those of the former nobles, together with the husbands, wives, fathers, mothers, sons or daughters, brothers or sisters and agents of
+\omterm{def:nin:french-revolution-1789-1794:emigre}{émigrés}, who have not constantly shown their attachment to the revolution \dots\ The prisoners \dots\ shall remain under guard until the peace.''
+\end{source}
+
+Read slowly, the text names no act that a person could have avoided. It lists attitudes (``partisans''), a missing paper (the certificate) and family ties, and it turns the burden round: the noble must prove that he has ``constantly'' shown attachment. The local committees that judged these signs were neighbours. That explains why arrests were heavy in one town and light in the next. % ledger: nin:suspects
+
+\begin{measure}[Counting the dead]
+\textbf{Sentences.} Greer went through the registers of the revolutionary courts and found \num{16594} death sentences: 31~per cent of the condemned were workers, 28~per cent peasants, 8~per cent nobles and 6.5~per cent clergy. Nobles and priests were a small part of the dead, but a much smaller part of the population. % ledger: nin:terror-sentences
+\textbf{Killings without trial and deaths in prison} left few registers. Greer's estimate brings the total to \est{35000}{40000}{people}, outside the war in the west. % ledger: nin:terror-total
+\textbf{The Vendée.} Here historians compare parish registers before and after. Many registers were burned or lost, and a missing person may have fled. Reynald Secher counted at least \num{117257}~names in 773~communes. Jacques Hussenet, who adds the losses that left no register, reaches \est{140000}{190000}{inhabitants}, between a fifth and a quarter of the region, killed by both sides, by epidemics and by hunger from 1793 to 1796; about \num{30000}~republican
+soldiers died as well. % ledger: nin:vendee-dead, nin:secher
+\end{measure}
+
+Secher called the killing in the Vendée a genocide, a word defined in \cref{ch:nin:colonial-rule-africa}. On 1~October 1793 the Convention told the army that ``the brigands of the Vendée must be exterminated''; General Beaufort wished to purge the soil of freedom of ``that cursed race''; women and children were killed, and Secher sees in this a plan to destroy a people for its religion. Jean-Clément Martin and Peter McPhee reject the word. They
+speak of war crimes. A decree of August 1793 ordered forests felled, crops cut and cattle seized, but women, children and old people were to be taken inland and fed. Villages loyal to the Republic were burnt as well. No law named the inhabitants as a group, some officers were tried in 1794, and refugees received relief. On the burnings and the killings themselves the two sides agree. % ledger: nin:genocide-debate, nin:august-1793-decree, nin:vendee-exterminate
+
+\begin{evidence}[The pits of Le Mans]
+A report printed in 1913 said that two thousand Vendéens had been buried near a square in Le Mans, and that quicklime had destroyed every trace. In 2009 and 2010 archaeologists found nine pits there, with 154~skeletons. Most were men under forty, but many were women, and there were adolescents. The bones carry cuts from sabres and holes from musket balls, and some bear blows from
+musket butts, probably dealt to people already on the ground. The dead had been thrown in without order within two days. The excavators put these 154 at 5 or 6~per cent of those killed in the town. % ledger: nin:lemans, nin:lemans-text
+The letters of generals call the enemy an army of brigands; the pits show who was in it.
+\end{evidence}
+
+\section{What lasted}\label{sec:nin:french-revolution-1789-1794:lasted}
+
+Much of the work of 1789 to 1794 outlived its makers. One law for all, the departments, the end of dues, tithe and privileges of birth, the sale of church land and the citizenship of Protestants and Jews were kept by the governments that followed. The peasants held their land more safely than before. % ledger: nin:what-lasted, nin:jews-1791
+The Republic, the elected priests and judges, the worship of Reason and the \omterm{def:nin:french-revolution-1789-1794:assignat}{assignats} were gone within ten years, and so was the abolition of slavery (\cref{ch:nin:directory-napoleon}). % ledger: nin:what-lasted, nin:slavery-1802
+Did the Revolution also make France richer? Soboul saw in it the start of ``bourgeois and capitalist society''. Cobban answered that no industrial take-off followed, and that after 1815 nobles held about the same share of the land as before 1789. Soboul himself granted that twenty-five years of upheaval and war had held the economy back. % ledger: nin:what-lasted
+
+\begin{beforeafter}
+Before: the public debt and the wars of the eighteenth century, and the American Revolution, in the volume on the early modern world. After: \cref{ch:nin:directory-napoleon} follows the Republic without Robespierre and the general who took it over; \cref{ch:nin:haitian-revolution} the war against slavery in Saint-Domingue; \cref{ch:nin:political-ideas-century} the
+ideas that friends and enemies of 1789 drew from it; \cref{ch:nin:womens-lives-work-vote} what women asked of the Revolution.
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:nin:french-revolution-1789-1794:order}
+Put these events in order and give the year of each: the execution of Louis~XVI; the night when privileges were given up; the battle of Valmy; the Civil Constitution of the Clergy; the fall of Robespierre; the flight to Varennes.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:nin:french-revolution-1789-1794:map}
+Use the map. (a) Which two towns named on it lie nearest to the hatched area? (b) Varennes lies on the road from Paris to which border? Why had the king chosen that direction? (c) Name two ports that rose against the Convention or handed themselves to its enemies in 1793. Why did ports matter to the enemy?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:nin:french-revolution-1789-1794:words}
+For each person say which word of the chapter fits: \omterm{def:nin:french-revolution-1789-1794:estates-general}{Estates-General} deputy, \omterm{def:nin:french-revolution-1789-1794:emigre}{émigré}, suspect, or none. (a) A priest elected by his fellow clergy in the spring of 1789. (b) A noble officer who joined the Austrian army in 1791. (c) A baker who was refused a certificate of good citizenship in October 1793. (d) A peasant who bought a field of church land in 1791.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:nin:french-revolution-1789-1794:bread}
+A building labourer in Paris earned 1.50~livres a day in 1789. A livre was 20~sous. The study behind the chart multiplies wages by 0.6, because only about six days in ten were working days, and gives the family 1.62~kg of bread a day. A four-pound loaf weighed 1.81~kg according to the study and cost 14.5~sous. (a) Work out the labourer's average daily income and the daily cost of bread, in livres. (b) Check
+the share shown in the chart. (c) What would the share have been at the price of August 1788? (d) Name two things missing from this budget, one that makes the family's position worse than the chart shows and one that makes it better.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:nin:french-revolution-1789-1794:assignat}
+Use the chart of the \omterm{def:nin:french-revolution-1789-1794:assignat}{assignat}. (a) About how much coin did 100~livres in \omterm{def:nin:french-revolution-1789-1794:assignat}{assignats} fetch when the war began, and in September 1795? (b) When does the value rise for several months? What had the Convention just decided before the second rise? (c) Give another explanation of the second rise from the text. (d) A tenant owes a rent of 100~livres fixed in 1790 and pays it in \omterm{def:nin:french-revolution-1789-1794:assignat}{assignats} in the summer of 1795. Who gains, who loses, and by how much?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:nin:french-revolution-1789-1794:deficit}
+The account of March 1788 divides the deficit of \num{160737492}~livres into an ordinary deficit of \num{54839540}, repayments of loans of \num{76502367}, and extraordinary costs of \num{29395585}. (a) Check the sum. (b) What share of the deficit came from repayments? (c) If the state had simply refused to repay any loan, would the deficit have disappeared? (d) Why did the National Assembly nevertheless refuse
+to declare bankruptcy?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:nin:french-revolution-1789-1794:suspects}
+Read again the decree on suspects. (a) Sort the kinds of suspect into three groups: what a person did or said, what paper a person lacked, who a person was. (b) Who decides that a man has not ``constantly shown'' his attachment? (c) Compare the decree with this principle of the Declaration of 1789: no one may be arrested except in the cases fixed by law. Could a deputy of 1793 have claimed that both were respected? Give his argument and
+an answer to it.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:nin:french-revolution-1789-1794:evidence}
+Which evidence in the chapter supports each statement, which goes against it, and what more would you need? (a) ``\omterm{def:nin:french-revolution-1789-1794:terror}{The Terror} struck above all nobles and priests.'' (b) ``\omterm{def:nin:french-revolution-1789-1794:terror}{The Terror} saved France from invasion.'' (c) ``The rising in the Vendée was made by nobles who wanted their privileges back.''
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Five voices of the Revolution]\label{pb:nin:french-revolution-1789-1794:documents}
+\textbf{Document 1.} Arthur Young, an English farmer and writer, on the road east of Paris, 12~July 1789. ``Walking up a long hill, to ease my mare, I was joined by a poor woman, who complained of the times, and that it was a sad country; demanding her reasons, she said her husband had but a morsel of land, one cow, and a poor little horse, yet they had a franchar (42~lb.) of wheat, and three chickens, to pay as a quit-rent to one Seigneur; and four
+franchar of oats, one chicken and 1s. [one sou] to pay to another, besides very heavy tailles and other taxes. \dots\ It was said, at present, that something was to be done by some great folks for such poor ones, but she did not know who nor how, but God send us better, \emph{car les tailles et les droits nous écrasent}'' (for the taxes and the dues are crushing us). ``This woman, at no great distance, might have been taken for sixty or seventy \dots\ but she
+said she was only twenty-eight.'' % ledger: nin:young-1789
+
+\textbf{Document 2.} The Civil Constitution of the Clergy, 12~July 1790; \omourtranslation. ``Every church or parish of France, and every French citizen, is forbidden to recognise in any case, and under any pretext whatever, the authority of a bishop \dots\ whose seat is established under the name of a foreign power \dots\ The new bishop may not apply to the pope to obtain any confirmation from him; but he shall write to him as to the
+visible head of the Universal Church, in witness of the unity of faith and of the communion that he is to keep with him.'' % ledger: nin:civil-constitution
+
+\textbf{Document 3.} Robespierre to the Convention, for the \omterm{def:nin:french-revolution-1789-1794:committee}{Committee of Public Safety}, 5~February 1794; \omourtranslation. ``If the mainspring of popular government in peace is virtue, the mainspring of popular government in revolution is at once virtue and terror: virtue, without which terror is deadly; terror, without which virtue is powerless. Terror is nothing but prompt, severe, inflexible justice; it is therefore an outcome of virtue \dots\
+The government of the revolution is the despotism of liberty against tyranny.'' % ledger: nin:robespierre-speech
+
+\textbf{Document 4.} General Turreau to the Minister of War, 19~January 1794; \omourtranslation. ``Tomorrow twelve columns will set out at the same time; they will move from east to west. The leader of each column has orders to search and to burn the forests, villages, towns and farms, except however the places which I have considered important posts, and those which are indispensable for keeping up communications. \dots\ I am abandoned by
+the representatives.'' % ledger: nin:turreau-order
+
+\textbf{Document 5.} Commander Prévignaud, a republican officer who had been blamed for a retreat and defends himself, to the general in chief, February 1794; \omourtranslation. ``I shall not cease to repeat it: they have borne me a grudge from the moment I said what I thought of the way war was made in this country. I have seen with sorrow that the columns of Grignon massacred everyone without distinction. Fathers, mothers, children, all have been destroyed. This conduct has swelled the army of Charette. The
+patriots have been forced to mix with the brigands. \dots\ For nearly two years I have made war on the brigands.'' % ledger: nin:turreau-critic
+
+\begin{enumerate}
+\item Document~1: list what the woman's family had to pay, and to whom. Which payments went to lords and which to the king?
+\item Two days later the Bastille fell. What does she know, on 12~July, of events in Paris and Versailles?
+\item Which of her burdens did the decrees of August 1789 promise to end? Which had she still to buy out?
+\item Young is a foreigner, a farmer and a man in favour of large farms. Which of his remarks would you trust most, and which would you check?
+\end{enumerate}
+Now use Document~2.
+\begin{enumerate}[resume]
+\item What may a new bishop write to the pope, and what may he not ask?
+\item Why could a deputy think that this law left the Catholic faith untouched? Why could a priest think that it did not?
+\item Use the chapter to show how this law and the rising of 1793 are connected. Name one other cause of the rising that has nothing to do with religion.
+\end{enumerate}
+Now use Document~3.
+\begin{enumerate}[resume]
+\item Robespierre defines terror by three adjectives and one noun. Quote them. Which part of a fair trial is missing from the definition?
+\item He speaks of the ``despotism of liberty''. What does he compare the revolutionary government to, and how does he justify it?
+\item How many months separate this speech from the law of 10~June 1794? Which words of the speech prepare it?
+\end{enumerate}
+Now use Documents~4 and~5.
+\begin{enumerate}[resume]
+\item What does Turreau order, and what does he leave out of his letter to the minister? Use the chapter.
+\item Why does he complain that he is ``abandoned by the representatives''? What did he want from Paris?
+\item Prévignaud is no friend of the rebels. How does the letter show it? What makes it strong evidence, and what makes it weaker?
+\item What argument does he use against the killings, besides sorrow? Is it an argument that the Committee could have listened to?
+\item Plan an essay in three parts: ``Did the Revolution keep the promises of 1789?'' Give each part a title, two arguments and the documents or facts you would use.
+\end{enumerate}
+\end{problem}

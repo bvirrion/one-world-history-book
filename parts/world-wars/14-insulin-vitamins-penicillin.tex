@@ -1,0 +1,318 @@
+% Book 7B, main region W, main theme T.
+\chapter{Insulin, vitamins and penicillin}\label{ch:war:insulin-vitamins-penicillin}
+
+On 11 January 1922 doctors at the Toronto General Hospital injected an extract of animal pancreas into Leonard Thompson, a boy of fourteen who was dying of diabetes. It hardly helped, and it made him ill. Twelve days later they tried again with a purer extract, and it worked. Until then a child with this disease could only be starved to live a little longer. In the thirty years before 1945 doctors learned to cure or hold back several diseases that had always
+killed. The number of lives saved in this way is harder to find. % ledger: war:insulin-thompson, war:insulin-before
+
+\begin{recall}
+By 1914 germs were known to cause many diseases, and vaccines, clean water and clean surgery prevented some of them (Book~6). No drug yet killed bacteria inside the body, as the wounds of the war and the influenza of 1918 had shown: \cref{ch:war:chemistry-aircraft-medicine-war,ch:war:influenza-1918}. \emph{Life expectancy at birth} is the number of years a newborn child would live on average if the death rates of that year never changed.
+\end{recall}
+
+\begin{chronology}{Missing foods and new drugs, 1886--1945}
+  \event{1886}{A Dutch commission sails to Java to study beriberi.}
+  \event{1912}{Hopkins publishes his experiments with rats and milk.}
+  \event{1922}{\omterm{def:war:insulin-vitamins-penicillin:insulin}{Insulin} at Toronto.}
+  \event{1928--1929}{Fleming notices and describes penicillin.}
+  \event{1935}{Prontosil, the first \omterm{def:war:insulin-vitamins-penicillin:sulfonamide}{sulfonamide}, is made public.}
+  \event{1937--1938}{A poisonous syrup kills over a hundred Americans; a new drug law.}
+  \event{May 1940}{Penicillin cures infected mice at Oxford.}
+  \event{July 1941}{The mould goes to Peoria, Illinois.}
+  \event{1944}{Enough penicillin for the Allied armies.}
+\end{chronology}
+% ledger: war:beriberi-commission, war:hopkins-1912, war:insulin-toronto, war:fleming-1928, war:prontosil, war:elixir, war:florey-mice, war:peoria, war:penicillin-firms
+
+\begin{omchart}{Life expectancy at birth in five countries, 1910--1949. The deep dip is the influenza of 1918; the Second World War shows in Britain. Before the 1940s the figures for India, Egypt and Brazil are rough estimates.}{Gapminder}
+\begin{tikzpicture}
+\begin{axis}[omtime, xmin=1909, xmax=1950, ymin=0, ymax=75, xtick={1910,1920,1930,1940,1949}, ytick={0,10,20,30,40,50,60,70}, ylabel={years}, height=0.42\linewidth, width=0.74\linewidth, legend pos=outer north east, legend cell align=left]
+\addplot[omDef, very thick] table[x=year, y=GBR] {figdata/world-wars/14-insulin-vitamins-penicillin/out/life.csv};
+\addplot[omThm, very thick, dashed] table[x=year, y=USA] {figdata/world-wars/14-insulin-vitamins-penicillin/out/life.csv};
+\addplot[omMeth, very thick] table[x=year, y=BRA] {figdata/world-wars/14-insulin-vitamins-penicillin/out/life.csv};
+\addplot[omExo, very thick, densely dotted] table[x=year, y=EGY] {figdata/world-wars/14-insulin-vitamins-penicillin/out/life.csv};
+\addplot[omProp, very thick, dash dot] table[x=year, y=IND] {figdata/world-wars/14-insulin-vitamins-penicillin/out/life.csv};
+\legend{Britain, United States, Brazil, Egypt, India}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: war:lex-14
+
+Between 1910 and 1949 life expectancy rose by about 14 years in Britain, 16 in the United States, 14 in India and 18 in Brazil. In Egypt it gained about four. In 1949 a child born in India could still expect 39 years, and one born in Britain 68. % ledger: war:lex-14
+
+\section{Missing foods}
+
+Beriberi begins with weak legs and can end in paralysis and death. In the Dutch East Indies it struck soldiers, sailors, prisoners and labourers. During the war in Aceh one army hospital lost eighteen soldiers to it in a day. The commission that reached Java in 1886 came from the age of Pasteur and Koch and looked for a germ. It believed that it had found one, had the barracks disinfected and went home. The disease went on. % ledger: war:beriberi-commission, war:aceh-18
+
+Its young assistant, Christiaan Eijkman, stayed behind in a laboratory at Batavia. There the hens fell ill with weak legs, all of them, even those kept apart; then they recovered. The keeper had been feeding them on left-over boiled rice from the military hospital. When a new cook refused army rice to ``civilian chickens'', the illness stopped. Eijkman tested the idea. Hens on polished rice, from which mill and brush had taken the brown skin, sickened in three to four weeks; hens on
+unpolished rice did not. A medical inspector, Adolphe Vorderman, then compared 101 prisons in Java with almost \num{300000} prisoners. Where the rice was polished, beriberi was some 300 times as frequent. Many doctors did not believe the result, and the prison diet was not changed for long. % ledger: war:chickens, war:vorderman
+
+Eijkman first supposed that starch contained a poison and the rice skin its antidote. The simpler idea, that something was \emph{missing}, came from others, among them his successor Gerrit Grijns. In 1912 Frederick Gowland Hopkins at Cambridge fed young rats on pure protein, fat, sugar, starch and salts. They stopped growing. Two millilitres of milk a day, hardly any food at all, set them growing again. When he exchanged the two groups, their growth changed over too. In the same months Casimir Funk
+gave the unknown substances the name of ``\omterm{def:war:insulin-vitamins-penicillin:vitamin}{vitamines}''. Who discovered them? Hopkins, who shared the Nobel Prize of 1929 with Eijkman, answered that the question ``has no clear answer''. % ledger: war:hopkins-1912, war:vorderman, war:eijkman-poison
+
+\begin{definition}[Vitamin]\label{def:war:insulin-vitamins-penicillin:vitamin}
+A \emph{vitamin}\index{vitamin} is a substance that the body needs in very small amounts and cannot make for itself, or not enough of it, so that it must come from food.
+\end{definition}
+
+\begin{definition}[Deficiency disease]\label{def:war:insulin-vitamins-penicillin:deficiency}
+A \emph{deficiency disease}\index{deficiency disease} is caused by the lack of something in the diet, not by a germ or a poison. Beriberi, pellagra, scurvy and rickets are examples.
+\end{definition}
+
+\subsection*{Cotton, maize and pellagra}
+
+Pellagra marked the poor of the American South. The skin of hands and neck turned dark and rough on both sides alike, and weakness, indigestion and sometimes madness followed. In 1916 it killed about \num{3700} people in six states, and more than \num{100000} fell ill. Most doctors thought it catching. In 1914 the Public Health Service gave the problem to Joseph Goldberger. He saw that in asylums the inmates had it and the nurses never did. The nurses had meat and milk. Better food ended the disease in
+orphanages; a diet of maize bread, grits, syrup and gravy produced it in at least six of eleven convicts, who had volunteered in exchange for a pardon. He swallowed matter from the sick to show that it was not catching. He died in 1929, before the missing substance, niacin, was named in 1935. % ledger: war:pellagra-1916, war:pellagra-tests, war:pellagra-pardon, war:goldberger-end, war:pellagra-symptoms
+
+He also wrote that ``it is the poor man who is the chief sufferer''. Milk and lean meat were scarce where every field grew cotton. Three economists have checked this by a strange route. When an insect, the boll weevil, ruined the cotton of a county, farmers planted food instead, and pellagra went down. After 1937 better medical knowledge, and state laws that had \omterm{def:war:insulin-vitamins-penicillin:vitamin}{vitamins} added to flour and meal, helped to end it. % ledger: war:pellagra-tests, war:pellagra-cotton
+
+Other gaps were filled between the wars. Rickets bent the bones of children in smoky cities; after the war Harriette Chick and her team showed in hungry Vienna that either cod-liver oil or ultraviolet light healed it, because light on the skin makes \omterm{def:war:insulin-vitamins-penicillin:vitamin}{vitamin}~D. \omterm{def:war:insulin-vitamins-penicillin:vitamin}{Vitamin}~C was crystallised by 1932 and soon made in factories, so that it became cheap. % ledger: war:vitamins-ad
+
+\section{Insulin}
+
+In 1889 Oskar Minkowski and Joseph von Mering removed the pancreas of a dog, and the dog became diabetic. Something from this gland let the body use sugar. For thirty years doctors tried to extract it. Banting himself later named five who had come before him, among them Georg Zuelzer, who treated six patients in 1908, and the Romanian Nicolae Paulescu. The digestive juice of the same gland was thought to destroy the substance. Meanwhile the only treatment was a diet of as little as 500 calories a day.
+% ledger: war:insulin-before, war:insulin-others
+
+\begin{definition}[Insulin]\label{def:war:insulin-vitamins-penicillin:insulin}
+\emph{Insulin}\index{insulin} is a substance made by small groups of cells in the pancreas that allows the body to burn and store sugar. In severe diabetes these cells no longer supply it.
+\end{definition}
+
+Frederick Banting was a young surgeon with a failing practice. In October 1920 he had an idea for keeping the juice away: tie the duct of the gland, and wait. John Macleod, professor of physiology at Toronto, was sceptical, but gave him a laboratory for the summer, some dogs and an assistant of 22, Charles Best. A dog without a pancreas seldom lived more than twelve to fourteen days. With their extract one lived ten weeks. James Collip, a chemist, found the strength of alcohol at which the impurities fell out, and his extract was the
+one that worked on 23 January 1922. By then Banting was convinced that Macleod wanted to take the credit. When the Nobel Prize of 1923 went to these two, Banting announced that he would share his money with Best, and Macleod that he would share his with Collip. % ledger: war:insulin-toronto, war:insulin-dog, war:insulin-thompson, war:insulin-quarrel
+
+\subsection*{A patent for a dollar}
+
+Making \omterm{def:war:insulin-vitamins-penicillin:insulin}{insulin} in quantity was another matter. In the spring of 1922 Collip's method failed when the batches grew larger, and Toronto had its ``\omterm{def:war:insulin-vitamins-penicillin:insulin}{insulin} famine''. In April the team proposed that the university hold a patent, for one purpose: ``anyone would be free to prepare the extract, but no one could secure a profitable monopoly''. The university received the patent for one dollar. In May it signed an agreement with the American firm Eli Lilly, which had the sole right to make \omterm{def:war:insulin-vitamins-penicillin:insulin}{insulin} for the United States, Central and South America for a year. The two sides promised to share what they learned. By the end of 1923 the university's own Connaught Laboratories made \num{250000} units a week, when an average patient needed 15 to 20 a day. % ledger: war:insulin-patent, war:insulin-make
+
+\omphoto{images/book7/war-insulin-vitamins-penicillin-banting-best.jpg}{0.32\linewidth}{Charles Best (left) and Frederick Banting with one of their dogs on the roof of the Medical Building, University of Toronto, August 1921.}{H.~Mahon; Thomas Fisher Rare Book Library, University of Toronto; Wikimedia Commons, CC BY 2.0.}
+% ledger: war:photo-banting
+
+Elizabeth Hughes, daughter of the American secretary of state, was fourteen and weighed 45 pounds when she reached Toronto in August 1922. She lived. In Boston, Dr Joslin counted 130 diabetic children treated with \omterm{def:war:insulin-vitamins-penicillin:insulin}{insulin}, of whom 120 were living, and 164 without it, of whom 152 were dead. But \omterm{def:war:insulin-vitamins-penicillin:insulin}{insulin} had to be taken every day. ``\omterm{def:war:insulin-vitamins-penicillin:insulin}{Insulin} is not a cure for diabetes; it is a treatment'', Banting said in Stockholm. % ledger: war:insulin-hughes, war:insulin-joslin, war:insulin-daily
+
+\omrecon{images/book7/ai/war-insulin-vitamins-penicillin-ward.jpg}{0.62\linewidth}{A children's ward in a Canadian hospital in the winter of 1922. The thin child in the near bed is about to have an injection; the one behind has been treated for some weeks and is eating.}
+
+\section{Dyes against germs}
+
+The German firm IG Farben lived from dyes. In 1927 it hired a doctor to find out whether some of them could be turned into drugs that kill the germ and spare the patient. Gerhard Domagk tested on infected mice what his colleagues Fritz Mietzsch and Josef Klarer made. In 1932 a red dye that they called Prontosil saved the mice. One of the first patients was his daughter Hildegard, six years old, infected by a needle that had not been sterilised. She recovered, but part of her skin stayed red for good. In 1935 he published. A simpler relative, sulfanilamide, was soon sold as tablets and powder. % ledger: war:prontosil, war:domagk-daughter
+
+\begin{definition}[Sulfonamide]\label{def:war:insulin-vitamins-penicillin:sulfonamide}
+The \emph{sulfonamides}\index{sulfonamide}, or sulfa drugs, are chemicals related to sulfanilamide that stop certain bacteria from multiplying. They were the first drugs to act against many common infections.
+\end{definition}
+
+Childbed fever, pneumonia and scarlet fever could now be treated. Domagk received the Nobel Prize in 1939. The German government had forbidden Germans to accept it since the peace prize of 1935 had gone to the German pacifist Carl von Ossietzky. Domagk accepted. He was arrested by the Gestapo and made to send a refusal; he collected his medal in 1947. % ledger: war:prontosil
+
+\subsection*{The elixir}
+
+In 1937 a firm in Bristol, Tennessee, wanted to sell sulfanilamide as a liquid. Its chemist dissolved the powder in diethylene glycol, a sweet liquid used against freezing. The laboratory checked the taste, look and smell. No one checked whether it was poisonous. More than a hundred people in fifteen states died, many of them children with sore throats. No law had required a test. The firm could be charged only because the label said ``elixir'', which meant that the syrup had to contain alcohol. All 239 inspectors of
+the federal Food and Drug Administration went out to trace the bottles, one by one. In 1938 Congress passed a law under which the maker of a new drug had to show that it was safe \emph{before} selling it. % ledger: war:elixir, war:elixir-children
+
+\section{Penicillin}
+
+In 1928 Alexander Fleming, at St Mary's Hospital in London, saw that a mould had fallen on one of his culture plates and that the bacteria round it had dissolved. He called the active juice penicillin, found that it did not harm animals, and could neither purify nor keep it. ``We were bacteriologists---not chemists'', he explained. His paper of 1929 was read by few. When the \omterm{def:war:insulin-vitamins-penicillin:sulfonamide}{sulfonamides} had shown that a drug could defeat bacteria inside a patient, it was read again. % ledger: war:fleming-1928
+
+\begin{definition}[Antibiotic]\label{def:war:insulin-vitamins-penicillin:antibiotic}
+An \emph{antibiotic}\index{antibiotic} is a substance, first obtained from moulds and other microbes, that kills bacteria or stops their growth.
+\end{definition}
+
+At Oxford a team under Howard Florey took up the mould in 1939. Ernst Chain, who had left Berlin in 1933, purified the juice; Norman Heatley found better ways to grow the mould, in bedpans and bathtubs if need be, and to get the drug out. On 25 May 1940 eight mice were given a deadly dose of streptococci, and four of them penicillin. Next morning those four were alive and the others dead. In February 1941 came the first sick patient, Albert Alexander,
+a policeman with abscesses in face and lungs. He improved for days. The drug was so scarce that it was recovered from his urine and given again. Then there was none left, and he died. % ledger: war:florey-mice, war:alexander
+
+\begin{ommap}{The way of penicillin, 1928--1944. Red: from London to Oxford and, in the summer of 1941, by way of New York to Peoria. Dashed: the drug comes back to the armies in North Africa (1943) and in Normandy (1944). Lines are drawn straight between the places named in the sources. Modern coastlines.}{Science History Institute; US Department of Agriculture; HistoryNet; Natural Earth}
+  \input{figdata/world-wars/14-insulin-vitamins-penicillin/out/route.tex}
+  \place{-0.13}{51.51}{right}{London}
+  \place{-1.26}{51.75}{above left}{Oxford}
+  \place{-74.0}{40.71}{above left}{New York}
+  \place{-89.59}{40.69}{below}{Peoria}
+  \place{3.06}{36.75}{below}{North Africa}
+  \place{-0.6}{49.3}{below}{Normandy}
+\end{ommap}
+% ledger: war:peoria, war:penicillin-army
+
+British factories were fully taken up by the war. In the summer of 1941 Florey and Heatley flew to America with the mould. At a government laboratory in Peoria, in the maize country of Illinois, it was fed on corn-steep liquor, a waste of starch making, and grown in deep vats instead of shallow dishes. A mouldy melon from a market yielded a better strain. Ten days after the attack on Pearl Harbor the large firms, Pfizer, Lilly, Merck and Squibb, agreed to pool what they knew. They learned to grow the mould in tanks of ten thousand gallons, about \num{38000}~litres. The War Production Board drew in 21 companies and pressed them to exchange results. The Department of Justice had to promise that they would not be prosecuted for it, since in peacetime such agreements between rivals could break the law. % ledger: war:peoria, war:penicillin-firms, war:penicillin-antitrust
+
+\begin{definition}[Deep-tank fermentation]\label{def:war:insulin-vitamins-penicillin:deep-tank}
+In \emph{deep-tank fermentation}\index{deep-tank fermentation} microbes grow throughout a large closed tank of liquid through which sterile air is blown, and not only as a skin on the surface of a shallow dish.
+\end{definition}
+
+\begin{omchart}{Penicillin made in the United States each year (left), and the share of American deaths from three infections and from all causes that sulfa drugs removed between 1937 and 1943 (right; low and high estimates).}{HistoryNet; S.~Jayachandran, A.~Lleras-Muney and K.~V.~Smith (2009)}
+\begin{tikzpicture}
+\begin{axis}[omtime, ybar, bar width=16pt, width=0.42\linewidth, height=0.38\linewidth, xmin=1942.3, xmax=1945.7, ymin=0, ymax=8400, xtick={1943,1944,1945}, ytick={0,2000,4000,6000,8000}, title={thousand million units}, area style, axis on top=false, nodes near coords, every node near coord/.append style={font=\scriptsize, /pgf/number format/fixed, /pgf/number format/precision=0}]
+\addplot[fill=omMeth!35, draw=omMeth] table[x=year, y=units] {figdata/world-wars/14-insulin-vitamins-penicillin/out/penicillin.csv};
+\end{axis}
+\end{tikzpicture}\hfill
+\begin{tikzpicture}
+\begin{axis}[omtime, xbar stacked, bar width=9pt, width=0.44\linewidth, height=0.38\linewidth, xmin=0, xmax=80, ymin=0.4, ymax=4.6, ytick={4,3,2,1}, yticklabels={deaths in childbirth, pneumonia, scarlet fever, all causes}, xtick={0,20,40,60,80}, title={fall, per cent}, area style, axis on top=false]
+\addplot[fill=none, draw=none] table[x=low, y=y] {figdata/world-wars/14-insulin-vitamins-penicillin/out/sulfa.csv};
+\addplot[fill=omThm!40, draw=omThm] table[x=width, y=y] {figdata/world-wars/14-insulin-vitamins-penicillin/out/sulfa.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: war:penicillin-output, war:sulfa-effect
+
+American output rose more than three-hundredfold in two years. A dose cost 20 dollars in July 1943 and 55 cents three years later. In 1944 the American army took 85 per cent. Civilians in danger of death came next, then chosen hospitals, and only at the end the ordinary chemist's shop. Moulds were also grown in secret at Delft in the occupied Netherlands, where the staff gave their German guard gin so that he slept. German chemists had penicillin by October 1944, but bombing crippled its manufacture. % ledger: war:penicillin-output, war:penicillin-price, war:penicillin-europe, war:penicillin-civil
+
+\omphoto{images/book7/war-insulin-vitamins-penicillin-clevedon.jpg}{0.36\linewidth}{Making penicillin at the Royal Navy Medical School, Clevedon, Somerset, 1944. The mould grows in hundreds of glass bottles, laid on their sides on shelves and in wire crates.}{Lieutenant H.~W.~Tomlin, Royal Navy; Imperial War Museums; Wikimedia Commons, public domain.}
+% ledger: war:photo-clevedon
+
+\section{What brought mortality down?}
+
+\begin{omchart}{Two causes of death in the United States: mothers who died, per \num{10000} live births (red), and deaths from tuberculosis per \num{100000} inhabitants (blue). Before 1933 only the states that registered deaths are counted. Tuberculosis: some years after 1936 are missing.}{US Bureau of the Census, \work{Historical Statistics of the United States} (1975)}
+\begin{tikzpicture}
+\begin{axis}[omtime, xmin=1899, xmax=1950, ymin=0, ymax=210, xtick={1900,1910,1920,1930,1940}, ytick={0,50,100,150,200}, height=0.4\linewidth, width=0.76\linewidth, legend pos=outer north east, legend cell align=left]
+\addplot[omDef, very thick] table[x=year, y=rate] {figdata/world-wars/14-insulin-vitamins-penicillin/out/tuberculosis.csv};
+\addplot[omThm, very thick, dashed] table[x=year, y=rate] {figdata/world-wars/14-insulin-vitamins-penicillin/out/maternal.csv};
+\legend{tuberculosis, childbirth}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: war:us-causes, war:us-maternal
+
+The two lines behave in opposite ways. Deaths from tuberculosis fell by 72 per cent between 1900 and 1935, and by 81 per cent up to 1946. Neither the \omterm{def:war:insulin-vitamins-penicillin:sulfonamide}{sulfonamides} nor penicillin cure it. The first \omterm{def:war:insulin-vitamins-penicillin:antibiotic}{antibiotic} that does, streptomycin, belongs to the next volume. Deaths in childbirth hardly changed for twenty years: one birth in 164 cost a mother her life in 1915, one in 172 in 1935. Then they halved in the six years after 1937. The \omterm{def:war:insulin-vitamins-penicillin:sulfonamide}{sulfonamides}, given against childbed fever, are part of the reason. The chart alone cannot show how large a part. No single cause explains both lines. % ledger: war:us-causes, war:us-maternal, war:streptomycin, war:sulfa-effect
+
+\begin{debate}[Medicine, or better living?]
+\textbf{Better living.} From 1955 the British doctor Thomas McKeown argued that people died less because they ate better. The great infections had been retreating long before any drug could cure them, and medicine, even public health, had a minor part. The line of tuberculosis is his best evidence.
+
+\textbf{Public health and medicine.} Later research found his method and figures weak, though his question is still asked. David Cutler and Grant Miller credited filters and chlorine in the water supply with nearly half of the fall in mortality in large American cities early in the century; other researchers dispute their calculation. Seema Jayachandran and her colleagues find that the sulfa drugs alone took 25 to 40 per cent off deaths in childbirth in six years.
+
+The same study shows how the two views can both hold something true: over all causes of death, the sulfa drugs removed only 2 to 4 per cent. Before 1945 cures changed the fate of patients with certain diseases. For whole populations other things weighed more than any one drug. How much was due to food, and how much to clean water, housing and nursing, is still argued over. % ledger: war:mckeown, war:clean-water, war:sulfa-effect
+\end{debate}
+
+\section{How do we know?}
+
+\begin{definition}[Clinical trial]\label{def:war:insulin-vitamins-penicillin:trial}
+A \emph{clinical trial}\index{clinical trial} tests a treatment on patients by comparing those who receive it with a similar group who do not, called the \emph{control group}.
+\end{definition}
+
+\begin{source}{The cook's refusal}{Christiaan Eijkman, Nobel lecture, 1929; translation of the Nobel Foundation.}
+% rights: author died 1930; translation Nobel Foundation: short quotation
+``Then the cook was replaced and his successor refused to allow military rice to be taken for civilian chickens. Thus, the chickens were fed on polished rice from 17th~June to 27th~November only. And the disease broke out on 10th~July and cleared up during the last days of November. \dots{} The chickens were attacked by the disease after 3--4 weeks, and in many cases somewhat later, whereas the controls which were fed on unpolished rice remained healthy.''
+\end{source}
+% ledger: war:chickens
+
+The passage has two halves. The first is an observation. The dates fit: illness began 23 days after the rice and ended when the rice ended. But many things change between June and November, and a coincidence of dates had already misled the commission, for beriberi comes and goes with the seasons. The second half is an experiment. Eijkman himself gave the two diets, at the same time, in the same yard, to birds that differed in nothing else. The birds on whole rice are the control group, and without them he
+could have proved nothing. The step from hens to men needed a third kind of evidence, Vorderman's prisons, where nobody had planned the comparison. A historian must add a caution. Eijkman told the story of the cook some forty years later, when he knew how it ended; his first explanation, a poison in the starch, is not in this passage. % ledger: war:chickens, war:vorderman, war:beriberi-commission, war:eijkman-poison
+
+Not every advance was tested in this way. No one gave false \omterm{def:war:insulin-vitamins-penicillin:insulin}{insulin} to dying children, since the outcome without it was known and always the same. For illnesses from which many recover unaided, comparison is needed, and trials that draw the two groups by lot began only after the war (Book~8). % ledger: war:insulin-thompson, cwd:me-trial
+
+\begin{beforeafter}
+\textbf{Before.} In 1914 a doctor could name most infections, prevent several, and cure very few. A child with diabetes was sure to die, and an infected scratch could kill a healthy adult. \textbf{After.} In 1945 the scratch, the pneumonia and the fever after birth could often be cured, and the child could grow up wherever the drugs could be had and paid for.
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:war:insulin-vitamins-penicillin:order}
+Draw a table of four rows: beriberi, diabetes, childbed fever, infected wounds. For each give the first effective treatment described in the chapter, the year or years, the people and the country. Which of the four treatments prevents, which cures, and which must be continued for life?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:war:insulin-vitamins-penicillin:germ}
+Use the first section.
+\begin{enumerate}
+\item Why did the commission of 1886 look for a germ?
+\item What did Goldberger notice about the nurses in the asylums, and what did it prove?
+\item Name two groups of people in this section who ate badly, and say who or what decided their diet.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:war:insulin-vitamins-penicillin:route}
+Use the map and the section on penicillin.
+\begin{enumerate}
+\item What did London, Oxford and Peoria each contribute?
+\item Why did the work move across the Atlantic in 1941, before the United States was at war?
+\item Why does the return journey of the drug lead first to North Africa and then to Normandy?
+\end{enumerate}
+\end{exercise}
+% ledger: war:peoria, war:penicillin-army
+
+\begin{exercise}[$\star\star$]\label{exo:war:insulin-vitamins-penicillin:units}
+In November 1923 the Connaught Laboratories made \num{250000} units of \omterm{def:war:insulin-vitamins-penicillin:insulin}{insulin} a week. An average patient needed 15 to 20 units a day, and a kilogram of pancreas gave about \num{2000} units.
+\begin{enumerate}
+\item How many patients could the laboratories supply?
+\item How many kilograms of pancreas did they need each week? How much for one patient in a year, at 20 units a day?
+\item What does this tell you about the kind of firm that could make \omterm{def:war:insulin-vitamins-penicillin:insulin}{insulin}?
+\end{enumerate}
+\end{exercise}
+% ledger: war:insulin-make
+
+\begin{exercise}[$\star\star$]\label{exo:war:insulin-vitamins-penicillin:law}
+Compare how three products were controlled: \omterm{def:war:insulin-vitamins-penicillin:insulin}{insulin} in 1922, the elixir in 1937, penicillin in 1943. For each say who decided what could be sold and to whom, what the danger was, and what the rule was meant to protect.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:war:insulin-vitamins-penicillin:diabetes}
+In the United States 16.7 people in \num{100000} died of diabetes in 1921, and 26.6 in 1940.
+\begin{enumerate}
+\item By how many per cent did the rate rise?
+\item ``\omterm{def:war:insulin-vitamins-penicillin:insulin}{Insulin} has therefore failed.'' Give three reasons why this conclusion does not follow.
+\item Which figures would you ask for to measure what \omterm{def:war:insulin-vitamins-penicillin:insulin}{insulin} did? Compare Dr Joslin's.
+\end{enumerate}
+\end{exercise}
+% ledger: war:us-diabetes, war:insulin-joslin
+
+\begin{exercise}[$\star\star\star$]\label{exo:war:insulin-vitamins-penicillin:two-lines}
+Study the chart of tuberculosis and deaths in childbirth.
+\begin{enumerate}
+\item Describe each line in one sentence, with a figure.
+\item Which of the two lines supports McKeown, and which contradicts him? Explain.
+\item The chart is about one country, and before 1933 only about some of its states. How could this distort each line?
+\item What would you need to know in order to say what part of the fall after 1937 was due to the \omterm{def:war:insulin-vitamins-penicillin:sulfonamide}{sulfonamides}?
+\end{enumerate}
+\end{exercise}
+% ledger: war:us-causes, war:us-maternal
+
+\begin{exercise}[$\star\star\star$]\label{exo:war:insulin-vitamins-penicillin:discoverer}
+``Who discovered it?'' Answer the question for \omterm{def:war:insulin-vitamins-penicillin:vitamin}{vitamins}, \omterm{def:war:insulin-vitamins-penicillin:insulin}{insulin} and penicillin, in one paragraph each. Then explain why Nobel Prizes, patents and newspapers all need a short list of names, and what such a list leaves out.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Proof, profit and warning]\label{pb:war:insulin-vitamins-penicillin:proof}
+Four texts by people who made, tested or prescribed the new treatments.
+
+\begin{source}{Document 1. Is pellagra catching?}{Joseph Goldberger, ``Pellagra: Its Nature and Prevention'', \work{Public Health Reports} (Washington), 5 April 1918.}
+% rights: work of the United States government, public domain
+``Attempts to give persons pellagra by inoculations of blood or saliva and other body discharges from severe cases of pellagra have failed completely. On the other hand, when 11~convicts were fed on an unbalanced diet composed mainly of biscuit, corn bread, grits, rice, gravy, and sirup, with only a few vegetables and no milk, meat, or fruit, at least six developed the disease. \dots{} It is the poor man who is the chief sufferer from this disease. This explains why hard times, especially when
+accompanied by rising food prices, are likely to be followed by an increase in the disease. \dots{} The money that is now being wasted on useless and quack medicines is well-nigh sufficient to procure for the poor, deluded sufferers the food from the lack of which they are suffering.''
+\end{source}
+% ledger: war:pellagra-tests
+
+\begin{enumerate}
+\item What two tests does Goldberger set side by side? What does each of them exclude?
+\item The convicts had been promised a pardon. Does this weaken the result? Does it raise another question?
+\item How does he explain the good and bad years of the disease? What kind of evidence would test this?
+\item Goldberger did not know which substance was missing. Why could he nevertheless prevent the disease?
+\end{enumerate}
+
+\begin{source}{Document 2. The first patients}{Frederick Banting, Nobel lecture, Stockholm, 15 September 1925.}
+% rights: author died 1941; the Nobel Foundation states that its copyright has expired
+``The extract at this time was sufficiently purified to be tested on three cases of diabetes mellitus in the wards of the Toronto General Hospital. There was a marked reduction in blood sugar and the urine was rendered sugar-free. However the high protein content rendered the continuous use undesirable, due to formation of sterile abscesses.'' \dots{} [On Dr Joslin's patients in Boston:] ``Of the 130~children treated with \omterm{def:war:insulin-vitamins-penicillin:insulin}{insulin}, 120 are still living, while of the 164 who did not receive \omterm{def:war:insulin-vitamins-penicillin:insulin}{insulin}, there are
+152 dead.''
+\end{source}
+% ledger: war:insulin-joslin, war:insulin-toronto
+
+\begin{enumerate}[resume]
+\item What worked, and what went wrong, in the first tests on patients?
+\item Work out the share still living in each of Dr Joslin's two groups.
+\item The two groups were not treated in the same years. Is the comparison still convincing? Why?
+\item Compare the account with the opening of the chapter. What does Banting leave out?
+\end{enumerate}
+
+\begin{source}{Document 3. A doctor in Mississippi}{Dr A.~S.~Calhoun, letter of 22 October 1937, printed in \work{FDA Consumer}, June 1981.}
+% rights: short quotation from a letter reproduced in a publication of the United States government
+``Any doctor who has practiced more than a quarter of a century has seen his share of death. But to realize that six human beings, all of them my patients, one of them my best friend, are dead because they took medicine that I prescribed for them innocently, and to realize that that medicine which I had used for years in such cases suddenly had become a deadly poison in its newest and most modern form, as recommended by a great and reputable pharmaceutical firm in Tennessee \dots{}''
+\end{source}
+% ledger: war:elixir-calhoun
+
+\begin{enumerate}[resume]
+\item What had changed in a medicine that the doctor knew well? Use the chapter.
+\item Whom does he blame? The head of the firm answered that he did not feel ``any responsibility on our part''. On what ground could he say so in 1937, and no longer after 1938?
+\end{enumerate}
+
+\begin{source}{Document 4. Use enough}{Alexander Fleming, Nobel lecture, Stockholm, 11 December 1945.}
+% rights: author died 1955: short quotation
+``It is not difficult to make microbes resistant to penicillin in the laboratory by exposing them to concentrations not sufficient to kill them, and the same thing has occasionally happened in the body. \dots{} Moral: If you use penicillin, use enough.''
+\end{source}
+% ledger: war:fleming-1928
+
+\begin{enumerate}[resume]
+\item What observation does Fleming report, and what danger does he draw from it?
+\item Why was the danger small in 1944, and why might it grow when the price fell to 55 cents?
+\item Who has to act on the warnings of Documents 3 and~4: the maker, the doctor, the patient or the state?
+\item \emph{Essay.} ``Between 1912 and 1945 the laboratory conquered disease.'' Using the four documents, the charts and the chapter, write a detailed plan of an answer in three parts, with an introduction and a conclusion. Take account of diet, industry, war, law and the countries where little changed.
+\end{enumerate}
+% ledger: war:penicillin-price
+\end{problem}

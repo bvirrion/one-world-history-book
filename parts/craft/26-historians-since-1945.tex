@@ -1,0 +1,351 @@
+% Book 9C, chapter 26. Ledger: sources/ledger/book9C.md; charts: figdata/craft/26-historians-since-1945/; readings: sources/readings/historians-since-1945.md
+\chapter{How historians have worked, since 1945}\label{ch:crf:historians-since-1945}
+
+Carlo Ginzburg was searching the papers of the Inquisition at Udine, in north-eastern Italy, when he came by chance on a trial that he had not been looking for. The accused was a miller, Domenico Scandella, called Menocchio. In 1584 he told his judges how the world had begun. ``All was chaos, that is, earth, air, water and fire were mixed together; and out of that bulk a mass formed --- just as cheese is made out of milk --- and worms appeared in it, and these were the angels.'' Nobody had taught him this, he said. He had thought of it himself. % ledger: crf:h2-menocchio, crf:h2-menocchio-cheese, crf:h2-menocchio-books
+
+What can be done with such a page? One historian would look for a hundred more millers and count. Another would ask who owned the mill, and a third under what law the court sat. A fourth would leave Menocchio in peace and ask why letters from Udine to Madrid took weeks in his grandfather's time and in his grandson's. Each of these questions had its school after 1945. A school of history is not a party. It is a group of people who find the same questions worth asking and trust the same kind of proof. This chapter takes ten of them in turn and gives each the same four things: its question, a historian at work, a finding, and its limits with the names of its critics. % ledger: crf:h2-braudel-letters
+
+\begin{recall}
+\cref{ch:crf:historians-to-1945} ended with the \omterm{def:crf:historians-to-1945:annales}{Annales school}, \omterm{def:crf:historians-to-1945:materialism}{historical materialism} and the \omterm{def:crf:historians-to-1945:whig}{Whig interpretation}. \cref{ch:crf:cause-counterfactual} showed Robert Fogel removing the railways from America on paper. \cref{ch:crf:comparing-societies} asked when a case may stand for others.
+\end{recall} % no-ledger: recall
+
+\begin{chronology}{Some works seen in this chapter}
+  \event{1949}{Fernand Braudel, \emph{The Mediterranean}}
+  \event{1953}{Geoffrey Elton, \emph{The Tudor Revolution in Government}}
+  \event{1954}{\emph{Capitalism and the Historians}, with an essay by T.~S. Ashton; Alfred Cobban, ``The Myth of the French Revolution''}
+  \event{1959}{William Appleman Williams, \emph{The Tragedy of American Diplomacy}} % prose-ok: title of a book
+  \event{1961}{A.~J.~P. Taylor, \emph{The Origins of the Second World War}}
+  \event{1963}{E.~P. Thompson, \emph{The Making of the English Working Class}}
+  \event{1968}{Robert Conquest, \emph{The Great Terror}}
+  \event{1974}{Robert Fogel and Stanley Engerman, \emph{Time on the Cross}}
+  \event{1976}{Carlo Ginzburg, \emph{The Cheese and the Worms}}
+  \event{1977}{Hayami Akira speaks of an ``industrious revolution''}
+  \event{2000}{Kenneth Pomeranz, \emph{The Great Divergence}}
+\end{chronology} % ledger: crf:h2-braudel, crf:h2-elton-council, crf:h2-ashton, crf:h2-cobban, crf:h2-williams, crf:h2-taylor, crf:h2-thompson, war:su-h-conq, crf:h2-timecross, crf:h2-menocchio, crf:h2-hayami, emo:why-pom
+
+\section{Slow time and long columns}\label{sec:crf:historians-since-1945:slow}
+
+\textbf{The \omterm{def:crf:historians-to-1945:annales}{Annales}: Braudel times the letters.} \emph{The question.} What changes so slowly that the people who live in it do not notice? Fernand Braudel published his book on the Mediterranean in 1949. It begins with mountains, winds and sea routes. Philip~II of Spain, whose age it is, has to wait for the third part. % ledger: crf:h2-braudel, crf:h2-braudel-critics
+
+\emph{At work.} How large was that sea? Miles do not tell. Braudel took letters that had reached Venice, compared the day of writing with the day of arrival, and drew three maps with a line for every week of travel. The first map is for about 1500, the last for the middle of the eighteenth century. The second shows the news coming faster, the third about as slowly as the first. He warned that this was no definitive proof: an urgent letter overtakes an ordinary one, and a busy road carries more of both. The method works for any \omterm{def:crf:archives-libraries:archive}{archive} that kept its dates. The chart shows the letters of one house of merchants, the Fuggers of Augsburg. % ledger: crf:h2-braudel-letters, crf:h2-fugger
+
+\begin{omchart}{Letters to the Fuggers in Augsburg, sixteenth century: average days on the road, and distance. Beside each name stands the number of letters. The dashed lines show two speeds. ``Antwerp'' includes some letters from Amsterdam and Middelburg.}{W.~Kreuze (2022), after O.~Bauer (2011)}
+\begin{tikzpicture}
+\begin{axis}[omrecord, xmin=0, xmax=2150, ymin=0, ymax=58, width=0.9\linewidth, height=0.47\linewidth, xlabel={kilometres}, ylabel={days}, xticklabel style={/pgf/number format/1000 sep={}}, every node/.append style={font=\scriptsize}]
+\addplot[only marks, mark=*, mark size=2pt, omThm] table[x=km, y=days] {figdata/craft/26-historians-since-1945/out/letters.csv};
+\addplot[dashed, black!55, domain=0:1400] {x/25} node[pos=0.8, above, sloped] {25 km a day};
+\addplot[dashed, black!55, domain=0:2100] {x/60} node[pos=0.84, below, sloped] {60 km a day};
+\node[anchor=west, inner sep=1pt, fill=white] at (axis cs:14,8.7) {Frankfurt 7};
+\node[anchor=west, align=left] at (axis cs:415,4.4) {Venice 131, Cologne 39};
+\node[anchor=west] at (axis cs:590,11.9) {Antwerp 45, Lyon 21};
+\node[anchor=east] at (axis cs:455,15.4) {Genoa 4};
+\node[anchor=east] at (axis cs:565,25.6) {Hamburg 35};
+\node[anchor=east] at (axis cs:850,33.8) {London 19};
+\node[anchor=west] at (axis cs:1475,36.5) {Madrid 221};
+\node[anchor=east] at (axis cs:1915,49.5) {Lisbon 85};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: crf:h2-fugger, crf:h2-fugger-speed
+
+\emph{A finding.} From about 1500 to about 1750, under every king and through every war, the Mediterranean kept the same size, some weeks across. The chart adds something that no map of roads shows. Hamburg lay about as far from Augsburg as Antwerp, and its letters took more than twice as long. % ledger: crf:h2-braudel-letters, crf:h2-fugger-speed
+
+\emph{Limits and critics.} The American historian J.~H. Hexter complained that the third part of the book, the wars and treaties, is not tied to the first two. Jacques Revel wrote that the \emph{\omterm{def:crf:historians-to-1945:annales}{Annales}} never had a theory of how societies change. They left the French Revolution, an event if there ever was one, mostly to others. % ledger: crf:h2-braudel-critics
+
+\begin{definition}[Longue durée]\label{def:crf:historians-since-1945:longue}
+\emph{Longue durée}\index{longue duree@longue durée} (French: long duration) is Braudel's name for the slowest of three speeds of history: the time of landscapes, routes and habits, which hardly move for centuries. Above it run the ups and downs of prices and populations over decades, and on top the quick time of events.
+\end{definition}
+% ledger: crf:h2-braudel
+
+\textbf{Counting: Steckel measures the slaves.} \emph{The question.} Can a statement about many people be turned into a number that might prove it wrong? In 1974 Robert Fogel and Stanley Engerman applied this to slavery in the United States. Their \emph{Time on the Cross} said that slavery was profitable, that its farms were efficient, and that the slaves' material life compared well with that of other farm workers. The last claim could be tested, for a body keeps a record of what it was fed. % ledger: crf:h2-timecross
+
+\begin{definition}[Cliometrics]\label{def:crf:historians-since-1945:cliometrics}
+\emph{Cliometrics}\index{cliometrics}, from Clio, the Muse of history, is history written with the tools of economics and statistics: an explicit model, data collected for the purpose, and a test that could fail.
+\end{definition}
+
+\emph{At work.} When Congress had closed the Atlantic slave trade in 1808, any ship that carried slaves along the coast had to list them by name, age, sex, height and colour. Two copies were made, so that nobody could be smuggled in. Richard Steckel gathered \num{27580} such lists with \num{146168}~people, and compared their heights with those of modern people of the same age. % ledger: crf:h2-steckel
+
+\emph{A finding.} The grown men stood at the seventeenth percentile of modern men. That is short today. The boys of five to nine stood at the first. ``Nourishment was exceedingly poor for slave children, but workers were remarkably well fed,'' Steckel wrote in 1986. The debate had looked at adults. In Japan Hayami Akira counted in another way. In the villages round Nagoya there was one horse for every four houses in the seventeenth century, and one for every twenty in the nineteenth. Harvests and population had grown. So people had taken over the work of the animals. He called it an ``industrious revolution''. % ledger: crf:h2-steckel-table, crf:h2-steckel-words, crf:h2-hayami
+
+\emph{Limits and critics.} Thomas Haskell charged the authors of \emph{Time on the Cross} in 1975 with ``carelessness'' in handling their figures, and with ``pyramiding assumptions'', one guess set on top of another. Kenneth Arrow, an economist, accepted the finding on efficiency; that it came from good treatment ``was not proven''. Michael Tadman holds that heights of slaves for sale mislead, since dealers chose the tall. Philip Coelho and Robert McGuire blame disease rather than food for the small children. The weekend problem lets you judge. % ledger: crf:h2-timecross-1975, crf:h2-haskell, emo:pla-fogel, crf:h2-coelho
+
+\section{Class, state and market}\label{sec:crf:historians-since-1945:class}
+
+\textbf{Marxist history: Thompson reads the sheriff.} \emph{The question.} How do people who live by their work come to act together? Marx had answered with property and production. Edward Thompson, who taught adults for the University of Leeds, thought that this left out the workers. A class, he wrote in 1963, is ``something which in fact happens (and can be shown to have happened) in human relationships''. % ledger: crf:h2-thompson
+
+\begin{definition}[History from below]\label{def:crf:historians-since-1945:below}
+\emph{History from below}\index{history from below} studies the past from the side of people without office or fortune, and treats what they thought and did as causes and not only as effects.
+\end{definition}
+
+\emph{At work.} In 1766 corn was dear, and crowds went from market to market in the west of England. Such things were called hunger riots, as if hunger explained what the rioters did. Thompson read the reports of the men who had to stop them. The sheriff of Gloucestershire wrote of acts of violence, and also of ``courage, prudence, justice''. The clothing workers had kept corn from leaving the county, sent the farmers to market with it and watched over the price. % ledger: emo:far-1766, emo:far-gloucester, emo:far-thompson
+
+\emph{A finding.} The crowd had a rule. It held ``a consistent traditional view of social norms and obligations'', of what a fair price was and who should be served first. Thompson named it the moral economy (1971).  He found the workers' own mind in the letters of their opponents. In India Irfan Habib explained the decline of the Mughal empire in a related way: officers who were moved from one grant of land to the next pressed the peasants while they could. % ledger: emo:far-thompson, emo:far-thompson71, emo:jagir-crisis
+
+\emph{Limits and critics.} Dale Williams answered that the rioters of 1766 were themselves people of the market. A.~W. Coats pointed out that corn was dear because it was short. For India, others blame a shortage of grants. Reviewers of the book of 1963 spoke of ``romanticism''. The Polish philosopher Leszek Kołakowski, a dissident, disputed with Thompson in the 1970s whether Marxism could be cleared of what had been done in its name. Eric Hobsbawm's claim that industry at first made English workers poorer was attacked by R.~M. Hartwell; we come back to it with Ashton and in the table at the end. % ledger: emo:far-critics, crf:h2-thompson-critics, crf:h2-hartwell, emo:jagir-crisis
+
+\textbf{Conservative history: Elton sorts the drafts.} \emph{The question.} How did the institutions under which people live come to be, and who made them? Gertrude Himmelfarb asked for ``a political history that regards constitutions and laws as something more than ploys in the manipulation of power'', and for a history of thought that ``takes serious ideas seriously''. Laws, offices and beliefs last longer than the people who serve them, and what the people of an age said about them counts as evidence. For Geoffrey Elton the answer lay in the papers of the state, all of them and in the right order, and not in theories brought from outside. % ledger: crf:h2-himm-words, crf:h2-elton-drafts, crf:h2-elton-council
+
+\emph{At work.} In 1533 an Act of Parliament forbade English subjects to appeal to Rome. Eight drafts of it survive, with four fragments, on paper, and most carry corrections, ``usually in the hand of Thomas Cromwell'', the king's minister. They are bound in no useful order. Elton gave them the letters A to H and compared them. Where a correction written over the lines of one draft stands in the plain text of another, the second must be the later. % ledger: crf:h2-elton-drafts
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\footnotesize]
+  \begin{scope}[every node/.style={draw=black!60, fill=omDef!5, align=left, inner sep=6pt, text width=3.7cm, minimum height=2.1cm}]
+    \node (x) at (0,0) {\textbf{Draft X}\\[3pt] No man shall carry a cause {\color{omThm}\itshape $\wedge$ out of this realm}};
+    \node (y) at (4.9,0) {\textbf{Draft Y}\\[3pt] No man shall carry a cause out of this realm {\color{omThm}\itshape $\wedge$ for any reason}};
+    \node (z) at (9.8,0) {\textbf{Draft Z}\\[3pt] No man shall carry a cause out of this realm for any reason};
+  \end{scope}
+  \draw[-{Stealth[length=2.5mm]}, thick] (x) -- (y);
+  \draw[-{Stealth[length=2.5mm]}, thick] (y) -- (z);
+\end{tikzpicture}
+
+{\small Putting drafts in order. The wording is invented. What the corrector wrote on one paper (in colour) has become plain text in the next.}
+\end{omfigure}
+
+\emph{A finding.} The drafts show a minister at his desk, changing a law word by word. We can see which words were his and in what order they came, and nobody has to guess who wanted what. That stands. Elton built a larger claim on such papers in 1953: government itself was remade in the 1530s. Out of the crowd round the king came a privy council with a name, 19~members, daily meetings in the palace and minutes in a book. % ledger: crf:h2-elton-drafts, crf:h2-elton-council
+
+\emph{Limits and critics.} The larger claim did not hold in that form. S.~B. Chrimes and Gerald Harriss, who knew the medieval papers, answered that the council of the 1540s did not differ much from the one before it, and there are registers from the 1480s. Elton replied that for the council he had claimed only a ``significant transformation'', and that the heart of his argument lay elsewhere. John Watts, who tells the story of the dispute, grants him this ``with some justice''. Most now see a slow growth. Himmelfarb did not reject the new social history either, says a reviewer; she objected to its claim to come first. The same reviewer remarked that Macaulay had already joined the two. % ledger: crf:h2-elton-critics, crf:h2-elton-justice, crf:h2-himmelfarb, crf:h2-himm-words
+
+\textbf{Classical liberal history: Ashton marks the scripts.} \emph{The question.} What have markets and private choices done for ordinary people, and what have writers taken for granted about it? T.~S. Ashton taught economic history in London. Year after year examination scripts told him that English history since 1760 was mostly ``toil and sweat and oppression''. He asked where the students had it from. % ledger: crf:h2-ashton, crf:h2-ashton-toil
+
+\emph{At work.} They had it from textbooks, and these had it from the reports of royal commissions of the 1830s and 1840s. Ashton went back to the reports and asked what a commission is for. It was set up to deal ``with social grievances, and not with normal processes of economic development''. Then he read them again and noted where the worst cases were found. It was ``in the garret or cellar workshops'', and not in the factory. The poor houses thrown up round the mills were built by bricklayers and carpenters with little money: ``not capitalists but workingmen''. His essay came out in 1954 in \emph{Capitalism and the Historians}, edited by the economist F.~A. Hayek. % ledger: crf:h2-ashton
+
+\emph{A finding.} A source made to find abuses finds abuses; it does not say how common they were or whether they were new. Later evidence bears on the garrets. Emma Griffin read the memoirs of working people. Hunger before 1850 is recalled by 46~per cent of those from cottage industry, 42~per cent from farm families, and 18~per cent from mills and mines. % ledger: crf:h2-ashton, crf:h2-griffin
+
+\emph{Limits and critics.} To know that the garret was worse does not tell whether wages rose. Hobsbawm and other pessimists said that they did not, or not early. Hartwell defended the rise. Later estimates of real earnings in Britain between 1780 and 1840 differ widely: a rise of 12~per cent by Charles Feinstein, 18 by Robert Allen, 35 by Jane Humphries and Jacob Weisdorf, 46.5 by Gregory Clark. Griffin finds Feinstein's gloomy conclusion ``only weakly supported by his own evidence''. Joel Mokyr noted, on the other side, that people did not buy more tea or sugar. Part of the quarrel may be geography. Wages, he now writes with Morgan Kelly and Cormac Ó~Gráda, ``rose sharply in the industrializing north and collapsed in the previously prosperous south''. Griffin wants to drop the words optimist and pessimist altogether. % ledger: nin:wages-crafts, nin:tea-sugar, nin:why-kmo-wages, crf:h2-griffin, crf:h2-griffin-fein, crf:h2-hartwell
+
+\section{Against the received account}\label{sec:crf:historians-since-1945:revision}
+
+\begin{definition}[Revisionist history]\label{def:crf:historians-since-1945:revisionist}
+\emph{Revisionist history}\index{revisionist history} sets out to correct an account that most historians accept, on the ground of new evidence or of the old evidence read again. (It has nothing in common with the denial of the Holocaust, whose authors have also used the word: they deny what thousands of documents, witnesses and remains prove.)
+\end{definition}
+
+\textbf{The revisionists: Cobban borrows a list.} \emph{The question.} Is the story that everybody repeats true? The French Revolution, said the textbooks of the 1950s after Georges Lefebvre and Albert Soboul, was the victory of the bourgeoisie, the owners of capital, over the nobles. % ledger: crf:h2-cobban
+
+\emph{At work.} Alfred Cobban, professor in London, asked who the bourgeois were. He did not need a new \omterm{def:crf:archives-libraries:archive}{archive}. Lefebvre himself had looked up what the deputies of the Third Estate did for a living. Cobban took his results and set them beside the theory. The men of 1789 were mostly officials, lawyers and owners of land. Hardly any of them owned a business. And the dues of the lords fell because peasants burned the papers, not because the deputies had planned it. % ledger: crf:h2-cobban, nin:causes-1789
+
+\emph{A finding.} The group that led the Revolution was not the group that the theory needed. François Furet drew the conclusion that 1789 was a fight about who may rule, and the Terror a product of its ideas, since it was at its height when the danger from abroad had passed. Two other received accounts were attacked in those years. In 1959 William Appleman Williams argued that the United States, in search of markets since 1899, had done most to bring on the Cold War. In 1961 A.~J.~P. Taylor argued that Hitler had no plan for the war of 1939 and took what others offered. % ledger: crf:h2-furet, crf:h2-williams, crf:h2-taylor
+
+\emph{Limits and critics.} Soboul wrote of ``vain efforts'' to deny the nature of the Revolution, and later agreed that capitalism had grown slowly in France. Against Furet stands an older count. Donald Greer found that most death sentences of the Terror fell where there had been a rising, and that about three quarters of the condemned were accused of bearing arms; and Peter McPhee reads the laws of 1793 as measures to win a war. Williams was answered by John Lewis Gaddis: Stalin's own aims, not American trade, made the conflict impossible to avoid. Melvyn Leffler accepted most of Williams's facts and not his motive. Hugh Trevor-Roper charged Taylor with ``perversion of evidence''. Taylor had set aside the minutes of a conference of 1937 at which Hitler spoke of taking Austria and Czechoslovakia. To correct an account is one step. The correction then has to pass the same test. % ledger: crf:h2-cobban-critics, nin:terror-regions, nin:terror-sentences, nin:terror-causes, crf:h2-williams-critics, cwd:gaddis, crf:h2-taylor, war:de-hossbach
+
+\section{One miller, one planet}\label{sec:crf:historians-since-1945:scale}
+
+\textbf{\omterm{def:crf:historians-since-1945:micro}{Micro-history}: Ginzburg reads over a shoulder.} \emph{The question.} What can one person, followed very closely, show that no average can? % no-ledger: argument
+
+\begin{definition}[Micro-history]\label{def:crf:historians-since-1945:micro}
+\emph{Micro-history}\index{micro-history} studies one person, village or event in the greatest possible detail, in order to put a question to larger accounts.
+\end{definition}
+
+\emph{At work.} The judges wanted to know who had taught the miller. Ginzburg wanted it too, and he had more time. Menocchio had named the books that he had bought or borrowed, about a dozen. Ginzburg found each one and laid it beside what the miller said was in it. The two did not agree. Menocchio kept a sentence here and there, and often turned it into the opposite. So between the page and the reader stood something else, a ``screen'', and Ginzburg asked what it was made of. % ledger: crf:h2-menocchio-books
+
+\emph{A finding.} It was made, he argued in 1976, of an old culture of peasants, handed on by word of mouth and hardly ever written down. A single trial let it be seen for a moment, because a man who could read had talked to a clerk who wrote. After a second trial the miller was sentenced in 1599. % ledger: crf:h2-menocchio, crf:h2-menocchio-books
+
+\emph{Limits and critics.} Can a man who buys books in Venice ``really be considered representative of that sixteenth-century peasant society'', asked the historian John Elliott. Paola Zambelli noted that the cheese stands in Aristotle, who used it for the beginning of life, and that scholars at Padua knew the passage. Then the idea may have come down from the university and not up from the village. Ginzburg himself saw a likeness with old Indian myths, and wrote that a link ``can't be excluded''. Elliott found the image nearer by, in a village of the Pyrenees. % ledger: crf:h2-ginz-critics, crf:h2-menocchio-books
+
+\textbf{\omterm{def:crf:historians-since-1945:global}{Global history}: Pomeranz counts absent acres.} \emph{The question.} What do we fail to see when we write the history of one country at a time? % no-ledger: argument
+
+\begin{definition}[Global history]\label{def:crf:historians-since-1945:global}
+\emph{Global history}\index{global history} studies links between distant regions, and compares them, instead of telling the history of each country or civilisation apart.
+\end{definition}
+
+\emph{At work.} Kenneth Pomeranz, a historian of China, looked at England from the delta of the Yangtze. He chose the unit first: not China against Europe, but the richest region of each. In length of life, in markets and in the food of ordinary families he found them much alike about 1750. So neither could go on growing without more land. Then he counted land that was not there. The sugar, timber and cotton that Britain got from America about 1830 would have needed 25 to 30~million acres at home. All its ploughed land came to about 17~million. % ledger: emo:why-pom, emo:why-pom-acres, crf:h2-pom-freak
+
+\emph{A finding.} He called these ``ghost acres''. With coal near the water and land beyond the sea, he argued in 2000, England escaped a limit that the delta ran into. One reviewer took up his phrase: England was a ``fortunate freak''. % ledger: emo:why-pom-acres, emo:why-pom-coal, crf:h2-pom-freak
+
+\emph{Limits and critics.} Stephen Broadberry and his colleagues put the national incomes together again and found the delta behind the Dutch by 1750; Pomeranz himself has moved his date back to the first half of the century. Spain had more colonies than Britain and did not start, says Joel Mokyr. Gregory Clark answers that growth of so many kinds, from sheep to pottery, cannot come from coal and land. \cref{ch:crf:three-disputes-worked-through} works through this dispute. % ledger: emo:why-yangzi, emo:why-pomeranz11, emo:why-mokyr, emo:why-clark-breadth
+
+\section{Two later approaches}\label{sec:crf:historians-since-1945:later}
+
+From the 1970s some historians borrowed from the study of literature and language. They looked at the words of their sources first, and asked what the words did.
+
+\textbf{Gender: Scott reads the workers' own words.} \emph{The question.} What did an age mean by ``man'' and ``woman'' when it spoke of something else, such as work, law or power? Joan Scott proposed in 1986 to treat \emph{gender}\index{gender} as a category like class. It is not only a matter of adding what women did. % ledger: crf:h2-scott
+
+\emph{At work.} She took the Chartists, the British workers who asked in 1838 for the vote. Their petition says: ``We perform the duties of freemen; we must have the privileges of freemen.'' Historians had read such sentences for what they say about masters and workers. Scott asked who is left outside the word. The programme, she wrote, named a community of workers by drawing lines, and one of the lines ran between the sexes. % ledger: nin:chart-petition, crf:h2-scott-chart
+
+\emph{A finding.} The word ``worker'' was not neutral. It took its meaning from what a man was held to be, and a study that does not notice this has misread the class as well: there is ``no way to analyze one without the other''. The petition did ask for the vote for ``every male of lawful age''. The claim goes further than that sentence, and it can be tested: one has to look whether the speeches and newspapers of the movement argue in this way. % ledger: crf:h2-scott-chart, crf:h2-chart-male
+
+\emph{Limits and critics.} Bryan Palmer and Christine Stansell, both historians of labour, replied that wages, hunger and strikes are the stuff of social history, and that Scott put language in their place. Stansell feared that women themselves would drop out of sight behind the word. Scott answered that nobody lives through a strike without words for it, so that language is a part of life and not its opposite. % ledger: crf:h2-scott, crf:h2-scott-chart
+
+\textbf{Postcolonial history: Guha reads the officer's report.} \emph{The question.} How did the rule of Europeans shape what is known about the people whom they ruled? Edward Said, a professor of literature, had argued in \emph{Orientalism} (1978) that European learning about the East served power. Ranajit Guha founded the Subaltern Studies, a \omterm{def:crf:historians-since-1945:below}{history from below} of colonial India. % ledger: crf:h2-said, crf:h2-guha
+
+\emph{At work.} In an essay of 1983 Guha laid three kinds of text about peasant risings side by side: the reports of the officers who put them down, the histories written later by officials, and the books of Indian historians who took the rebels' part. The first speak of ``insurgents'', ``fanatics'' and ``daring and wanton atrocities on the inhabitants''. The last turn each word over: ``peasants'', ``Islamic puritans'', ``resistance to oppression''. % ledger: crf:h2-guha-prose
+
+\emph{A finding.} The friends of the rebels had copied the pattern of their enemies and changed the signs. Both fitted the rising into a story that they knew already, the career of the Empire or the struggle of the nation. Both passed over what the rebels themselves had said, for instance that a god had commanded them. So a report can be read against its writer, and a sympathetic book needs the same care. % ledger: crf:h2-guha-prose
+
+\emph{Limits and critics.} Robert Irwin, a historian of the Arab world who shared Said's views on Palestine, objected that Said left out the Germans, whose universities led the field, and made errors of fact: he writes of ``Cluniac Orientalists'' in the twelfth century, and Irwin knows of one. The anthropologist Jane Cowan, who learnt from Guha, notes that ``the insurgent'' was not one person with one mind. Vivek Chibber, who argues from Marx, objected in 2013 that Guha measured the Indian middle class against a European one that never existed; George Steinmetz answered that much of Chibber's own argument agrees with Guha. % ledger: crf:h2-said, crf:h2-guha, crf:h2-guha-prose, crf:h2-chibber-steinm
+
+\section{How do we know?}\label{sec:crf:historians-since-1945:source}
+
+Now and then an \omterm{def:crf:archives-libraries:archive}{archive} opens and a question that divided two schools can be put to the papers. Who drove the Soviet terror of 1937? Robert Conquest wrote in 1968 from what had come out of the country, that is from refugees, defectors and Soviet print. He saw a plan of Stalin's. J.~Arch Getty held in 1985 that the centre was weaker than it looked and that regional party chiefs, in fear for themselves, pushed the terror on. Order No.~00447, which was secret when they wrote, gave each region a number of people to shoot and a number to imprison. It has a clause on these numbers. % ledger: war:su-h-conq, war:su-h-getty, war:su-order
+
+\begin{source}{Who may change the numbers?}{N.~Ezhov, people's commissar of internal affairs, Order No.~00447, 30~July 1937, part~II, point~3; our translation}
+% rights: Soviet official document, not protected (Russian Civil Code, art. 1259); translation of this book
+``The approved figures are for orientation. However, the people's commissars of the republican NKVDs and the heads of the regional administrations have no right to exceed them on their own. No increases of the figures on their own authority, of whatever kind, are permitted.
+
+In cases where the situation requires an increase of the approved figures, the people's commissars of the republican NKVDs and the heads of the regional administrations are obliged to submit to me reasoned requests.
+
+Reducing the figures, and moving persons marked for repression in the first category to the second category and the other way round, is allowed.''
+\end{source}
+% ledger: crf:h2-ord-text
+
+\textbf{What does each account predict?} If Moscow drove, there should be numbers from above, a ban on going beyond them, and changes made in Moscow. The clause has all three. If the regions drove, there should be requests from below for more. The files have those as well: Omsk was allowed \num{1000} executions and reported \num{11050} death sentences by December. The clause explains how both can be true. The regions asked, and they had to ask. % ledger: crf:h2-ord-text, war:su-moreasked
+
+\textbf{What did it change?} The largest thing it changed had been in neither account. Until the order was found in 1992 the terror was seen as a purge of the party, the army and the educated. The order was aimed at former kulaks, priests, officials of the tsar's time and common criminals, and Conquest had missed them as well as Getty. % ledger: crf:h2-00447-changed
+
+On the question who gave the orders, the \omterm{def:crf:archives-libraries:archive}{archives} are nearer to Conquest. Oleg Khlevniuk, a sharp opponent of Getty, concludes that the idea of a weak dictator does not survive them. Getty keeps part of it: the party secretaries, he says, had pressed Stalin into the operation because they feared the coming elections. % ledger: crf:h2-khlevniuk, crf:h2-khlev-party
+
+On numbers both sides had been far out. Conquest reckoned nine million prisoners at the end of 1938, common criminals not included. The \omterm{def:crf:archives-libraries:archive}{archives}, as the British historian R.~W. Davies sums them up, give about 2.9~million for 1939, with exile settlements and criminals. Jerry Hough, on the other side, had put the dead of the purge at \num{75000} to \num{200000}. The police counted \num{681692} death sentences for 1937 and 1938 alone. % ledger: crf:h2-conq-number, war:su-shotall
+
+\begin{remark}[Tested by evidence]
+Schools of every kind have made statements that could be checked. Here are ten.
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.33\linewidth}>{\raggedright\arraybackslash}p{0.25\linewidth}>{\raggedright\arraybackslash}p{0.33\linewidth}@{}}
+\toprule
+Statement & Checked against & Result\\
+\midrule
+Conquest: a purge of the party, planned by Stalin & order 00447 and the lists & orders from Moscow confirmed; most victims were not party men\\\addlinespace[3pt]
+Getty: a weak centre in 1937 & the same & orders and limits came from Moscow; most victims were not party men\\\addlinespace[3pt]
+Conquest: 9~million prisoners in 1938; Hough: at most \num{200000} dead in the purge & counts of the police & the first about three times too high, the second more than three times too low\\\addlinespace[3pt]
+Hobsbawm: workers' living standards fell; Hartwell: they rose early & series of wages, prices, heights & neither as stated: real earnings rose by 12 to 46.5~per cent from 1780 to 1840, by four estimates; heights fell\\\addlinespace[3pt]
+Soboul and others: 1789 was made by the owners of capital & the trades of the deputies, looked up by Lefebvre & mostly officials, lawyers and owners of land\\\addlinespace[3pt]
+Furet: the Terror came from ideas, not from danger & places and charges of the sentences & most where there had been a rising; the court in Paris busiest after the danger had passed\\\addlinespace[3pt]
+Fogel and Engerman: slaves were well fed & heights in ships' lists & workers perhaps, children not\\\addlinespace[3pt]
+Elton: a new council in the 1530s & earlier registers & minutes from the 1480s; change, but slower\\\addlinespace[3pt]
+Taylor: Hitler had no plan & minutes and orders of 1937--1939 & no timetable, but aims in the east stated again and again\\\addlinespace[3pt]
+Pomeranz: no gap before 1800 & estimates of income & a gap by 1750; he has changed his date\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{remark}
+% ledger: crf:h2-khlevniuk, crf:h2-00447-changed, crf:h2-conq-number, war:su-shotall, crf:h2-cobban, nin:terror-regions, nin:terror-causes, nin:wages-crafts, nin:heights, crf:h2-steckel-words, crf:h2-elton-critics, crf:h2-taylor-critics, emo:why-yangzi, emo:why-pomeranz11
+
+\textbf{And their politics?} Historians have parties and causes, like other people. Two were Communists for life: Soboul from 1939, and Hobsbawm from 1936 until the British party was dissolved in 1991, though he signed a protest over Hungary in 1956. Thompson, Le~Roy Ladurie of the \emph{\omterm{def:crf:historians-to-1945:annales}{Annales}}, Furet and Guha had been members too, and all left in 1956 or in the years after. So had Conquest, as a student; he later wrote speeches for Margaret Thatcher. Thompson and Taylor campaigned against nuclear arms. Cobban leaned to the Fabians, who wanted socialism step by step. Williams hoped for a socialist America. Trevor-Roper supported the Conservative party, and Himmelfarb was known as a conservative. A magazine of the left places Gaddis near the makers of American foreign policy. Ashton wrote that progress springs ``from the spontaneous actions and choices of ordinary people'' and that the state's share in it was overrated. Said sat on the Palestinian National Council until 1991. For the others, among them Elton, Hartwell, Getty, Fogel, Ginzburg, Pomeranz and Scott, we found no source that we could use. % ledger: crf:h2-soboul-pol, crf:h2-hobsbawm, crf:h2-thompson, crf:h2-leroy, crf:h2-furet, crf:h2-guha-pol, crf:h2-conquest, crf:h2-taylor-pol, crf:h2-cobban, crf:h2-williams, crf:h2-tr-pol, crf:h2-himm-pol, crf:h2-gaddis-pol, crf:h2-ashton-creed, crf:h2-said
+
+Such facts explain why a person asked a question. They do not tell whether the answer is right. Thompson's sheriff wrote what he wrote, and so did the clerk of the port of Charleston. Go down the table once more: a claim fell when somebody found a paper or counted again, whoever had made it. % no-ledger: argument
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:crf:historians-since-1945:who}
+A village rose against its landlord in 1788. Six invented sentences come from six studies. Which approach of the chapter does each follow? Give the words that told you. % no-ledger: exercise
+\begin{enumerate}[nosep]
+  \item ``The path to the upper pasture runs today where it ran in the tax map of 1420, and the quarrel ran along it.''
+  \item ``Of 212 households, those with less than two hectares were three times as likely to sign the petition.''
+  \item ``We follow the blacksmith Pavel through eleven days, from the first shout to the cell.''
+  \item ``The rising has been called a revolt against feudal dues. The list of those who led it says otherwise: seven of nine collected such dues themselves.''
+  \item ``The three drafts of the governor's order show who decided what, and when.''
+  \item ``The price of the village's flax was made in Lisbon and in Bahia.''
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:crf:historians-since-1945:terms}
+Explain in one or two sentences each, with an example that is not in the chapter: \omterm{def:crf:historians-since-1945:longue}{longue durée}, \omterm{def:crf:historians-since-1945:cliometrics}{cliometrics}, \omterm{def:crf:historians-since-1945:below}{history from below}, \omterm{def:crf:historians-since-1945:micro}{micro-history}, \omterm{def:crf:historians-since-1945:revisionist}{revisionist history}. % no-ledger: exercise
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:crf:historians-since-1945:letters}
+Use the chart of the Fugger letters. Venice: 344~km, 6.2~days. Hamburg: 580~km, 24.4~days. Lisbon: \num{1933}~km, 48.5~days. % ledger: crf:h2-fugger
+\begin{enumerate}[nosep]
+  \item Compute the three speeds in kilometres a day.
+  \item Which averages would you trust least, and why?
+  \item The days are counted from the date on the letter to the day of arrival. What besides travelling is in this time?
+  \item Letters from Goa took 273~days for \num{6774}~km. Why is the straight distance a poor measure here?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:historians-since-1945:drafts}
+Three drafts of a town's rule are found in one folder. The wording is invented. % no-ledger: exercise
+
+\emph{Draft K:} ``No baker shall sell loaves under weight, on pain of two shillings.'' Written above the line: ``or of false flour''.\\
+\emph{Draft L:} ``No baker shall sell loaves under weight or of false flour, on pain of five shillings.'' No corrections.\\
+\emph{Draft M:} ``No baker shall sell loaves under weight, on pain of two shillings.'' Written above the line: ``or of false flour''; ``two'' struck out, ``five'' above it.
+\begin{enumerate}[nosep]
+  \item Put the drafts in order, and give the reason for each step. Is there more than one possible order?
+  \item The corrections in M are in the hand of the mayor. What does this prove about the raised fine, and what does it not prove?
+  \item A fourth draft has the fine at five shillings and no flour. Where could it belong?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:historians-since-1945:loaded}
+Each sentence judges in place of telling. Say which words do it, then rewrite the sentence so that a reader on either side could accept it as a fact. % no-ledger: exercise
+\begin{enumerate}[nosep]
+  \item ``The greedy mill-owners grew fat while the masses starved.''
+  \item ``Thanks to the genius of free enterprise, the ungrateful workers were lifted out of misery.''
+  \item ``Furet unmasked the Marxist fairy tale of 1789.''
+  \item ``The traditional view of the council was swept away by modern research.''
+\end{enumerate}
+Then exchange the sides in your four sentences. Would you still write them?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:historians-since-1945:ashton}
+Ashton said that a commission on grievances reports grievances. Griffin counted who recalled hunger: 46~per cent of memoir-writers from cottage industry, 42 from farm families, 18 from mills and mines. % ledger: crf:h2-ashton, crf:h2-griffin
+\begin{enumerate}[nosep]
+  \item Name two other documents that exist only because something went wrong. What can each of them be used for all the same?
+  \item Do Griffin's figures support Ashton's remark on garrets? Do they show that industry made people better off?
+  \item Who writes a memoir? In which direction may this push the three percentages, and does it matter for comparing them?
+  \item About a third of all writers mention hunger. Griffin warns that the others may simply not have spoken of it. Write one careful sentence that uses the figure.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:crf:historians-since-1945:miller}
+Ginzburg holds that Menocchio's ideas came from a culture of peasants. Zambelli thinks of the learned world. % ledger: crf:h2-menocchio-books, crf:h2-ginz-critics
+\begin{enumerate}[nosep]
+  \item What would you expect to find in other trials of the region if Ginzburg is right? And if Zambelli is right?
+  \item Elliott adds that villagers in the Pyrenees also used cheese-making to explain how a child begins. Which side does this help?
+  \item Menocchio said that he had thought of it himself. Why did neither the judges nor the historians believe him? Were they right not to?
+  \item A trial record is written by the court. List two things that it is likely to change in what an accused person said.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:crf:historians-since-1945:terror}
+Return to the clause of Order No.~00447. % ledger: crf:h2-ord-text, war:su-order
+\begin{enumerate}[nosep]
+  \item For each of its three paragraphs, say whether it fits a strong centre, active regions, or both.
+  \item A region may lower its figure without asking. What would a historian want to know about the regions that did?
+  \item Getty can answer: ``The order was drawn up after the secretaries had asked for it.'' Which documents, with which dates, would test this?
+  \item Conquest never saw this order and got the direction of it right, but his number of prisoners was about three times too high. Hough's number of the dead was several times too low. What does this suggest about the kinds of question that can be answered without an \omterm{def:crf:archives-libraries:archive}{archive}?
+\end{enumerate}
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[What did the children eat?]\label{pb:crf:historians-since-1945:children}
+Did the slaves of the American South get enough to eat? Economists, historians and doctors have worked on the question since 1974. Here are some of the papers on their desk. % ledger: crf:h2-timecross
+% rights: public domain (Weston 1856; plantation jottings 1845; Douglass 1845; manifest of 1843); table of figures from Steckel
+
+\textbf{Document 1.} Rules for the overseer on the rice estate of P.~C. Weston, South Carolina, 1856; printed the next year in a review read by planters. ``Great care should be taken that the negroes should never have less than their regular allowance: in all cases of doubt, it should be given in favor of the largest quantity. [\dots] The child's cook cooks for the children at the negro-houses; she ought to be particularly looked after, so that the children should not eat anything unwholesome.'' The owner will judge the overseer first ``by the general well-being of all the negroes'', then by ``the excess of births over deaths'' and ``the health of the children''.
+
+\textbf{Document 2.} Private notes of a planter near Savannah, 1845, on what a neighbour gives out: at harvest pork and molasses to the workers every week by turns, ``to children Molasses frequently, with a little pork frequently when out at pine-land''.
+
+\textbf{Document 3.} Frederick Douglass, who escaped from slavery in Maryland, on his childhood; printed in Boston in 1845. ``Our food was coarse corn meal boiled. This was called \emph{mush}. It was put into a large wooden tray or trough, and set down upon the ground. The children were then called, like so many pigs, and like so many pigs they would come and devour the mush [\dots]. He that ate fastest got most; he that was strongest secured the best place; and few left the trough satisfied.''
+
+\omphoto{images/book9/crf-historians-since-1945-manifest.jpg}{0.62\linewidth}{\textbf{Document 4.} Manifest of slaves on board a steamer from Charleston to Savannah, 21~December 1843. The columns give name, sex, age, height and colour, then the owner or shipper.}{United States National \omterm{def:crf:archives-libraries:archive}{Archives}, Wikimedia Commons, public domain}
+% ledger: crf:h2-manifest-photo
+
+\begin{omchart}{\textbf{Document 5.} Average height of slaves in \num{27580} manifests, 1808--1860, as a percentile of modern heights at the same age. The fiftieth percentile is the modern middle; at the first, 99 of 100 modern children are taller.}{R.~H. Steckel, from the manifests in the National \omterm{def:crf:archives-libraries:archive}{Archives}}
+\begin{tikzpicture}
+\begin{axis}[omrecord, ybar, bar width=13pt, xmin=0.4, xmax=5.6, ymin=0, ymax=32, width=0.82\linewidth, height=0.36\linewidth, ylabel={percentile}, xlabel={age}, xtick={1,2,3,4,5}, xticklabels={3--4,5--9,10--14,15--19,23--49}, xmajorgrids=false, nodes near coords, every node near coord/.append style={font=\scriptsize, /pgf/number format/fixed, /pgf/number format/precision=1}, legend style={at={(0.03,0.95)}, anchor=north west, font=\scriptsize}, legend cell align=left]
+\addplot[fill=omDef!55, draw=omDef!80!black] table[x=x, y=males] {figdata/craft/26-historians-since-1945/out/heights.csv};
+\addplot[fill=omMeth!45, draw=omMeth!80!black] table[x=x, y=females] {figdata/craft/26-historians-since-1945/out/heights.csv};
+\legend{boys and men, girls and women}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+\textbf{Document 6.} Two explanations. Steckel: children who did not yet work got little meat or milk; from about the age of ten, when they went to the fields, they were fed, and they grew. Coelho and McGuire: the cause was disease, not diet; young children lived crowded together on large plantations.
+% ledger: crf:h2-weston, crf:h2-jottings, crf:h2-douglass, crf:h2-manifest-photo, crf:h2-steckel, crf:h2-steckel-table, crf:h2-steckel-words, crf:h2-coelho
+
+\begin{enumerate}[nosep]
+  \item For documents 1, 2, 3 and 4: who made it, for whom, and why?
+  \item Document 1 is a rule. What is the difference between a rule and a report? Find the sentence that suggests that rules were not always kept.
+  \item Why might Weston have had his rules printed? Why might the notes of document 2 be more useful, although they are shorter?
+  \item Douglass wrote for readers in the North whom he wanted to win against slavery. Does this make his account of the trough unusable? Which details can be checked against the other documents?
+  \item The captain listed heights because of the law of 1808. Explain why this makes the figures good evidence about food.
+  \item Read the chart. At what ages are the slaves shortest compared with modern people? What happens after that, and is it the same for both sexes?
+  \item ``The first percentile'' and ``the seventeenth percentile'': explain both to somebody who has never heard the word.
+  \item In 1974 the debate was about the ``typical'' slave. How could both sides be partly right about him and miss the children?
+  \item Tadman warns that people on such ships were chosen for sale. In which direction would this push the heights? Would it weaken Steckel's finding about the children or strengthen it?
+  \item State what Steckel's explanation predicts, and what Coelho and McGuire's predicts, for the time when a child begins to work.
+  \item Why would a disease that stays in the village have trouble explaining growth after the age of ten? What could be answered on their side?
+  \item Which new evidence would you look for: from bones, from plantation accounts, from places with other diseases?
+  \item A reader says: ``If you find that grown slaves were well fed, you defend slavery.'' Answer in four sentences, with the difference between a finding and a judgement.
+  \item Plan an essay in three parts: ``What a number can say about the life of slaves, and what it cannot.'' Use at least four of the documents.
+\end{enumerate}
+\end{problem}

@@ -1,0 +1,9 @@
+side,group,deaths,ledger
+victims,right,102,war:sp-victims
+victims,left,147,war:sp-victims
+victims,police and soldiers,10,war:sp-victims
+victims,other or unknown,92,war:sp-victims
+responsible,right,104,war:sp-killers
+responsible,left,100,war:sp-killers
+responsible,police and soldiers,76,war:sp-killers
+responsible,other or unknown,71,war:sp-killers

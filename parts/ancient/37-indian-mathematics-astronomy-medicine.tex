@@ -1,0 +1,363 @@
+% Book 3B, written by 3A; main region SA, main theme T
+% Outline: altars and grammar, place value and zero, Aryabhata, Greek material, medicine, steel
+\chapter{Indian mathematics, astronomy and medicine}\label{ch:anc:indian-mathematics-astronomy-medicine}
+
+Few ancient authors tell us how old they were. Aryabhata did, in his own way. When sixty times sixty years of the present age of the world had passed, he wrote, twenty-three years had passed since my birth. Indian astronomers let that age begin in \bc{3102}. So the sum gives the year 499 for his book, and 476 for his birth. The book is a poem of 121~stanzas. It has room for a table of \omterm{def:anc:indian-mathematics-astronomy-medicine:sine}{sines}, the turning of the Earth, the length of the year and a rule for interest on interest. % ledger: anc:im-birth
+
+\begin{recall}
+In a system of \emph{\omterm{def:anc:writing-number-measurement:place-value}{place value}} a sign is worth more or less according to its place; Babylonian \omterm{def:anc:writing-number-measurement:scribe}{scribes} wrote so in base sixty (\cref{ch:anc:writing-number-measurement}). Greek astronomers described the paths of the planets with circles on circles, and Ptolemy of Alexandria gave tables for them about \ad{150} (\cref{ch:anc:greek-science-mathematics}). The Gupta kings ruled northern India from about 320 to 550 (\cref{ch:anc:kushans-guptas}). \omterm{def:anc:iron:steel}{Steel} is iron with a little carbon (\cref{ch:anc:iron}).
+\end{recall}
+
+\begin{ommap}{Places of learning, medicine and metalwork named in this chapter. The dashed lines show the direction in which books and people are known to have carried astronomy: from Alexandria to India, and later from India to Syria and Baghdad. The exact roads are not known.}{positions from the sources of the chapter; base map Natural Earth}
+  \input{figdata/ancient/37-indian-mathematics-astronomy-medicine/out/places.tex}
+  \route{(32.4,29.9) (36,25) (43,13) (55,15) (69,20.6) (74.8,22.9)}
+  \route[omMeth]{(75.2,24.0) (72,26.6) (66,27.3) (57,27.5) (50,30) (45.2,32.8)}
+  \route[omMeth]{(44.2,33.9) (41,35.6) (38.7,36.6)}
+  \place{29.9}{31.2}{below right}{Alexandria}
+  \place{44.4}{33.3}{right}{Baghdad}
+  \place{38.0}{36.8}{above}{Qenneshre}
+  \place{72.8}{33.75}{below right}{Taxila}
+  \place{72.15}{34.28}{above left}{Bakhshali}
+  \place{77.2}{28.5}{above right}{Delhi}
+  \place{85.14}{25.61}{below}{Pataliputra}
+  \place{75.78}{23.18}{below right}{Ujjain}
+  \place{72.27}{25.0}{below left}{Bhillamala}
+  \place{78.17}{26.2}{right}{Gwalior}
+  \place{77.51}{11.1}{left}{Kodumanal}
+  \sea{63}{15}{Arabian Sea}
+\end{ommap}
+
+\begin{timebars}{-800}{700}{200}{Texts and people. Every bar before AD~499 is an estimate, and for medicine a wide one.}
+  \timebar{-800}{-200}{cord rules for altars}
+  \timebar[omMeth]{-700}{-300}{Panini's grammar}
+  \timebar[omDebate]{-300}{500}{medical books take shape}
+  \timebar[omThm]{476}{550}{Aryabhata, Varahamihira}
+  \timebar[omExo]{598}{665}{Brahmagupta}
+\end{timebars}
+% ledger: anc:im-shulba-date, anc:im-panini, anc:im-books-date, anc:im-birth, anc:im-varaha, anc:im-brahma
+
+\section{Altars and grammar}
+
+The oldest geometry of India stands in handbooks for priests. Some sacrifices called for a fire altar of a fixed shape: a falcon, a chariot wheel, a tortoise. ``He who desires heaven,'' says a Vedic text, ``may construct the falcon-shaped altar; for the falcon is the best flyer among the birds.'' The altar had five layers and a thousand bricks. It covered seven and a half squares, each with the side of a man standing with his arms raised. Whoever built again had to make it larger by one such square, in the same shape. So a priest had to turn rectangles into squares, and add one area to another. % ledger: anc:im-shulba
+
+The \emph{Shulba Sutras}\index{Shulba Sutras}, ``rules of the cord'', show how to do this with pegs and a string. The oldest is put at about \bc{800}, the youngest at about \bc{200}; both are guesses. One rule says that the cord stretched along the diagonal of a rectangle makes the two areas which its two sides make separately. This is the theorem named after Pythagoras. The author gives examples in whole numbers, such as 3 and 4, 5 and 12, 8 and 15, 7 and 24. Another rule finds the diagonal of a square: lengthen the side by its third, and this by its own fourth, less the thirty-fourth part of that fourth. This makes % ledger: anc:im-shulba, anc:im-shulba-date, anc:im-diagonal, anc:im-root2
+\[
+1+\frac13+\frac{1}{3\cdot 4}-\frac{1}{3\cdot4\cdot34}=\frac{577}{408}=1.414216\ldots
+\]
+in place of $\sqrt2=1.414214\ldots$ How the rule was found, the text does not say, and it gives no proof. The Babylonians had known both facts a thousand years before. Whether there was a link between them and the altars, nobody has been able to show. % ledger: anc:im-root2, anc:ybc7289
+
+The other old science was grammar. The \omterm{def:anc:vedic-india-cities-ganges:veda}{Vedas} had to be recited without a mistake, while the spoken language kept changing. Panini, from a village near the upper Indus, described Sanskrit in just under \num{4000} short rules. His date is guessed between the seventh and the fourth century~BC. The rules work on one another like the steps of a program, and Panini invented a shorthand for them. One reads \emph{iko yan aci}: the four sounds called \emph{ik} (i, u, ri, li) become the four called \emph{yan} (y, v, r, l) before the group \emph{ac}, the vowels. Three words cover some forty cases. Computer scientists have compared it with the notation in which programming languages are defined. A rule short enough to be learnt by heart, and exact enough to be applied without thinking, became the model for other sciences. % ledger: anc:im-panini, anc:im-panini-rule
+
+\section{Nine signs and an empty place}
+
+The oldest Indian number signs, from the time of Ashoka, were no better than others. There was a sign for each number from 1 to 9, others for 10, 20 and so on to 90, others again for the hundreds. Scholars liked to put numbers into verse, and for that they used words. The sky, which is empty, meant~0; the Moon meant~1; hands or eyes~2; the \omterm{def:anc:vedic-india-cities-ganges:veda}{Vedas}~4. ``Sky, qualities, hands, beginning'' is \num{1230}, read from the units upward. Here the place already gives the value, though not one figure is written. % ledger: anc:im-brahmi, anc:im-words
+
+\begin{definition}[Zero]\label{def:anc:indian-mathematics-astronomy-medicine:zero}
+\emph{Zero}\index{zero} is two things. As a \emph{sign} it marks an empty place, so that 27, 207 and 270 can be told apart. As a \emph{number} it can be added, subtracted and multiplied like any other.
+\end{definition}
+
+\begin{omfigure}
+\begin{tikzpicture}[x=1cm, y=0.62cm, font=\small]
+  \foreach \x/\h in {3.4/hundreds, 5.2/tens, 7/units} \node[font=\scriptsize\itshape] at (\x,1) {\h};
+  \foreach \y/\t/\a/\b/\c in {0/{the garden, 270}/2/7/{$\circ$}, -1/{garlands a day, 50}/{}/5/{$\circ$}, -2/{the width, 187}/1/8/7}
+    { \node[anchor=east] at (2.3,\y) {\t};
+      \foreach \x/\s in {3.4/\a, 5.2/\b, 7/\c} { \draw[black!45] (\x-0.8,\y-0.42) rectangle (\x+0.8,\y+0.42); \node at (\x,\y) {\s}; } }
+\end{tikzpicture}
+
+\smallskip{\small Three numbers of the temple inscription of Gwalior, 876. A small ring keeps the empty place.}
+\end{omfigure}
+% ledger: anc:im-gwalior
+
+When did this begin? Aryabhata names the powers of ten up to a thousand million and says that each place is worth ten times the one before. So in 499 the idea was at home in India. Inscriptions follow slowly, and the first firm ones are not in India. At Sambor in Cambodia and at Palembang on Sumatra, where Indian learning had spread, stones bear the year 605 of an Indian era in figures, \omterm{def:anc:indian-mathematics-astronomy-medicine:zero}{zero} included: \ad{683}. In India itself one of 693 is the earliest with \omterm{def:anc:writing-number-measurement:place-value}{place value}. Undisputed cases remain scarce there through the eighth century, and some older documents are suspected to be forged. The famous \omterm{def:anc:indian-mathematics-astronomy-medicine:zero}{zero} of Gwalior dates only from 876. Where the idea came from is open. Some think of the Babylonian system and the small circle that Greek astronomers used for an empty place, others of the columns of the Chinese \omterm{def:anc:science-technology-early-china:rods}{counting rods}. Others point to the Indian delight in very large numbers. % ledger: anc:im-places, anc:im-zero-late, anc:im-zero-asia, anc:im-origins, anc:im-gwalior
+
+\begin{omfigure}
+\omphoto{images/book3/anc-indian-mathematics-astronomy-medicine-numerals.jpg}{0.8\linewidth}{The numerals of the Bakhshali manuscript, as Rudolf Hoernle drew them in 1887. The last sign, a dot, is the \omterm{def:anc:indian-mathematics-astronomy-medicine:zero}{zero}.}{Wikimedia Commons, public domain}
+% ledger: anc:im-numerals
+\end{omfigure}
+
+\begin{evidence}[The zero that lost seven centuries]
+In 1881 a man digging near Bakhshali found some seventy damaged leaves of birch bark, with problems, rules in verse and hundreds of dots for \omterm{def:anc:indian-mathematics-astronomy-medicine:zero}{zero}. Scholars dated them by script and language to between 200 and~1100. In 2017 the library in Oxford had three leaves tested. % after1991-ok: dating of the find
+Leaf~16 came out as 224 to~383, and ``the oldest \omterm{def:anc:indian-mathematics-astronomy-medicine:zero}{zero}'' went round the world. But leaf~33 was six hundred years younger, although the writing runs on alike. Historians of mathematics objected at once: it is one work, so the youngest leaf dates it. In 2018 the laboratory measured new samples. % after1991-ok: dating of the find
+Leaf~16 is now dated to between 901 and~1032: the first result had been wrong. The authors put the whole manuscript between about 800 and~1100. The bark weighed a few thousandths of a gram, and radiocarbon dates the bark, not the ink. The text may still be a copy of something older. % ledger: anc:im-bakhshali, anc:im-bak17, anc:im-bak-reply, anc:im-bak24, anc:im-bak24-16
+\end{evidence}
+
+\begin{omchart}{Radiocarbon dates of leaves of the Bakhshali manuscript (ranges of 95~per cent). Red: first round. Green: second round. The dotted line marks the zero of Gwalior, 876.}{Bodleian Libraries (2017); Chivall and others (2024)}
+\begin{tikzpicture}
+\begin{axis}[omrecord, width=0.78\linewidth, height=0.42\linewidth, ymin=0.3, ymax=8.7, xmin=150, xmax=1150, ytick={8,7,6,5,4,3,2,1}, yticklabels={leaf 16,leaf 17,leaf 33,leaf 15,leaf 16 again,leaf 23,leaf 33 again,leaf 55}, xlabel={year AD}, xtick={200,400,600,800,1000}, x tick label style={/pgf/number format/1000 sep={}}]
+  \addplot[only marks, mark=*, mark size=0pt, error bars/.cd, x dir=both, x explicit, error bar style={omThm, line width=5pt}, error mark=none] table[x=mid, y=y, x error=half, col sep=comma] {figdata/ancient/37-indian-mathematics-astronomy-medicine/out/bak2017.csv};
+  \addplot[only marks, mark=*, mark size=0pt, error bars/.cd, x dir=both, x explicit, error bar style={omMeth, line width=5pt}, error mark=none] table[x=mid, y=y, x error=half, col sep=comma] {figdata/ancient/37-indian-mathematics-astronomy-medicine/out/bak2018.csv};
+  \draw[densely dotted, thick] (axis cs:876,0.3) -- (axis cs:876,8.7);
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: anc:im-bak17, anc:im-bak24-15, anc:im-bak24-16, anc:im-bak24-23, anc:im-bak24-33, anc:im-bak24-55, anc:im-gwalior
+
+\begin{method}[Testing a claim that something is ``the first'']\label{met:anc:indian-mathematics-astronomy-medicine:first}
+\begin{enumerate}
+  \item First \emph{what}? For \omterm{def:anc:indian-mathematics-astronomy-medicine:zero}{zero}: a word, a sign for an empty place, or a number to calculate with.
+  \item What exactly is dated: the material, the handwriting, or the work that was copied?
+  \item Does the date agree with other parts of the same object, and with a second method?
+  \item Say ``the oldest known''. The next find may change it.
+\end{enumerate}
+\end{method}
+
+\section{Aryabhata's poem}
+
+Aryabhata worked at Kusumapura, today Patna, the old Pataliputra. To save syllables he turned the \omterm{def:anc:phoenicians-israelites-levant:alphabet}{alphabet} into numbers: the consonants stand for 1 to~25 and for the tens from 30 to~100, the vowels for powers of a hundred. His \emph{khyughri} means \num{4320000}, the years of one great cycle. In four lines of this he could pack the periods of all the planets. It was a code for the memory, not for calculating. % ledger: anc:im-birth, anc:im-syllables
+
+Two of his results stand out. Take 104 times~8, he says, and add \num{62000}: this is the ``approximate'' circumference of a circle with the diameter \num{20000}. It gives $62\,832:20\,000=3.1416$. The word shows that he knew that it was not exact. The other is a table for calculating with angles. % ledger: anc:im-pi
+
+\begin{definition}[Sine]\label{def:anc:indian-mathematics-astronomy-medicine:sine}
+In a circle, an angle at the centre cuts off an arc and a chord. Greek tables gave the whole chord. The \emph{sine}\index{sine} is half the chord of twice the angle. In Sanskrit it was called \emph{jya}, ``bowstring''.
+\end{definition}
+
+\begin{omfigure}
+\begin{tikzpicture}[scale=1.1, font=\small]
+  \begin{scope}
+    \draw[black!50] (0,0) circle (1.6);
+    \draw (0,0) -- (35:1.6) (0,0) -- (-35:1.6);
+    \draw[very thick, omProp] (35:1.6) -- (-35:1.6);
+    \draw (35:0.42) arc (35:-35:0.42);
+    \node at (-0.02,-2.0) {Greek tables: the whole chord};
+  \end{scope}
+  \begin{scope}[xshift=5.2cm]
+    \draw[black!50] (0,0) circle (1.6);
+    \draw (0,0) -- (48:1.6) node[midway, above left] {$R$} (0,0) -- (1.6,0);
+    \draw[very thick, omThm] (48:1.6) -- ({1.6*cos(48)},0) node[midway, right=-1pt] {\emph{jya}};
+    \draw (0.5,0) arc (0:48:0.5);
+    \node at (0.7,0.26) {$\alpha$};
+    \node at (0,-2.0) {Aryabhata: half the chord};
+  \end{scope}
+\end{tikzpicture}
+
+\smallskip{\small Half a chord gives a right-angled triangle at once, and most problems of astronomy come down to such triangles. In modern signs, \emph{jya} $=R\sin\alpha$.}
+\end{omfigure}
+
+The word has had a strange career. Arabic scholars wrote it by sound, \emph{jiba}. Later readers took this for \emph{jaib}, a fold, and translators put the Latin for a fold, \emph{sinus}. % ledger: anc:im-sineword
+
+Aryabhata divides a quarter of the circle into 24~steps of $3\tfrac34$~degrees and gives, in one stanza, by how much the \omterm{def:anc:indian-mathematics-astronomy-medicine:sine}{sine} grows at each step: 225, 224, 222, 219, down to 37, 22,~7. His radius is \num{3438}, because a circle of \num{21600}~minutes of arc has about that radius. The same measure thus serves for the arc and for the line. % ledger: anc:im-sines
+
+\begin{omchart}{How much the sine grows at each of Aryabhata's 24~steps, in minutes of arc. Dots: his table. Line: exact values, calculated today.}{\work{Aryabhatiya} 1.12; own calculation with the radius \num{3438}}
+\begin{tikzpicture}
+\begin{axis}[omrecord, width=0.78\linewidth, height=0.33\linewidth, xmin=0, xmax=92, ymin=0, ymax=250, xtick={0,15,30,45,60,75,90}, xlabel={angle in degrees}, ylabel={growth of the sine}]
+  \addplot[omMeth, thick, smooth] table[x=angle, y=exactstep, col sep=comma] {figdata/ancient/37-indian-mathematics-astronomy-medicine/out/sines.csv};
+  \addplot[only marks, mark=*, mark size=1.6pt, omThm] table[x=angle, y=step, col sep=comma] {figdata/ancient/37-indian-mathematics-astronomy-medicine/out/sines.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: anc:im-sines
+
+\begin{measure}[How good is the table?]
+Add the steps one after another. After eight of them, at 30~degrees, the sum is \num{1719}, exactly half the radius, as it must be. After all 24 it is \num{3438}, the radius itself. Between them the largest error is 0.7, at 67.5~degrees, where the true value is \num{3176.3} and Aryabhata has \num{3177}. No entry is wrong by a whole minute of arc, a sixtieth of a degree. % ledger: anc:im-sines
+\end{measure}
+
+He also asked why the stars rise and set. The Earth turns, he says, and he counts its turns: \num{1582237500} in one great cycle. From this follows a year of 365~days, 6~hours, 12~minutes and 30~seconds, a little too long. Eclipses are shadows, of the Earth on the Moon or of the Moon on the Earth, and no demon swallows the Sun. We shall come back to the turning Earth, because later astronomers found it hard to bear. % ledger: anc:im-rotation, anc:im-year
+
+\section{What came from the Greeks?}
+
+A few years after Aryabhata's book, Varahamihira of Ujjain compared five older systems of astronomy. Two of them are called \emph{Romaka} and \emph{Paulisa}, and they reckon from Yavanapura, ``city of the Greeks'', which fits the place of Alexandria. In his book on omens Varahamihira wrote: ``The Greeks are foreigners, yet among them this science is well established. Even they are honoured like seers; how much more a Brahman who knows the stars!'' % ledger: anc:im-varaha, anc:im-varaha-king
+% rights: own translation from the Sanskrit
+
+\begin{debate}[Borrowed or home-grown?]
+\textbf{Largely Greek.} Most historians of astronomy hold this view. The Indian way of placing the planets, writes Dennis Duke, rests on the same mathematics as Ptolemy's. The radius \num{3438} was used by Hipparchos. The terms of astrology are Greek words in Sanskrit dress. Yet Ptolemy's finer corrections are missing. So India may preserve Greek astronomy from before Ptolemy which is lost in Greek.\par
+\textbf{Largely Indian.} Subhash Kak objects. He sees the roots in the ritual. The altars stood for the Earth, the air and the sky, and their numbers came from the years of Sun and Moon. By the stars that they name he dates some passages of the ritual books to the third millennium BC. The Indian models correct each planet twice, and refer it to the Sun, in a way that has no Greek parallel. Mathematics that agrees may have been found twice.\par
+\textbf{Common ground.} Varahamihira himself names a foreign source and honours it. The \omterm{def:anc:indian-mathematics-astronomy-medicine:sine}{sine}, the \omterm{def:anc:greek-science-mathematics:geocentric}{epicycles} that grow and shrink, the number words and the rules for \omterm{def:anc:indian-mathematics-astronomy-medicine:zero}{zero} are not in any Greek book we have. Duke says that his evidence is strong but no proof. A Greek text with Aryabhata's numbers, or an Indian one older than the contact with the Greeks, could decide it.
+\end{debate}
+% ledger: anc:im-greek, anc:im-kak, anc:im-kak-altars, anc:im-epicycle, anc:im-varaha
+
+Astronomy also paid. A king without an astrologer, says Varahamihira, wanders like a blind man on the road. He should pay one well, and four helpers too, each of whom watches two of the eight directions, for a falling star is quickly gone. Good dates for a wedding, a sowing or a war were what rulers bought. They got a calendar as well. % ledger: anc:im-varaha-king
+
+\section{Fortunes, debts and nothing}
+
+Brahmagupta finished his main work in 628, at the age of thirty, at Bhillamala in Rajasthan, just beyond the end of this volume. He does with \omterm{def:anc:indian-mathematics-astronomy-medicine:zero}{zero} what nobody is known to have done before him: he gives rules for it. A sum that one owns is a ``fortune'', a sum that one owes a ``debt''. % ledger: anc:im-brahma, anc:im-zero-rules
+
+\begin{omfigure}
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Brahmagupta's rule (628) & in modern signs & \\
+\midrule
+fortune and equal debt make \omterm{def:anc:indian-mathematics-astronomy-medicine:zero}{zero} & $a+(-a)=0$ & \\
+debt less \omterm{def:anc:indian-mathematics-astronomy-medicine:zero}{zero} is a debt & $-a-0=-a$ & \\
+\omterm{def:anc:indian-mathematics-astronomy-medicine:zero}{zero} less a debt is a fortune & $0-(-a)=a$ & \\
+debt times debt is a fortune & $(-a)(-b)=ab$ & \\
+\omterm{def:anc:indian-mathematics-astronomy-medicine:zero}{zero} times anything is \omterm{def:anc:indian-mathematics-astronomy-medicine:zero}{zero} & $0\cdot a=0$ & \\
+\omterm{def:anc:indian-mathematics-astronomy-medicine:zero}{zero} divided by \omterm{def:anc:indian-mathematics-astronomy-medicine:zero}{zero} is \omterm{def:anc:indian-mathematics-astronomy-medicine:zero}{zero} & $0/0=0$ & not used today \\
+a debt or fortune divided by \omterm{def:anc:indian-mathematics-astronomy-medicine:zero}{zero} & $a/0$ & he leaves it as it is \\
+\bottomrule
+\end{tabular}
+
+\smallskip{\small Rules from \work{Brahmasphutasiddhanta} 18.30--35, shortened. The first five are those of any school-book.}
+\end{omfigure}
+% ledger: anc:im-zero-rules
+
+The last two show where the difficulty lies. If $0/0$ were~0, one could as well argue for~1, since every other number divided by itself gives~1. Mathematicians today leave both undefined. % ledger: anc:im-zero-rules
+
+The new way of reckoning travelled fast. In 662 a Syrian \omterm{def:anc:judaism-rise-christianity:bishop}{bishop}, Severus Sebokht, praised it in a monastery on the Euphrates. About 800 Aryabhata's book was put into Arabic. What Baghdad made of it belongs to the volume on the medieval world. % ledger: anc:im-sebokht, anc:im-epicycle
+
+\section{The physician's hand}
+
+\begin{definition}[Ayurveda]\label{def:anc:indian-mathematics-astronomy-medicine:ayurveda}
+\emph{Ayurveda}\index{Ayurveda} (``knowledge of long life'') is the learned medicine of ancient India. It explains health as the right proportion of three fluids or forces: wind, bile and phlegm.
+\end{definition}
+
+Its two great books bear the names of Charaka and Sushruta. Each is the work of a school, revised for centuries. One tradition makes Charaka the physician of King Kanishka. For Sushruta scholars have proposed dates from the sixth century~BC to the first centuries~AD. The oldest dated copy, a palm-leaf manuscript in Kathmandu, was finished in~878. % ledger: anc:im-books, anc:im-books-date
+
+Charaka's book is about diet, drugs and the inner diseases. Sushruta's is about the knife. A complaint is judged by looking, touching and asking. Which people are hard to cure? Kings, says the text, small children, the timid, the poor, the miser, the hot-tempered, those who hide what they have, and other physicians. For the rest, cure what can be cured, relieve what can be relieved, and do not take on what is hopeless. % ledger: anc:im-books, anc:im-kl699-visit
+
+Sushruta lists 101~blunt instruments and calls the hand the first of them. There are twenty sharp ones, to be forged of good iron by a smith who knows his work. The cataract is pushed out of the line of sight with a rod. A cut-off nose is replaced: the surgeon takes the measure with a leaf, cuts a piece of that size from the cheek, lays it on the freshened stump, and keeps the nostrils open with two tubes. Law books threatened adulterers with the loss of the nose, so there was work for such a surgeon. % ledger: anc:im-nose, anc:im-instruments, anc:im-bodies, anc:im-kl699, anc:im-nosecut
+
+How did he know what lay under the skin? A pupil was to put a whole body into a cage, let it lie seven nights in running water, and then rub off layer after layer with soft brushes and look. Custom and law forbade touching the dead, and this was a way round the knife. It is good for bones and poor for organs. Charaka's school counted 360~bones, Sushruta's 300; there are about~200. They were not careless. They counted teeth, nails and cartilage as well. % ledger: anc:im-bodies, anc:im-bones
+
+\begin{omfigure}
+\omrecon{images/book3/ai/anc-indian-mathematics-astronomy-medicine-practice.jpg}{0.72\linewidth}{pupils of a surgeon at practice, about the first centuries~AD. Gourds, water-skin, cloth and the model of a man are named in the text; the house, the clothes and the shapes of the tools are guesses.}
+\end{omfigure}
+
+Not everyone could pay. Faxian, the Chinese pilgrim who saw Pataliputra shortly after 400, reports that rich merchants kept houses there where the poor, orphans, cripples and the sick were given food and medicine and were seen by physicians. How well the cures worked we cannot say: the books tell what should be done, not how many patients lived. % ledger: anc:im-faxian
+
+\section{Steel from a closed pot}
+
+\begin{definition}[Crucible steel]\label{def:anc:indian-mathematics-astronomy-medicine:crucible}
+\emph{Crucible steel}\index{crucible steel} is made by heating iron with something that contains carbon in a small closed clay pot, until the metal melts. The melt is even throughout, and the \omterm{def:anc:first-metals:slag}{slag} floats off. Later traders called the Indian kind \emph{wootz}, probably from \emph{ukku}, a word of southern India.
+\end{definition}
+
+A \omterm{def:anc:iron:bloomery}{bloom} takes up carbon unevenly, and the smith can only hammer and fold. In the closed pot the carbon spreads by itself. In later times, for which there are reports, the pots stood 14 to 24~hours in the fire, at \num{1200}~degrees and more. At Kodumanal in the far south a furnace with glazed crucibles was dug up in layers of about the third century~BC. Zosimos, an alchemist of the third century~AD, describes how the Indians make \omterm{def:anc:iron:steel}{steel} for their swords. At Taxila, too, blades with more than 1.2~per cent carbon have been found. But the well-known crucible sites of the south date only from the sixteenth century or a little earlier. How early, and on what scale, the full process was in use is still open. % ledger: anc:im-steel, anc:im-steel-doubt
+
+The largest piece of old Indian ironwork was not melted at all. The iron pillar at Delhi stands more than seven metres high and weighs about six tonnes. Smiths forged it from many lumps, each heated and hammered on to the last. A king called Chandra, probably Chandragupta~II, had it made about 400; it reached Delhi some centuries later. It has hardly rusted. The iron holds much phosphorus, 0.25~per cent, because the smelters added no lime. In Delhi's mostly dry air this has formed a thin skin that keeps the rust from going deeper. % ledger: anc:im-pillar, anc:im-pillar-rust
+
+\begin{omfigure}
+\omphoto{images/book3/anc-indian-mathematics-astronomy-medicine-pillar.jpg}{0.45\linewidth}{The iron pillar in the court of the Qutb mosque at Delhi, forged about 400.}{Mark A. Wilson, public domain, via Wikimedia Commons}
+\end{omfigure}
+
+\section{How do we know?}
+
+We have Aryabhata's poem only in copies of copies, and through commentators who explained it, defended it, and sometimes mended it.
+
+\begin{source}{A man in a boat}{Aryabhata, \work{Aryabhatiya} 4.9 and 4.10, written 499, \omourtranslation.}
+% rights: own translation from the Sanskrit
+``As a man in a boat that goes forward sees what stands still go backwards, so at Lanka one sees the unmoving stars go straight to the west.
+
+The cause of their rising and setting: driven for ever by the wind Pravaha, the cage of the stars, with the planets, turns straight to the west at Lanka.''
+\end{source}
+% ledger: anc:im-rotation
+
+\begin{enumerate}
+  \item \emph{The place.} ``Lanka'' is here a point on the equator, due south of Ujjain. Only there do all stars go straight down. The author thinks of a globe.
+  \item \emph{The first verse} makes the Earth the boat. It fits the opening of the poem, where the turns of the Earth are counted.
+  \item \emph{The second verse} says the opposite: a wind turns the sky. Perhaps Aryabhata quotes the common view beside his own. Perhaps he describes what one sees. Perhaps somebody added it.
+  \item \emph{What the copyists did.} In the opening list our manuscripts read \emph{bham}, ``the sphere of stars'', where the turns are counted. Brahmagupta, who attacked Aryabhata, quotes the line with \emph{bhuh}, ``the Earth''. One letter had been changed by friends who wished to save the master from a mistake.
+\end{enumerate}
+
+So here an opponent is the better witness. He had no reason to make the idea up and every reason to quote it exactly. His own question was sensible, too: if it is the Earth that turns, why do tall things not topple? Aryabhata's poem has no answer. A satisfying one had to wait for the physics of the seventeenth century. % ledger: anc:im-letter, anc:im-rotation, anc:im-brahma-obj
+
+\begin{beforeafter}
+\textbf{Before:} Babylonian \omterm{def:anc:writing-number-measurement:place-value}{place value} in base sixty, Greek geometry of the sky, Vedic rules of the cord. \textbf{After:} ten signs that can write any number, \omterm{def:anc:indian-mathematics-astronomy-medicine:zero}{zero} as a number, tables of \omterm{def:anc:indian-mathematics-astronomy-medicine:sine}{sines}, and a surgery that later books copied. Arab scholars took these over and extended them, and Europe learnt them from the Arabs. % ledger: anc:im-epicycle, anc:im-sineword
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:anc:indian-mathematics-astronomy-medicine:words}
+Explain in one or two sentences each: \omterm{def:anc:indian-mathematics-astronomy-medicine:zero}{zero} (both meanings), \omterm{def:anc:indian-mathematics-astronomy-medicine:sine}{sine}, \omterm{def:anc:indian-mathematics-astronomy-medicine:ayurveda}{Ayurveda}, \omterm{def:anc:indian-mathematics-astronomy-medicine:crucible}{crucible steel}.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:anc:indian-mathematics-astronomy-medicine:order}
+Put in order: the \omterm{def:anc:indian-mathematics-astronomy-medicine:zero}{zero} of Gwalior; Aryabhata's poem; Panini's grammar; Brahmagupta's rules for \omterm{def:anc:indian-mathematics-astronomy-medicine:zero}{zero}; the oldest dated copy of Sushruta; Sebokht praises Indian reckoning. Which of the six have a date that somebody wrote down at the time?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:anc:indian-mathematics-astronomy-medicine:places}
+Write in modern figures the number words ``sky, sky, \omterm{def:anc:vedic-india-cities-ganges:veda}{Vedas}, Moon'' and ``eyes, sky, hands'', read from the units upward. Why does a verse with such words survive bad copyists better than figures do?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:anc:indian-mathematics-astronomy-medicine:cord}
+A priest lays out a square altar with sides of 12~units. (a) Find its diagonal by the rule of the cord. (b) Compare it with the true value. (c) He now wants a square with twice the area. What does the diagonal have to do with this? (d) With which pairs of whole-number sides can he test whether a corner is square?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:anc:indian-mathematics-astronomy-medicine:letters}
+In Aryabhata's code, \emph{kh}~=~2, \emph{gh}~=~4, \emph{y}~=~30. A vowel multiplies the consonants before it: \emph{i} by~100, \emph{u} by~\num{10000}, \emph{ri} by a million. (a) Check that \emph{khyughri} is \num{4320000}. (b) How would you write \num{3400}? (c) Name one advantage of this code over figures with \omterm{def:anc:writing-number-measurement:place-value}{place value}, and one drawback.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:anc:indian-mathematics-astronomy-medicine:year}
+In a cycle of \num{4320000}~years the Earth turns \num{1582237500}~times against the stars. (a) During one year the Sun seems to go once round the sky, so there is one sunrise fewer than turns. How many days has the cycle? (b) How many days has a year? Write the fraction in hours, minutes and seconds. (c) How long does one turn of the Earth take? Why is it shorter than a day?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:anc:indian-mathematics-astronomy-medicine:bark}
+Use the chart of the Bakhshali leaves and the method box. (a) What had made the result of 2017 suspicious from the start? % after1991-ok: dating of the find
+(b) Can the manuscript still contain the oldest \omterm{def:anc:indian-mathematics-astronomy-medicine:zero}{zero} of India? (c) Suppose a new test dates the ink to~950. What would follow for the age of the text?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:anc:indian-mathematics-astronomy-medicine:greek}
+``Indian astronomy was a copy of Greek astronomy.'' ``Indian astronomy owed nothing to anyone.'' Refute both sentences in about 150~words, with at least three facts from the chapter.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Whom can one believe?]\label{pb:anc:indian-mathematics-astronomy-medicine:trust}
+How did Indian scholars decide what was good knowledge, and who had it? Six documents.
+
+\begin{source}{Document A. Practice}{\work{Sushruta Samhita}, book~1, chapters 4 and 9, from the manuscript of 878, \omourtranslation, shortened.}
+% rights: own translation from the Sanskrit
+``He who takes the science from his teacher's mouth, attends to it again and again, and does the work, is a physician. The others are thieves.
+
+Even a pupil who has studied all the books should be made to practise. However much he has heard, without practice he is unfit for operations. Show him the kinds of cutting on gourds and cucumbers; opening, on skins and bladders full of water; scraping, on a stretched hide with the hair on; probing, on wood eaten by worms and on reeds; sewing, on the edges of thin and thick cloth and of soft leather; bandaging, on the limbs of a modelled man.''
+\end{source}
+% ledger: anc:im-kl699, anc:im-kl699-visit
+
+\begin{source}{Document B. The visit}{The same work, chapters 10 and 17, \omourtranslation, shortened.}
+% rights: own translation from the Sanskrit
+``The physician who has studied the science, thought about its meaning, seen the work done and practised it himself, and who has the king's leave, may go about his calling: nails and hair cut short, clean, in clean clothes, with umbrella and sandals, dressed without show, kind in thought and speech, no trickster, a friend of all beings. In the house of the patient he sits down, looks at him, touches him and asks him.
+
+Before the operation he should give the patient food that he likes, and strong wine to one who drinks and cannot bear pain. With food in him he does not faint; drunk, he does not notice the knife.''
+\end{source}
+% ledger: anc:im-kl699, anc:im-kl699-visit
+
+\begin{source}{Document C. A new nose}{\work{Sushruta Samhita}, book~1, chapter 16, translated by K.~L.~Bhishagratna (1907), shortened.}
+% rights: public domain
+``First the leaf of a creeper, long and broad, enough to fully cover the whole of the severed or clipped off part, should be gathered; and a patch of living flesh, equal in dimension to the preceding leaf, should be sliced off (from down upward) from the region of the cheek and, after scarifying it with a knife, swiftly adhered to the severed nose. Then the cool-headed physician should steadily tie it up with a bandage [\dots] and then insert two small pipes into the nostrils to facilitate respiration.''
+\end{source}
+% ledger: anc:im-nose
+
+\begin{source}{Document D. Rules for nothing}{Brahmagupta, \work{Brahmasphutasiddhanta} 18, 628, translated by H.~T.~Colebrooke (1817). ``Cipher'' and ``nought'' are \omterm{def:anc:indian-mathematics-astronomy-medicine:zero}{zero}.}
+% rights: public domain
+``The sum of two affirmative quantities is affirmative; of two negative is negative; of an affirmative and a negative is their difference; or, if they be equal, nought. The sum of cipher and negative is negative; of affirmative and nought is positive; of two ciphers is cipher.''
+\end{source}
+% ledger: anc:im-zero-rules
+
+\begin{source}{Document E. An astronomer on foreigners}{Varahamihira, \work{Brihatsamhita} 2, sixth century, stanzas 14 and 8, \omourtranslation.}
+% rights: own translation from the Sanskrit
+``The Greeks are foreigners, yet among them this science is well established. Even they are honoured like seers; how much more a Brahman who knows the stars!
+
+Like a night without a lamp, like a sky without the Sun, so is a king without an astrologer: he wanders like a blind man on the road.''
+\end{source}
+% ledger: anc:im-varaha-king
+
+\begin{source}{Document F. A Syrian on Indians}{Severus Sebokht, \omterm{def:anc:judaism-rise-christianity:bishop}{bishop}, Qenneshre on the Euphrates, 662, from an English version of 1917. He is defending his fellow Syrians against scholars who look down on all who are not Greek.}
+% rights: public domain in the United States (published 1917); two sentences
+``[\dots] their subtle discoveries in the science of astronomy, discoveries that are more ingenious than those of the Greeks and the Babylonians; their computing that surpasses description. I wish only to say that this computation is done by means of nine signs.''
+\end{source}
+% ledger: anc:im-sebokht, anc:im-sebokht-why
+
+\textbf{Part 1. Hand and book}
+\begin{enumerate}
+  \item Match four of the objects in Document~A to the real operation they stand for. What does each object have in common with the body?
+  \item ``The others are thieves.'' What do they steal?
+  \item List everything in Document~B that has to do with trust rather than with healing.
+  \item Why might the physician need the king's leave? Give a reason that serves the patient and one that serves the king or the physicians.
+  \item What does wine do in the operation? What was the risk, seen from today?
+  \item Document~C: why a leaf? Why must the piece be ``living''? Why the two tubes?
+  \item Can we conclude from Document~C that such operations were often done, and often succeeded? What evidence would be needed?
+\end{enumerate}
+\textbf{Part 2. Rules and numbers}
+\begin{enumerate}[resume]
+  \item Put into modern signs all the cases of Document~D.
+  \item In the same chapter Brahmagupta says that \omterm{def:anc:indian-mathematics-astronomy-medicine:zero}{zero} divided by \omterm{def:anc:indian-mathematics-astronomy-medicine:zero}{zero} is \omterm{def:anc:indian-mathematics-astronomy-medicine:zero}{zero}. Test this with the rule that division undoes multiplication: which numbers $x$ satisfy $x\cdot0=0$? What follows?
+  \item Compare Documents A and D. How does one check a surgeon, and how a rule of algebra?
+\end{enumerate}
+\textbf{Part 3. Strangers}
+\begin{enumerate}[resume]
+  \item What does Varahamihira's first stanza admit, and what does it hold on to?
+  \item What is he selling in the second stanza? Does this make the first more believable, or less?
+  \item Sebokht speaks of nine signs, not ten. Give two explanations.
+  \item Sebokht was a Syrian under Arab rule, writing against Greek conceit. How does this affect his praise?
+  \item \emph{Essay plan.} ``In ancient India a science was trusted because of who taught it, not because it was tested.'' Plan an essay of three parts with the documents and the chapter. Give each part a claim, two pieces of evidence and one objection.
+\end{enumerate}
+\end{problem}

@@ -1,0 +1,310 @@
+% Book 4C, main region EA, main theme P.
+\chapter{Japan from Nara to the shoguns}\label{ch:med:japan-nara-shoguns}
+
+In 743 the emperor Shomu announced that he would cast a Buddha in bronze, using all the copper in the land. ``It is I who hold the wealth of the realm; it is I who hold its power,'' says his edict. ``With this wealth and power I shall make this holy image.'' But he added that anyone who wished to help with ``a twig or a handful of earth'' was to be allowed to, and that officials must not use the work as
+an excuse to squeeze the people. % ledger: med:daibutsu
+The Buddha still sits in Nara, much repaired. Of the emperor's wealth and power little was left five hundred years later. His descendants still reigned, but noble houses, temples and warriors shared the land. This chapter follows how that happened, from the capital of 710 to the fall of the first shoguns in 1333.
+
+\begin{recall}
+Japan had taken writing, Buddhism and models of government from Korea and China in the sixth and seventh centuries. The Tang registered households, gave out fields and wrote codes of law (\cref{ch:med:tang-china}). Goryeo submitted to the Mongols in 1259--1270 (\cref{ch:med:korea-silla-goryeo}).
+\end{recall}
+
+\begin{chronology}{Japan, 701--1338}
+  \event{701, 718}{Codes of law on the Tang model.}
+  \event{710}{The capital moves to Nara; in 794 to Heian, now Kyoto.}
+  \event{735--737}{Smallpox.}
+  \event{743}{Newly cleared fields may be kept for ever.}
+  \event{1017}{A grandson of Fujiwara no Michinaga becomes emperor.}
+  \event{1180--1185}{War between the Taira and the Minamoto.}
+  \event{1192}{Minamoto no Yoritomo is named shogun.}
+  \event{1221}{The shogun's \omterm{def:med:lords-vassals-peasants:vassal}{vassals} defeat a retired emperor.}
+  \event{1232}{Code of the shogun's court.}
+  \event{1274, 1281}{Two attacks of the Mongol empire.}
+  \event{1333--1338}{Fall of Kamakura; the Ashikaga become shoguns.}
+\end{chronology}
+
+\begin{ommap}{Japan about the year 1000; approximate borders. The far north was outside the control of the court, though the edge was never a line.}{Cliopatria, with the island of Shikoku added by us; Natural Earth}
+  \input{figdata/medieval/24-japan-nara-shoguns/out/heian1000.tex}
+  \place{135.83}{34.69}{below right}{Nara}
+  \place{135.75}{35.0}{above left}{Heian (Kyoto)}
+  \place{139.55}{35.32}{right}{Kamakura}
+  \place{130.4}{33.6}{left}{Hakata}
+  \place{130.4}{31.8}{left}{Iriki}
+  \place{136.95}{35.2}{above right}{Owari}
+  \place{130.95}{33.95}{above left}{Dan-no-ura}
+  \region{139.6}{36.6}{Kanto}
+  \region{131.1}{32.75}{Kyushu}
+  \region{133.4}{33.65}{Shikoku}
+  \region{140.95}{39.9}{Emishi}
+  \sea{133.6}{38.8}{Sea of Japan}
+  \sea{138.2}{32.4}{Pacific Ocean}
+\end{ommap}
+% ledger: med:japan-codes, med:japan-smallpox, med:japan-743, med:michinaga, med:genpei, med:kamakura, med:shikimoku, med:japan-1274, med:japan-1281
+
+\section{A state from a book}
+
+The codes of 701 and 718 turned the Yamato kings into emperors of a state on paper much like the Tang: ministries, provinces, districts, villages; a register of households every six years; rice fields given out by the head and taken back at death; tax in grain, in cloth and in days of work. % ledger: med:japan-codes, med:japan-university
+Three things were not copied. The \omterm{def:med:tang-china:examination}{examinations} did not open high office to outsiders: only sons of nobles and of scholars were admitted to the \omterm{def:med:universities-scholasticism-literature:university}{university} that prepared for them. % ledger: med:japan-university
+ The emperor's line could not be replaced, as a Chinese dynasty could. And women could reign: Genmei founded the capital at Nara, and Shomu's daughter was on the throne twice. % ledger: med:nara-empresses
+
+The state worked better than one might expect of a country without big towns. About \num{4000} administrative villages were listed, and old registers and tax lists survive in the storehouse of Todaiji. They also allow us to see what hit the country next. In 735 smallpox landed in Kyushu. ``From summer to winter the whole realm suffered from the pea-pox, and many died before their time,'' say the annals. % ledger: med:japan-smallpox, med:japan-pop-method
+By 737 it was in the capital. Of 92 nobles of the upper ranks known from the annals 36 died. Tax records show that in one year between 15 and 44 of every hundred adults died in provinces from Kyushu to the east of Honshu. % ledger: med:japan-smallpox
+
+Other epidemics followed, and hunger was frequent. For four centuries, in the estimate drawn below, Japan had no more people than before the smallpox. Fields fell out of use. The state's answer in 743 was to give up a principle: ``From now on cleared land shall be private property, for ever, and shall not be taken back.'' There were upper limits, from five hundred \emph{cho} for a prince to ten for a commoner. % ledger: med:japan-743
+Those who had tools, seed and men to clear new land were temples and nobles.
+
+\begin{omchart}{The population of Japan about 730, 950 and 1150: lowest and highest estimate, in millions. The bar covers the range.}{Farris, \work{Daily Life and Demographics in Ancient Japan} (2009)}
+\begin{tikzpicture}
+\begin{axis}[omrecord, xbar stacked, width=0.72\linewidth, height=3.9cm, xmin=0, xmax=7.2, ymin=-0.6, ymax=2.6, y dir=reverse, bar width=13pt,
+  xlabel={million people}, ytick={0,1,2}, yticklabels={about 730, about 950, about 1150}]
+\addplot[fill=none, draw=none] table[y=row, x=low] {figdata/medieval/24-japan-nara-shoguns/out/population.csv};
+\addplot[fill=omDef!45, draw=omDef] table[y=row, x=gap] {figdata/medieval/24-japan-nara-shoguns/out/population.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: med:japan-population
+
+\section{The court of Heian}
+
+In 794 the capital moved to Heian, the ``city of peace'', where the emperors stayed for more than a thousand years. One family learned to rule through them. % ledger: med:japan-codes
+
+\begin{definition}[Regent]
+The \emph{regent}\index{regent} (\emph{sessho} for a child, \emph{kampaku} for an adult) governed in the name of the emperor. From 866 the post belonged to the Fujiwara family. % ledger: med:japan-regents
+\end{definition}
+
+The method was marriage. Children grew up in the house of the mother's father, so a Fujiwara who married his daughter to an emperor would bring up the next one. Fujiwara no Michinaga, the most powerful of them, married two daughters to emperors, pressed one of these emperors to step down, and in 1017 was regent for a grandson in his ninth year. % ledger: med:michinaga
+This was influence without an army. The courtiers' weapons were rank, taste and access.
+
+Women were at the centre of this game, and they wrote. Learned men wrote in Chinese. For Japanese there was a script of simple signs for syllables, \emph{kana}, which women and men used for letters, poems and tales. Murasaki Shikibu served one of Michinaga's daughters and wrote \work{The Tale of Genji}, a long story about love, rank and regret at court. In her diary she recalls how as a girl she listened while her brother was taught Chinese, and learned it faster than he did.
+``What a pity!'' her father would sigh. ``She was not born a son: that is my bad luck.'' At court a jealous lady mocked her for it, so she hid what she knew, and read Chinese poems with the empress in secret, ``when no one else was there''. % ledger: med:murasaki
+
+The peasants are nearly absent from these books. One text brings them in. In 988 officials and farmers of the province of Owari sent the court a petition in thirty-one articles against their governor: he raised more tax than the law allowed, kept back wages and the money for repairs, and let his men plunder. He lost the post the next year. Complaints of this kind were frequent in those decades. % ledger: med:owari-988
+Not every article need be true, and historians suspect the hand of local officials whom he had shut out. But the petition shows what a governor had become. From the early tenth century until about 1050 governors worked as tax farmers: they were to supply the great houses of the capital, and could enrich themselves from the rest. % ledger: med:japan-governors
+
+\section{Estates and warriors}
+
+\begin{definition}[Shoen]
+A \emph{shoen}\index{shoen} was an estate, made up of rice fields, dry fields, woods and people, whose holder had been freed from some or all state taxes and, later, from the entry of the governor's men.
+\end{definition}
+
+The first estates grew from the clearing law of 743. From the eleventh century a second kind spread. A local family that had opened land put it under the name of a great temple or noble house in the capital. The patron had the influence to win exemption from tax; the family kept the management and paid the patron a share. % ledger: med:shoen
+Nobody ``owned'' such land in our sense. What people held, sold and left to their children was a \emph{right to a part of its income}, called \emph{shiki}.
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\footnotesize, >=stealth, b/.style={draw, rounded corners=1.5pt, text width=5.4cm, align=center, minimum height=0.8cm}]
+  \node[b, fill=omDef!14] (p) at (0,3.6) {patron: great noble or temple in the capital};
+  \node[b, fill=omDef!14] (q) at (0,2.4) {proprietor: noble or temple};
+  \node[b, fill=omProp!18] (m) at (0,1.2) {manager on the spot; after 1185 often a \emph{jito}};
+  \node[b, fill=omMeth!16] (c) at (0,0) {farmers with named fields, tenants, servants};
+  \draw[->, thick] (c) -- (m); \draw[->, thick] (m) -- (q); \draw[->, thick] (q) -- (p);
+  \node[anchor=west, align=left, text width=4.7cm] at (3.3,3.0) {protection at court, freedom from tax go down};
+  \node[anchor=west, align=left, text width=4.7cm] at (3.3,0.6) {rice, cloth, labour and guard duty go up, each level keeping its share};
+  \draw[->, thick, omThm] (3.05,3.7) -- (3.05,2.4); \draw[->, thick, omMeth] (3.05,0) -- (3.05,1.3);
+\end{tikzpicture}
+
+\smallskip{\small The layers of rights on one estate, simplified. No level could sell the whole; each could sell or bequeath its own share.}
+\end{omfigure}
+
+\omrecon{images/book4/ai/med-japan-rice-planting.jpg}{0.62\linewidth}{planting rice on an estate in the twelfth century.}
+
+Income on paper has to be collected and defended on the spot. The court had given up its conscript army in 792 and left order in the provinces to men who could ride and shoot. % ledger: med:japan-792
+On the northern border the war against the Emishi went on. In 794 an army took 457 heads and 100 prisoners there and destroyed the strongholds of 75 of their tribes. % ledger: med:emishi-794
+
+\begin{definition}[Samurai]
+\emph{Samurai}\index{samurai}, ``those who serve'', were men of arms who served a lord. In this period they were mounted archers from landed families of the provinces, with followers on foot; they lived on their lands and held rights on estates.
+\end{definition}
+
+Bands of such men gathered round leaders of high birth, above all two houses descended from emperors, the Taira and the Minamoto. The court hired them against rebels, against the Emishi of the north, and in the end against each other in its own quarrels. In 1160 the Taira won a fight in the streets of Kyoto, and their chief, Kiyomori, did what the Fujiwara had done: he took high offices and married his daughter to an emperor. In 1180 the Minamoto rose in the east. The Taira were
+destroyed in a battle at sea at Dan-no-ura in 1185, in which the child emperor, Kiyomori's grandson, was drowned. % ledger: med:genpei
+
+\section{A second government at Kamakura}
+
+The victor, Minamoto no Yoritomo, did not move to Kyoto. He stayed in the east, at Kamakura, among the men who had fought for him.
+
+\begin{definition}[Shogun]
+\emph{Shogun}\index{shogun}, in full ``great general who subdues the barbarians'', was a title given by the emperor. From 1192 it meant the head of the warriors' government.
+\end{definition}
+
+\begin{definition}[Jito]
+A \emph{jito}\index{jito} was a steward placed on an estate by the shogun. He kept order and collected the dues for the proprietor, and had his own share of them.
+\end{definition}
+
+This was the bargain. The \omterm{def:med:lords-vassals-peasants:vassal}{vassal} rode when he was called, and served in the guard at Kyoto. The lord confirmed his lands, gave him new ones as jito, and judged his quarrels. The proprietors in the capital were not driven out. They went on receiving rice, but the man who collected it now answered to Kamakura and could not be dismissed by them. Each province also had a constable, \emph{shugo}, who led the \omterm{def:med:lords-vassals-peasants:vassal}{vassals} to guard duty and pursued rebels and murderers. The code of 1232 repeats that he may do no more, a sign that many did. % ledger: med:shikimoku
+
+
+After Yoritomo's death in 1199 his widow, Hojo Masako, and her family took the lead. The Hojo ruled as regents for shoguns who were put in office as children. So Japan had an emperor whose power was held by a retired emperor, and a shogun whose power was held by a regent. In 1221 the retired emperor Go-Toba called for war against the Hojo. An army from the east took Kyoto within weeks and he was sent to an island.
+The lands of those who had followed him were given to eastern \omterm{def:med:lords-vassals-peasants:vassal}{vassals}, who came as jito to the west. % ledger: med:kamakura, med:jito
+
+\section{Law, land and faith}
+
+Many new jito meant many lawsuits. In 1232 the regent Hojo Yasutoki had fifty-one articles drawn up for the judges. % ledger: med:shikimoku
+They begin with temples and constables and go on to land. The code did not replace the law of the court or of the estates. It applied to the shogun's \omterm{def:med:lords-vassals-peasants:vassal}{vassals}, and spread because its courts were worth using: they heard both sides, asked for documents, and sometimes decided against their own men.
+
+A settlement of 1245 shows such a family from inside. Shibuya Jo-Shin, a \omterm{def:med:lords-vassals-peasants:vassal}{vassal} in the east, had rights in five places, from Sagami to the far west. He divided his rice fields among four sons, in shares of 17.4, 4.3, 4 and 7.5 \emph{cho}, and gave smaller shares to daughters. The four were to take turns in the guard at Kyoto; the eldest got the house at Kamakura but had to lodge his brothers there. The widow was to be asked about the household goods. For the servants
+there were separate instructions; they were part of the property. % ledger: med:iriki-1245
+A few generations of such divisions left many \omterm{def:med:lords-vassals-peasants:vassal}{vassals} with too little land to serve. Later fathers left everything to one son, and daughters lost their part.
+
+Religion moved out of the great temples. From the 1190s Honen taught that in a dark age no one could be saved by learning or strictness; it was enough to call with faith on the name of the Buddha Amida. His follower Shinran dropped the other rules too: monks might marry, and faith was enough. Nichiren put his trust in the \work{Lotus Sutra} alone, and foretold that the neglect of it would bring calamity on the country; when the Mongols came, many took this for a prophecy. Monks back from China brought Zen, with its long
+sitting in silence. % ledger: med:buddhism-kamakura, med:nichiren-invasion
+The Hojo regents favoured Zen. The call on Amida asked for no learning and no temple.
+
+\section{The sea and the Mongols}
+
+In 1268 envoys brought a letter from Khubilai Khan, who wished to be acknowledged as lord. Kamakura kept them for six months and sent them home without a written answer. % ledger: med:khubilai-envoys
+ In the autumn of 1274 a fleet left Korea: by the count of the \work{Goryeosa}, \num{25000} Mongol and Chinese troops, \num{8000} Koreans, \num{6700} pilots and sailors, more than 900 ships. % ledger: med:japan-1274
+It killed many people on the islands on the way and carried off children: the commander later gave two hundred boys and girls to the king and queen of Goryeo. It landed in Hakata Bay, fought for a day, and was gone after the night. % ledger: med:japan-1274
+
+\begin{ommap}{The attacks of 1274 and 1281; borders of 1281, approximate, routes simplified. Goryeo is shown as part of the Mongol empire.}{Cliopatria; Natural Earth; routes after the \work{Goryeosa} and the \work{Yuan History}}
+  \input{figdata/medieval/24-japan-nara-shoguns/out/straits1281.tex}
+  \route{(128.55,35.15) (129.2,34.6) (129.65,33.95) (130.3,33.68)}
+  \route[omProp]{(121.9,30.0) (124.3,30.9) (127.2,32.4) (129.3,33.3)}
+  \place{128.55}{35.18}{above}{Happo}
+  \place{130.42}{33.6}{below right}{Hakata}
+  \place{129.3}{34.4}{left}{Tsushima}
+  \place{129.72}{33.8}{below left}{Iki}
+  \place{121.55}{29.87}{left}{Ningbo}
+  \place{130.4}{31.8}{right}{Iriki}
+  \place{126.55}{37.95}{above}{Gaegyeong}
+  \region{127.6}{36.4}{Goryeo}
+  \region{119.8}{33.0}{Yuan}
+  \region{131.05}{32.45}{Japan}
+  \node[font=\scriptsize, omThm, anchor=west] at (129.3,35.1) {1274, 1281};
+  \node[font=\scriptsize, omProp, anchor=north west] at (124.6,30.8) {1281};
+\end{ommap}
+
+The next envoys were put to death. Kamakura expected another attack. % ledger: med:khubilai-envoys
+From 1276 the estates of Kyushu had to build a stone wall along the beach, and \omterm{def:med:lords-vassals-peasants:vassal}{vassals} took turns on guard, three or four months at a time. % ledger: med:hakata-wall
+In 1281 two fleets came, one from Korea and a much larger one from the conquered south of China. The first fought for weeks and could not get past the wall and the boats of the defenders. When the second had joined it, a great storm broke among the anchored ships. The generals left on the ships that still floated. % ledger: med:japan-1281, med:japan-1281-yuan
+The weekend problem compares what the losers, the temples and the warriors wrote about it.
+
+Victory brought no land to share out. A \omterm{def:med:lords-vassals-peasants:vassal}{vassal} who had ridden to Hakata at his own cost expected a reward. One of them, Takezaki Suenaga, sold his horse to travel to Kamakura. The official in charge refused him: he had killed no enemy and lost no man. He threatened to take his own life, got a horse and the post of jito, and later had his deeds painted on scrolls. % ledger: med:suenaga
+Others waited for years. The guard went on for nearly thirty years. When the emperor Go-Daigo rose against the Hojo in the 1330s, powerful \omterm{def:med:lords-vassals-peasants:vassal}{vassals} changed sides, and in 1333 Kamakura fell. One of them, Ashikaga Takauji, soon turned against the emperor and was named shogun in 1338. % ledger: med:kamakura
+
+\omphoto{images/book4/med-japan-moko-scroll.jpg}{0.74\linewidth}{Takezaki Suenaga in 1274, on a bleeding horse, against Mongol archers. From the scrolls he had made. The bursting shell and some of the figures were added in the eighteenth century, as Thomas Conlan has shown.}{Museum of the Imperial Collections, Tokyo; Wikimedia Commons, public domain}
+
+\section{How do we know?}
+
+For the eighth century there are official annals and, by good fortune, waste paper: registers and accounts whose backs were used by the copyists of Todaiji. For the court there are diaries, for the estates tens of thousands of documents kept by temples and warrior families as proof in lawsuits. Warrior tales, written later for listeners, shaped the picture of the samurai; they are poor evidence for numbers and speeches.
+
+\begin{source}{Four rules for warriors' courts}{\work{Goseibai shikimoku}, articles 8, 18, 41 and 42 (1232); \omourtranslation.}
+% rights: public domain (1232), our translation. ledger: med:shikimoku
+``[8] If a holding has been in actual possession for more than twenty years, then, after the precedent of the time of the General [Yoritomo], it is not to be changed, whatever the right and wrong of the case.''
+
+\smallskip
+``[18] The names of son and daughter differ, but the kindness of parents is the same. [\dots] If a daughter turns against them, the father and mother may dispose [of what they gave her] as they wish. [\dots] So the daughter will be dutiful in order to keep the grant, and the parents will give with an even love.''
+
+\smallskip
+``[41] On slaves and people of low condition. After the precedent of the General's time, if ten years have passed without a claim, there is no judgment, whatever the right and wrong of the case. Of the children born to slaves, the boys go with the father, the girls with the mother.''
+
+\smallskip
+``[42] When people of the provinces run away, their lords say that they are fugitives, hold back the wives and children and seize their goods. This is much against humane government. If on inquiry they owe yearly dues, they must make them good. If not, what was taken is to be returned at once. As to going or staying, it must be left to the people's own will.''
+\end{source}
+
+The code speaks as a judge who is tired of old quarrels. Articles 8 and 41 do not ask who is right; they ask how long. Possession is seen by neighbours, while a paper can be forged. Article 18 corrects the learned lawyers of the court, who held that a gift to a daughter could never be taken back; the judges think that parents would then give daughters nothing. It takes for granted that daughters inherit. Article 41 tells us
+that there were people with owners, that they were claimed in court like land, and that families of slaves could be divided by sex. Article 42 separates them from the farmers. A farmer owed dues, but he was free to go when he had paid. That it had to be written shows what lords did. The code gives the rule; only records of cases can tell how often it was followed. % ledger: med:shikimoku
+
+\begin{measure}[How to count without a census]
+For the years 715--739 a law commentary counts \num{4012} administrative villages. Surviving registers suggest \num{1250} to \num{1400} people in each: 5.0 to 5.6 million. Farris adds slaves, about one in ten, \num{150000} townspeople and \num{100000} people who had escaped the list, and gets 5.8 to 6.4 million. For 950 there is only a list of rice fields, \num{862806} \emph{cho}. He takes off a quarter as abandoned, divides by the area that fed one person and adds those who did not live from rice.
+Each step is a judgment; hence the wide range. % ledger: med:japan-pop-method, med:japan-population
+\end{measure}
+
+\begin{debate}[Was this a feudal society?]
+Asakawa Kan'ichi, who published the papers of the warriors of Iriki in 1929, thought so. He found lords and \omterm{def:med:lords-vassals-peasants:vassal}{vassals}, land held for armed service, and courts of the lord, and compared them clause by clause with France and Germany. He also saw differences: inheritance in Japan moved from division to a single heir, the opposite way from France. In 1962 John Hall wrote that it was by no means settled whether Japan had known \omterm{def:med:lords-vassals-peasants:feudalism}{feudalism}. Later scholars such as Karl Friday warn that the rise of warriors is not the same
+thing: under Kamakura the emperor's court, its governors and the estates went on working, and \omterm{def:med:lords-vassals-peasants:vassal}{vassals} were stewards of other people's land. % ledger: med:japan-feudal
+The answer depends on the definition. If the word means service in arms for land under a lord, much fits after 1185. If it means that the state had dissolved into private lordships, it does not fit before the wars of the fourteenth century, and \cref{ch:med:lords-vassals-peasants} shows how uneven the picture was in Europe too.
+\end{debate}
+
+\begin{beforeafter}
+\textbf{Before.} Kings of Yamato among powerful clans; writing, Buddhism and craftsmen from the mainland.\\
+\textbf{After.} Ashikaga shoguns in Kyoto, two rival courts until 1392, and from 1467 a century of war between local lords, up to the Tokugawa peace after 1600.
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:med:japan-nara-shoguns:who}
+Who held the real power, and by what means, in each year: 745, 1017, 1175, 1195, 1240? In every case, who was the formal head of the state?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:med:japan-nara-shoguns:edict}
+(a) How does Shomu describe his own position in 743? (b) Why does he invite people to bring a handful of earth? (c) What does the order to officials tell us about how large works were usually done?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:med:japan-nara-shoguns:terms}
+Explain in one or two sentences each: \emph{shoen}, \emph{shiki}, \emph{jito}, regent, shogun. Which of them collected rice from farmers in person or by his men?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:med:japan-nara-shoguns:count}
+(a) Using the figures in the box, compute the lowest and the highest number of registered villagers about 730. (b) Of 92 nobles 36 died. What percentage is that? (c) Why may this share not be the same for farmers? (d) Compare the ranges for 730 and 950. Can one be sure that the population fell?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:med:japan-nara-shoguns:murasaki}
+What do Murasaki's lines about her father and about the empress show on the education of women at court? What can they not show about women outside it? Name one other text in the chapter that speaks of women and compare.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:med:japan-nara-shoguns:estate}
+An estate yields \num{1000} measures of rice. The farmers keep 600. Of the rest the jito takes one eighth, the proprietor passes one quarter of what he receives to the patron. (a) How much does each get? (b) The jito keeps back 100 more and calls it a bad harvest. Who loses? To which court can they go? (c) Why did rulers at Kamakura sometimes judge against their own jito?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:med:japan-nara-shoguns:china}
+``Japan copied the Tang state, and what it did not copy decided its history.'' Discuss with three examples: offices, land, army.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:med:japan-nara-shoguns:feudal}
+Write two lists: what in Japan about 1250 looks like a society of lords and \omterm{def:med:lords-vassals-peasants:vassal}{vassals}, and what does not. Then define ``feudal'' in one sentence and decide whether your definition fits.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Wall, arrows or storm? 1274 and 1281]\label{pb:med:japan-nara-shoguns:storm}
+Why did the attacks of the Mongol empire on Japan fail? Five documents, from the attackers, a temple and a family of warriors.
+
+\medskip\noindent\textbf{Document A. 1274}, \work{Goryeosa}, chapter 28; \omourtranslation.
+% rights: public domain (compiled 1451), our translation. ledger: med:japan-1274
+\begin{quote}
+``With \num{25000} Mongol and Chinese troops, \num{8000} of our own, \num{6700} pilots, seamen and sailors and more than 900 warships they went to attack Japan. When they reached the island of Iki they killed over a thousand. They went forward by several roads; the Japanese fell back, and the dead lay like cut hemp. At dusk they broke off. That night there was a great wind and rain; the warships struck the rocks and cliffs, and many were lost. [\dots] [A month later] The army of the eastern
+campaign returned to Happo. Those who did not come back were more than \num{13500}.''
+\end{quote}
+
+\noindent\textbf{Document B. 1281}, \work{Goryeosa}, chapter 29; \omourtranslation.
+% rights: public domain, our translation. ledger: med:japan-1281
+\begin{quote}
+``[Sixth month] Kim Banggyeong and others fought the Japanese and took more than three hundred heads. The next day they fought again; Hong Dagu's troops were beaten. Fan Wenhu also came, with \num{3500} warships and more than \num{100000} southern troops. They met with a great wind, and the southern troops were all drowned. [\dots] [Eighth month] The government troops who did not come back were a hundred thousand and some. [\dots] [Eleventh month] The provinces report: [of Goryeo's own men] \num{9960} soldiers and \num{17029} pilots and sailors had gone; \num{19397} came back alive.''
+\end{quote}
+
+\noindent\textbf{Document C. A soldier who escaped}, \work{Yuan History}, chapter 208; \omourtranslation.
+% rights: public domain (compiled 1370), our translation. ledger: med:japan-1281-yuan
+\begin{quote}
+``On the first day of the eighth month the wind broke the ships. On the fifth day Wenhu and the generals each chose a sound, good ship and sailed off in it, leaving more than a hundred thousand soldiers below the hills. The men chose a captain named Zhang as their chief. [\dots] They were cutting trees to build boats and go home when, on the seventh day, the Japanese came and fought them, and all were killed. The remaining twenty or thirty thousand were taken prisoner. On the ninth day [\dots]
+all Mongols, Koreans and northern Chinese were killed. The newly surrendered troops they called `men of Tang'; these they did not kill but made slaves. [\dots] Of the host of a hundred thousand three men came back.''
+\end{quote}
+
+\noindent\textbf{Document D. A temple of Satsuma asks for repairs}, after 1308; translated by Asakawa Kan'ichi, 1929.
+% rights: public domain (translator died 1948). ledger: med:temple-petition
+\begin{quote}
+``[In 1281] all persons, believing that the expulsion of the enemy could be effected only by divine will and never by human power [\dots] reverently looked up to heaven, on the 1st day of the 7th month of the same year a divine storm rose in mighty force and scattered the enemy ships, and the enemy perished all at once. [\dots] Those who saw or heard these events all revered the great power of the deity.''
+\end{quote}
+
+\noindent\textbf{Document E. A reward}, 1288: summary of papers of the Iriki family, after Asakawa.
+% ledger: med:iriki-1281, med:hakata-wall
+\begin{quote}
+Shibuya Arishige of Iriki fought in place of his elder brother, the head of the family. He and two younger brothers died of arrow wounds, at sea, in 1281. In 1288 Kamakura assigned the rights of jito on some ten \emph{cho} of rice fields, a few houses and dry fields in northern Kyushu to his relatives, ``in reward for meritorious services rendered in the Mongol war''. The lots were drawn.
+\end{quote}
+
+\begin{enumerate}
+  \item For each document say who wrote, for whom, and how long after the events.
+  \item Add up the force in document A. What share of it did not come back?
+  \item According to A, who was winning by day in 1274? Whose view is this?
+  \item Does document A prove that the storm sent the fleet home? What else could explain its departure after one day?
+  \item From B and C, put the events of 1281 in order. What had happened before the wind?
+  \item (a) In B ``the southern troops were all drowned''. Which sentences in C contradict this? (b) What share of Goryeo's own men came back in 1281? Compare with 1274.
+  \item ``Three men came back.'' Show from C itself that this cannot be exact. Why was it written?
+  \item Why did the victors treat the ``men of Tang'' differently from the Mongols and Koreans? What was their fate?
+  \item What does the temple want in document D? How does this affect its account?
+  \item The same temple had been excused from work on the wall. Why is this worth knowing?
+  \item What does document E show that D leaves out? Why did seven years pass before the reward?
+  \item The stone wall was built in 1276. How might it have mattered in 1281, even if the storm did the greatest damage?
+  \item A modern study found signs of violent storms of that age in the mud of a coastal lake in Kyushu. The historian Thomas Conlan holds that the warriors of Japan could fight the Mongols to a standstill without any storm. What does each of these findings change, and what does it leave open?
+  \item Plan an essay in three parts: ``Why did the attacks on Japan fail?'' Weigh supply and distance, defence, and weather, and say how sure you are.
+\end{enumerate}
+\end{problem}
+% ledger: med:lake-typhoon, med:mongol-size

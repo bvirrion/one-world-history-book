@@ -1,0 +1,6 @@
+item,amount,share,ledger
+army and navy,11.3,37,nin:ot-budget-army
+public debt,8.3,27,nin:ot-budget-debt
+public works,1.4,5,nin:ot-budget-works
+schools,0.7,2,nin:ot-budget-schools
+everything else,8.5,28,nin:ot-budget-rest

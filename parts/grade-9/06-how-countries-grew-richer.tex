@@ -1,0 +1,299 @@
+% Book 1C, main region W, main theme E.
+% Outline: growth since 1945, trade, oil, factories in Asia, health and schooling; countries that did not grow
+\chapter{How countries grew richer}\label{ch:g9:how-countries-grew-richer}
+
+In December 1978 some twenty farmers of the hungry village of Xiaogang in China put their red thumbprints on a sheet of paper. They would divide the common fields among the families, which was forbidden. If one of them was killed for it, the others would bring up his children. Why did they risk their lives for a piece of field?
+% ledger: cwd:crf-xiaogang
+
+Around 1990 more than nine homes in ten in western Europe had a television set. In India there were 27~sets for every thousand people, in Ethiopia two. Never before had so many people become so much richer in so short a time. But it did not happen everywhere, nor at the same moment. Why did some countries grow fast, some slowly and some not at all? This is one of the hardest questions about the 20th~century, and people who have studied it all their lives disagree.
+% ledger: cwd:fw-tveurope, cwd:fw-tv89, g9:growth40, cwd:eco-berg, cwd:eco-lagos, cwd:jkt-henderson, cwd:jkt-amsden
+
+\begin{recall}
+In the 19th~century \emph{factories} and railways had made some countries much richer than others (\cref{ch:g8:steam-electricity-chemistry}). The Second World War left many towns in ruins (\cref{ch:g9:second-world-war-holocaust}). Then the empires broke up, and new states had to build up their own economies (\cref{ch:g9:new-countries-empires}).
+\end{recall}
+
+\begin{ommap}{How many times as much a country produced per person in 1990 as in 1950. Red: less than one and a half times. Yellow: one and a half to three times. Green: more than three times. White: no figure used. For the two German states there is only one figure. Approximate borders of about 1977.}{own map after the Maddison Project Database 2023; borders from Cliopatria; Natural Earth}
+  \input{figdata/grade-9/06-how-countries-grew-richer/out/growth.tex}
+\end{ommap}
+% ledger: g9:growth40
+
+\begin{chronology}{Forty years of growth}
+  \event{1947}{23 states agree to lower their tariffs}
+  \event{1948}{new money in West Germany; the Marshall Plan begins}
+  \event{1956}{the first ship with \omterm{def:g9:how-countries-grew-richer:container}{containers}}
+  \event{1964}{the fast train from Tokyo to Osaka}
+  \event{1973}{The price of oil jumps.}
+  \event{1978}{Farmers in China divide the common fields.}
+  \event{1983}{Ghana changes its course.}
+\end{chronology}
+% ledger: cwd:gatt-1947, cwd:reform-1948, cwd:marshall-13, cwd:ideal-x, cwd:jkt-shinkansen, cwd:inf-oil, cwd:crf-xiaogang, cwd:eco-adjust
+
+\section{How to measure a country}
+
+\begin{definition}[Economic growth and GDP]\label{def:g9:how-countries-grew-richer:gdp}
+The \emph{gross domestic product}\index{gross domestic product}, or \emph{GDP}, is the value of all goods and services that a country produces in a year. Divided by the number of people it is the \emph{GDP per person}. When it rises for years, we speak of \emph{economic growth}\index{economic growth}.
+\end{definition}
+
+To compare countries and years, economists count in dollars of one fixed year, here 2011. The figure says how much is produced for each person. It does not say who gets it. It leaves out much, for example the work of a mother or father at home. And for poor countries it is often only a good guess. % after1991-ok: price base
+
+Of 146~countries with figures, 42 produced more than three times as much per person in 1990 as in 1950. At the top stands South Korea with almost 14~times. Taiwan, Botswana and Japan had about ten times or a little more. In 20~countries people produced less than forty years before. Some of these had lived through long wars, others had been small oil states in 1950.
+% ledger: g9:growth40
+
+\begin{omchart}{Output per person in five countries, 1950--1990, in dollars of 2011. Each step of the scale is twice the one below.}{Maddison Project Database 2023}
+\begin{tikzpicture}
+\begin{semilogyaxis}[width=0.86\linewidth, height=0.46\linewidth, xmin=1950, xmax=2001, ymin=700, ymax=32000,
+ axis lines=left, xtick={1950,1960,1970,1980,1990}, x tick label style={/pgf/number format/1000 sep=},
+ ytick={1000,2000,4000,8000,16000,32000}, yticklabels={1000,2000,4000,8000,\num{16000},\num{32000}},
+ ymajorgrids, grid style={black!12}, tick label style={font=\footnotesize}, ylabel={dollars of 2011}, label style={font=\footnotesize}]
+ \addplot[omThm, very thick] table[col sep=comma, x=year, y=italy]{figdata/grade-9/06-how-countries-grew-richer/out/lines.csv} node[right, font=\footnotesize]{Italy};
+ \addplot[omDef, very thick] table[col sep=comma, x=year, y=soviet]{figdata/grade-9/06-how-countries-grew-richer/out/lines.csv} node[below right, yshift=2pt, font=\footnotesize]{Soviet Union};
+ \addplot[black, very thick] table[col sep=comma, x=year, y=korea]{figdata/grade-9/06-how-countries-grew-richer/out/lines.csv} node[right, yshift=3pt, font=\footnotesize]{South Korea};
+ \addplot[omThm, very thick, dashed] table[col sep=comma, x=year, y=china]{figdata/grade-9/06-how-countries-grew-richer/out/lines.csv} node[right, font=\footnotesize]{China};
+ \addplot[omDef, very thick, dashed] table[col sep=comma, x=year, y=ghana]{figdata/grade-9/06-how-countries-grew-richer/out/lines.csv} node[right, font=\footnotesize]{Ghana};
+\end{semilogyaxis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: g9:gdp-lines
+
+\section{Europe and Japan get up again}
+
+On Monday, 21~June 1948, the shop windows of West Germany were suddenly full. The day before there had been a new money, the mark. Most of the old money was cancelled. At the same time the economist Ludwig Erhard ended the fixed prices for many goods. The Social Democrats and the trade unions were against it, for they feared that people could not pay. By December factories made half as much again as in June.
+% ledger: cwd:reform-1948, cwd:boom-erhard
+
+America helped western Europe with 13~thousand million dollars from 1948 to 1951, the Marshall Plan. But the growth lasted much longer than this money. From 1950 to 1973 output per person in Italy, Germany and Spain rose about three times, in France two and a half times. What drove it?
+\begin{itemize}
+  \item Europe could copy the machines and methods that America already had.
+  \item Millions left the farms for better paid work. In Italy the farms fed 45~of every 100 workers in 1950 and 20 in 1970.
+  \item Families and firms saved, and the savings became machines.
+  \item States opened their borders to each other's goods. In 1957 six of them agreed on a common market, the \emph{European Economic Community}. France and West Germany, enemies in three wars, were among them. By 1986 there were twelve.
+\end{itemize}
+% ledger: cwd:six-rome, cwd:enlargements, cwd:marshall-13, cwd:gdp-1950-73, cwd:hours-productivity, cwd:farm-share
+
+There was soon so much work that West Germany called workers from Italy, Spain, Greece, Turkey and other countries. In 1973 there were 2.6~million of them. The state grew too. It paid for pensions, for doctors and for longer schooling out of taxes.
+% ledger: cwd:agreements, cwd:gast-1973, cwd:pension-1957, cwd:nhs
+
+\omphoto{images/book8/cwd-long-boom-western-europe-wolfsburg.jpg}{0.52\linewidth}{Cars on the assembly line of the Volkswagen works at Wolfsburg in West Germany, 1960.}{Roger Wollstadt. CC BY-SA 2.0.}
+
+Japan grew even faster, by about 9~per cent a year from 1955 to 1973. At 9~per cent a year, output doubles in eight years. Families there saved a great deal. The firm Sony bought the right to use the transistor and built small radios. A ministry had first refused it the permission. In 1964 a train ran from Tokyo to Osaka at 210~kilometres an hour. It was paid for in part with a loan from the World Bank.
+% ledger: cwd:jkt-accounts, cwd:jkt-saving, cwd:jkt-sony, cwd:jkt-shinkansen
+
+\section{Steel boxes on the sea}
+
+In October 1947, 23~states signed an agreement on trade, the GATT. They promised to lower their \emph{tariffs}, the taxes on foreign goods, and to treat all partners alike. More countries joined and more rounds of talks followed. By 1979 the tariffs of the big industrial countries on factory goods had come down to about 5~per cent.
+% ledger: cwd:gatt-1947, cwd:gatt-rounds
+
+Until then men had carried sacks, barrels and crates into the ship one by one. The American Malcom McLean owned lorries and thought this was slow. On 26~April 1956 his ship \emph{Ideal~X} left Newark with 58~steel boxes on deck. By his reckoning, loading a ton of loose goods cost 5.83~dollars, and a ton in boxes less than 16~cents.
+% ledger: cwd:ideal-x
+
+\begin{definition}[Container]\label{def:g9:how-countries-grew-richer:container}
+A \emph{container}\index{container} is a steel box of a fixed size. It goes from ship to train to lorry without being opened.
+\end{definition}
+
+Not everybody won. In 1960 London had more than \num{29000}~dockers, in 1980 fewer than 6000. A shirt or a radio from the other side of the Earth became cheap. For the buyers this was a gain, and for the workers who sewed and soldered there as well. Some factories in Europe and America that made the same things had to close.
+% ledger: cwd:london-dockers, cwd:container-waves
+
+\omphoto{images/book8/cwd-world-trade-money-rotterdam-crane.jpg}{0.42\linewidth}{A new crane for \omterm{def:g9:how-countries-grew-richer:container}{containers} in the port of Rotterdam, October 1966. On the right stands an ordinary crane.}{Nederlandse Spoorwegen; Het Utrechts Archief 171550. CC0.}
+
+\section{The oil shock}
+
+Europe and Japan had changed from coal to cheap oil from the Middle East. In October 1973 Egypt and Syria attacked Israel, which held land of both since 1967. The Arab oil states sold less oil and none to the United States, which was sending arms to Israel. Together with Iran they raised the price. A barrel had cost 2.90~dollars before. In January 1974 it cost 11.65~dollars.
+% ledger: cwd:oil-oct1973, cwd:inf-oil
+
+\omphoto{images/book8/cwd-inflation-reform-1970-1990-nogas.jpg}{0.46\linewidth}{No petrol: a sign in Oregon in the United States, autumn 1973.}{David Falconer, Documerica. National Archives. Public domain.}
+
+Prices had been rising before, and now they ran. In 1974 they rose by 11~per cent in the United States and by more than 20 in Japan. This lasting rise of all prices is called \emph{inflation}\index{inflation}. Many firms closed, and the long boom ended. How do you stop inflation? In 1979 Paul Volcker, the head of the American central bank, made borrowing very dear. It worked: prices rose by 11~per cent in 1980 and by 4 in 1983. But in between more than one American worker in ten was out of work.
+% ledger: cwd:inf-prices, cwd:jkt-inflation, cwd:inf-volcker, cwd:inf-output, cwd:inf-unemp
+
+The states that sold oil became rich overnight. Not all of them stayed so. Mexico had borrowed on the strength of its oil. When interest rose and oil fell, it could not pay its debts any more, in August 1982. Most of Latin America followed. In 15 of its 22~countries a person produced less in 1990 than in 1980.
+% ledger: cwd:lae-oilmex, cwd:lae-lost, cwd:lae-decade
+
+\section{South Korea and Taiwan}
+
+When its war ended in 1953, South Korea was poor and in ruins (\cref{ch:g9:cold-war-end}). Even in 1960 a person there produced less than a person in Ghana. Thirty years later it was eight times as much as in Ghana. Taiwan went the same way. What did they do?
+% ledger: g9:ghana-korea, cwd:jkt-gdp
+
+\begin{itemize}
+  \item \textbf{Land.} Around 1950 the state took land from the big owners, against payment, and sold it to the farmers who worked it.
+  \item \textbf{School.} In 1945 about 22~of every 100 grown-up Koreans could read, in 1970 88.
+  \item \textbf{Saving and building.} In South Korea about a tenth of output went into machines and buildings in 1960, and 40~per cent in 1990.
+  \item \textbf{Selling abroad.} First wigs and shirts, then steel, ships and cars. In 1960 exports were under 3~per cent of South Korea's output, in 1980 28.
+  \item \textbf{Help.} In the 1950s American aid paid for much of what the two countries bought abroad.
+\end{itemize}
+% ledger: cwd:jkt-aid-kr, cwd:jkt-kr-land, cwd:jkt-tw-land, cwd:jkt-literacy, g9:ghana-korea, cwd:jkt-wigs, cwd:jkt-kr-exports, cwd:jkt-posco
+
+The quarrel is about who did it. The economist David Henderson wrote about Japan, which had gone the same way before. He saw there ``the wonders that relatively free people can produce'': low taxes, much saving, hard competition. In Taiwan it was above all small firms that sold abroad. Alice Amsden, who studied South Korea's firms, answers that the state led them. It gave them cheap loans, but only as long as they sold abroad. What set these countries apart, she writes, was ``their discipline of business'': their states could be strict with the firms.
+% ledger: cwd:jkt-henderson, cwd:jkt-amsden, cwd:jkt-tw-firms, cwd:jkt-incentives
+
+\omphoto{images/book8/cwd-japan-south-korea-taiwan-pohang.jpg}{0.36\linewidth}{The steelworks of Pohang in South Korea from space, 2009. The first part was finished in 1973.}{NASA, ISS020-E-09011. Public domain.}
+% ledger: cwd:jkt-posco
+
+The price was high. In 1970 a South Korean worked some 2900~hours a year, an American 1900. Both countries were ruled by force. In South Korea General Park Chung Hee took power in 1961. In May 1980 soldiers put down a rising in the town of Kwangju, and the army itself counted nearly 200~dead. In Taiwan the troops of the Nationalists killed thousands of people in 1947, \num{18000} to \num{28000} by the estimate of a later commission. Then the island stood under martial law for 38~years. In 1987 South Korea's rulers gave way to great marches and allowed a free election of the president. In the same year martial law ended in Taiwan.
+% ledger: cwd:jkt-hours, cwd:jkt-park, cwd:jkt-kwangju, cwd:mao-228, cwd:jkt-1987, cwd:jkt-tw-martial
+
+\section{Economies with a plan}
+
+By 1950 a third of mankind lived under communist governments. There the state owned the factories, and an office fixed what each of them had to make, and at what price.
+% ledger: cwd:third-mankind, cwd:planlaw, cwd:balances
+
+\begin{definition}[Planned economy]\label{def:g9:how-countries-grew-richer:planned}
+In a \emph{planned economy}\index{planned economy} the state decides what is made, how much of it and at what price. In a \emph{market economy} buyers and sellers decide it by the prices they agree on.
+\end{definition}
+
+At first the plans brought fast growth. The Soviet Union put a large share of its output into mines, dams and steelworks, and millions moved from the villages to the factories. The orders for ever more output also gave work to people who had had none. But from the 1970s growth slowed down more and more. Works were praised for tonnes, not for shoes that fitted. A works that lost money was saved every time. Since prices did not move, only the queue in front of the shop showed what was missing.
+% ledger: cwd:harr-slow, cwd:allen, cwd:plancon, cwd:sbc, cwd:cia77
+
+\omphoto{images/book8/cwd-how-planned-economies-worked-shop.jpg}{0.44\linewidth}{A food shop in East Berlin, December 1976, in a picture of the state news agency.}{Gabriele Senft; Bundesarchiv, Bild 183-R1216-403, CC BY-SA 3.0 Germany.}
+
+Two neighbours can be compared. In 1950 Austria and Czechoslovakia produced about the same per person. In 1989 Austria, with a market economy, produced nearly twice as much as Czechoslovakia, with a planned one. In Soviet towns 86~of 100 families had a refrigerator in 1980. But in 1984 a Soviet citizen consumed only about half as much as a French one. Farm families had small gardens of their own, 3~per cent of the sown land. More than a quarter of the food came from them.
+% ledger: g9:austria-cs, cwd:durables, cwd:percap84, cwd:plots
+
+\section{China opens a door}
+
+China had suffered even more from its plans. The famine of 1959--1961 is told in \cref{ch:g9:cold-war-end}. In 1978 the village of Xiaogang was still hungry. That is why its farmers put their thumbs to the paper with which this chapter began.
+% ledger: cwd:crf-xiaogang
+
+None of them was killed. The leader Deng Xiaoping and his government first allowed such contracts in poor regions only, and later ordered them almost everywhere. A family owed the state a fixed amount and could sell the rest. The state also paid more for grain, and there was more fertiliser. The grain harvest rose from 270~million tonnes in 1978 to 363 in 1984.
+% ledger: cwd:crf-hrs, cwd:crf-topdown, cwd:crf-prices79, cwd:crf-fert, cwd:crf-cereals
+
+Villages opened small factories. In special zones such as Shenzhen foreign firms could build works. Output per person grew by more than 4~per cent a year. In 1981 some 97 of every 100 Chinese lived on less than three dollars a day, and in 1990 it was 83. The Communist Party kept all its power. When students and workers asked for more freedom in 1989, it sent the army.
+% ledger: cwd:crf-tve, cwd:crf-shenzhen, cwd:crf-gdp, cwd:crf-poverty, cwd:crf-spring
+
+\omphoto{images/book8/cwd-crf-zhuhai-1983.jpg}{0.44\linewidth}{Zhuhai, one of the special zones on the coast of China, about 1983.}{Szilas; public domain, via Wikimedia Commons}
+
+\section{Countries that did not grow}
+
+From 1960 to 1973 output per person rose in 41 of 46~African countries. Then growth stopped in many of them. In 1990 a person in Ghana, Senegal or Zaire produced no more than in 1950. Yet Botswana, a dry country with five kilometres of paved road in 1966, grew ten times richer. Diamonds were found there in 1967. But Zambia and Zaire had rich mines too, and they did not grow like this.
+% ledger: g9:growth40, cwd:eco-region, cwd:eco-gdp, cwd:eco-botswana, cwd:eco-zambia
+
+\begin{definition}[Developing country]\label{def:g9:how-countries-grew-richer:developing}
+A \emph{developing country}\index{developing country} is a usual name for a country with a low output per person, where many people live from farming. The word promises that it will grow. Not every one of them did.
+\end{definition}
+
+\begin{debate}[Why did growth stop in so many African countries?]
+\textbf{The governments' own choices.} So said the World Bank's report of 1981, written under Elliot Berg. Ghana's state alone could buy cocoa from the farmers. Between 1963 and 1979 prices in the shops rose 22~times, but the farmer's price only 6~times. So farmers planted something else or smuggled. The harvest fell by more than half. Next door in C\^ote d'Ivoire it rose.
+
+\textbf{The world outside.} So said Africa's heads of state at Lagos in 1980. Colonial rule had exploited Africa, and foreign powers still tried to steer its economies. Prices made on far markets could also ruin a country. Zambia lived from copper, whose mines the state had taken over. When its price collapsed in the 1970s, the whole economy shrank.
+
+\textbf{Rules that bind the rulers.} The economists Acemoglu, Johnson and Robinson asked why Botswana grew and others did not. There, they write, old assemblies held the rulers back. Property was safe, so it was worth while to build something up. Where a ruler could take everything, it was not. Critics answer that about half of Botswana's farm families had no cattle, and little of the growth.
+
+\textbf{Rain and war.} The economist Reginald Green pointed to the drought of 1983, the worst of the century in Ghana. Elsewhere there were \omterm{def:g7:kings-parliaments-europe:civil}{civil wars}.
+
+Each side has facts, and the causes do not exclude each other.
+\end{debate}
+% ledger: cwd:eco-berg, cwd:eco-ghcocoa, cwd:eco-ivory, cwd:eco-lagos, cwd:eco-zambia, cwd:eco-bw-debate, cwd:eco-green
+
+In 1983 Ghana's government changed its course, in return for loans. It paid the farmers more, let its money lose value and dismissed many state workers. The economy grew again, by about 5~per cent a year. The rains had come back as well, and large aid. School and hospital fees rose.
+% ledger: cwd:eco-adjust, cwd:eco-green
+
+\section{Longer lives and more schools}
+
+One thing improved almost everywhere, even where output did not. In Ghana 209 of 1000~children had died before the age of five in 1960. In 1990 it was 128. In South Korea the number fell from 113 to 16. In India a newborn child could expect to live 46~years in 1960 and 59 in 1991. In Africa south of the Sahara 36~children in 100 went to primary school in 1960, and 63 some fifteen years later.
+% ledger: g9:ghana-korea, cwd:me-life, cwd:eco-1960
+
+Since more children lived, the number of people grew from 3~thousand million in 1960 to 5.4 in 1991. In 1968 the American biologist Paul Ehrlich foretold that hundreds of millions would starve in the 1970s. It did not come to this. New sorts of wheat and rice, bred by Norman Borlaug and others, gave far more grain if they had water and fertiliser. In the Indian village of Khandoi a hectare gave 2000~kilograms of wheat instead of 1200. % after1991-ok: kilograms
+% ledger: cwd:gp-world, cwd:gr-ehrlich, cwd:gr-mexico, cwd:gr-khandoi, cwd:gr-gaud
+
+As people grew richer and girls went to school, families became smaller. In South Korea a woman had six children on average in 1960, in 1990 fewer than two. Two governments also used pressure. India had 10.7~million people sterilised between 1975 and 1977, and in some states those who refused lost rations or jobs. China allowed most couples only one child from 1980 and punished those who had more. In 1983 alone 20.7~million people were sterilised there and 14.4~million pregnancies were ended, and many women were forced.
+% ledger: cwd:gp-fertility, cwd:gp-india-emergency, cwd:gp-onechild, cwd:gp-operations, cwd:gp-mosher
+
+Growth had another price as well. For five days in December 1952 coal smoke lay so thick over London that about 4000 people died of it; a later study says \num{12000}. At Minamata in Japan a chemical factory let mercury into the sea, and people who ate the fish fell ill. Countries with a plan did no better. In 1990 two thirds of the river water in Poland was too foul even for machines, and in the Soviet Union the Aral Sea shrank. Britain in 1956 and the United States in 1970 passed laws for cleaner air.
+% ledger: cwd:en-smog, cwd:en-smogdead, cwd:en-minamata, cwd:en-poland, cwd:en-ussr, cwd:en-caa56, cwd:en-uslaw
+
+\section{How do we know?}
+
+Figures of growth are made by people, and some of these people have an interest in them. By the official count Soviet output was 10.8~times as large in 1987 as in 1950. By the count of the American secret service it was 5.8~times. A works was rewarded for a high figure. The Americans had to guess from outside. The village of Xiaogang also gave its own figures. It says that it harvested 66~tonnes in 1979, as much as from 1955 to 1970 together.
+% ledger: cwd:harr-slow, cwd:plancon, cwd:crf-xiaogang
+
+\begin{source}{Some may be richer first}{Deng Xiaoping, speech of 13~December 1978, in the translation of his \emph{Selected Works}}
+% rights: short quotation
+``In economic policy, I think we should allow some regions and enterprises and some workers and peasants to earn more and enjoy more benefits sooner than others, in accordance with their hard work and greater contributions to society. If the standard of living of some people is raised first, this will inevitably be an impressive example to their `neighbours' [\dots].''
+\end{source}
+% ledger: cwd:crf-deng78
+
+Deng speaks to leaders of his own party, a few days before a great meeting. He does not say that the old plan was wrong. He says that a neighbour's success makes people work. The speech shows what he wanted. It does not show who began. In the same month the farmers of Xiaogang acted without asking, and Beijing's decision of December still said that the common farms should remain unchanged.
+% ledger: cwd:crf-deng78, cwd:crf-plenum, cwd:crf-xiaogang
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:g9:how-countries-grew-richer:words}
+Explain: \emph{\omterm{def:g9:how-countries-grew-richer:gdp}{GDP per person}}, \emph{\omterm{def:g9:how-countries-grew-richer:container}{container}}, \emph{\omterm{def:g9:how-countries-grew-richer:planned}{planned economy}}, \emph{inflation}.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g9:how-countries-grew-richer:map}
+Use the map. (a)~Name two green countries in Asia and two in Europe. (b)~On which continent do you see most red? (c)~Which country in southern Africa is green?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g9:how-countries-grew-richer:chart}
+Use the chart. (a)~In about which year did South Korea pass Ghana? (b)~And the Soviet Union? (c)~Which line hardly rises at all?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g9:how-countries-grew-richer:box}
+Why is loading a ship with \omterm{def:g9:how-countries-grew-richer:container}{containers} cheaper than loading it with sacks and barrels? Who gained by it, and who lost?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g9:how-countries-grew-richer:double}
+A quantity that grows by $p$~per cent a year doubles in about $70:p$ years. (a)~How long does it take at 7~per cent, and at 2? (b)~A country grows by 7~per cent for 30~years. How many times as large is its output then?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g9:how-countries-grew-richer:cocoa}
+In Ghana prices in the shops rose 22~times from 1963 to 1979 and the farmer's cocoa price 6~times. (a)~What share of his old purchases could a farmer still pay for with the same harvest? (b)~What would you have done in his place? (c)~What did the state lose by it?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g9:how-countries-grew-richer:queue}
+In a shop with free prices and in one with fixed prices the soap runs short. What happens in each? Who gets the soap?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g9:how-countries-grew-richer:measure}
+Name three things that make a family's life better or worse and do not appear in the \omterm{def:g9:how-countries-grew-richer:gdp}{GDP per person}.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:g9:how-countries-grew-richer:neighbours}
+Historians like to compare neighbours: Austria and Czechoslovakia, Ghana and C\^ote d'Ivoire. What is the advantage? What can such a comparison not prove?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:g9:how-countries-grew-richer:force}
+South Korea and China grew fast under rulers who allowed no free election. ``So growth needs a strong hand.'' Test the sentence with four countries of the chapter.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Ghana and South Korea]\label{pb:g9:how-countries-grew-richer:ghana-korea}
+In 1960 two countries stood close together. Thirty years later they were worlds apart.
+
+\textbf{Document~1. Two countries in figures.}
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}
+ & \multicolumn{2}{c}{Ghana} & \multicolumn{2}{c}{South Korea}\\
+ & 1960 & 1990 & 1960 & 1990\\
+Output per person, dollars of 2011 & 2197 & 1693 & 1548 & \num{13874}\\ % after1991-ok: price base
+Of 100 dollars, spent on machines and buildings & 24 & 14 & 11 & 40\\
+Of 100 dollars, earned by exports & 28 & 17 & 3 & 24\\
+Of 1000 children, dead before the age of five & 209 & 128 & 113 & 16\\
+\end{tabular}
+\end{center}
+% ledger: g9:ghana-korea
+
+\medskip\textbf{Document~2. The World Bank on Ghana's cocoa, 1981.} ``The main reason for this disastrous decline is the heavy `tax' imposed on farmers by Government through the Cocoa Marketing Board's price policies.''
+% rights: one sentence of a report under copyright
+% ledger: cwd:eco-berg, cwd:eco-ghcocoa
+
+\medskip\textbf{Document~3. The heads of state of Africa, Lagos, April 1980.} ``Africa was directly exploited during the colonial period and for the past two decades; this exploitation has been carried out through neo-colonialist external forces which seek to influence the economic policies and directions of African States.''
+% rights: one sentence of an official document
+% ledger: cwd:eco-lagos
+
+\medskip\textbf{Document~4. The American ambassador in South Korea on the year 1964, after its money had been made cheaper.} ``[\dots] reversal of capital flight, record-breaking exports in June, [\dots] leveling off of prices within five weeks, bumper barley harvest [\dots].''
+% rights: US federal document, public domain
+% ledger: cwd:jkt-won
+
+\begin{enumerate}
+  \item Which country was ahead in 1960? In which rows of document~1?
+  \item By how many times did output per person grow in South Korea? What happened in Ghana?
+  \item Which row could explain the difference best? Say how.
+  \item Ghana exported more of its output than South Korea in 1960. Why was this not enough? Think of what it sold.
+  \item Why does document~2 write ``tax'' in quotation marks?
+  \item Who is to blame in document~3? What do its authors not say about themselves?
+  \item South Korea had been a \omterm{def:g8:age-empires:colony}{colony} too, of Japan. What does this mean for document~3?
+  \item Document~4: name two signs of success. Which one has nothing to do with the government?
+  \item ``Ghana chose badly, South Korea chose well.'' Write ten lines: what speaks for this sentence, and what is missing in it?
+\end{enumerate}
+\end{problem}

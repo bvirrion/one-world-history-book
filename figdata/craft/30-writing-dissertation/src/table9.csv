@@ -1,0 +1,100 @@
+id,region,place,lat,lon,miles,answer,search,belief
+1,Java,Anjer,-6.05,105.92,31,none,0,0
+2,Java,Merak,-5.93,106.0,38,none,0,0
+3,Java,St Nicholas Point,-5.88,106.03,44,none,0,0
+4,Java,Chikandie Udik,-6.22,106.35,62,none,0,0
+5,Java,Batavia,-6.13,106.81,94,none,0,0
+6,Java,Serang,-6.12,106.15,48,none,0,0
+7,Java,Buitenzorg,-6.6,106.8,100,none,0,0
+8,Java,Samarang,-6.97,110.42,346,none,0,0
+9,Java,Carimon Java,-5.85,110.42,355,ship,1,1
+10,Java,near Toelong Agong,-8.07,111.9,400,guns,0,0
+11,Java,Sourabaya,-7.25,112.74,507,none,0,0
+12,Java,Probolingo,-7.75,113.22,542,none,0,0
+13,Java,Banjoe Wangi,-8.21,114.37,616,none,0,0
+14,Java,Yugya Karta,-7.8,110.37,357,none,0,0
+15,Sumatra,Telok Betong,-5.45,105.26,44,none,0,0
+16,Sumatra,Katimbang,-5.78,105.6,24,guns,0,0
+17,Sumatra,Palembang,-2.99,104.76,228,none,0,0
+18,Sumatra,Siak,0.8,102.05,519,none,0,0
+19,Sumatra,Deli,3.75,98.68,818,none,0,0
+20,Sumatra,Acheen,5.55,95.32,1073,attack,1,1
+21,Sumatra,Kotta Radja,5.55,95.32,931,none,0,0
+22,Sumatra,Padang,-0.95,100.35,512,none,0,0
+23,Sumatra,Bencoolen,-3.8,102.27,277,none,0,0
+24,Sumatra,Kroe,-5.18,103.93,134,none,0,0
+25,Banca,Minto,-2.06,105.16,284,none,0,0
+26,Banca,Lepa Island,-2.95,106.8,242,ship,0,1
+27,Billiton,Tanjong Pandang,-2.74,107.63,277,none,0,0
+28,Straits,Singapore,1.295,103.85,522,ship,1,1
+29,Straits,Selangore,3.34,101.25,715,none,0,0
+30,Straits,Perak,4.85,100.73,770,guns,0,1
+31,Straits,Penang,5.42,100.34,868,guns,0,1
+32,Siam,Bangkok,13.75,100.5,1413,none,0,0
+33,Cochin China,Cape St James,10.32,107.1,1138,none,0,0
+34,Cochin China,Saigon,10.78,106.7,1164,none,0,0
+35,Borneo,Martapoera,-3.41,114.85,684,none,0,0
+36,Borneo,Bandjermasin,-3.32,114.59,666,none,0,0
+37,Borneo,Jampaga,,,583,none,0,0
+38,Borneo,Soekadana,-1.23,109.95,461,none,0,0
+39,Borneo,Pontianak,-0.02,109.33,493,none,0,0
+40,Borneo,Labuan,5.28,115.24,1037,none,0,0
+41,Borneo,Banguey Island,7.1,117.1,1235,guns,0,0
+42,Borneo,Elopura,5.84,118.1,1210,guns,0,0
+43,Borneo,St Lucia Bay,4.0,117.85,1116,attack,1,1
+44,Borneo,Samarinda,-0.5,117.15,911,none,0,0
+45,Philippines,Palawan,9.7,118.7,1450,none,0,0
+46,Philippines,Manila,14.6,120.98,1804,ship,1,1
+47,Celebes,Manado,1.5,124.78,1435,none,0,0
+48,Celebes,Macassar,-5.14,119.41,969,unknown,1,0
+49,Celebes,Lombock,-8.6,116.1,790,none,0,0
+50,Celebes,Timor,-10.17,123.6,1351,unknown,1,0
+51,New Guinea,Salwatty Island,-1.1,130.9,1800,none,0,0
+52,New Guinea,Dorey,-0.86,134.08,2014,guns,0,0
+53,Australia,Perth,-31.95,115.86,1902,guns,0,0
+54,Australia,Geraldton,-28.77,114.61,1675,guns,0,0
+55,Australia,Cossack,-20.68,117.19,1286,guns,0,0
+56,Australia,Victoria Plains,-30.9,116.4,1700,guns,0,0
+57,Australia,Alice Springs,-23.68,133.62,2233,guns,0,0
+58,Australia,Undoolga,-23.7,134.0,2250,guns,0,0
+59,Australia,Daly Waters,-16.3,133.42,2023,blasting,0,0
+60,Australia,Elsey Creek,-15.17,133.38,2003,blasting,0,0
+61,Burma,Mergui,12.44,98.6,1366,none,0,0
+62,Burma,Tavoy,14.08,98.2,1478,ship,1,1
+63,Nicobar,Nicobar Islands,8.0,93.5,1299,guns,0,0
+64,Andaman,Port Blair,11.67,92.74,1500,ship,1,1
+65,Ceylon,Dutch Bay,8.25,79.75,2058,none,0,0
+66,Ceylon,Hambantota,6.12,81.12,1866,none,0,0
+67,Ceylon,Tissa Maha Rama,6.28,81.29,1870,none,0,0
+68,Ceylon,North Namona Koolie,6.9,81.05,1904,volcano or guns,0,1
+69,Ceylon,Tumpalancholai,7.55,81.35,1893,blasting,0,0
+70,Ceylon,Mulliyavalai,9.2,80.78,1996,guns,0,0
+71,Ceylon,Rambodde,7.05,80.7,1888,guns,0,0
+72,Ceylon,Madulsima,7.05,81.17,1902,guns,0,1
+73,Ceylon,Batticaloa,7.72,81.7,1888,thunder,0,1
+74,Ceylon,Kalmunai,7.41,81.83,1877,guns,0,1
+75,Ceylon,Kokkulai,8.98,80.95,1980,guns,0,0
+76,Ceylon,Chemmalai,9.1,80.87,1980,guns,0,0
+77,Ceylon,Kotinalie Valley,7.0,80.6,1928,none,0,0
+78,Ceylon,Bogawantalawa,6.8,80.68,1911,blasting,0,0
+79,Ceylon,Galle,6.03,80.22,1932,none,0,0
+80,Ceylon,Mannar,8.98,79.9,2047,guns,0,0
+81,Ceylon,Kotaimunai,7.72,81.68,1900,guns,0,0
+82,Ceylon,Lunugala,7.05,81.2,1889,guns,0,0
+83,Chagos,Diego Garcia,-7.3,72.4,2267,ship,1,1
+84,Rodriguez,Rodriguez,-19.7,63.42,2968,guns,0,0
+85,at sea,Wm H Besse,-6.0,106.0,40,guns,0,0
+86,at sea,Charles Bal,-6.2,105.6,11,none,0,0
+87,at sea,Borjild,-5.95,106.5,75,none,0,0
+88,at sea,Anerley,-4.0,106.5,170,guns,0,0
+89,at sea,Ship off Lepa Island,-3.0,106.7,230,none,0,0
+90,at sea,Airlie,-0.5,105.9,390,guns,0,0
+91,at sea,Ida,2.7,108.2,622,none,0,0
+92,at sea,Magpie,5.87,118.37,1227,guns,0,0
+93,at sea,Charlotte,-10.0,107.3,290,none,0,0
+94,at sea,Adriatic,-10.0,105.0,265,none,0,0
+95,at sea,Jonc,-6.26,91.5,968,none,0,0
+96,at sea,Catherine,-7.76,87.05,1280,none,0,0
+97,at sea,Brani,-2.32,92.23,944,thunder,0,0
+98,at sea,Lennox Castle,0.0,91.38,1060,none,0,0
+99,at sea,Barbarossa,-2.15,93.05,900,guns,0,0

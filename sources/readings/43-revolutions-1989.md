@@ -1,0 +1,20 @@
+# Readings: chapter 43 of Book 8, the revolutions of 1989 (opened 2026-12-24)
+
+| Account | Position | Read as | What it claims | What the chapter does with it |
+|---|---|---|---|---|
+| G. Weigel, "The John Paul II difference in 1989", First Things, 2014, https://firstthings.com/the-catholic-difference/ | conservative Catholic, biographer of the pope | full text | a revolution of conscience explains the lack of bloodshed; Reagan and dissidents too; economy and Gorbachev count but do not suffice | second answer of the debate, with its best facts; part of the third |
+| S. Kotkin with J. Gross, *Uncivil Society*, 2010 | historians of communism, sceptical of the dissidents' version | publisher's summary only | bankruptcy of the ruling class; political bank runs | first answer; marked in the ledger as a summary |
+| M. Gehler, "Die Umsturzbewegungen 1989", APuZ 41-42/2004 | political historian, German federal agency | full text | Gorbachev indispensable; country by country; Garton Ash's refolution; television | fourth answer; dates of Hungary and Czechoslovakia; definition |
+| D. Lipton and J. Sachs, Brookings Papers 1990:1 | market economists, advisers of the Polish government | main parts and tables | why prices must be freed at once; debts | paragraphs on money and on the jump; chart of prices |
+| G. Akerlof, A. Rose, J. Yellen, H. Hessenius, Brookings Papers 1991:1 | mainstream economists, for wage subsidies | main parts | the slump after the currency union came from wages above productivity | "What it cost"; exercise on the rate |
+| National Security Archive, briefing books 22, 42, 141, 290, 293, 490, 613 | research institute, critical of official versions | introductions and ten documents in translation | contingency of 9 November; caution of Washington; assurances about NATO | source read closely, documents of the problem, objection to the western answer |
+| S. Pifer, Brookings, 2014 | former American diplomat | full text | no pledge about NATO's enlargement | second side of the NATO box |
+| US State Department, *Milestones*; Library of Congress, country studies of Poland, Germany, Bulgaria | United States government | full pages | narrative | dates and figures |
+| Chronik der Mauer (Potsdam) | German research institute | months of 1989 | day by day | leavers, 9 November |
+| W. Schneider in GHDI | East German author, 1990 | full text | Leipzig, 9 October | Leipzig paragraph |
+| European Court of Human Rights, 33810/07 | court | facts and extracts of the reasons | inquiry into December 1989 not effective | box on Romania's dead |
+| Human Rights Watch, World Report 1990 | human rights organisation | Romania, Bulgaria | elections, miners, intimidation | paragraphs on Bulgaria and Romania |
+
+**Checked against slant.** The sentences around each quotation were read again: Thatcher asked that this part of the talk not be recorded, and welcomed the changes inside the countries (both printed); the archive that calls Washington careful in 1989 also says that it had paid and equipped Solidarity in the 1980s (both printed); unions as well as the rate pushed eastern wages up (printed); Solidarity arranged Jaruzelski's election (printed); Bulgaria's election was called free and also marked by intimidation (both printed).
+**Differing figures.** Round table signed on 5 April (NSA) or 6 April (Library of Congress): "early April". East Berlin, 4 November: 250,000 to 500,000 (Chronik), over a million (Library of Congress). Romania: 1,165 (institute), over 1,000 (Gehler), over 1,200 (prosecutor, 2008). The Chronik's monthly numbers are worded as people who "manage to flee", but their sum is the total of all migrants of 1989 (344,000, Akerlof and others); the chart says "with or without permission".
+**Not found or not used:** the books of Kotkin, Garton Ash and Sarotte (not open); a page on Albania 1990-91; the "Sinatra doctrine" (no source could be opened, so it is not printed); the first reports of tens of thousands of dead in Romania (no source opened).

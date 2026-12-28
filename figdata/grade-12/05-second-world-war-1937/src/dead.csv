@@ -1,0 +1,11 @@
+country,military,civilian,low,high,ledger
+Soviet Union,8.7,17.9,,,war:eu-dead-su
+China,,,12.8,20,war:cn-total
+Germany,5.18,1.17,,,war:eu-dead-de
+Poland,0.3,5.7,,,war:eu-dead-pl
+Japan,2.3,,,,war:jp-military-dead
+Yugoslavia,,,1.014,1.706,war:end-yu-range
+Hungary,0.36,0.59,,,war:eu-dead-hu
+France,0.21,0.15,,,war:eu-dead-fr
+Britain,0.27,0.06,,,war:eu-dead-uk
+Italy,0.24,0.06,,,war:eu-dead-it

@@ -1,0 +1,367 @@
+% Book 5, chapter 39. Written by 5A (lent by 5B), 2026-12-24.
+\chapter{Farming, food and enclosure}\label{ch:emo:farming-food-enclosure}
+
+In March 1766 the king of Great Britain gave his assent to a law about six hundred acres of fields near York. The village of Stillington had ploughed them in strips and grazed them in \omterm{def:emo:farming-food-enclosure:enclosure}{common}. Now they would be measured, divided and hedged. The owners of 60~acres had said no, and nobody had come to London to speak for them. Among those who asked for the law was the vicar, Laurence Sterne, who was also a famous novelist.
+% ledger: emo:far-stillington
+
+Thousands of villages went through something like this. Over the same three centuries English fields came to \omterm{def:emo:farming-food-enclosure:yield}{yield} nearly twice as much, and fewer hands were needed for it. This chapter asks how these two things were connected, who gained and who lost, and what a hungry town did when bread was dear.
+% ledger: emo:far-stillington, emo:far-acts, emo:far-y1550, emo:far-y1700, emo:far-sector
+
+\begin{recall}
+Book~4 described \emph{open fields}: long strips, scattered and unfenced, on which everybody's animals grazed after the harvest. Most farms left a third of the land \emph{fallow}, ploughed but unsown, to rest. In this book, \cref{ch:emo:columbian-exchange} followed maize and the potato, \cref{ch:emo:russia-poland} described farming by labour service in eastern Europe, and \cref{ch:emo:absolutism-limits} the French famines of 1693 and 1709.
+\end{recall}
+
+\begin{chronology}{Fields, laws and bread, 1489--1801}
+\event{1489}{First English law against \omterm{def:emo:farming-food-enclosure:enclosure}{enclosure}.}
+\event{1645}{Weston prints his report on farming in Brabant and Flanders.}
+\event{1689}{England pays a bounty on exported grain.}
+\event{1709}{First of the modern \omterm{def:emo:farming-food-enclosure:enclosure}{enclosure} acts.}
+\event{1731}{Tull publishes \emph{Horse-hoeing Husbandry}.}
+\event{1763}{France frees the grain trade inside the kingdom.}
+\event{1766}{Bread riots in England.}
+\event{1774}{Turgot frees the French grain trade again.}
+\event{1775}{Riots in the markets round Paris.}
+\event{1801}{General \omterm{def:emo:farming-food-enclosure:enclosure}{Enclosure} Act in Britain.}
+\end{chronology}
+% ledger: emo:far-tudor, emo:far-weston, emo:far-cornlaw, emo:far-acts, emo:far-tull, emo:far-turgot, emo:far-1766, emo:far-flourwar
+
+\section{What people ate}
+
+Most of what Europeans ate was grain. It came as bread, as porridge or as beer. The economist Robert Allen put together the food of a well-paid workman for his study of wages. The man gets half a kilogram of bread a day and half a litre of beer, beans, some meat, a little butter and cheese, and an egg a week. Of his \num{1941}~calories, bread gives 63~per~cent. In Poland and Germany the bread was of rye, in Spain and Italy of wheat; in the south oil and wine took the place of butter and beer.
+% ledger: emo:far-basket
+
+Many people ate less well than this. \omterm{def:emo:farming-food-enclosure:enclosure}{Common} people in Scotland lived on oatmeal, wrote Adam Smith in 1776, those of England on wheat bread. He thought that food had improved in his century. Potatoes now cost less than half what they had cost thirty or forty years earlier, and turnips, carrots and cabbages, once dug with the spade in gardens, were grown in fields with the plough.
+% ledger: emo:far-scots
+
+A diet like this has one weakness. Suppose that bread takes a third of what a family spends, and its price doubles. It now takes two thirds. Therefore the price of grain was not only a matter for farmers and merchants. Kings, judges and rioters all had views on it.
+% ledger: emo:far-basket
+
+\section{More from the same field}
+
+\begin{definition}[Yield]\label{def:emo:farming-food-enclosure:yield}
+The \emph{yield}\index{yield (of a crop)} of a field is the amount harvested from a given area. It is called \emph{net} when the seed for the next year has been taken off.
+\end{definition}
+
+\begin{omchart}{Net yields of wheat and barley in England, 1270s--1690s, in bushels an acre; averages of ten years. The medieval figures come from the accounts of manors, the later ones from lists of goods made at a death, so the two halves are not of one kind. No figures exist for the years between 1492 and 1553.}{Broadberry, Campbell, Klein, Overton and van Leeuwen, 2010, table 2}
+\begin{tikzpicture}\begin{axis}[omtime, width=0.88\linewidth, height=0.42\linewidth, xmin=1260, xmax=1705, ymin=0, ymax=18, ytick={0,3,6,9,12,15,18}, xtick={1300,1400,1500,1600,1700}, ylabel={bushels an acre}, legend pos=north west, legend style={font=\footnotesize}]
+\addplot[thick, omThm, mark=*, mark size=1.4pt] table[x=year, y=wheat] {figdata/early-modern/39-farming-food-enclosure/out/yields.csv};
+\addplot[thick, omDef, mark=square*, mark size=1.4pt] table[x=year, y=barley] {figdata/early-modern/39-farming-food-enclosure/out/yields.csv};
+\legend{wheat, barley}
+\end{axis}\end{tikzpicture}
+\end{omchart}
+% ledger: emo:far-y1270, emo:far-y1300, emo:far-y1350, emo:far-y1400, emo:far-y1450, emo:far-y1550, emo:far-y1600, emo:far-y1650, emo:far-y1700, emo:far-invgap
+
+\begin{measure}[What is a bushel an acre?]
+A bushel is a measure of volume, about 36~litres. A bushel of wheat weighs some 60~pounds, or 27~kilograms, and an acre is 0.4~hectare. One bushel an acre is therefore about 68~kilograms a hectare. English wheat fields gave about 610~kilograms a hectare in the 1550s and \num{1070} in the 1690s, seed not counted.
+\end{measure}
+% ledger: emo:far-bushel, emo:far-y1550, emo:far-y1700
+
+The rise was slow, and there was no single invention behind it. In the Low Countries farmers grew clover and turnips in their fields when most of Europe did not. Sir Richard Weston saw this in Brabant and Flanders, and his report was printed in 1645. Clover is a \emph{legume}, like peas and beans: the bacteria at its roots take nitrogen from the air and leave some of it in the soil, where the next crop finds it. Nobody knew this then. Farmers saw only that wheat grew well after clover. Turnips fed sheep and cattle in winter, and because they were hoed they also cleaned the field of weeds.
+% ledger: emo:far-weston, emo:far-nitrogen, emo:far-norfolkcourse
+
+The new plants moved from farm to farm over a century. In 1680 about one East Anglian farmer in ten grew clover, and one in ten turnips. Thirty years later half of them had turnips. Not before the eighteenth century did they join both into the \emph{Norfolk course}: turnips, barley, clover, wheat, and no fallow at all. Other farmers changed over whole fields from corn to grass for decades and back again.
+% ledger: emo:far-inventories, emo:far-convertible
+
+\begin{definition}[Convertible husbandry]\label{def:emo:farming-food-enclosure:convertible}
+In \emph{convertible husbandry}\index{convertible husbandry} the same land is ploughed for some years, then laid down to grass for many, and then ploughed again. The grass stores up fertility for the corn.
+\end{definition}
+
+\omphoto{images/book5/emo-farming-food-enclosure-drill.jpg}{0.36\linewidth}{Jethro Tull's seed drill, plate~IV of his book in the edition of 1762.}{Wikimedia \omterm{def:emo:farming-food-enclosure:enclosure}{Commons}, public domain}
+% ledger: emo:far-drill
+
+Some improvers became famous. Jethro Tull, a lawyer who had turned farmer, built a machine about 1701 that dropped seed in rows, so that a horse could hoe between them. He was right about hoeing and wrong about the reason: he believed that plants eat small grains of earth. Lord Townshend was called ``Turnip'' Townshend. Robert Bakewell bred a new race of sheep. But the \omterm{def:emo:farming-food-enclosure:yield}{yields} on the chart had risen most before these men were at work. Robert Allen tested the soil chemistry with a model. In districts of ploughland, he found, peas, beans and clover explain about half of the rise, and their full effect took 150 to 200~years. Better seed and better drains may account for much of the rest.
+% ledger: emo:far-tull, emo:far-townshend, emo:far-nitrogen, emo:far-y1650, emo:far-y1700
+
+\omrecon{images/book5/ai/emo-farming-food-enclosure-hoeing.jpg}{0.78\linewidth}{Hoeing turnips in Norfolk about 1770.}
+% ledger: emo:far-norfolkcourse
+
+More grain from an acre is one gain. More from each worker is another, and for a country it matters even more, because it decides how many people can do something else. In 1500 about three quarters of the people in most of Europe lived from farming. In 1750 it was 45~per~cent in England and 42 in the Netherlands, against 61 in France and 59 in Italy.
+% ledger: emo:far-sector
+
+\begin{omchart}{Output of each farm worker in six countries, 1500--1800; England in 1500 is 1. The figures are calculated from population, wages and prices and not from farm accounts. Those for Poland are the least reliable. ``Belgium'' and ``Poland'' mean the later countries.}{Allen, 2000, table 8}
+\begin{tikzpicture}\begin{axis}[omtime, width=0.92\linewidth, height=0.46\linewidth, xmin=1490, xmax=1880, ymin=0.4, ymax=1.7, ytick={0.4,0.6,0.8,1.0,1.2,1.4,1.6}, xtick={1500,1600,1700,1800}, ylabel={England in 1500 = 1}]
+\addplot[thick, omThm, mark=*, mark size=1.3pt] table[x=year, y=england] {figdata/early-modern/39-farming-food-enclosure/out/workers.csv} node[pos=1, right, font=\footnotesize, yshift=-6pt] {England};
+\addplot[thick, omDef, mark=square*, mark size=1.3pt] table[x=year, y=netherlands] {figdata/early-modern/39-farming-food-enclosure/out/workers.csv} node[pos=1, right, font=\footnotesize, yshift=5pt] {Netherlands};
+\addplot[thick, omMeth, mark=triangle*, mark size=1.6pt] table[x=year, y=belgium] {figdata/early-modern/39-farming-food-enclosure/out/workers.csv} node[pos=1, right, font=\footnotesize, yshift=3pt] {Belgium};
+\addplot[thick, omProp, mark=diamond*, mark size=1.6pt] table[x=year, y=france] {figdata/early-modern/39-farming-food-enclosure/out/workers.csv} node[pos=1, right, font=\footnotesize] {France};
+\addplot[thick, black!70, densely dashed, mark=o, mark size=1.4pt] table[x=year, y=italy] {figdata/early-modern/39-farming-food-enclosure/out/workers.csv} node[pos=1, right, font=\footnotesize] {Italy};
+\addplot[thick, black!45, mark=x, mark size=2pt] table[x=year, y=poland] {figdata/early-modern/39-farming-food-enclosure/out/workers.csv} node[pos=1, right, font=\footnotesize, yshift=-5pt] {Poland};
+\end{axis}\end{tikzpicture}
+\end{omchart}
+% ledger: emo:far-w1500, emo:far-w1600, emo:far-w1700, emo:far-w1750, emo:far-w1800, emo:far-sector
+
+Around 1600 the English farm worker was no better than the others. By 1750 he produced twice as much as in 1600. The Dutch had gone a similar way. In what is now Belgium output per worker was highest of all in 1500, and then fell a little. In Italy a growing population shared the same land, and each worker had less. Poland is a surprise: serfs who worked under compulsion on large estates turned out about as much as free English farmers had in 1500. There was much land for each of them.
+% ledger: emo:far-w1600, emo:far-w1750, emo:far-w1500, emo:far-w1800, emo:far-sector
+
+\section{The end of the open fields}
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\scriptsize, x=1.15cm, y=0.95cm]
+% before
+\begin{scope}
+\node at (3,6.35) {\textbf{Before}};
+\foreach \x/\y in {0/3.1,3.1/3.1}{\foreach \i in {0,...,8}{\pgfmathsetmacro{\s}{mod(\i*4+\x,3)<1 ? 70 : 12}\fill[omThm!\s] (\x+0.31*\i,\y) rectangle +(0.31,2.8);\draw[black!45, line width=0.3pt] (\x+0.31*\i,\y) rectangle +(0.31,2.8);}}
+\foreach \i in {0,...,8}{\pgfmathsetmacro{\s}{mod(\i*4,3)<1 && \i>1 ? 70 : 12}\fill[omThm!\s] (0,0.1+0.28*\i) rectangle +(2.8,0.28);\draw[black!45, line width=0.3pt] (0,0.1+0.28*\i) rectangle +(2.8,0.28);}
+\fill[omMeth!30] (3.1,0.1) rectangle (5.9,1.7); \node[align=center] at (4.5,0.9) {common:\\ grass, furze, turf};
+\fill[black!55] (3.3,2.0) rectangle +(0.22,0.18) (3.7,2.3) rectangle +(0.22,0.18) (4.1,2.0) rectangle +(0.22,0.18) (4.5,2.3) rectangle +(0.22,0.18) (4.9,2.0) rectangle +(0.22,0.18) (5.3,2.3) rectangle +(0.3,0.3);
+\node[fill=white, inner sep=1pt] at (1.4,4.5) {wheat field}; \node[fill=white, inner sep=1pt] at (4.5,4.5) {barley field}; \node[fill=white, inner sep=1pt] at (1.4,1.35) {fallow};
+\draw[thick] (-0.05,0.05) rectangle (5.95,5.95);
+\end{scope}
+% after
+\begin{scope}[xshift=7.6cm]
+\node at (3,6.35) {\textbf{After}};
+\fill[omThm!70] (0,2.7) rectangle (3.4,5.9);
+\fill[omProp!35] (3.4,3.6) rectangle (5.9,5.9);
+\fill[omDef!25] (0,0.1) rectangle (2.9,2.7);
+\fill[omExo!25] (2.9,0.1) rectangle (4.6,1.7);
+\fill[omMeth!30] (4.6,0.1) rectangle (5.9,1.0);
+\fill[omThm!12] (4.6,1.0) rectangle (5.9,1.7);
+\draw[thick, omMeth!70!black] (0,2.7)--(2.9,2.7) (3.4,2.7)--(3.4,5.9) (3.4,3.6)--(5.9,3.6) (2.9,0.1)--(2.9,2.7) (4.6,0.1)--(4.6,1.7) (2.9,1.7)--(5.9,1.7) (4.6,1.0)--(5.9,1.0) (1.7,2.7)--(1.7,5.9) (0,4.3)--(3.4,4.3) (4.6,3.6)--(4.6,5.9) (0,1.4)--(2.9,1.4);
+\fill[black!55] (3.3,2.0) rectangle +(0.22,0.18) (3.7,2.3) rectangle +(0.22,0.18) (4.1,2.0) rectangle +(0.22,0.18) (4.5,2.3) rectangle +(0.22,0.18) (4.9,2.0) rectangle +(0.22,0.18) (5.3,2.3) rectangle +(0.3,0.3) (1.0,3.6) rectangle +(0.26,0.22) (5.1,4.7) rectangle +(0.26,0.22);
+\node[fill=white, inner sep=1pt] at (1.7,5.1) {largest owner}; \node[fill=white, inner sep=1pt, align=center] at (4.65,5.4) {tithe owner}; \node[fill=white, inner sep=1pt] at (1.4,0.7) {second owner}; \node[fill=white, inner sep=1pt] at (3.75,0.9) {farmer}; \node[fill=white, inner sep=1pt] at (5.25,1.35) {cottager}; \node[fill=white, inner sep=1pt] at (5.25,0.5) {fuel plot};
+\draw[thick] (-0.05,0.05) rectangle (5.95,5.95);
+\end{scope}
+\end{tikzpicture}\par\smallskip
+{\small An invented village before and after an \omterm{def:emo:farming-food-enclosure:enclosure}{enclosure}. The dark strips on the left all belong to the largest owner; on the right he has them in one block, and hedges run between the farms. The \omterm{def:emo:farming-food-enclosure:enclosure}{common} has been shared out among those who could prove a right.}
+\end{omfigure}
+% ledger: emo:far-rights, emo:far-barton, emo:far-boardpoor
+
+\begin{definition}[Common, enclosure]\label{def:emo:farming-food-enclosure:enclosure}
+A \emph{common}\index{common (land)} is land with an owner on which other people hold rights, such as grazing a cow or cutting fuel. \emph{Enclosure}\index{enclosure} is the end of such rights: scattered strips and commons become separate fields, each with one user, and usually with a hedge.
+\end{definition}
+% ledger: emo:far-rights
+
+A right of \omterm{def:emo:farming-food-enclosure:enclosure}{common} was worth money. A cow gave milk, a calf to sell and dung. Writers of the time valued her at up to half a labourer's yearly wage. The \omterm{def:emo:farming-food-enclosure:enclosure}{common} also gave turf and furze for the fire, bracken, clay and sand. In exchange, all had to keep to the same calendar. A man who wanted turnips on his strip had to persuade his neighbours, for after the harvest their sheep would be on it.
+% ledger: emo:far-cow, emo:far-rights, emo:far-heldmech
+
+\omphoto{images/book5/emo-farming-food-enclosure-ridge.jpg}{0.72\linewidth}{Ridges of old open-field strips under the grass at Cold Newton, Leicestershire, in 2011.}{Matt Neale, Wikimedia \omterm{def:emo:farming-food-enclosure:enclosure}{Commons}, CC~BY-SA~2.0}
+% ledger: emo:far-ridge
+
+\subsection{Three kinds of enclosure}
+
+The first \omterm{def:emo:farming-food-enclosure:enclosure}{enclosures} were often made by one lord. Between 1450 and 1525 about a tenth of the villages in the English midlands disappeared, and sheep grazed where people had ploughed. Parliament passed laws against this from 1489, and the king's courts began to protect small tenants. In the seventeenth century neighbours mostly agreed among themselves. At Bishop Auckland in 1671 the three \omterm{def:emo:farming-food-enclosure:enclosure}{common} fields were divided by consent, and when some went back on their word a court held them to it.
+% ledger: emo:far-tudor, emo:far-auckland
+
+The third kind needed a law for each village. The first came in 1709, and by 1765--1785 parliament passed 47 of them a year. A notice hung on the church door for three Sundays. The owners of about three quarters or four fifths of the land, counted by value and not by heads, had to agree. The rest could then be overruled. Commissioners measured the land, heard every claim, and read out their award in public. In all, the acts of 1709--1869 covered 4.8~million of England's 37~million acres. Much of the remainder had been enclosed before without any act.
+% ledger: emo:far-acts, emo:far-procedure, emo:far-heldmech
+
+\begin{ommap}{Places of this chapter, on the approximate borders of 1766. Blue: Great Britain. Orange: France. Green: the Dutch Republic.}{Natural Earth; Cliopatria; places after the sources of the chapter}
+  \input{figdata/early-modern/39-farming-food-enclosure/out/farming.tex}
+  \place{-1.09}{54.13}{right}{Stillington}
+  \place{-0.44}{53.69}{right}{Barton}
+  \place{-0.54}{52.35}{left}{Raunds}
+  \place{-1.68}{54.66}{left}{Bishop Auckland}
+  \place{1.0}{52.65}{above}{Norfolk}
+  \place{-2.24}{51.86}{left}{Gloucester}
+  \place{-1.12}{51.6}{below}{Tull's farm}
+  \place{2.35}{48.86}{right}{Paris}
+  \place{2.13}{48.8}{left}{Versailles}
+  \place{1.6}{48.1}{below}{Beauce}
+  \place{3.33}{46.57}{right}{Moulins}
+  \place{4.4}{51.0}{right}{Brabant}
+  \place{5.04}{47.32}{right}{Dijon}
+\end{ommap}
+% ledger: emo:far-stillington, emo:far-barton, emo:far-raunds, emo:far-auckland, emo:far-tull, emo:far-france, emo:far-weston
+
+\subsection{Who gained and who lost}
+
+Large owners usually gained. They received their land in one piece, and tenants paid higher rents for it. Those who held the \emph{tithe}, a tenth of the harvest, first due to the Church and by now often to private owners, often got land instead, and a good deal of it. At Barton on the Humber three families owned 63~per~cent of the parish afterwards.
+% ledger: emo:far-barton, emo:far-allen
+
+A small owner got his share too, but the bill came with it. The acts, the surveyor and the hedges cost at least 12~pounds an acre on average. For a farm of twenty acres this could be 240~pounds, almost five years' income. Many sold. In a sample of Northamptonshire parishes the number of small owners fell by a fifth after \omterm{def:emo:farming-food-enclosure:enclosure}{enclosure}, and in others nearby it did not fall. Over the whole century small farmers disappeared from the open villages too, as the historian Robert Allen finds: great landowners bought them out, or stopped renewing their long leases.
+% ledger: emo:far-cost, emo:far-neeson, emo:far-chambers
+
+Those who had used the \omterm{def:emo:farming-food-enclosure:enclosure}{common} only by custom had nothing to show to the commissioners. Some villages looked after them. At Brancaster in Norfolk the cottagers kept a \omterm{def:emo:farming-food-enclosure:enclosure}{common} of their own, and a survey called them ``very well off''. At Ludham, enclosed in 1801, the poor were left ``destitute'', and there were many cows before and few after. By one modern estimate a labourer who lost his cow lost about seven weeks' wages a year. How many had a cow to lose is debated. In the villages of the south-east midlands that Leigh Shaw-Taylor studied, about 85~per~cent of the labourers had no \omterm{def:emo:farming-food-enclosure:enclosure}{common} rights at the end of the eighteenth century.
+% ledger: emo:far-neeson, emo:far-boardpoor, emo:far-cow, emo:far-85
+
+\begin{debate}[What did enclosure do?]
+\textbf{It raised the harvest.} Arthur Young said so in the 1770s. Leander Heldring, James Robinson and Sebastian Vollmer studied returns of the 1830s for thousands of parishes. Where parliament had enclosed, they estimate, the wheat \omterm{def:emo:farming-food-enclosure:yield}{yield} was 45~per~cent higher because of it, and land was less equally shared. A simple comparison shows only 3~per~cent. They think that it misleads, because the villages with the least to gain had enclosed early and stand in the other group. \textbf{It raised rents more than harvests.} Robert Allen found equal \omterm{def:emo:farming-food-enclosure:yield}{yields} in open and enclosed villages on light soils, a tenth more in pasture districts and a quarter more on heavy clay, where drains were needed. Family farmers in open fields, he writes, had made most of the progress already, though the enclosed villages took up drains and new rotations sooner. The gain in rent was partly income moved from farmers to landlords. \textbf{It paid, but a little.} For Gregory Clark open fields lasted because \omterm{def:emo:farming-food-enclosure:enclosure}{enclosure} was not worth its cost before 1750. Then prices changed, and owners answered quickly to a modest profit.\par
+\textbf{Robbery or law?} Karl Marx called the acts a form of robbery, and E.~P. Thompson wrote of ``class robbery'' under fair rules made by owners. Other historians, among them W.~E. Tate and G.~E. Mingay, read hundreds of awards and found careful men who kept to the law. Both can be right about the facts. The commissioners paid for legal rights, and what was only a custom was not one.
+% ledger: emo:far-e7, emo:far-e6, emo:far-allen, emo:far-allennew, emo:far-clark, emo:far-marx, emo:far-neeson, emo:far-norfolkcourse
+\end{debate}
+
+\begin{omchart}{How much did enclosure raise the yield of wheat? Seven answers, in per cent. For McCloskey, who gives 10 to 13, the middle is drawn.}{table in Heldring, Robinson and Vollmer, 2022}
+\begin{tikzpicture}\begin{axis}[omrecord, xbar, bar width=7pt, width=0.62\linewidth, height=0.44\linewidth, xmin=0, xmax=75, ymin=0.4, ymax=7.6, ytick={1,2,3,4,5,6,7}, yticklabels={{Allen, 1992: returns of 1801},{Heldring and others: simple comparison},{Allen, 1982: Young's farms},{McCloskey, 1989},{Turner, 1980},{Heldring and others: full estimate},{Reports of 1807--1813: six places}}, yticklabel style={font=\footnotesize}, xlabel={per cent}, nodes near coords, nodes near coords style={font=\footnotesize}]
+\addplot[fill=omDef!60, draw=omDef] table[y=row, x=rise] {figdata/early-modern/39-farming-food-enclosure/out/effect.csv};
+\end{axis}\end{tikzpicture}
+\end{omchart}
+% ledger: emo:far-e1, emo:far-e2, emo:far-e3, emo:far-e4, emo:far-e5, emo:far-e6, emo:far-e7
+
+\section{Other ways to farm}
+
+English \omterm{def:emo:farming-food-enclosure:enclosure}{enclosure} was one road among several. In France the great wheat plains stayed open. Arthur Young rode through the Beauce, south of Paris, in 1787 and noted good soil, ``but the management all fallow''. North of Moulins the land was enclosed, and the farmers were poor all the same. They were \emph{m\'etayers}, sharecroppers: the owner gave the land, seed and cattle, and took half the harvest. Smith explained why this held farming back. A man who gives away half of the extra harvest has little reason to spend his own savings on the field.
+% ledger: emo:far-w1500, emo:far-france, emo:far-metayer
+
+A hedge alone, then, did not make a rich harvest, and an open field did not prevent one. East of the Elbe serfs owed their lords days of labour, as \cref{ch:emo:russia-poland} tells. The dense farming of the Yangzi delta and of Japan is described in \cref{ch:emo:chinas-economy-population,ch:emo:tokugawa-japan}.
+% ledger: emo:far-france, emo:far-sector
+
+\section{Who sets the price of bread?}
+
+\subsection{Rules for the market}
+
+Grain was not a good like others. By the French rules of 1770 it could be bought and sold only at the public market, and dealers had to be entered in a register of the police. Local officials went further and stopped grain from leaving their province. In England dealers who bought up corn to sell it later could be prosecuted as engrossers.
+% ledger: emo:far-rules, emo:far-engross
+
+From 1689 England looked after its farmers as well. Merchants who exported grain received a bounty, and imported grain paid a duty. Exports reached 1.7~million quarters in 1750, and the state had paid 1.5~million pounds in bounties in eleven years. Smith disliked the bounty; Malthus later thought that it had enlarged the ploughland. After that exports fell. A law of 1773 let in foreign wheat almost free once the price was high.
+% ledger: emo:far-cornlaw, emo:far-smithcorn
+
+\subsection{Freedom and riot}
+
+In France the \emph{physiocrats}\index{physiocrats}, writers around François Quesnay, held that all these rules made scarcity worse. If grain could move freely to where it was dear, no place would starve. The crown tried it in 1763, went back in 1770, and tried again in September 1774 under the minister Turgot. The banker Jacques Necker wrote against this policy in 1775. The harvest of that year was poor. In April 1775 there were riots at Dijon. In early May crowds appeared in the markets round the capital, in Versailles, and on the third in Paris itself. They broke into bakeries and mills. Some carried flour away; some paid for it, but less than was asked.
+% ledger: emo:far-turgot, emo:far-necker, emo:far-flourwar, emo:far-parisday
+
+The king sent troops, and special courts judged the prisoners without appeal. Two men were hanged. On 11~May people who gave back what they had taken were pardoned, and new gatherings were forbidden on pain of death. Turgot's law stood until he fell in 1776.
+% ledger: emo:far-flourwar, emo:far-hanged, emo:far-turgotfall
+
+England had seen the same in 1766. Clothing workers in Gloucestershire kept grain from leaving the district, made farmers send it to market, and watched over the sales. The sheriff of the county reported acts of violence, but also ``courage, prudence, justice''. The government sent special judges in order to make examples. Of the prisoners held at Gloucester, 35 of 75 men and 7 of 21 women were convicted. Nine men were sentenced to death, and six of these were reprieved.
+% ledger: emo:far-1766, emo:far-gloucester, emo:far-thompson
+
+\begin{definition}[Moral economy]\label{def:emo:farming-food-enclosure:moral}
+\emph{Moral economy}\index{moral economy} is E.~P. Thompson's name for a shared belief of the poor in the eighteenth century about what is fair in the trade in food: a just price, local people first, and no hoarding.
+\end{definition}
+% ledger: emo:far-thompson
+
+Thompson wrote in 1971 that such crowds were not blind with hunger. They knew the old laws and enforced them when magistrates did not. Dale Williams answered that the rioters of 1766 lived by the market themselves, and A.~W. Coats that prices were high mainly because corn was short. Smith had put the case for dealers in 1776. A merchant who raises his price early makes people save, and so the grain lasts until the next harvest. He went further: famine had never come from dealers, but only from governments that tried to stop a dearth by force. The dispute is about what a high price does: whether it shares out what there is, or keeps it from those who cannot pay.
+% ledger: emo:far-thompson, emo:far-critics, emo:far-smithcorn, emo:far-smithsave, emo:far-thompson71
+
+\section{How do we know?}
+
+What rioters thought is known almost only from people who feared them. On 9~May 1775 the king's ministers sent an instruction to every parish priest in France, to be explained to the people.
+
+\begin{source}{Strangers and plotters}{Instruction to the parish priests of France, 9 May 1775, shortened; own translation}
+% rights: public domain
+``It has not been caused by a real scarcity of grain. There has always been enough of it in the markets [\dots]. Nor has it been produced by extreme misery: grain has been seen at higher prices without the least murmur [\dots]. The looting was stirred up by men who were strangers to the parishes that they came to lay waste. [\dots] Sometimes they were seen pretending to pay for the grain at a low price, but buying so much of it that the money which they spent proved that they were driven neither by present misery nor by the fear of it. [\dots] Others [\dots] were not afraid to spread it about that the king approved of their conduct, and wished the price of grain to be lowered, as if His Majesty had the power and the means to lower the price of goods at will.''
+\end{source}
+% ledger: emo:far-flourwar
+
+The text wants to prove a plot. No names are given, only ``strangers''. But it lets slip things that do not fit. The rioters paid, though less than the market price. They said that the king wanted a lower price, and this was not absurd, for until the year before the crown had bought grain and sold it cheaply. This is close to what Thompson found in England. The writer also denies that people were hungry, and in the same text he mentions workshops opened for the poor. A source that argues against someone often preserves that person's case.
+% ledger: emo:far-flourwar, emo:far-rules, emo:far-thompson
+
+One can ask the opposite question too. Does the weakness of the instruction prove that there was no plot? It does not. As late as 1911 the \emph{Encyclopaedia Britannica} called the riots ``carefully organized''. The answer must come from other papers: the questions put to those arrested, their addresses, their trades. If they were neighbours, the ``strangers'' disappear.
+% ledger: emo:far-flourwar, emo:far-parisday
+
+\begin{beforeafter}
+\textbf{Before (about 1500):} in most of Europe three people in four live from the land. In England 38~per~cent of the ploughland lies fallow. Where fields are open, neighbours must agree on what is sown.\par
+\textbf{After (about 1800):} in England and the Netherlands fewer than half farm. In 1700 only 20~per~cent of English ploughland was fallow. In England open fields are disappearing, and many cottagers have lost the grazing for their cow.\par
+\textbf{What had not changed:} grain was still the chief food, and a bad harvest still made bread dear.
+\end{beforeafter}
+% ledger: emo:far-sector, emo:far-land, emo:far-basket, emo:far-heldmech, emo:far-cow, emo:far-parisday
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:emo:farming-food-enclosure:words}
+Explain in one or two sentences each: \emph{\omterm{def:emo:farming-food-enclosure:yield}{yield}}, \emph{\omterm{def:emo:farming-food-enclosure:convertible}{convertible husbandry}}, \emph{\omterm{def:emo:farming-food-enclosure:enclosure}{common}}, \emph{\omterm{def:emo:farming-food-enclosure:enclosure}{enclosure}}, \emph{\omterm{def:emo:farming-food-enclosure:moral}{moral economy}}.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:emo:farming-food-enclosure:plan}
+Look at the plan of the invented village.
+\begin{enumerate}
+\item How did the farm of the largest owner change?
+\item What became of the \omterm{def:emo:farming-food-enclosure:enclosure}{common}?
+\item Which people have land on the right who had none of their own on the left?
+\item A family lived in the village without any legal right. Where is it on the right-hand plan?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:emo:farming-food-enclosure:food}
+The workman's food of \num{1941}~calories a day was made up of bread (1,223), beer (212), meat (178), beans (160), butter (104), cheese (53) and eggs (11).
+\begin{enumerate}
+\item What share came from animals (meat, butter, cheese, eggs)?
+\item Bread cost 30~per~cent of his spending and gave 63~per~cent of the calories. Meat cost 14~per~cent. Which was the cheaper food?
+\item What will he cut first when bread becomes dear? Why does this make the demand for bread hard to reduce?
+\end{enumerate}
+\end{exercise}
+% ledger: emo:far-basket
+
+\begin{exercise}[$\star\star$]\label{exo:emo:farming-food-enclosure:yields}
+Use the chart of \omterm{def:emo:farming-food-enclosure:yield}{yields}: wheat 6.52 in the 1450s, 8.98 in the 1550s, 11.43 in the 1600s, 12.93 in the 1650s and 15.68 in the 1690s.
+\begin{enumerate}
+\item By what per cent did the \omterm{def:emo:farming-food-enclosure:yield}{yield} rise from the 1550s to the 1690s?
+\item One bushel an acre is 68~kilograms a hectare. Convert the \omterm{def:emo:farming-food-enclosure:yield}{yields} of the 1450s and the 1690s.
+\item Sowing an acre took about 2.5~bushels. What was the harvest of the 1450s with the seed, and what part of it had to be sown again? Do the same for the 1690s.
+\item Why must one be careful in comparing the figures before and after 1500?
+\end{enumerate}
+\end{exercise}
+% ledger: emo:far-seed, emo:far-y1450, emo:far-y1550, emo:far-y1600, emo:far-y1650, emo:far-y1700
+
+\begin{exercise}[$\star\star$]\label{exo:emo:farming-food-enclosure:votes}
+At Stillington the fields and meadows measured about 600~acres. The owners of 60~acres refused, and the owners of 27 were away. Of 89~rights on the \omterm{def:emo:farming-food-enclosure:enclosure}{common}, 8 belonged to people who refused and 7 to people who were away.
+\begin{enumerate}
+\item What share of the land agreed? What share of the \omterm{def:emo:farming-food-enclosure:enclosure}{common} rights?
+\item What do these numbers not tell us about the number of people for and against?
+\item ``Nobody appeared to oppose the bill.'' Give two different explanations.
+\end{enumerate}
+\end{exercise}
+% ledger: emo:far-stillington
+
+\begin{exercise}[$\star\star$]\label{exo:emo:farming-food-enclosure:effect}
+Use the chart of seven answers.
+\begin{enumerate}
+\item What are the lowest and the highest answer?
+\item The reports of 1807--1813 compare the same six places before and after. Why may these places have been chosen badly for a general answer?
+\item Villages where \omterm{def:emo:farming-food-enclosure:enclosure}{enclosure} promised much may have enclosed first, without an act. What does this do to a simple comparison of villages with and without an act?
+\item Allen looked mainly at the south midlands, Heldring and his colleagues at all of England. Can both be right?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:emo:farming-food-enclosure:dearth}
+A town has grain for ten months, and the next harvest is twelve months away. Think of three policies: (a)~free prices and free transport; (b)~a fixed low price and no export from the district; (c)~free prices and public works or gifts of money for the poor. For each, say what happens to consumption, to grain from outside, and to a labourer's family. Which of them is nearest to Turgot's policy?
+\end{exercise}
+% ledger: emo:far-turgot, emo:far-flourwar
+
+\begin{exercise}[$\star\star\star$]\label{exo:emo:farming-food-enclosure:compare}
+``England grew rich because it enclosed its fields.'' Discuss with the help of the two charts on \omterm{def:emo:farming-food-enclosure:yield}{yields} and output per worker, the debate, and the example of the Netherlands.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Hedges and prices]\label{pb:emo:farming-food-enclosure:hedges}
+Three documents on \omterm{def:emo:farming-food-enclosure:enclosure}{enclosure} in England and two on the trade in grain.
+
+\begin{source}{Document 1. A form for the owners to sign}{Edward Lawrence, \emph{The Duty and Office of a Land Steward}, 1731, shortened}
+% rights: public domain
+``Whereas it is found, by long experience, that \omterm{def:emo:farming-food-enclosure:enclosure}{common} or open fields, wherever they are suffered or continued, are great hindrances to a public good, and the honest improvement which every one might make of his own, by diligence and a seasonable charge: and, whereas the common objections hitherto raised against \omterm{def:emo:farming-food-enclosure:enclosure}{enclosures} are founded on mistakes, as if inclosures contributed either to hurt or ruin the poor; whilst it is plain that [\dots] the poor will be employed for many years, in planting and preserving the hedges, and afterwards will be set to work both in the tillage and pasture, wherein they may get an honest livelihood [\dots].''
+\end{source}
+% ledger: emo:far-lawrence
+
+\begin{source}{Document 2. A petition against a bill}{Small proprietors of Raunds, Northamptonshire, to the House of Commons, 19 July 1797, shortened}
+% rights: public domain
+``\dots\ under the pretence of improving lands in the same parish, the cottagers and other persons entitled to right of \omterm{def:emo:farming-food-enclosure:enclosure}{common} on the lands intended to be enclosed, will be deprived of an inestimable privilege, which they now enjoy, of turning a certain number of their cows, calves, and sheep, on and over the said lands; a privilege that enables them not only to maintain themselves and their families in the depth of winter, when they cannot, even for their money, obtain from the occupiers of other lands the smallest portion of milk or whey [\dots] a more ruinous effect of this \omterm{def:emo:farming-food-enclosure:enclosure}{enclosure} will be the almost total depopulation of their town, now filled with bold and hardy husbandmen, from among whom [\dots] the nation has hitherto derived its greatest strength and glory, in the supply of its fleets and armies, and driving them, from necessity and want of employ, in vast crowds, into manufacturing towns [\dots].''
+\end{source}
+% ledger: emo:far-raunds
+
+\begin{source}{Document 3. An advocate looks again}{Arthur Young, \emph{An Inquiry into the Propriety of Applying Wastes}, 1801, shortened}
+% rights: public domain
+``I will not dispute their meaning; but the poor look to facts, not meanings: and the fact is, that by nineteen \omterm{def:emo:farming-food-enclosure:enclosure}{enclosure} bills in twenty they are injured, in some grossly injured. [\dots] What is it to the poor man to be told that the Houses of Parliament are extremely tender of property, while the father of the family is forced to sell his cow and his land because the one is not competent to the other? [\dots] The poor in these parishes may say, and with truth, Parliament may be tender of property; all I know is, I had a cow, and an act of Parliament has taken it from me.''
+\end{source}
+% ledger: emo:far-young1801
+
+\begin{source}{Document 4. The king frees the grain trade}{Decree of the French king's council, 13 September 1774, written by Turgot, shortened; own translation}
+% rights: public domain
+``The more free, lively and widespread this trade is, the more quickly, effectively and plentifully the people are supplied. [\dots] The provision made by the care of the government cannot have the same success. Its attention is divided among too many objects, and cannot be as active as that of merchants who are busy with their trade alone. It learns later and less exactly both what is needed and what there is. [\dots] Those whom it employs have no interest in thrift; they buy more dearly, carry at greater cost and store with less care; much grain is lost and spoiled.''
+\end{source}
+% ledger: emo:far-turgot, emo:far-turgottext
+
+\begin{source}{Document 5. In defence of the dealer}{Adam Smith, \emph{The Wealth of Nations}, book IV, chapter 5, 1776, shortened}
+% rights: public domain
+``The unlimited, unrestrained freedom of the corn trade, as it is the only effectual preventive of the miseries of a famine, so it is the best palliative of the inconveniencies of a dearth; for the inconveniencies of a real scarcity cannot be remedied; they can only be palliated. [\dots] In years of scarcity, the inferior ranks of people impute their distress to the avarice of the corn merchant, who becomes the object of their hatred and indignation.''
+\end{source}
+% ledger: emo:far-smithcorn
+
+\begin{enumerate}
+\item Who will use the text of Document~1, and for what purpose?
+\item Which objection to \omterm{def:emo:farming-food-enclosure:enclosure}{enclosure} does Document~1 answer, and how?
+\item What did the cottagers of Raunds use the \omterm{def:emo:farming-food-enclosure:enclosure}{common} for?
+\item The petition also speaks of the army and the fleet. Why, do you think?
+\item Documents 1 and~2 both make a prediction about work for the poor. State each. What evidence would show which was right?
+\item Arthur Young had praised \omterm{def:emo:farming-food-enclosure:enclosure}{enclosure} since 1771 at least. What does this add to the value of Document~3?
+\item ``The one is not competent to the other'': the land received is too small to keep the cow. Explain with the plan in the chapter.
+\item Does Young write that \omterm{def:emo:farming-food-enclosure:enclosure}{enclosure} lowered the harvest? Which two questions does he keep apart?
+\item Name three weaknesses of government buying according to Turgot.
+\item What must be true of roads and merchants for Turgot's first sentence to hold?
+\item What does Smith mean by a palliative?
+\item Smith and the crowd of 1766 both want the grain to last until the harvest. Where do they differ?
+\item A labourer has no money left. Which of the two authors, Turgot or Smith, says anything in these extracts that helps him? What did Turgot's government do besides?
+\item Plan an essay in three parts: ``In the eighteenth century, did the general good and the good of the poor go together in farming and in the grain trade?'' Use at least four documents.
+\end{enumerate}
+\end{problem}

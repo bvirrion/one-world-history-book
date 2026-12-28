@@ -1,0 +1,372 @@
+\chapter{The Columbian exchange}\label{ch:emo:columbian-exchange}
+
+In December 1518 the Taíno workers of Hispaniola were walking home from the gold mines to their villages when they began to fall ill. On 10~January 1519 the three friars who governed the island wrote to the king that it had pleased God to strike the Indians with a pestilence of smallpox, and that almost a third of them were already dead. It is the first epidemic of smallpox in the Americas for which there is a dated report. From the islands it crossed to Mexico within eighteen months.
+% ledger: emo:hisp1518, emo:mex-epidemics
+
+The same ships carried wheat, sugar cane, pigs and horses. They went home with maize, chillies and beans. For thousands of years the plants, animals and germs of the two sides of the Atlantic had lived apart; after 1492 they were mixed in a few generations, and nobody could undo it. This chapter counts what can be counted: the people of the Americas before and after, and the plants and animals that moved. It also says where the counting stops.
+
+\begin{recall}
+Farming began separately in several parts of the world. In the Americas, maize, potatoes, cassava and beans were domesticated; in Asia, Europe and Africa, wheat, rice, barley and millet, with cattle, sheep, pigs and horses. The volume on the medieval world told how plague came to Europe in 1347; estimates of the dead run from a quarter of the people to 60~per cent, and many historians now say about half. Chapter~\ref{ch:emo:spain-americas-conquest} described the conquest of the Caribbean, Mexico and Peru.
+\end{recall}
+% ledger: emo:rebound
+
+\begin{chronology}{First records}
+  \event{1493}{Columbus's second fleet lands cattle, pigs, horses, wheat and sugar cane.}
+  \event{1495}{A new disease, later called syphilis, in the French army in Italy.}
+  \event{1518}{Smallpox on Hispaniola; in 1520 in central Mexico.}
+  \event{1531}{Measles in Mexico.}
+  \event{1542}{Maize drawn in a German herbal; chillies grown in India.}
+  \event{1545--48}{The great epidemic called \emph{cocoliztli} in Mexico; a second in 1576--78.}
+  \event{1546}{First documented epidemic in Peru.}
+  \event{late 16th c.}{Sweet potatoes in the Chinese province of Fujian.}
+  \event{1634}{Smallpox on the Connecticut River.}
+  \event{1647}{Yellow fever at Barbados.}
+\end{chronology}
+% ledger: emo:colon1493, emo:syphilis, emo:mex-epidemics, emo:fuchs, emo:chilli, emo:peru-first, emo:sweetpotato, emo:bradford1634, emo:yellow1647
+
+\section{How many people in 1492?}\label{sec:emo:columbian-exchange:numbers}
+
+\subsection{From eight million to more than a hundred}
+
+Nobody counted the people of the Americas in 1492, and no document gives their number. Scholars have estimated it for a century, and their results run from about 8~million, by the American anthropologist Alfred Kroeber in 1939, to more than 110~million, by Henry Dobyns in 1966. William Denevan, after comparing the regional studies, arrived at 54~million in 1992. In 2019 Alexander Koch and three colleagues combined 119 published estimates and found 60.5~million; the middle half of their results lies between 45 and 78~million. The Italian demographer Massimo Livi Bacci thinks of 30 to 40~million. % after1991-ok: dates of modern studies
+% ledger: emo:am1492, emo:koch-n
+
+\begin{omchart}{Estimates of the number of people in the Americas in 1492. A bar joins the two ends where the author gives a range. For Koch and others the bar is the middle half of their results, and the cross their best estimate.}{Koch and others, 2019; Nunn and Qian, 2010; Livi Bacci, 2005}
+\begin{tikzpicture}
+\begin{axis}[omrecord, xmin=0, xmax=125, ymin=0.4, ymax=6.6, width=0.70\linewidth, height=0.36\linewidth, xlabel={million people}, ytick={1,2,3,4,5,6}, yticklabels={{Dobyns, 1966},{Koch and others, 2019},{Denevan, 1992},{Livi Bacci, 2005},{Clark, 1967},{Kroeber, 1939}}]
+\addplot[only marks, mark=*, mark size=2.6pt, omDef, error bars/.cd, x dir=plus, x explicit, error bar style={line width=2.4pt, omDef}, error mark=none] table[x=low, y=row, x error=plus] {figdata/early-modern/06-columbian-exchange/out/americas.csv};
+\addplot[only marks, mark=*, mark size=2.6pt, omDef] table[x=high, y=row] {figdata/early-modern/06-columbian-exchange/out/americas.csv};
+\addplot[only marks, mark=x, mark size=4pt, very thick, omThm] table[x=best, y=row] {figdata/early-modern/06-columbian-exchange/out/koch.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: emo:am1492
+
+The regions show the same spread. For central Mexico in 1519 the Argentine scholar Ángel Rosenblat accepted 4.5~million. Woodrow Borah and Sherburne Cook, of Berkeley, calculated 25~million, within limits of their own of 18 and 30. For the land north of Mexico, counts of the known peoples give 1 to 2.4~million; a study of the archaeological sites gives between 1.2 and 6.1~million; Dobyns proposed 18. For Amazonia the estimates run from 1 to 20~million.
+% ledger: emo:mex1519, emo:northam, emo:amazon
+
+\subsection{Why the estimates differ}
+
+The low and the high figures come from different answers to one question: how many people had died before anybody counted? The first full census of Mexico was made in 1568. Rosenblat held that the population at the time of such early counts was not far below that of 1492, because he found no proof of killing on a scale that would have changed it. Dobyns held that epidemics ran ahead of the Europeans and emptied whole regions before a witness arrived. He therefore multiplied.
+% ledger: emo:mex-census, emo:mex1519, emo:koch-n
+
+\begin{definition}[Depopulation ratio]\label{def:emo:columbian-exchange:ratio}
+A \emph{depopulation ratio}\index{depopulation ratio} is the number of people at a first date divided by the number at a later one. A ratio of 20 means that for twenty people before, one was left. If the ratio is measured in one valley and applied to a continent, everything depends on whether the valley was typical.
+\end{definition}
+
+Borah and Cook started instead from lists of the tribute that towns had to pay. The next figure shows how a list becomes a population, with invented numbers. Each step needs an assumption, and small differences are multiplied by one another.
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\footnotesize, box/.style={draw=omExo, rounded corners=2pt, align=center, minimum height=9mm, text width=29mm, inner sep=2pt}, ar/.style={-{Stealth}, thick}]
+  \node[box, fill=omProp!12] (t) at (0,0) {tribute list:\\ \num{10000} payments};
+  \node[box, fill=omDef!10] (a1) at (4.2,1.05) {one payment each:\\ \num{10000} households};
+  \node[box, fill=omDef!10] (a2) at (8.4,1.05) {4 persons, nobody exempt:\\ \num{40000}};
+  \node[box, fill=omDef!10] (a3) at (12.6,1.05) {fallen by half since 1519:\\ \textbf{\num{80000}}};
+  \node[box, fill=omThm!10] (b1) at (4.2,-1.05) {half a payment each:\\ \num{20000} households};
+  \node[box, fill=omThm!10] (b2) at (8.4,-1.05) {5 persons, a quarter exempt:\\ about \num{133000}};
+  \node[box, fill=omThm!10] (b3) at (12.6,-1.05) {fallen by four fifths since 1519:\\ \textbf{about \num{667000}}};
+  \draw[ar] (t) -- (a1); \draw[ar] (t) -- (b1);
+  \draw[ar] (a1) -- (a2); \draw[ar] (a2) -- (a3);
+  \draw[ar] (b1) -- (b2); \draw[ar] (b2) -- (b3);
+  \node[text width=13cm, align=center] at (6.3,-2.35) {Invented numbers. The same list gives two populations of 1519, one eight times the other.};
+\end{tikzpicture}
+\end{omfigure}
+
+\begin{measure}[Four ways to estimate a population that nobody counted]
+\textbf{Witnesses} give numbers of houses, warriors or baptisms, seldom without a purpose. \textbf{Tribute and census lists} are better, but later, and leave out those who did not pay. \textbf{The land} can be used: how many people could these fields feed? That is an upper limit, not a number of people. \textbf{Archaeology} counts houses and sites, and has to guess how many were lived in at the same time. When the methods disagree by a factor of ten, an average of them is not more true than its parts.
+\end{measure}
+% ledger: emo:koch-n
+
+The historian David Henige, the best-known sceptic, concluded that no number above a certain minimum can be shown to be more likely than another. Borah himself wrote that for the first century one could hope only for the order of magnitude. This book prints the range, and says who gives which end.
+% ledger: emo:henige
+
+\subsection{The fall}
+
+About the direction there is hardly any dispute. For Mexico in the sixteenth century, every authority but Rosenblat finds a loss of at least half, and several of more than nine tenths. In Peru and Bolivia about \num{670000}~Indians were left in 1620, where there may have been 9~million a century earlier. For the whole continent Koch and his colleagues estimate 6~million in 1600, with limits of 4.5 and 7.8; Livi Bacci puts it below 10.
+% ledger: emo:mex-fall, emo:inca1620, emo:am1600
+
+A fall in population is not the same as a number of deaths. It counts the dead, the children who were not born, and in a colony also those who left the lists: people who fled, or whose children were no longer counted as Indians. In 1514, of 186~Spaniards on Hispaniola who declared where their wives were from, 65 had wives born on the island. The children of such marriages are missing from the Indian population, but not from the living.
+% ledger: emo:hisp-wives, emo:rebound
+
+\section{Epidemics}\label{sec:emo:columbian-exchange:epidemics}
+
+\subsection{New diseases}
+
+Smallpox, measles, whooping cough, typhus and plague had circulated for centuries among the crowded peoples of Europe, Asia and Africa. In a Spanish port most adults had had smallpox as children, and were immune. In the Americas nobody was.
+% ledger: emo:old-diseases, emo:hisp1518
+
+\begin{definition}[Virgin-soil epidemic]\label{def:emo:columbian-exchange:virgin}
+A \emph{virgin-soil epidemic}\index{virgin-soil epidemic} is an epidemic of a disease that a population has never met, or not within living memory. Because nobody is immune, all ages fall ill at the same time.
+\end{definition}
+
+Smallpox killed 30 to 50~per cent of the people it infected in such a population. That everybody was ill at once made it worse, for there was nobody to fetch water, cook or work the fields. In Mexico in 1520, as the friar Motolinía wrote, many ``died of hunger, because as they all fell ill at one blow, they could not care for one another'' (\omourtranslation). A second outbreak killed fewer, since the survivors of the first were immune, but each generation of children was a new field for it.
+% ledger: emo:smallpox-lethal, emo:moto-smallpox
+
+\omphoto{images/book5/emo-columbian-exchange-smallpox.jpg}{0.62\linewidth}{People sick with smallpox, and a healer who sits and speaks beside one of them (upper left), in the twelfth book of the \emph{Florentine Codex}, finished in 1577 by Nahua scholars and painters working with the friar Bernardino de Sahagún. The picture was made more than fifty years after the epidemic of 1520.}{From the \emph{Florentine Codex}, Wikimedia Commons, public domain}
+% ledger: emo:smallpox-drawing, emo:flor-date
+
+Other epidemics followed. Measles came to Mexico in 1531. In 1545 a sickness with high fever and bleeding from the nose began in the highlands. The Nahua called it \emph{cocoliztli}, ``the pest''. It lasted until 1548 and came back in 1576. Sahagún wrote that he had buried ten thousand people at Tlatelolco in the first of these. Estimates of the dead of 1545--48 run from 5 to 15~million, and rest on the highest figures for the population before it.
+% ledger: emo:mex-epidemics, emo:cocoliztli, emo:sahagun1545
+
+What was cocoliztli? It followed drought, and it struck the highlands rather than the coasts, so that one group of researchers looked for a fever carried by rodents, already present in Mexico. In 2018 geneticists reported traces of a salmonella bacterium, a cause of enteric fever, in the teeth of ten out of 29~people buried in an epidemic cemetery in Oaxaca. It is so far the only germ that has been found in the victims, in one place, and it may not have been the only cause. % after1991-ok: date of a modern study
+% ledger: emo:cocoliztli, emo:salmonella
+
+\subsection{Not disease alone}
+
+Disease does not explain everything. On Hispaniola only some \num{12000} of perhaps two or three hundred thousand people were left when smallpox first arrived. In Peru the first epidemic that is documented beyond doubt is that of 1546. By then the war between the Inca brothers, the conquest and the civil wars of the Spaniards had burned fields and carried off men for fifteen years. An older view, still held by some, is that smallpox had already killed the Inca Huayna Capac in the 1520s, travelling ahead of the Spaniards; others find that his death had other causes and that smallpox reached Peru only in 1558.
+% ledger: emo:hisp1518, emo:peru-first
+
+Forced labour mattered in three ways. It killed directly, in mines and on roads. It moved people from villages where they had food to places where they had none. And it kept husbands away from wives for months, so that fewer children were born. In Europe after the plague many marriages and births filled the empty places. In the Americas this recovery failed for several generations. The authorities, hoping to teach and tax more easily, also gathered scattered hamlets into larger villages, in Peru above all in the 1570s, and in a larger village a sick child infected more people.
+% ledger: emo:causes, emo:rebound, emo:toledo-towns
+
+The exception makes the point. In Paraguay, Jesuit missionaries gathered the Guaraní into thirty towns, where they were protected from slave raids and from service to the settlers, and where they married young. Epidemics struck there about every fifteen years, and killed many. The Guaraní nevertheless tripled in number in the century before 1730. One of the missionaries, Father Cardiel, had huts built outside the town for anybody who might be infected, and others farther off for those who had smallpox. The first huts were burned once a patient had passed through.
+% ledger: emo:guarani, emo:cardiel
+
+\begin{debate}[Why did the population fall so far?]
+\textbf{The conquerors' violence.} Las Casas and those who followed him blamed killing and enslavement. The case is strongest for the Caribbean, where the people had almost vanished before the first recorded epidemic.\par
+\textbf{Disease above all.} From the 1960s Cook, Dobyns and others gave the first place to epidemics that no government could have stopped. In reports from Michoacán of about 1580, 20~of 23~villages named disease as the cause of their decline, and none named war. The historian K.~J. Fernlund, writing in 2026, adds that smaller starting numbers and the part of disease leave no room for the picture of a deliberate extermination, although the Spaniards contributed to the collapse by war, hunger and forced labour. % after1991-ok: date of a modern study
+\par
+\textbf{Disease and a broken recovery.} For Livi Bacci the new diseases were the greatest single cause, but the depth and the length of the fall depended on labour, removal and lost births, and so on what men did. He points to the Taíno, almost destroyed before the epidemics, and the Guaraní, who grew in spite of them.\par
+\textbf{What the evidence allows.} No region gives separate counts of the dead of disease, war and labour. The case of each region is different, and percentages that share out the blame for the whole continent are guesses.
+% ledger: emo:causes, emo:hisp1518, emo:michoacan, emo:guarani, emo:fernlund
+\end{debate}
+
+\section{Plants and animals go west}\label{sec:emo:columbian-exchange:west}
+
+\begin{definition}[Columbian exchange]\label{def:emo:columbian-exchange:exchange}
+The \emph{Columbian exchange}\index{Columbian exchange} is the movement of plants, animals, germs and people between the Americas and the rest of the world after 1492. The American historian Alfred Crosby gave it this name in 1972.
+\end{definition}
+% ledger: emo:manioc
+
+Columbus's second fleet, in 1493, was a farm afloat: seventeen ships, some 1500~men, wheat, vines, fruit trees and vegetables, horses, cattle, sheep, goats and pigs. The Spaniards wanted bread, wine, oil and meat, and took these with them wherever they settled. Sugar cane, brought from the Canaries, did even better. Sugar was exported from Hispaniola by 1516 and from Brazil by 1526. What it did to the lives of the people who grew it is told in Chapters~\ref{ch:emo:atlantic-slave-trade} and~\ref{ch:emo:plantation-societies}.
+% ledger: emo:colon1493, emo:sugar1516
+
+Animals multiplied fastest, on grass that few large animals had eaten before. Cattle ran wild on Hispaniola. The Jesuit José de Acosta described horsemen hunting them for their hides alone and leaving the flesh, until ``the aire hath been corrupted with the aboundance of these stinking carcases'', in the English version of 1604. In the fleet of 1587 New Spain sent \num{64350}~hides to Seville. Some owners in the Indies had \num{70000} or \num{100000}~sheep. By 1525 there were herds on the mainland, and the first herdsmen of Mexico were nearly all of African descent.
+% ledger: emo:cattle, emo:hides
+
+The Indians of Mexico had planted maize by hand, two or three grains in each hole. Within twenty years of the conquest some of them were ploughing with oxen ``as in Spain'', wrote the friar Motolinía. He also noticed where the new herds and fields were going. Before the Spaniards came, wide strips between hostile towns had been left unsown because of the wars; now Spaniards filled them with cattle, Indians with crops, and both went to court over the boundaries. Sheep gave wool for the cloth workshops of Mexico and Peru. The first man to sow and harvest wheat in Mexico is said to have been Juan Garrido, a black man who had come with the conquerors.
+% ledger: emo:moto-oxen, emo:hides, emo:garrido
+
+The horse changed most where no Spaniard lived. Old books say that the peoples of the North American plains got their horses when the Pueblo of New Mexico rose against the Spaniards in 1680 and let the herds go. A study published in 2023 dated horse bones from two dozen sites. Native peoples were probably riding and raising horses as far north as Idaho and Wyoming in the first half of the seventeenth century, long before the first European saw them do it. % after1991-ok: date of a modern study
+% ledger: emo:horses
+
+\begin{ommap}{Plants, animals and diseases between the hemispheres, with the date of the first record. Red: diseases (smallpox on Hispaniola in 1518 and in Mexico in 1520; yellow fever at Barbados in 1647). Blue: American crops. Orange: Old World crops and animals. The lines join places; they are not the exact tracks of ships.}{Natural Earth; dates after Nunn and Qian, Livi Bacci, McNeill, Crosby and Liu}
+  \input{figdata/early-modern/06-columbian-exchange/out/world.tex}
+  \route[omProp]{(-6.5,36.6) (-16,28) (-40,20) (-68,18.8)}
+  \route[omDef]{(-72,20.5) (-50,29) (-28,36) (-9.5,38)}
+  \route[omThm]{(-70,18) (-78,20) (-86,21.6) (-96,19.4)}
+  \route[omThm]{(-9,6) (-25,8) (-45,11) (-59,13)}
+  \route[omDef]{(-38,-10) (-22,-7) (-2,-5) (12,-6)}
+  \route[omDef]{(-8,37) (-19,20) (-19,-8) (5,-33) (24,-35) (45,-20) (60,3) (74,15)}
+  \route[omDef]{(121,15) (120,20) (118.6,24.6)}
+  \route[omProp]{(-104,29) (-106,36) (-109,43)}
+  \place{-70.5}{18.8}{below}{1518}
+  \place{-96.1}{19.2}{left}{1520}
+  \place{-59.5}{13.1}{below}{1647}
+  \place{-6}{37.4}{above right}{Seville}
+  \place{13}{-6}{right}{cassava, 16th c.}
+  \place{74.5}{15.2}{right}{chillies 1542}
+  \place{118.2}{25}{left}{sweet potato, late 16th c.}
+  \place{-109}{43}{above}{horses, by 1650}
+  \sea{-37}{43.5}{maize, chillies 1493}
+  \sea{-33}{15.3}{wheat, cattle 1493}
+\end{ommap}
+% ledger: emo:hisp1518, emo:mex-epidemics, emo:yellow1647, emo:chilli, emo:manioc, emo:sweetpotato, emo:horses, emo:colon1493
+
+\section{Plants go east}\label{sec:emo:columbian-exchange:east}
+
+\subsection{Who took what, and when}
+
+The Old World took up the American plants at very different speeds. Chillies were quickest. They reached Spain in 1493, the East Indies by 1540, India by 1542, and by 1569 Hungary, where they became paprika. For people who lived on rice or bread they added taste and vitamins at little cost. Tobacco was praised as a medicine by the French ambassador Jean Nicot in 1560, and was smoked all over Europe forty years later. The tomato is first mentioned in Europe in 1544.
+% ledger: emo:chilli, emo:tobacco, emo:tomato
+
+\omphoto{images/book5/emo-columbian-exchange-maize.jpg}{0.78\linewidth}{Maize in the herbal of the German physician Leonhart Fuchs, printed in 1542. He called it ``Turkish corn'' and wrote that it had come to Germany ``from Greece and Asia'': fifty years after Columbus a learned botanist did not say that the plant was American.}{Wellcome Collection, Wikimedia Commons, CC BY 4.0}
+% ledger: emo:fuchs, emo:maize-turk
+
+Maize gave more food than wheat from the same field. A traveller saw it on the Euphrates in 1574. It was grown in West Africa by the second half of the sixteenth century, and in the seventeenth the Dutch writer Olfert Dapper reported that it was plentiful on the Gold Coast. Cassava, probably brought by the Portuguese to Congo and Angola, spread more slowly. The roots are poisonous until they have been soaked or cooked, and people had to learn how. But it grows on poor soil and survives drought, and few African pests touch it.
+% ledger: emo:maize, emo:manioc
+
+The sweet potato came to China in the later sixteenth century. One account brings it from the Philippines, a Spanish colony, to Fujian; others from Vietnam, India or Burma. Rice kept the wet fields, and the sweet potato and maize took dry hillsides where little had been planted. Chapter~\ref{ch:emo:chinas-economy-population} takes up what this did for the population of China, and Chapter~\ref{ch:emo:farming-food-enclosure} the slow career of the potato in Europe. % ledger: emo:sweetpotato, emo:maize
+
+\subsection{Food from a hectare}
+
+\begin{omchart}{Food energy harvested from one hectare, in million kilocalories: world averages of the middle of the twentieth century. Blue: crops from the Americas. Orange: crops of the Old World. Yields in the sixteenth century were much lower for all of them.}{Crosby, 1972, from United Nations statistics}
+\begin{tikzpicture}
+\begin{axis}[omrecord, xbar, bar shift=0pt, bar width=9pt, xmin=0, xmax=11, ymin=0.4, ymax=7.6, width=0.72\linewidth, height=0.38\linewidth, xlabel={million kilocalories per hectare}, ytick={1,2,3,4,5,6,7}, yticklabels={wheat, barley, oats, rice, maize, potatoes, cassava}, nodes near coords, nodes near coords style={font=\footnotesize}]
+\addplot[fill=omDef!55, draw=omDef] table[x=mcal, y=row] {figdata/early-modern/06-columbian-exchange/out/calories-new.csv};
+\addplot[fill=omProp!45, draw=omProp] table[x=mcal, y=row] {figdata/early-modern/06-columbian-exchange/out/calories-old.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: emo:calories
+
+The chart shows why the new plants mattered. They did not replace the old ones so much as add to them: each could be grown where, or when, wheat and rice could not. The economists Nathan Nunn and Nancy Qian compared regions where the potato would grow with regions where it would not. They found that it explains about 12~per cent of the growth of the Old World's population after it had been taken up. The result depends on their method, and it cannot be checked against a count, but it gives the size of the effect: large, and far from the whole.
+% ledger: emo:potato, emo:calories
+
+One Old World plant now fed the Old World from American soil. Between 1663 and 1775 the sugar eaten by an average person in England was multiplied by about twenty.
+% ledger: emo:sugar-england
+
+\section{Diseases that came later, or went the other way}\label{sec:emo:columbian-exchange:other}
+
+In the spring of 1495 the army of Charles~VIII of France, in Italy, was struck by a new disease. Sores and rashes were followed by great pain, and often by death. It had reached Hungary by 1497, India by 1498, China by 1505 and Japan by 1569, and with time it became milder. This was syphilis. One theory holds that Columbus's sailors brought it from Hispaniola, another that it had always been in Europe and had not been told apart from other diseases. Skeletons from before 1492 with similar marks have been found in Europe. In 2024, however, geneticists read the genomes of five early relatives of the syphilis bacterium, all from American skeletons, and concluded that its roots were in the Americas. % after1991-ok: date of a modern study
+% ledger: emo:syphilis, emo:syphilis-dna
+
+Yellow fever came from Africa with the ships of the slave trade. Its first clear epidemic began at Barbados in 1647 and killed perhaps 20 to 30~per cent of the people in the places it reached. The mosquito that carries it bred in the rain water that stood in clay pots, and a large sugar plantation used thousands of them. Survivors were immune for life, as were most Africans who had grown up where the fever was common. Soldiers fresh from Europe were not. When an English army took Jamaica in 1655, 47~per cent of it was dead by November. Fever became the best defence of Spain's fortresses in the Caribbean. % ledger: emo:yellow1647, emo:vernon
+
+\begin{evidence}[Did the empty fields cool the world?]
+Ice in Antarctica keeps bubbles of old air. In one core the carbon dioxide falls by 7 to 10~parts per million between 1520 and 1610. Koch and his colleagues argue that some 56~million hectares of fields in the Americas went back to forest when their farmers died, and that the growing trees explain about half of this fall. Two objections are made. The area rests on their estimate of the population, and carries all its uncertainty. And the drop itself is in doubt: in a second core, published in 2024, there is no sudden fall at 1610 but a slow one, from 1516 to 1670, which the authors find consistent with large changes of land use in the Americas. The link is possible. Its size is not settled.
+% ledger: emo:co2, emo:co2-king
+\end{evidence}
+
+\section{How do we know?}\label{sec:emo:columbian-exchange:how}
+
+The witness most often quoted on the epidemics of Mexico is the Franciscan Toribio de Benavente, whom the Indians called Motolinía, ``the poor one''. He came in 1524, learned Nahuatl and worked among them for more than forty years. He told the story of the conquest as ten plagues, like those of Egypt in the Bible. The text survives in two versions. Here is the beginning of the older one.
+% ledger: emo:moto-life, emo:plagues
+
+\begin{source}{The first plague, according to Motolinía}{\emph{Memoriales}, about 1541, part~1, chapter~2 (\omourtranslation)}
+% rights: T. de Benavente died in the sixteenth century; our translation from the Spanish text printed in 1903
+At the time when captain Pánfilo de Narváez landed in this land, in one of his ships there came a black man struck with smallpox, a sickness that had never been seen in this land. At this season all this New Spain was extremely full of people, and as the smallpox began to catch among the Indians, there was among them so great a sickness and deadly pestilence in the whole land that in some provinces half of the people died, and in others little less. For as the Indians did not know the remedy for smallpox, but have the custom, healthy or sick, of bathing often, they died like bedbugs of it; and many of those who died, died of hunger [\dots]. In many places it happened that all those of a house died [\dots], and to remedy the stench, since they could not bury them, they threw the houses down on top of the dead, so that their house was their grave.
+\end{source}
+% ledger: emo:moto-smallpox, emo:moto-half
+
+Motolinía came four years after this epidemic, so that he is reporting what he was told, by friars and by Indians whose faces still carried the scars. The details fit what is known of smallpox: hunger because all were ill at once, marks that stay for life. The explanation by bathing is an opinion of the time.
+
+The sentence with the number needs more care. In the later version, the \emph{Historia}, it reads: ``in most provinces more than half of the people died''. Half has become more than half, and some provinces have become most. In 1982 the Mexican historian Edmundo O'Gorman concluded that the \emph{Historia} is a shortened and altered copy, probably made in Spain by somebody who knew no Nahuatl. The American historian Robert McCaa, who compared the two, uses the older text; many books still quote the other. Modern estimates of the share of central Mexico that died in 1520 lie between a tenth and a half.
+% ledger: emo:moto-half, emo:smallpox-share, emo:ogorman
+
+Then there is the list itself. After smallpox Motolinía names the dead of the war; the famine that followed; the overseers set over the towns; the tribute; the gold mines; the rebuilding of the city of Mexico; the slaves branded for the mines; the carriers who fed the mines; and the quarrels of the Spaniards. A missionary who held that God was punishing idolatry thus gave eight of ten plagues to the acts of the conquerors. The form is biblical. The list is one of the earliest attempts to give several causes for the fall of a population, and historians are still working on their weight.
+% ledger: emo:plagues
+
+\begin{beforeafter}
+\textbf{Before:} two sets of crops, animals and germs, apart for thousands of years. No maize in China or Africa, no horse in America, no smallpox west of the Atlantic.\par
+\textbf{After:} maize grew in Europe, Africa and Asia, wheat, sugar and cattle in the Americas, and smallpox was everywhere. The Americas had perhaps a tenth of the Indians of 1492, and new peoples from Europe and Africa.\par
+\textbf{What changed most:} for the Americas, the loss of most of their people within a century or so. For the rest of the world, slowly, more food from the same land.
+\end{beforeafter}
+% ledger: emo:am1600
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:emo:columbian-exchange:map}
+Use the map and the chronology.
+\begin{enumerate}
+\item Name two diseases, two crops and one animal that crossed the Atlantic, with the direction in which each went.
+\item How long did smallpox take from Hispaniola to central Mexico?
+\item Which date on the map is earlier than the arrival of any European in the place? What does this show about how the thing travelled?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:emo:columbian-exchange:words}
+Explain in one or two sentences each: \emph{\omterm{def:emo:columbian-exchange:exchange}{Columbian exchange}}, \emph{\omterm{def:emo:columbian-exchange:virgin}{virgin-soil epidemic}}, \emph{\omterm{def:emo:columbian-exchange:ratio}{depopulation ratio}}. For the last, calculate the ratio for Peru and Bolivia from the figures of the chapter.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:emo:columbian-exchange:estimates}
+Use the chart of the estimates for 1492.
+\begin{enumerate}
+\item By what factor does the highest estimate exceed the lowest?
+\item The estimate of Koch and others for 1600 is about 6~million. By what percentage did the population fall if there had been 60.5~million in 1492? If there had been 8~million?
+\item Livi Bacci thinks of 35~million, more or less, in 1492 and puts the population of about 1600 below 10. What is the smallest percentage of loss that this means?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:emo:columbian-exchange:tribute}
+A tribute list of 1548 for an invented valley records \num{6000}~payments.
+\begin{enumerate}
+\item Calculate the population if each household made one payment, counted 4~persons, and nobody was exempt.
+\item Calculate it if two households shared one payment, counted 4.5~persons, and one household in ten was exempt and therefore not on the list.
+\item From 1519 to 1548 the ratio of depopulation was 2 according to one scholar and 6 according to another. Give the lowest and the highest population for 1519.
+\item Which of the assumptions would you try to check first, and with what kind of source?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:emo:columbian-exchange:field}
+A family of five needs about 4.5~million kilocalories a year. Use the chart of food energy.
+\begin{enumerate}
+\item What area of wheat, maize and cassava would feed it, at these yields, if nothing were lost or kept for seed?
+\item The chart uses yields of the twentieth century. Which of your conclusions can be used for the sixteenth, and which cannot?
+\item Cassava gives the most energy. Give two reasons from the chapter why it did not spread everywhere at once.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:emo:columbian-exchange:versions}
+Read again the sentence with the number in the two versions of Motolinía's text.
+\begin{enumerate}
+\item What exactly has changed?
+\item Suggest two reasons why the same author, or a copyist, may have changed it.
+\item A book states: ``According to an eyewitness, more than half of the people of Mexico died of smallpox in 1520.'' Find two things to correct.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:emo:columbian-exchange:model}
+A population of \num{1000} is struck by three epidemics, 25~years apart. Each kills 30~per cent.
+\begin{enumerate}
+\item Between the epidemics the population grows by 0.5~per cent a year. How many people are left after the third epidemic? (Growth over 25~years multiplies the number by $1.005^{25}\approx 1.133$.)
+\item Now men are away for forced labour, fewer children are born, and the population falls by 0.5~per cent a year between the epidemics ($0.995^{25}\approx 0.882$). How many are left?
+\item What growth over 25~years would have made good the losses completely? Compare it with a population that doubles in 35~years.
+\item Use your results to explain Livi Bacci's argument about the Guaraní and the Taíno. What does the model leave out?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:emo:columbian-exchange:climate}
+``The conquest of America caused the cold of the seventeenth century.'' A friend has read this sentence in an article. Write an answer of about fifteen lines. Separate what is measured, what is estimated and what is concluded. State which new evidence would strengthen or weaken the claim.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Why did so many die?]\label{pb:emo:columbian-exchange:causes}
+Four witnesses and one table, from the Caribbean, Mexico, New England and Paraguay.
+
+\begin{source}{Document 1. The three friars who governed Hispaniola}{Letter to the king, 10~January 1519, as quoted by M. Livi Bacci (\omourtranslation)}
+% rights: public-domain letter of 1519; our translation from the text quoted by Livi Bacci
+While [the Indians] were returning to their villages from the mines in the month of December of last year, it pleased our Lord to strike them with a pestilence of smallpox [\dots], of which almost a third of the Indians have died, and are still dying today.
+\end{source}
+% ledger: emo:hisp1518
+
+\begin{source}{Document 2. Motolinía, the ninth plague}{\emph{Memoriales}, about 1541 (\omourtranslation)}
+% rights: T. de Benavente died in the sixteenth century; our translation from the Spanish text printed in 1903
+The ninth plague was the service of the mines, to which the loaded Indians went with provisions from sixty and seventy leagues away, and even more. The food that they carried for themselves ran out, for some when they reached the mines, for others on the way back before their home. Others were kept some days by the miners, to help them [\dots]\ or were employed in making houses, and there, when the food was finished, they died, either at the mines or on the road [\dots]. Others came back in such a state that they could not be saved.
+\end{source}
+% ledger: emo:moto-mines
+
+\begin{source}{Document 3. William Bradford, governor of Plymouth}{\emph{Of Plymouth Plantation}, on the Indians near the English trading house on the Connecticut, 1634 (spelling modernised)}
+% rights: W. Bradford died 1657; public domain
+The condition of this people was so lamentable, and they fell down so generally of this disease, as they were in the end not able to help one another; no, not to make a fire, nor to fetch a little water to drink, nor any to bury the dead [\dots]. But those of the English house, though at first they were afraid of the infection, yet seeing their woeful and sad condition [\dots], they had compassion of them, and daily fetched them wood and water, and made them fires, got them victuals whilst they lived, and buried them when they died. For very few of them escaped [\dots]. The chief Sachem himself now died, and almost all his friends and kindred. But by the marvellous goodness and providence of God not one of the English was so much as sick.
+\end{source}
+% ledger: emo:bradford1634
+
+\begin{source}{Document 4. Father Cardiel, Jesuit in Paraguay}{On an epidemic of smallpox, 18th century, as quoted by M. Livi Bacci (\omourtranslation)}
+% rights: J. Cardiel, eighteenth-century author, public domain; our translation from the text quoted by Livi Bacci
+It was of such a kind that if one person fell ill, he infected all the others who lived in the house. I had a good number of huts built outside the town, to which every suspected case was sent, and another group, well built and farther off. If the sickness was not smallpox, and we could tell in a few days, we sent him back to his house. But if it was smallpox, we carried him to the farther huts, and burned the one to which we had carried him first.
+\end{source}
+% ledger: emo:cardiel
+
+\begin{source}{Document 5. People before and after}{Table by the authors of the book, from the estimates quoted in the chapter}
+% rights: figures from the cited studies; table by the authors
+\begin{tabular}{lll}
+ & before & after\\
+\hline
+Hispaniola & \num{200000}--\num{300000} (1492) & \num{12000} (1518)\\
+Peru and Bolivia & 9 million (3.3--14.2) (about 1520) & \num{670000} (1620)\\
+Guaraní missions & 1 (about 1630) & 3 (1730)\\
+\end{tabular}
+
+For the missions only the proportion is given.
+\end{source}
+% ledger: emo:hisp1518, emo:inca1620, emo:inca-pop, emo:guarani
+
+\begin{enumerate}
+\item Give the date, the place and the position of the author of each of the first four documents.
+\item In Document~1, what were the Indians doing when they fell ill? What does this tell about conditions on the island before the epidemic?
+\item Use Document~5 to calculate the percentage of the people of Hispaniola who were gone before smallpox came, with each of the two starting numbers.
+\item According to Document~2, what did the carriers die of? Did the Spaniards intend it?
+\item Find in Document~3 the sentences which show that lack of care killed as well as the disease itself. Which sentence of Motolinía on the epidemic of 1520 says the same?
+\item Why did none of the English fall ill? Compare Bradford's explanation with ours.
+\item What did the English do for the sick? What does this show, and what does it not show, about relations between the two peoples?
+\item Three of the authors were churchmen or strict believers. How does each of Documents~1, 2 and~3 bring God into the story?
+\item What did Father Cardiel understand about contagion, a century or more before germs were known? What did he not need to know?
+\item Which two conditions of the missions, besides the huts, helped the Guaraní to grow in number? Use the chapter.
+\item Calculate the \omterm{def:emo:columbian-exchange:ratio}{depopulation ratio} of Peru and Bolivia with 3.3, 9 and 14.2~million. What does the result say about the word ``ratio'' in this field?
+\item Livi Bacci gives \num{12000} people for 1518, and Las Casas \num{13000} or \num{14000} for 1514. Do the two figures agree? What was each of them counting?
+\item None of the documents was written by an Indian. Name a source of the chapter, or of Chapter~\ref{ch:emo:spain-americas-conquest}, that would add an Indian point of view, and say what its limits are.
+\item Write the plan of an essay on the question: ``Was the fall of the American population after 1492 caused by disease or by conquest?'' Give three parts, and in each part two arguments with a precise example.
+\end{enumerate}
+\end{problem}

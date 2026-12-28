@@ -1,0 +1,13 @@
+province,deaths,rate,ledger
+Central Provinces,924949,66.4,war:flu-ind-cp
+Ajmer-Merwara,29835,59.5,war:flu-ind-ajmer
+Delhi,23612,56.6,war:flu-ind-delhi
+Bombay,1059497,54.9,war:flu-ind-bombay
+Punjab,898947,45.4,war:flu-ind-punjab
+North-West Frontier,89035,43.6,war:flu-ind-nwfp
+United Provinces,2034257,43.4,war:flu-ind-up
+Bihar and Orissa,709976,20.5,war:flu-ind-bihar
+Assam,111340,18.6,war:flu-ind-assam
+Madras,682169,16.7,war:flu-ind-madras
+Burma,137491,13.9,war:flu-ind-burma
+Bengal,386572,8.5,war:flu-ind-bengal

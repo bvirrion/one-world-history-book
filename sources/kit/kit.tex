@@ -1,0 +1,74 @@
+% The kit sheet: every box, macro and figure of the series in use. Build: see the last line of CONTRIBUTING.md "The kit".
+\newcommand{\booklang}{en}
+\documentclass[11pt,a4paper,openany]{book}
+\usepackage{styles/onehistory}
+\newcommand{\bookdate}{}\newcommand{\bookversion}{}\newcommand{\bookline}{Kit}
+\begin{document}\mainmatter
+\chapter{The kit}\label{ch:kit:kit}
+
+\begin{recall}
+Rome was a republic before it was ruled by emperors (the chapter on the Republic).
+\end{recall}
+
+\begin{ommap}{The Roman and Parthian empires in 117; approximate borders. Hatched: some of the peoples the Romans called
+Germans.}{Cliopatria; Natural Earth}
+  \input{figdata/kit/01-kit/out/rome117.tex}
+  \place{12.5}{41.9}{right}{Rome}
+  \place{31.2}{31.2}{above left}{Alexandria}
+  \place{44.6}{33.1}{right}{Ctesiphon}
+  \region{3}{46.5}{Gaul}
+  \sea{18}{34.8}{Mediterranean Sea}
+  \route{(31.2,31.2) (24,34) (15.6,37.5) (12.5,41.9)}
+  \battle{39}{36.9}{above}{Carrhae, \bc{53}}
+\end{ommap}
+
+\begin{chronology}{Dates of the chapter}
+  \event{\bcrange{264}{241}}{First war between Rome and Carthage.}
+  \event{\bc{44}}{Caesar is killed in the Senate's meeting place, in front of about sixty conspirators according to Suetonius.}
+  \event{\ad{14}}{Death of Augustus.}
+\end{chronology}
+
+\begin{timebars}{-300}{500}{100}{Four powers side by side}
+  \timebar{-202}{220}{Han China}
+  \timebar[omThm]{-27}{476}{Roman Empire (West)}
+  \timebar[omExo]{-247}{224}{Parthian Empire}
+  \timebar[omMeth]{320}{500}{Guptas}
+  \timemark{166}{Roman visitors at the Han court}
+\end{timebars}
+
+\section{A section}
+The population is put at \est{50}{75}{million}. Names such as al-Ṭabarī, Ḥajj, Aśoka, Ōkubo and Tōkyō print.
+
+\begin{definition}[Province]\label{def:kit:kit:province}
+A \emph{province}\index{province} was a territory outside Italy governed for Rome.
+\end{definition}
+
+\section{How do we know?}
+\begin{source}{The census of Quirinius on a tombstone}{Tombstone of Q. Aemilius Secundus, Latin, early first century;
+\omourtranslation.}
+% rights: public domain (ancient text), our translation
+``By order of the same Quirinius I carried out the census of the city of Apamea, of 117,000 citizens.''
+\end{source}
+\begin{evidence}[Roads]
+Milestones give the emperor's name and the distance.
+\end{evidence}
+\begin{debate}[Why did the Republic fail?]
+\textbf{The army.} \dots\ \textbf{The Senate.} \dots
+\end{debate}
+\begin{measure}[Counting Romans]
+Census totals may count men only or everyone: the answer changes the population of Italy by a factor of two or more.
+\end{measure}
+\begin{method}[Dating a document]\label{met:kit:kit:date}
+Look for a ruler's year, then convert it.
+\end{method}
+\begin{beforeafter}
+Before: the coins of Lydia. After: Diocletian's coinage.
+\end{beforeafter}
+\begin{ommap}{The Pacific Ocean}{Natural Earth}
+  \input{figdata/kit/01-kit/out/pacific.tex}
+  \place{210.4}{-17.6}{above}{Tahiti}
+  \place{250.6}{-27.1}{above}{Rapa Nui}
+\end{ommap}
+\section*{Exercises}
+\begin{exercise}[$\star$]\label{exo:kit:kit:one} When did Augustus die?\end{exercise}
+\end{document}

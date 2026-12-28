@@ -1,0 +1,321 @@
+\chapter{The world around 1450}\label{ch:g10:world-around-1450}
+
+In May 1442 an envoy named Abd al-Razzaq reached Hormuz, a hot, dry island at the mouth of the Persian Gulf. His master, the ruler of Herat in Central Asia, had sent him to India. He wrote down where its merchants came from: Egypt, Syria, Anatolia, Iran, China, Java, Bengal, the Maldives, Abyssinia, the coast of East Africa, Gujarat, Aden. No one from western Europe is on his list, and
+nobody there had heard of Mexico or Peru.
+% ledger: g10:razzaq-hormuz
+
+This chapter goes round the world at the moment before those gaps were closed. It asks of each region how many people lived there, who ruled them, what they paid, what they sold, and who among them was not free.
+
+\begin{recall}
+From 1206 the Mongols built an empire from China to the Black Sea; it broke up in the fourteenth century. The plague of 1346 to 1353 killed a large part of the people of western Eurasia and came back many times. In China the Ming dynasty took power in 1368. The last chapter told how the Ottomans took Constantinople in 1453. % ledger: med:yuan-1368, med:bd-return
+\end{recall}
+
+\begin{ommap}{Some large states about 1450; approximate borders. The colours only separate neighbours. Lands left pale had people and rulers too: Songhai, the Swahili towns, Great Zimbabwe, and the many kingdoms of Europe and India are drawn on the maps of the period volumes.}{\emph{Cliopatria} (2024); Natural Earth}
+  \input{figdata/grade-10/02-world-around-1450/out/world1450.tex}
+  \region{104}{33}{Ming}
+  \region{61}{37}{Timurids}
+  \region{10}{27}{Mamluks}
+  \region{76}{-3.5}{Vijayanagara}
+  \region{124}{-15}{Majapahit}
+  \region{53}{4}{Ethiopia}
+  \region{-14}{23}{Mali}
+  \region{-99}{24}{Aztecs}
+  \region{-84}{-13}{Incas}
+  \region{27}{46}{Ottomans}
+  \place{56.4}{27.1}{below}{Hormuz}
+  \place{75.8}{11.2}{left}{Calicut}
+  \place{102.2}{2.2}{left}{Malacca}
+  \place{31.2}{30}{below}{Cairo}
+  \place{3.2}{51.2}{right}{Bruges}
+  \place{116.4}{39.9}{above}{Beijing}
+  \place{39.5}{-9}{right}{Kilwa}
+  \place{-3}{16.8}{right}{Timbuktu}
+  \sea{70}{-20}{Indian Ocean}
+  \sea{-35}{25}{Atlantic}
+\end{ommap}
+
+\begin{chronology}{Dates of the chapter}
+\event{1405--33}{Seven Chinese fleets sail to the Indian Ocean.}
+\event{1415}{The Portuguese take Ceuta in Morocco.}
+\event{1428}{The sultan of Cairo makes pepper his monopoly.}
+\event{about 1430}{Three cities form the Aztec alliance.}
+\event{1436}{Ming China accepts silver for part of its land tax.}
+\event{1442}{Abd al-Razzaq at Hormuz and Calicut.}
+\event{1449}{The Oirats capture the Ming emperor.}
+\event{1453}{Constantinople falls; end of the war between France and England.}
+\event{1455}{Gutenberg's lawsuit at Mainz.}
+\event{1469}{Songhai takes Timbuktu.}
+\event{1471}{Dai Viet takes the capital of Champa.}
+\end{chronology}
+% ledger: emo:voyage-dates, emo:ceuta, med:pepper-cairo, med:az-alliance, med:az-tepanecs, emo:goldfloral, g10:razzaq-hormuz, emo:tumu, med:wp-hyw-dates, emo:pri-lawsuit, emo:wca-sonni, med:champa-1471
+
+\section{How many people?}\label{sec:g10:world-around-1450:people}
+
+In 1491 Ming officials added up their registers and found \num{53281158} people. The number looks exact. It is a count of taxpayers and their households, and families had good reasons not to be on the list. A modern estimate for 1500 is 103~million, almost twice as many. China is the best documented country of the time, and this is how well its population is known.
+% ledger: g10:pop-china1500
+
+\begin{omchart}{People living in eight regions between about 1450 and 1519, in millions. A bar runs from the lowest to the highest figure in use; a dot means that only one estimate is shown, and not that it is certain. The scale is logarithmic: each step is ten times the one before.}{Maddison Project (2023); Ming register of 1491; Broadberry and others for England; McCaa, Koch and others, Milner and Chaplin for the Americas}
+\begin{tikzpicture}
+\begin{axis}[omrecord, xmode=log, xmin=1, xmax=200, ymin=0.4, ymax=8.6, width=0.70\linewidth, height=0.42\linewidth, xlabel={million people}, ytick={1,2,3,4,5,6,7,8}, yticklabels={England,Egypt,North America,Inca heartland,France,Japan,Central Mexico,China}, xtick={1,10,100}, xticklabels={1,10,100}]
+\addplot[draw=none, mark=none, error bars/.cd, x dir=both, x explicit, error mark=none, error bar style={line width=6pt, omDef}] table[x=mid, y=row, x error=half] {figdata/grade-10/02-world-around-1450/out/china.csv};
+\addplot[draw=none, mark=none, error bars/.cd, x dir=both, x explicit, error mark=none, error bar style={line width=6pt, omThm}] table[x=mid, y=row, x error=half] {figdata/grade-10/02-world-around-1450/out/america.csv};
+\addplot[only marks, mark=*, mark size=2.8pt, omDef] table[x=high, y=row] {figdata/grade-10/02-world-around-1450/out/single.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: g10:pop-china1500, g10:pop-mad1500, emo:mex1519, g10:inca-pop, emo:northam, med:engpop-series
+
+For the Americas nobody counted before 1519, and the estimates for central Mexico differ by a factor of more than five. For India no count and no agreed estimate exists before 1600; with China it was one of the two most populous regions of the world. For most of Africa south of the Sahara there is no figure at all for this time. Whoever gives a precise number for ``the world in 1450'' has filled these holes with guesses.
+% ledger: emo:mex1519, g10:pop-india1500
+
+Two things can be said more firmly. Almost everybody lived from the soil. And in the lands reached by the plague there were fewer people than a century earlier. England had 4.81~million in 1348 and 1.90~million in 1450.
+% ledger: med:engpop-series, med:bd-share
+
+\section{China and its neighbours}\label{sec:g10:world-around-1450:china}
+
+The Ming state ran on orders and lists. It put families on registers, 110~households to a unit, and made the richest take turns at collecting tax. Officials were chosen by examination. A canal restored in 1411 and 1415 fed the new capital, Beijing; later in the century \num{11770}~boats and \num{120000}~soldiers carried its grain.
+% ledger: med:wp-lijia, emo:canal, emo:graintransport
+
+The government had tried paper money and ruined it. By 1426 a measure of rice that had cost one note in 1376 cost fifty. People turned to silver, against the law, and in 1436 the court itself accepted silver for part of the land tax. Chapter~\ref{ch:g10:silver-first-world-economy} follows where that decision led.
+% ledger: emo:note-rice, emo:note1375, emo:goldfloral
+
+Between 1405 and 1433 seven great fleets under the eunuch admiral Zheng He sailed as far as East Africa to show the emperor's power and to exchange gifts. The first is said to have carried \num{27800}~men. After 1435 the court sent no more. Private voyages abroad were forbidden, though people on the coast kept making them. The army faced north instead, and not always well: in 1449 the Oirats of Mongolia took the emperor prisoner.
+% ledger: emo:voyage-dates, emo:voyage1, emo:hongxi-stop, emo:seaban, emo:private-sail, emo:tumu
+
+Ming armies had occupied Dai Viet, in the north of present Vietnam, from 1407 to 1427, until a rising under Le Loi drove them out. Dai Viet in its turn pressed south on Champa, which had burned the Vietnamese capital in 1371. In 1471 it took the Cham capital. Its own chronicle counts more than \num{30000} prisoners and more than \num{40000} heads cut off, and the land became a province.
+% ledger: emo:annam, emo:leloi-post, med:champa-1371, med:champa-1471
+
+\section{India and the ocean}\label{sec:g10:world-around-1450:india}
+
+From about November to March the wind over the Indian Ocean blows from the north-east. From about May to October it blows from the south-west. These regular winds are the monsoon. A ship could count on them to go and to come back, but one year allowed only one round trip, and merchants had to wait for months in port. So towns grew that lived by waiting.
+% ledger: med:swa-monsoon
+
+\begin{definition}[Entrepôt]\label{def:g10:world-around-1450:entrepot}
+An \emph{entrepôt}\index{entrepot@entrepôt} is a port where goods from several countries are stored, sorted and sold on, although most of them are neither made nor used there.
+\end{definition}
+
+Hormuz, on its island, was one. Malacca, founded around 1400 on the strait between China and India, became another; Chinese fleets kept a fenced store there with four gates and waited for the south wind. Calicut in southern India had pepper of its own to sell as well. These places were small states. Their rulers lived from customs duties, and competed for merchants with low rates and honest judges.
+% ledger: emo:malacca, med:malacca-founding, g10:razzaq-calicut, med:mahuan-calicut
+
+Inland, two large states fought over the Deccan. In 1443 Abd al-Razzaq saw Vijayanagara, a Hindu capital with seven walls, and was told of a thousand elephants and more than a million soldiers, which nobody believes. Its Muslim rival was the Bahmani sultanate. Both sides killed without sparing those who could not fight. The historian Firishta, who wrote about 1600, tells that in 1366 the king of Vijayanagara put the people of a captured town to the sword, and that the sultan then had
+\num{70000} men, women and children killed in the enemy's camp; in 1419--1420 the army of Vijayanagara massacred Muslims and broke down mosques. The numbers are his. Yet the king of Vijayanagara also hired Muslim archers and built them a mosque, and sultans kept Hindu officials.
+% ledger: med:razzaq-1443, med:raichur-1366, med:pangal-1420, med:devaraya-muslims, med:hindu-officials
+
+Farther east, the kingdom of Majapahit on Java had been weakened by a war between heirs after 1389. Its coastal towns, such as Gresik, were growing rich, and many of their merchants were Muslims.
+% ledger: med:java-civilwar, med:java-mahuan, med:java-mahuan2
+
+\section{The lands of Islam}\label{sec:g10:world-around-1450:islam}
+
+Muslim rulers governed from Morocco to Java, under many states. Between 1381 and 1405 the conqueror Timur had taken Isfahan, Delhi, Damascus and many other cities. At Isfahan, which had risen against his tax collectors, the history written for his own family speaks of \num{70000} heads built into towers; before Delhi in 1398 he is said to have had \num{100000} Hindu prisoners killed. Nobody checked such numbers, but his admirers and his enemies both tell of the killing. He carried off craftsmen from every city to build Samarkand. His son and grandsons at Herat and Samarkand were better known for libraries and observatories. In the west the Ottomans had recovered from their defeat by Timur in 1402 and held the Balkans and western Anatolia.
+% ledger: med:wp-timur-wars, med:wp-isfahan, med:wp-delhi-prisoners, med:wp-clavijo, med:wp-ankara, med:samarkand
+
+In Cairo the rulers had once been slaves. The Mamluks bought boys on the steppe and in the Caucasus, about \num{2000} a year early in the fifteenth century, trained them as cavalry and freed them; the sultan came from their ranks. They needed gold for this and for the army. In 1428 Sultan Barsbay made the pepper trade his own monopoly, and the price that Italians paid for a load at Alexandria rose from 80~dinars to 120 or 130.
+% ledger: med:st-cairo-2000, med:pepper-cairo
+
+The plague had struck Egypt too, with another result. In Europe there was more land for each survivor. In Egypt the land depended on canals and dykes that many hands had to repair every year. When the villages emptied, the water works failed, and those who were left were worse off.
+% ledger: med:bd-egypt, med:bd-east-toll
+
+Many free households in these lands owned slaves, most of them women who worked in the house. Islamic law forbade the enslavement of free Muslims and of protected Christians and Jews, so the slaves came from outside. The historian Paul Lovejoy estimates that \num{4300} people a year were taken north across the Sahara between 1400 and 1500.
+% ledger: med:st-law-islam, med:st-general, med:st-sahara-lovejoy
+
+\section{Africa south of the Sahara}\label{sec:g10:world-around-1450:africa}
+
+Two seas of trade touched Africa, one of sand and one of water. In the west, camels brought salt from the mines of the desert and took away gold and slaves. Timbuktu was a market and a town of scholars at the point where the desert meets the Niger. Mali, which had ruled it for a century, lost it to the Tuareg in 1433--1434. In January 1469 Sonni Ali of Songhai took it from them, burned it and killed many, and Songhai became the great power on the river. % ledger: med:taghaza, med:timbuktu, emo:wca-sonni
+
+In the east, Kilwa and the other Swahili towns lived with the monsoon. Their people were African and Muslim, spoke Swahili and built mosques of coral stone. They sold gold and ivory from the interior, and bought cloth and pottery. The gold came from the plateau where the rulers of Great Zimbabwe had built walls ten metres high without mortar. The estimates of its population run from about \num{1000} to \num{20000}.
+% ledger: med:swa-origins, med:swa-coral, med:swa-barbosa, med:gz-wall, med:gz-people, med:gz-finds
+
+\omphoto{images/book4/med-great-zimbabwe-kingdoms-interior-wall.jpg}{0.44\linewidth}{The outer wall of the Great Enclosure at Great Zimbabwe, fourteenth or fifteenth century. No inscription says who built it. Pottery, houses and dates show that the builders were the ancestors of the people of the region.}{Jens Klinzing, Wikimedia Commons, CC BY 3.0}
+% ledger: med:gz-dates, med:gz-caton, med:gz-maciver
+
+Away from both coasts there were states that no foreigner had yet described: Benin, where Oba Ewuare is remembered as a conqueror and where casters worked in brass, and Kongo, near the mouth of the great river. Ethiopia, Christian for more than a thousand years, had its own emperor, script and monasteries.
+% ledger: med:gz-benin, med:gz-kongo, med:solomonic
+
+\section{Europe after the plague}\label{sec:g10:world-around-1450:europe}
+
+For the survivors in western Europe labour was scarce, and so wages rose. Laws to keep them down, such as the English statute of 1351, largely failed. Serfdom, which had tied many peasants to a lord's land, faded away in the west within a few generations. East of the river Elbe lords and laws did the opposite, and bound the peasants more tightly.
+% ledger: med:bd-statute, med:bd-rolls, med:bd-wages-east, med:wp-bailey, med:east-serfdom
+
+\begin{debate}[Few people, two results: why did serfdom fade in the west and harden in the east?]
+\textbf{Bargaining.} Douglass North and Robert Thomas argue that when land is plentiful and hands are few, lords compete for tenants and old services become contracts. England fits, as Mark Bailey has shown.\par
+\textbf{Somewhere to go.} Evsey Domar saw that scarce hands may also tempt a lord to tie them down. Daron Acemoglu and Alexander Wolitzky add that force fails where workers can leave, for instance for a town; the east had fewer towns.\par
+\textbf{Power in the village.} For Robert Brenner the outcome depended on how well peasants could resist together.\par
+\textbf{The ruler's purse.} Margaret Peters finds that princes allowed serfdom where they lived on money granted by nobles.\par
+The accounts agree on the shortage of people and on the outcome. They differ on what came between the two.
+% ledger: med:serfdom-debate, med:wp-bailey, med:wp-acewol, med:wp-peters
+\end{debate}
+
+Not all the dead of those years had died of the plague. In 1348 and 1349 crowds and town councils in many towns, above all in the Empire, burned their Jewish neighbours, whom they accused of poisoning the wells. The pope declared the charge false: the plague killed Jews too. About \num{2000} are said to have been burned at Strasbourg alone.
+% ledger: med:bd-killings, med:bd-clement, med:bd-strasbourg
+
+No ruler governed the whole. France and England ended a war of more than a hundred years in 1453. Italy was divided among \omterm{def:g10:world-around-1450:city-state}{city-states}. % ledger: med:wp-hyw-dates
+
+\begin{definition}[City-state]\label{def:g10:world-around-1450:city-state}
+A \emph{city-state}\index{city-state} is a town that governs itself and the country round it as an independent state.
+\end{definition}
+
+Venice, Genoa and Florence were \omterm{def:g10:world-around-1450:city-state}{city-states}, and so were Hormuz and Calicut, and the towns of the Swahili coast and of central Mexico. Italian merchants had bills of exchange, partnerships and double-entry books. They also dealt in people. Genoa bought slaves at Caffa on the Black Sea, sold by Tatars and by their own families in bad years. In Florence a register of 1366 to 1397 lists 339~purchases, most of them young Tatar women.
+% ledger: med:wp-hyw-dates, med:st-caffa-trade, med:st-florence-reg, med:double-entry
+
+Two small events are easy to miss on the map. In 1415 a Portuguese army took Ceuta in Morocco, and ships began to feel their way south along the African coast; in 1444 one voyage brought 235~captives to Lagos in Portugal. And in 1455 a court at Mainz heard a lawsuit about a loan to a certain Johannes Gutenberg, who had been printing a Bible with movable metal type.
+% ledger: emo:ceuta, emo:lagos, emo:pri-lawsuit, emo:pri-bible
+
+\section{The Americas}\label{sec:g10:world-around-1450:americas}
+
+The peoples of the Americas had no iron, no large draught animals and no contact with the rest of the world. They had maize, potatoes, great cities and, in two regions, empires that were still young. % ledger: med:in-coin, med:az-money
+
+The Aztecs were an alliance of three cities, formed about 1430. Their capital, Tenochtitlan, stood in a lake and may have held between \num{50000} and \num{200000} people. A conquered town usually kept its own lord and paid. % ledger: med:az-alliance, med:az-tepanecs, med:az-citypop, med:az-citypop-low, med:az-tribute
+
+\begin{definition}[Tribute]\label{def:g10:world-around-1450:tribute}
+\emph{Tribute}\index{tribute} is a payment in goods, labour or people that a conquered or weaker community owes regularly to a stronger one.
+\end{definition}
+
+The Aztec \omterm{def:g10:world-around-1450:tribute}{tribute} lists name cloth, cacao, feathers and rubber balls. Some towns also had to send captives, who were killed on the temple pyramids; the Aztecs held that the sun lived on human hearts. How many died is disputed. Caroline Pennock counts 300 to 600 a year in the regular feasts of the capital; Sherburne Cook thought of \num{15000} a year in central Mexico, and Woodrow Borah of \num{250000}. Archaeologists found a skull rack beside the great temple that could hold several thousand. Tlaxcala, a state governed by a council, never submitted.
+% ledger: med:az-tribute-goods, med:az-rule, med:az-gods, med:az-yearly, med:az-rack, med:az-tlaxcala-council
+
+In the Andes the Incas of Cusco had begun to conquer their neighbours. Within a century they ruled about 4000~kilometres of mountain and coast. They took their \omterm{def:g10:world-around-1450:tribute}{tribute} mainly in work: each family sent people in turn to fields, roads, mines and the army, and the state fed them from its stores. Whole communities were moved to other provinces, and girls were taken young from their families to weave, to serve in the temples or to be given to nobles as wives. Towns that came in peacefully kept their lords. Those that fought on could expect no mercy: in the far north the Inca Huayna Capac had the beaten men beheaded beside a lake that is still called the lake of blood. Accounts were kept on knotted cords. Here too children were killed as offerings at great events. Books on the Incas once praised or blamed them as a planned state. What the cords and
+the storehouses show is a government that counted people very closely.
+% ledger: med:in-reset-size, med:in-tribute, med:in-chosen, med:in-conciliate, med:in-huanca, med:in-lakeblood, med:in-murra, med:in-mitimaes, med:in-khipu-urton, med:in-llullaillaco, med:in-baudin, med:in-mariategui
+
+\omphoto{images/book4/med-aztecs-mendoza-tribute.jpg}{0.34\linewidth}{A \omterm{def:g10:world-around-1450:tribute}{tribute} list. The signs on the left are the towns of a province on the Pacific coast; the rest is what they owed the Aztec rulers: jade beads, bundles of feathers, jaguar skins, loads of cacao. The page was painted for the Spanish viceroy after the conquest, on the model of older lists.}{Codex Mendoza, Bodleian Library, Wikimedia Commons, public domain}
+% ledger: med:az-mendoza-book, med:az-tribute-goods
+
+\section{Who traded with whom?}\label{sec:g10:world-around-1450:trade}
+
+Put together, the regions form a chain. Hardly any merchant travelled the whole of it.
+
+\begin{center}
+\small
+\begin{tabular}{@{}p{0.27\linewidth}p{0.38\linewidth}p{0.27\linewidth}@{}}
+\hline
+\textbf{Stage} & \textbf{Goods} & \textbf{Who tells us}\\
+\hline
+\rule{0pt}{2.4ex}China -- Calicut & silk and brocade for pepper, pearls, coral, gems & Ma Huan, before 1435\\
+Calicut -- Mecca & pepper & Abd al-Razzaq, 1442--1443\\
+Kilwa -- north-west India & gold and ivory for cloth and beads & Duarte Barbosa, about 1516\\
+Alexandria -- Bruges & spices and sweetmeats & Pero Tafur, 1430s\\
+Black Sea -- Cairo, Italy & slaves & Italian registers and laws\\
+Desert -- Mali & salt; gold and slaves came north & Ibn Battuta, 1352\\
+Coast -- Tenochtitlan & cacao, feathers, cotton, rubber & Codex Mendoza, 1540s\\
+\hline
+\end{tabular}
+\end{center}
+% ledger: med:mahuan-calicut, g10:razzaq-calicut, med:swa-barbosa, g10:tafur-bruges, med:st-caffa-trade, med:st-florence-reg, med:taghaza, med:salt-price, med:takedda, med:az-tribute-goods, med:az-tochtepec
+
+Pepper shows how such a chain works. It was grown by families in the hills behind Cochin, and bought up by collectors who stored it for the ships. It then passed through the hands of shippers, customs men, camel drivers, Cairo merchants and Italians before a cook in Bruges could buy it. Each of them had to be paid. When the sultan raised the price at Alexandria, the Italians paid, because they knew no other road to the pepper. Finding one, by sea, would be worth a fortune.
+% ledger: med:mahuan-cochin, med:pepper-cairo
+
+\section{How do we know?}\label{sec:g10:world-around-1450:know}
+
+Travellers are precious for this period, because they write down what local people find too ordinary to mention. Abd al-Razzaq reached Calicut in November 1442. He did not enjoy it. He found the heat hard, the king's reception cool and the people half dressed. Then he looked at the port. % ledger: g10:razzaq-hormuz, g10:razzaq-calicut
+
+\begin{source}{``Security and justice are so firmly established''}{Abd al-Razzaq of Samarkand, on Calicut in 1442--1443; tr. R.~H. Major, 1857, from a French version.}
+% rights: public domain (Major d. 1891)
+% ledger: g10:razzaq-calicut
+``The town is inhabited by Infidels, and situated on a hostile shore. It contains a considerable number of Mussulmauns, who are constant residents, and have built two mosques [\dots]. Security and justice are so firmly established in this city, that the most wealthy merchants bring thither from maritime countries considerable cargoes, which they unload, and unhesitatingly send into the markets and the bazaars, without thinking in the meantime of any necessity of checking the account or of keeping watch over the goods. [\dots] When a sale is effected, they levy a duty on the goods of one-fortieth part; if they are not sold, they make no charge on them whatsoever.
+
+\smallskip
+In other ports a strange practice is adopted. When a vessel sets sail for a certain point, and suddenly is driven by a decree of Divine Providence into another roadstead, the inhabitants, under the pretext that the wind has driven it there, plunder the ship. But at Calicut, every ship, whatever place it may come from, or wherever it may be bound, when it puts into this port is treated like other vessels, and has no trouble of any kind to put up with.''
+\end{source}
+
+\textbf{A witness against his own feelings.} He calls the people infidels and the shore hostile, and yet he praises their justice. That makes the praise weigh more. \textbf{What he does not say.} He was a guest of the king and talked to merchants, so the text has rich men in it, and no porter, sailor or pepper grower. \textbf{What can be checked.} Ma Huan, a Chinese Muslim who came with Zheng He's fleets, also describes officials who fix and tax every sale. Two strangers from opposite ends of Asia, who could not have read each other, agree. \textbf{The language.} We read an English version of a French version of a Persian text. For single words such as ``justice'' that is a long way.
+% ledger: med:mahuan-calicut, g10:razzaq-calicut
+
+\begin{beforeafter}
+\textbf{Before.} In 1450 goods, plants, ideas and diseases already travelled between China and Italy. They passed from hand to hand, and few people made the whole journey. The Americas, Australia and most Pacific islands lay outside. \textbf{After.} By 1522 a ship had gone round the world. By 1600 silver from Peru would be paid as tax in China, and maize would grow in West Africa. The next chapters follow the people who tied the parts together, and what it cost.
+\end{beforeafter}
+% ledger: emo:victoria-crew, emo:maize, emo:singlewhip
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:g10:world-around-1450:map}
+Use the map. (a) Which marked towns lie on a coast? (b) From Kilwa to Calicut a ship sails north-east. In which months did a merchant of Kilwa sail out, in which months did he sail home, and why? (c) Which two states on the map had no contact with any other state shown?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g10:world-around-1450:places}
+Name the state or town. (a) Its rulers had been bought as slaves. (b) It kept its accounts on knotted cords. (c) Its officials gave up on paper money and accepted silver. (d) It was taken by the Tuareg and then by Songhai. (e) It bought slaves on the Black Sea and kept double-entry books.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g10:world-around-1450:chart}
+Use the chart of population. (a) For which region is the highest figure furthest above the lowest, counted as a multiple? Compute it, and compute the same for China. (b) England has a dot and no bar. Does that mean that its population is certain? (c) Why is a logarithmic scale useful here?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g10:world-around-1450:england}
+England had 4.81~million people in 1348, 2.60 in 1351 and 1.90 in 1450. (a) By what percentage did the population fall between 1348 and 1351? And between 1348 and 1450? (b) What does the second fall tell you about the plague after 1351? (c) Explain with two sentences why wages rose. (d) Why did fewer people not mean higher incomes in Egypt?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g10:world-around-1450:duty}
+A merchant lands goods worth \num{2000}~gold coins at Calicut and sells three quarters of them. (a) What duty does he pay, according to Abd al-Razzaq? (b) What would he pay at Quanzhou in China, where the duty about 1290 was 10~per cent on everything landed? (c) What other advantage of Calicut does the source mention, and what is it worth to a merchant?
+\end{exercise}
+% ledger: med:port-duties
+
+\begin{exercise}[$\star\star$]\label{exo:g10:world-around-1450:tribute}
+Make a table with four rows: Aztecs, Incas, Ming China, Mamluk Egypt. In the columns put what the state took, how it kept account of it (if the chapter says so), and one use it made of it. In which state did money matter least?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g10:world-around-1450:unfree}
+(a) Find five regions in the chapter where people were bought and sold, or made to work for others against their will, and say in each case who they were and where they came from. (b) What did Islamic law forbid, and what effect did this have on lands outside? (c) What is the difference between a serf and a slave?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:g10:world-around-1450:number}
+A website says: ``In 1450 the world had 374~million people.'' (a) Which regions of the chapter have no figure or a very wide range? (b) Suppose that the figures for all other regions were exact and that central Mexico and the Inca heartland alone were uncertain. How far apart would the lowest and the highest world total be? (c) Rewrite the sentence so that a historian could accept it.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:g10:world-around-1450:serfdom}
+Read the debate on serfdom. (a) For each of the four explanations, say what evidence from an eastern country would count against it. (b) Which two explanations can easily both be true? (c) The plague is called ``a cause'' of the end of serfdom in the west. Correct this.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:g10:world-around-1450:essay}
+Plan an essay on the question: ``Was there one world or were there several around 1450?'' Give three parts with two precise examples in each and a conclusion that answers the question.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Four cities, three travellers]\label{pb:g10:world-around-1450:documents}
+Three men from outside describe great trading cities for readers at home. One city lies in the Persian Gulf, one in Egypt, one in Flanders and one in the middle of Mexico. The last text is about eighty years younger than the others.
+
+\begin{source}{Document 1. Hormuz, 1442}{Abd al-Razzaq, envoy of the ruler of Herat; tr. R.~H. Major, 1857.}
+% rights: public domain (Major d. 1891)
+% ledger: g10:razzaq-hormuz
+``Travellers from all countries resort hither, and, in exchange for the commodities which they bring, they can without trouble or difficulty obtain all that they desire. Bargains are made either by money or by exchange.''
+\end{source}
+
+\begin{source}{Document 2. Cairo, 1430s}{Pero Tafur, a knight of Córdoba travelling for his own pleasure; Spanish text ed. 1874; \omourtranslation.}
+% rights: public domain original; our translation
+% ledger: g10:tafur-cairo
+``In the river that runs through it stand three old columns with certain marks. In the month of September, when the river rises, there are guards there who look every hour how much the water is rising, and tell it to certain criers on the bank, who go through the city crying how much the water has risen in each hour. And when the water is full, they know how far they can sow, and whether the year will be plentiful or poor.''
+\end{source}
+
+\begin{source}{Document 3. Bruges, 1430s}{The same writer; \omourtranslation.}
+% rights: public domain original; our translation
+% ledger: g10:tafur-bruges
+``The people are very hard-working, and the barrenness of the soil makes them so, for little bread grows in this land, and no wine at all, nor is there water fit to drink, nor any fruit; and all things are brought to them from the whole world, in great plenty, in return for the work of their hands. [\dots]
+
+\smallskip
+And certainly, whoever had much money and the will to spend it would find in that one city all that is born in the whole world. There I saw the oranges and limes of Castile, which seemed to have been picked from the tree that moment [\dots]; there I saw the spices of Alexandria and all the East [\dots]; there I saw the furs of the Black Sea. [\dots]\ In the year when I was there bread was very scarce.''
+\end{source}
+
+\begin{source}{Document 4. Tenochtitlan, 1519}{Hernán Cortés to the emperor Charles~V, 1520, before the city was taken; tr. F.~A. MacNutt, 1908.}
+% rights: public domain (MacNutt d. 1927)
+% ledger: g10:cortes-market
+``There are houses like apothecary shops, where prepared medicines are sold, as well as liquids, ointments, and plasters. There are places like our barber's shops, where they wash and shave their heads. There are houses where they supply food and drink for payment. There are men, such as in Castile are called porters, who carry burdens. [\dots]\ They also sell skeins of different kinds of spun cotton, in all colours, so that it seems quite like one of the silk markets of Granada, although it is on a greater scale.''
+\end{source}
+
+\noindent Tafur adds that near Bruges he saw many tall poles with men's heads on them: the town had rebelled against its duke a short time before and had been punished in lives and goods.
+% ledger: g10:tafur-bruges
+
+\begin{enumerate}
+  \item For each document, say who writes, for whom, and what he was doing in the city.
+  \item Document 1: which two ways of paying are named?
+  \item Document 2: what exactly is announced by the criers, and why does a whole city care?
+  \item Who else, besides farmers and bakers, could use the information of document 2?
+  \item Document 3: how does Tafur explain that the people of Bruges are so busy? Give the reasoning in your own words.
+  \item On the map of the chapter, find the regions from which three of the goods in document 3 came. Which of them had almost certainly passed through Cairo's lands?
+  \item Which of the four cities was an \omterm{def:g10:world-around-1450:entrepot}{entrepôt} in the sense of the definition? Give your reasons for two of them.
+  \item Document 4: list the comparisons with Spain. Why does Cortés make them?
+  \item What could make Cortés exaggerate? What in the passage is hard to invent?
+  \item What do Tafur's poles, and the last sentence of document 3, add to his picture of Bruges? Does a ruler's power appear in any of the other documents?
+  \item Slaves were sold in Cairo and in the valley of Mexico, but documents 2 and 4 do not mention them. Give two possible reasons.
+  \item Write a paragraph of eight to ten lines: what did great markets have in common around 1450, whatever the religion and the ruler?
+\end{enumerate}
+\end{problem}

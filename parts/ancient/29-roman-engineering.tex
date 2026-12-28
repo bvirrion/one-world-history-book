@@ -1,0 +1,273 @@
+% Book 3C, chapter 29. Not contested, one debate box: readings in sources/readings/roman-engineering.md.
+\chapter{Roman Engineering}\label{ch:anc:roman-engineering}
+
+About 150 an old army surveyor named Nonius Datus was called back to Saldae, on the coast of North Africa. Years before he had planned a tunnel there, to bring water through a mountain. Two teams had dug towards each other from the two sides. Together they had now dug further than the mountain was thick, and they had not met. This chapter asks how Roman builders measured, what they built with, where their power came from, and who paid. % ledger: anc:datus
+
+\begin{recall}
+Greek and \omterm{def:anc:alexander-hellenistic-kingdoms:hellenistic}{Hellenistic} scholars knew levers, gears, pumps and the geometry of sight lines (\cref{ch:anc:greek-science-mathematics}). The Roman army was full of builders (\cref{ch:anc:roman-empire-government-army}). Water moved goods far more cheaply than wagons (\cref{ch:anc:roman-economy}).
+\end{recall}
+
+\begin{chronology}{Works of five centuries}
+  \event{312~BC}{The censor Appius Claudius builds Rome's first \omterm{def:anc:roman-engineering:aqueduct}{aqueduct} and the Via Appia.}
+  \event{144~BC}{The praetor Marcius begins the longest of Rome's \omterm{def:anc:roman-engineering:aqueduct}{aqueducts}.}
+  \event{after 30~BC}{Vitruvius writes \emph{On Architecture}.}
+  \event{AD~38--52}{The Claudia and the Anio Novus are built.}
+  \event{about 50}{The \omterm{def:anc:roman-engineering:aqueduct}{aqueduct} of Nîmes crosses the Gard.}
+  \event{AD~97}{Frontinus takes charge of Rome's water.}
+  \event{about 125}{Hadrian's new Pantheon is finished. Sixteen mills are built at Barbegal.}
+  \event{about 150}{Nonius Datus returns to Saldae.}
+\end{chronology}
+% ledger: anc:aq-appia, anc:aq-marcia, anc:vitruvius-date, anc:aq-claudia, anc:nimes, anc:frontinus-97, anc:pantheon, anc:barbegal, anc:datus
+
+\begin{ommap}{Places named in the chapter. Brown: the Roman Empire in 117. Approximate borders.}{Cliopatria; Natural Earth}
+  \input{figdata/ancient/29-roman-engineering/out/works.tex}
+  \place{12.5}{41.9}{above right}{Rome}
+  \place{14.07}{40.82}{right}{Baiae}
+  \place{4.36}{43.84}{above}{Nîmes}
+  \place{4.72}{43.72}{below}{Barbegal}
+  \place{5.08}{36.75}{below}{Saldae}
+  \place{1.29}{52.58}{right}{Venta Icenorum}
+  \place{-1.13}{52.64}{left}{Ratae}
+  \place{29.92}{40.77}{above}{Nicomedia}
+  \place{29.13}{37.93}{below right}{Hierapolis}
+  \place{35.37}{33.56}{below left}{Sidon}
+  \sea{18}{34.2}{Mediterranean Sea}
+\end{ommap}
+
+\section{Water for a city}\label{sec:anc:roman-engineering:water}
+
+For 441 years, writes Sextus Julius Frontinus, the Romans drank from the Tiber, from wells and from springs. In 312~BC they built the first conduit. When Frontinus became water commissioner in \ad{97} there were nine. % ledger: anc:first-441, anc:frontinus-97, anc:aq-appia
+
+\begin{definition}[Aqueduct]\label{def:anc:roman-engineering:aqueduct}
+An \emph{aqueduct}\index{aqueduct} is a channel that leads water from a source to a place of use by its own fall. Most Roman aqueducts were covered channels of masonry, just below the ground. Arches carried them only where they had to cross a valley or reach a city at a height.
+\end{definition}
+
+\begin{omchart}{Length of eight aqueducts of Rome. Dark: below ground. Light: on walls and arches. For a ninth, the Tepula, Frontinus gives no length; for the Alsietina he counts only the arches as above ground.}{Frontinus 5--15, one pace taken as \qty{1.48}{m}}
+\begin{tikzpicture}
+\begin{axis}[xbar stacked, width=0.78\linewidth, height=0.42\linewidth, bar width=8pt, xmin=0, xmax=100, xtick={0,20,40,60,80,100}, xlabel={kilometres},
+  ytick={1,2,3,4,5,6,7,8}, yticklabels={Anio Novus (AD 52),Claudia (AD 52),Alsietina (Augustus),Virgo (19 BC),Julia (33 BC),Marcia (144 BC),Anio Vetus (272 BC),Appia (312 BC)}, ymin=0.3, ymax=8.7,
+  axis lines=left, tick label style={font=\small}, label style={font=\small}]
+\addplot[fill=omDef!65, draw=omDef] table[x=below_km, y=y] {figdata/ancient/29-roman-engineering/out/aqueducts.csv};
+\addplot[fill=omDef!15, draw=omDef] table[x=above_km, y=y] {figdata/ancient/29-roman-engineering/out/aqueducts.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: anc:aq-appia, anc:aq-anio-vetus, anc:aq-marcia, anc:aq-julia, anc:aq-virgo, anc:aq-alsietina, anc:aq-claudia, anc:aq-anio-novus, anc:aq-pace
+
+The eight channels measured some 404 kilometres, and 87 per cent of this lay out of sight. % ledger: anc:aq-pace
+The arches near the city, up to 109 Roman feet high, kept the water high enough to reach the hills. % ledger: anc:aq-anio-novus
+
+At the city's edge the water ran into tanks. Lead pipes led from there to street basins, baths, barracks, fountains, and the houses of those to whom the emperor had granted a pipe. Frontinus counted 591 public basins. Neighbours filled their jars there. Water ran day and night, and what overflowed washed the drains. % ledger: anc:water-shares, anc:water-overflow
+Vitruvius warned against lead. Plumbers were pale, he wrote, and pipes of baked clay gave better water. Lead stayed in use. % ledger: anc:vitr-lead
+
+Baths were heated from below. The floor stood on small brick pillars, two feet high, and hot air from a furnace passed below. % ledger: anc:vitr-hypocaust
+
+\begin{definition}[Hypocaust]\label{def:anc:roman-engineering:hypocaust}
+A \emph{hypocaust}\index{hypocaust} is a heating system in which hot air from a fire passes under a raised floor, and often through hollow tiles in the walls.
+\end{definition}
+
+\section{Finding the line}\label{sec:anc:roman-engineering:line}
+
+\omphoto{book3/anc-roman-engineering-pont-du-gard.jpg}{0.95\linewidth}{The Pont du Gard, southern France, mid-first century. It carried the \omterm{def:anc:roman-engineering:aqueduct}{aqueduct} of Nîmes across the river, 49 metres above the water. The channel runs along the top.}{Benh Lieu Song, Wikimedia Commons, CC BY-SA 3.0.}
+% ledger: anc:nimes
+
+A channel must fall all the way, but not much. Too steep, and the water wears out the masonry; too flat, and it stands still. The \omterm{def:anc:roman-engineering:aqueduct}{aqueduct} of Nîmes is about 50 kilometres long and drops only 17 metres. On the bridge over the Gard the channel falls 2.5 centimetres in 274 metres. % ledger: anc:nimes
+
+The surveyor's level was the \emph{chorobates}, a straight beam some twenty feet long, with legs, plumb lines, and a groove on top. Water poured into the groove showed whether the beam lay flat. Vitruvius asks for a fall of at least a quarter of an inch in every hundred feet. % ledger: anc:vitr-level, anc:vitr-slope
+At Nîmes the average fall is larger than this, and on the bridge smaller. Handbooks and practice did not always agree.
+
+A tunnel was harder, since no one could see from one end to the other. Poles were set in a line over the mountain, and diggers started from both sides. When Datus came back to Saldae he found the fault by measuring: each heading had drifted to its own right.
+
+\begin{omfigure}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\fill[omDef!10] (0,0) ellipse (5 and 1.7);
+\draw[omDef!60] (0,0) ellipse (5 and 1.7);
+\draw[dashed, thick] (-5.6,0) -- (5.6,0);
+\draw[line width=3pt, omThm] (-5,0) .. controls (-2.6,0) and (-1,-0.35) .. (0.9,-0.75);
+\draw[line width=3pt, omThm] (5,0) .. controls (2.6,0) and (1,0.35) .. (-0.9,0.75);
+\node[font=\small, anchor=east] at (-5.65,0) {intake};
+\node[font=\small, anchor=west] at (5.65,0) {outlet};
+\node[font=\small] at (-2.6,-0.85) {upper heading};
+\node[font=\small] at (2.6,0.85) {lower heading};
+\node[font=\small, anchor=south] at (0,1.75) {line of poles over the mountain, east to west (dashed)};
+\draw[->, thick] (6.6,-1.6) -- (6.6,-0.8) node[above, font=\small] {N};
+\end{tikzpicture}
+\par\smallskip{\small The tunnel of Saldae before the return of Datus, seen from above, drawn after his inscription. Not to scale: the text gives directions, no distances.}
+\end{omfigure}
+% ledger: anc:datus
+
+Datus corrected the line. Then he divided the digging between marines and auxiliary soldiers and made it a race. The teams met, the water ran, and he had the story carved in stone, with the letters of the governors who had needed him. % ledger: anc:datus
+
+\section{Arch and concrete}\label{sec:anc:roman-engineering:concrete}
+
+Stone is strong when pressed and weak when bent. A stone beam over a wide opening cracks from below. An arch turns the load into pressure along its curve, and so small stones can cross a wide gap. But an arch stands only when it is complete.
+
+\begin{definition}[Centring]\label{def:anc:roman-engineering:centring}
+\emph{Centring}\index{centring} is the wooden frame that carries an arch while it is being built. The wedge-shaped stones are its \emph{voussoirs}; when the last one at the top, the \emph{keystone}, is in place, the frame can be taken away and used for the next arch.
+\end{definition}
+
+\begin{omfigure}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \a in {0,20,...,160} {\draw[fill=omDef!12, draw=omDef] (\a:2) -- (\a:2.7) arc (\a:\a+20:2.7) -- (\a+20:2) arc (\a+20:\a:2) -- cycle;}
+\draw[fill=omThm!35, draw=omThm] (80:2) -- (80:2.7) arc (80:100:2.7) -- (100:2) arc (100:80:2) -- cycle;
+\draw[brown!70!black, thick] (0:1.9) arc (0:180:1.9) -- cycle;
+\draw[brown!70!black, thick] (0,0) -- (90:1.9) (0,0) -- (45:1.9) (0,0) -- (135:1.9);
+\draw[brown!70!black, thick] (-1.7,0) -- (-1.7,-1.4) (1.7,0) -- (1.7,-1.4);
+\draw[fill=omDef!12, draw=omDef] (-2.7,-1.4) rectangle (-2,0) (2,-1.4) rectangle (2.7,0);
+\draw (-3.2,-1.4) -- (3.2,-1.4);
+\draw[omDef] (90:2.35) -- (3.4,2.6) node[right, font=\small, black] {keystone};
+\draw[omDef] (30:2.35) -- (3.4,1.4) node[right, font=\small, black] {voussoir};
+\draw[omDef] (1.0,0) -- (1.0,-0.55) -- (3.4,-0.55) node[right, font=\small, black] {wooden centring};
+\end{tikzpicture}
+\par\smallskip{\small An arch on its \omterm{def:anc:roman-engineering:centring}{centring}, just before the frame is removed. Simplified drawing.}
+\end{omfigure}
+
+\begin{definition}[Roman concrete]\label{def:anc:roman-engineering:concrete}
+\emph{Roman concrete}\index{concrete, Roman} is rubble laid in a mortar of lime and sand, or lime and volcanic ash. The ash, called \emph{pozzolana} after Puteoli, makes the mortar set even under water. Workers laid it in courses between faces of stone or brick. It holds no iron bars.
+\end{definition}
+
+Lime, sand and rubble were cheap, and most of the work needed strong arms and few skilled hands. The builder could make shapes that no quarry could deliver: vaults, domes, piers in the sea. Vitruvius knew the powder of Baiae and Vesuvius and explained it by the fire below. % ledger: anc:vitr-ash
+
+The greatest surviving example is the Pantheon in Rome, rebuilt under Hadrian. Its dome measures 43 metres across. The builders put lighter stones into the mix towards the top and made the shell thinner, until it is about 1.2 metres thick around the round opening. % ledger: anc:pantheon
+
+\omphoto{book3/anc-roman-engineering-pantheon.jpg}{0.86\linewidth}{Inside the Pantheon in Rome, rebuilt about 125; a panorama, so straight lines look curved.}{Stefan Bauer, Wikimedia Commons, CC BY-SA 2.5.}
+
+Why has it lasted? A team of chemists and engineers studied mortar from the town wall of Privernum. White lumps of lime, long taken for bad mixing, showed that builders had mixed in quicklime, which grows hot with water. The team's own test pieces, made in this way, closed cracks of up to half a millimetre when water ran through. This shows a possible cause. It does not show that Roman masons knew of it, and weak \omterm{def:anc:roman-engineering:concrete}{Roman concrete} has not survived to be tested. % ledger: anc:hot-mix
+
+\omrecon{book3/ai/anc-roman-engineering-arch.jpg}{0.62\linewidth}{Setting stones on the wooden \omterm{def:anc:roman-engineering:centring}{centring} of a small bridge, first century. Two men turn the crane by walking in its wheel.}
+
+\section{Roads}\label{sec:anc:roman-engineering:roads}
+
+The poet Statius watched Domitian's workmen build a road along the coast of Campania. They cut furrows, dug out the earth between them, filled the trench again, and set kerbs on both sides to hold the paving. Others felled trees, drained pools, and baked bricks. A journey of a whole day, he says, now took two hours. He was praising an emperor. % ledger: anc:road-statius
+
+Not every road was paved with blocks. Builders used what lay near. In a street of Venta Icenorum in Britain, excavators found a core of rammed flint pebbles up to 29 centimetres thick. Above it lay four surfaces of finer gravel, one after another: each a repair. % ledger: anc:road-venta
+Milestones gave the emperor's titles and a distance. One of Hadrian's near Leicester ends: ``from Ratae 2 miles.'' % ledger: anc:milestone
+
+How long was the network? A recent study gathered finds, milestones and old route lists, and drew \num{299000} kilometres of road and track for about 150. Some \num{103000} of these were main roads. The exact course is certain for less than three kilometres in every hundred. % ledger: anc:roads-km
+Soldiers, officials, letters and traders used the roads. For heavy goods they led to the nearest river or harbour.
+
+\section{Machines and power}\label{sec:anc:roman-engineering:machines}
+
+Most work was done by people and animals. But water also worked. Vitruvius describes a wheel turned by the river that lifts water, and a mill: a wheel in the stream, two toothed drums, and a millstone that turns at another speed. Two or three generations later Pliny writes that many mills in Italy were driven by water. % ledger: anc:vitr-mill, anc:pliny-mill
+At Barbegal, near Arles, an \omterm{def:anc:roman-engineering:aqueduct}{aqueduct} ran down a slope through sixteen mills in two rows. They may have ground 25 tonnes of flour a day. The planks had been cut by saws that water drove too. % ledger: anc:barbegal, anc:water-saws
+
+Lime from the water had grown on the wheels, one layer for each season, and so the mill kept its own calendar. The layers show that it stopped every late summer and autumn. The scholars who counted them think that it made ship's biscuit for the harbours, where sailing ended in autumn. % ledger: anc:barbegal
+
+Other devices saved labour or made new goods. Men walking inside a wheel raised the stones of a crane. On large estates in Gaul an animal pushed a toothed box on wheels through the corn and tore off the ears. Glass was blown as well as cast and cut; at Rome, says Strabo, a glass bowl cost a copper \omterm{def:anc:coins-credit-markets:coin}{coin}. % ledger: anc:vitr-mill, anc:pliny-mill, anc:glass-blown
+
+\begin{debate}[Did slavery hold back machines?]
+\textbf{Yes.} Marc Bloch (1935) noted that the water mill was known in antiquity and became common only in the Middle Ages. Slaves were plentiful, and landowners looked down on crafts. Moses Finley (1965) made it a rule for the whole ancient economy: with labour almost free there was no reason to spread a device that saved it. % ledger: anc:bloch-finley
+
+\textbf{No, the machines were there.} Örjan Wikander, Andrew Wilson (2002) and Jean-Pierre Brun point to excavations: mills on farms and in towns, stone saws, water wheels in mines. They find water power in wide use by the first century, in the same centuries as slavery. Barbegal, once dated to the end of the third century and explained by a lack of slaves, turned out to be more than a century older. % ledger: anc:wilson-mills, anc:mill-old-date, anc:water-saws
+
+Suetonius tells a story that fits neither side well. Someone offered Vespasian a cheap way to move heavy columns. The emperor paid him well and declined: ``Suffer me to find maintenance for the poor people.'' His care was for free men's wages. The open question is how many mills there were for each mill worked by an animal or by hand. No one can count those. \Cref{ch:anc:slavery-ancient-world} returns to what slaves did.
+\end{debate}
+% ledger: anc:vespasian
+
+\section{Who planned, who dug, who paid}\label{sec:anc:roman-engineering:who}
+
+Under the Republic the \omterm{def:anc:roman-republic:offices}{Senate} voted the money, and a magistrate let the work to contractors. The Marcia was given 180 million sesterces. Later the emperors paid. The Claudia and the Anio Novus cost 350 million, nearly twice as much. % ledger: anc:aq-marcia, anc:claudia-cost
+
+Cities in the \omterm{def:anc:assyria-babylon:province}{provinces} paid for themselves, helped by rich citizens who wanted their names on the stone. This did not always end well. Nicomedia spent over three million sesterces on an \omterm{def:anc:roman-engineering:aqueduct}{aqueduct}, left it unfinished, spent two million on another, and left that too. Pliny the Younger, the governor, asked Trajan for an engineer. Trajan answered that he must also find out by whose fault so much money had been lost. % ledger: anc:nicomedia
+
+The hands were hired men, slaves and soldiers; Trajan mentions convicts who mended streets and drains. One estimate for Nîmes is 800 to \num{1000} workers for about fifteen years. % ledger: anc:nimes, anc:convicts-roads
+After the opening the work went on. In Rome 700 slaves looked after the \omterm{def:anc:roman-engineering:aqueduct}{aqueducts}, 240 of the state and 460 of the emperor: overseers, inspectors, pavers, plasterers. % ledger: anc:water-gangs
+
+\begin{measure}[How much water reached Rome?]
+Frontinus counts in \emph{quinariae}: \num{14018} for the whole system. A quinaria is the opening of a small pipe. It is an area, and not an amount per day. How much runs through depends on the pressure behind it, which he knew but could not measure. Clemens Herschel, a hydraulic engineer, reckoned in 1899 with about 23 cubic metres a day for each. This makes \num{318000} cubic metres in all, nearly a third of it for users outside the city. But he also showed that one such pipe, cleverly placed, could draw 110. And from the size of its channel, the Marcia alone could carry \num{128000} at the source, much more than her pipes gave in Rome. Leaks, thefts and the unit itself all stand in between. Say ``some hundreds of thousands of cubic metres'', and no more.
+\end{measure}
+% ledger: anc:quinaria, anc:marcia-flow, anc:water-shares
+
+\section{How do we know?}\label{sec:anc:roman-engineering:how}
+
+\begin{source}{A water commissioner on his aqueducts}{Frontinus, \work{On the \omterm{def:anc:roman-engineering:aqueduct}{Aqueducts}} 16 (about 98); trans. C. Herschel, 1899.}
+% rights: public domain (C. Herschel, d. 1930; text of 1899)
+``Will anybody compare the idle Pyramids, or those other useless though much renowned works of the Greeks with these \omterm{def:anc:roman-engineering:aqueduct}{Aqueducts}, with these many indispensable structures?''
+\end{source}
+% ledger: anc:pyramids
+
+Who speaks? A senator, former \omterm{def:anc:roman-republic:offices}{consul} and governor of Britain, who had just taken over the office. For whom? For himself, he says, as a rule for his work, and perhaps for his successor. What does it say truly? He had the lengths from surveys and the plans before him. His figures can be checked on the ground.
+
+What does the proud sentence pass over? His own book tells it. Tappers had bored the pipes under the streets and sold the water. Inspectors had stamped gauges that were too large. Owners planted trees whose roots broke the channel. He also counts who got the water: inside the city, 1707 quinariae went to the emperor, 3847 to private persons by grant, and 4401 to public use, of which the street basins had 1335. % ledger: anc:water-fraud, anc:water-shares, anc:frontinus-life
+So public use came first, and the emperor's own pipes took about a sixth. % ledger: anc:water-shares
+
+\begin{method}[Turning an ancient measure into a modern one]\label{met:anc:roman-engineering:measure}
+\begin{enumerate}
+  \item Ask what kind of quantity the word names: a length, an area, a flow, a price.
+  \item Find its value from an object that survives: a \omterm{def:anc:first-metals:bronze}{bronze} foot rule, two milestones in place, a stamped pipe.
+  \item Convert, and round to what the source allows.
+  \item Test the result against the ground: walk the channel, measure the bridge.
+  \item If the word names something else than you need, say so and give a range.
+\end{enumerate}
+\end{method}
+
+\begin{beforeafter}
+\textbf{Before:} Assyrian engineers had led water to a city over a stone bridge (\cref{ch:anc:assyria-babylon}), and Samos had a water tunnel through a mountain (\cref{ch:anc:greek-city-states}); Rome built more, larger, and nearly everywhere. \textbf{At the same time:} the Han built canals, walls and roads, and cast iron (\cref{ch:anc:science-technology-early-china}). \textbf{After:} some \omterm{def:anc:roman-engineering:aqueduct}{aqueducts} and roads were repaired for centuries; others stopped when no one paid for repairs (\cref{ch:anc:end-western-empire}).
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:anc:roman-engineering:vocab}
+Explain in one sentence each: \omterm{def:anc:roman-engineering:aqueduct}{aqueduct}, \omterm{def:anc:roman-engineering:hypocaust}{hypocaust}, \omterm{def:anc:roman-engineering:centring}{centring}, \omterm{def:anc:roman-engineering:concrete}{Roman concrete}. Give for each an example or a use from the chapter.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:anc:roman-engineering:chart}
+Use the chart of \omterm{def:anc:roman-engineering:aqueduct}{aqueducts}. (a) Which two are the longest? (b) Which has the largest share above ground, and why is this no surprise for a channel that joins the arches of the Marcia near the city? (c) Name two advantages of a channel below ground.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:anc:roman-engineering:tunnel}
+Use the plan of the tunnel of Saldae. (a) The team from the intake dug towards the east. Which way did it stray, north or south? (b) Explain why two teams that both drift to their own right pass each other. (c) What would have happened if one had drifted to its right and the other to its left, by the same amount?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:anc:roman-engineering:slope}
+(a) Compute the average fall of the \omterm{def:anc:roman-engineering:aqueduct}{aqueduct} of Nîmes in centimetres per kilometre. (b) Do the same for the bridge alone. (c) A Roman foot had 12 inches. Turn Vitruvius' least fall, a quarter of an inch in 100 feet, into centimetres per kilometre. (d) Compare the three.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:anc:roman-engineering:basins}
+Take 23 cubic metres a day for one quinaria. (a) How much water did the 1335 quinariae of the street basins bring? (b) How many litres a day is this for each person, if \num{450000} or if a million people lived in Rome? (c) Why is the true use at the basins lower?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:anc:roman-engineering:mill}
+The mills of Barbegal could grind some 25 tonnes a day, enough for \num{27000} people. (a) How much flour is this for each person? (b) How much for each mill in a day? (c) Suppose the mill stood still for four months a year. How many tonnes did it grind in the rest of the year? (d) What evidence shows that it stood still, and why did this change the idea of what it was for?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:anc:roman-engineering:quinaria}
+Apply \cref{met:anc:roman-engineering:measure} to the quinaria. Explain why Frontinus believed that all the water he could not find had been stolen, and give one other explanation.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:anc:roman-engineering:slavery}
+``The Romans had the water mill but did not need it, because they had slaves.'' Write one paragraph for this view and one against, with evidence from the chapter. Say which find would help to decide.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[How did a Roman project succeed or fail?]\label{pb:anc:roman-engineering:documents}
+\textbf{Document 1.} Inscription of Nonius Datus, Lambaesis, about 152; our translation. It opens with the words ``Patience, Courage, Hope''. ``I set out, and on the road I was attacked by robbers. Stripped and wounded, I got away with my men. I came to Saldae and met the \omterm{def:anc:roman-empire-government-army:officials}{procurator} Clemens. He led me to the mountain, where they were weeping over a tunnel of doubtful work, as if it had to be given up, because the digging had gone further than the mountain was thick. It was clear that the headings had strayed from the line\dots\ When I assigned the work, so that each should know his own share of the digging, I set up a contest between the marines and the \omterm{def:anc:roman-empire-government-army:auxiliaries}{auxiliaries}, and so they met and pierced the mountain. I, then, who had first taken the levels, marked out the channel, and had it begun after the plan that I had given to the \omterm{def:anc:roman-empire-government-army:officials}{procurator} Petronius Celer\dots\ The work was finished and the water let in.'' % rights: ancient text, our translation
+
+\textbf{Document 2.} The governor Porcius Vetustinus to the commander of the African \omterm{def:anc:roman-republic:legion}{legion}, about 150, on the same stone; our translation. ``You acted most kindly, my lord, in sending me Nonius Datus\dots\ And so, though I was short of time and in haste for Caesarea, I rode over to Saldae, and I saw that the \omterm{def:anc:roman-engineering:aqueduct}{aqueduct} was well begun but a large work, and that it cannot be finished without the care of Nonius Datus.'' % rights: ancient text, our translation
+
+\textbf{Document 3.} Pliny the Younger to Trajan, about 111, \emph{Letters} 10; trans. W. Melmoth. ``There are still remaining a very few of the old arches; and the square stones, however, employed in the former building, may be used in turning the new arches. I am of opinion part should be raised with brick, as that will be the easier and cheaper material. But that this work may not meet with the same ill-success as the former, it will be necessary to send here an architect.'' % rights: public domain (Melmoth, d. 1799)
+
+\textbf{Document 4.} Vitruvius, \emph{On Architecture} 2.6, under Augustus; trans. M.~H. Morgan. ``There is also a kind of powder which from natural causes produces astonishing results. It is found in the neighbourhood of Baiae\dots\ This substance, when mixed with lime and rubble, not only lends strength to buildings of other kinds, but even when piers of it are constructed in the sea, they set hard under water. The reason for this seems to be that the soil on the slopes of the mountains in these neighbourhoods is hot and full of hot springs.'' % rights: public domain (M. H. Morgan, d. 1910)
+
+\textbf{Document 5.} Frontinus, \emph{On the \omterm{def:anc:roman-engineering:aqueduct}{Aqueducts}} 115, about 98; trans. C. Herschel. ``Far away, and in all directions, run the pipes under the city pavements. I discovered that these pipes were furnishing water by special branches to all whom they passed and who had been able to arrange for it; being bored for that purpose here and there, by the so-called tappers; whence it came, that only a small quantity of water reached the places of public supply.'' % rights: public domain (C. Herschel, d. 1930)
+% ledger: anc:datus, anc:nicomedia, anc:vitr-ash, anc:water-fraud
+\begin{enumerate}
+  \item Document 1: list the difficulties that Datus met, in order.
+  \item How could the diggers know that they had dug too far without having met?
+  \item What does the contest between marines and \omterm{def:anc:roman-empire-government-army:auxiliaries}{auxiliaries} tell you about the workforce?
+  \item Datus says that he had drawn the plan first. Whom does he blame, without naming them?
+  \item Why did he have the letter of document 2 carved on his monument?
+  \item Compare documents 1 and 2: in which facts do they agree?
+  \item Document 3: how does Pliny want to save money?
+  \item What does he think was missing at Nicomedia?
+  \item What do documents 1 and 3 together tell you about the number of trained engineers in the \omterm{def:anc:assyria-babylon:province}{provinces}?
+  \item Document 4: separate what Vitruvius observed from how he explains it.
+  \item Did a wrong explanation prevent good building? Use the document and the chapter.
+  \item Document 5: who took part in the fraud, and who lost?
+  \item Frontinus measured the success of his repairs. By what, according to the chapter or the text, could one do so?
+  \item Which of the five documents was written by a man with an interest in looking good? Is there one that was not?
+  \item None of the documents was written by a digger, a plasterer or a tapper. What finds could speak for them?
+  \item Plan an essay in three parts: \emph{What made a Roman building project succeed?} Treat knowledge, organisation and money, and use at least four documents.
+\end{enumerate}
+\end{problem}

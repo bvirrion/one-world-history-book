@@ -1,0 +1,331 @@
+\chapter{Ming China and the voyages of Zheng He}\label{ch:emo:ming-china-voyages-zheng}
+
+A slab of stone from Galle, in the south of Sri Lanka, carries three texts and a date in 1409. The Chinese text lists offerings made by the emperor of China to the Buddha. Next to it a Tamil text gives
+like presents to a Hindu god, and a Persian text does the same for a Muslim saint. The envoys who delivered it came with a fleet that carried, by the Chinese accounts, more than \num{27000} people. Two years later the same envoys took the king of Ceylon prisoner. % ledger: emo:galle, emo:voyage1, emo:ceylon
+Between 1405 and 1433 such fleets sailed seven times, as far as Arabia and East Africa. Then the government that had sent them sent no more. This chapter asks how the Ming state worked, what the voyages were for, why they stopped, and how China came to pay its taxes in silver.
+
+\begin{recall}
+The volume on the medieval world ended its history of China with the Hongwu emperor, a peasant's son who drove out the Mongol rulers in 1368. He had land and people counted and grouped households in tens and hundreds that answered for their taxes. It also defined the \emph{tribute mission}, the embassy that brought gifts and
+received the emperor's gifts in return. The volume on Antiquity explained what a court eunuch was.
+\end{recall}
+
+\begin{chronology}{Dates of the chapter}
+  \event{1368}{Zhu Yuanzhang founds the Ming dynasty: the Hongwu emperor.}
+  \event{1375}{Paper notes are issued; private exchange in gold and silver is forbidden.}
+  \event{1402}{The Prince of Yan takes Nanjing from his nephew: the Yongle emperor.}
+  \event{1405}{The first fleet of Zheng He sails for the Western Ocean.}
+  \event{1407}{Annam (northern Vietnam) is made a Ming province.}
+  \event{1421}{The court moves to Beijing; fire destroys three palace halls.}
+  \event{1427}{The Ming army leaves Annam.}
+  \event{1433}{End of the seventh and last voyage.}
+  \event{1436}{Part of the southern land tax is turned into silver.}
+  \event{1449}{The Oirat Mongols capture the emperor at Tumu.}
+  \event{1567}{Chinese ships may trade abroad from one port, Yuegang.}
+  \event{1581}{The \omterm{def:emo:ming-china-voyages-zheng:single-whip}{single-whip reform} is applied in the whole empire.}
+\end{chronology}
+% ledger: emo:note1375, emo:usurp, emo:voyage-dates, emo:annam, emo:beijing, emo:goldfloral, emo:tumu, emo:yuegang, emo:singlewhip
+
+\section{The founder's order, 1368--1398}\label{sec:emo:ming-china-voyages-zheng:order}
+
+\subsection{Taxes in grain and work}
+
+The Ming state that Hongwu left in 1398 was built to need little money. Farmers paid in rice, wheat and cloth. Households served in turn as tax collectors, porters, runners and guards. Soldiers were given land to feed themselves. The count of 1393 found \num{10652870} households and \num{60545812} people. In 1491 the registers
+showed only \num{53281158}, in 1578 \num{60692856}. The \emph{Ming History} itself does not think that the population had stood still. It names families who hid behind powerful neighbours, or lived on boats, or left for a town, and so vanished from the lists. A number to the last person can still be wrong by many millions. % ledger: emo:census1393
+
+\subsection{Notes that lost their value}
+
+\begin{definition}[Tael]\label{def:emo:ming-china-voyages-zheng:tael}
+The \emph{tael}\index{tael} (\emph{liang}) was the Chinese ounce, about 37~grams. Silver was paid by weight, in lumps and bars, and counted in taels.
+\end{definition}
+% ledger: emo:tael
+
+For larger payments there was paper. The Great Ming note of 1375 was declared equal to \num{1000} copper coins or one \omterm{def:emo:ming-china-voyages-zheng:tael}{tael} of silver. People might bring gold and silver to the government for notes, but were punished if they paid one another in metal. The government paid soldiers and officials in notes, printed what it needed, and set no limit to the number. % ledger: emo:note1375
+A censor named Chen Ying said why this could not last: ``the court issues too many notes and has no method of taking them back''. In 1394 a note of \num{1000} coins passed for 160 in the south-east. In the 1470s it was not worth one. % ledger: emo:note-why, emo:note-1394, emo:note-end
+The state went on collecting some taxes in notes and paying part of its salaries in them. Its subjects used silver by weight and small copper coin, against the law.
+
+\begin{omchart}{Paper money against rice: how many notes of one \emph{guan} the government counted for one \emph{shi} of rice. The scale is logarithmic: each step up the grid is ten times the one below.}{\emph{Ming History}, chapters 78 and 81}
+\begin{tikzpicture}
+\begin{axis}[omrecord, ymode=log, ymin=0.6, ymax=120, xmin=1372, xmax=1430, width=0.82\linewidth, height=0.36\linewidth,
+  ylabel={guan of notes per shi}, xtick={1376,1385,1397,1426}, xticklabels={1376,1385,1397,{about 1426}}, ytick={1,10,100}, yticklabels={1,10,100}]
+\addplot[omThm, thick, mark=*, mark size=2.2pt] table[x=year, y=guan] {figdata/early-modern/02-ming-china-voyages-zheng/out/note_rice.csv};
+\node[font=\footnotesize, anchor=south] at (axis cs:1376,1.1) {1};
+\node[font=\footnotesize, anchor=south] at (axis cs:1385,2.8) {2.5};
+\node[font=\footnotesize, anchor=south] at (axis cs:1397,2.8) {2.5};
+\node[font=\footnotesize, anchor=east] at (axis cs:1425,50) {50};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: emo:note-rice
+
+\subsection{A closed coast}
+
+\begin{definition}[Sea ban]\label{def:emo:ming-china-voyages-zheng:sea-ban}
+The \emph{sea ban}\index{sea ban} (\emph{haijin}) was the Ming law that forbade private subjects to sail abroad for trade. Its strictness changed; it was lifted in part in 1567.
+\end{definition}
+
+The coast of the 1370s was a frontier. Rivals of Hongwu had fled to the islands, and pirates, many of them from Japan, raided the shore. The ban was meant to cut both off from supplies. Foreign trade did not end. It was tied to tribute. Three offices received the embassies: Ningbo for Japan, Quanzhou for the Ryukyu islands,
+Guangzhou for Champa, Siam and the countries of the ``Western Ocean''. An embassy showed its paper, handed over its gifts, received gifts of greater value, and sold the rest of its cargo under supervision. For a foreign king it was a profitable visit. For a merchant of Fujian it meant that his fathers' trade had become smuggling. % ledger: emo:seaban
+
+\section{The Yongle emperor's projects, 1402--1424}\label{sec:emo:ming-china-voyages-zheng:yongle}
+
+Hongwu had left the throne to a grandson. In 1402, after three years of civil war, the young man's uncle, the Prince of Yan, took Nanjing. The palace burnt, and nobody could say what had become of the emperor. The new ruler, known by the name of his reign as Yongle, published a list of more than fifty ``traitors'' among his nephew's ministers and had the leaders killed with their families. He needed
+people about him whom he could trust. Eunuchs had come over to him during the war with news from the palace. He gave them embassies, garrisons and, in 1420, an office of secret police. % ledger: emo:nanjing1402, emo:usurp, emo:zhenghe-life
+
+He then began several great undertakings at the same time.
+
+\textbf{A capital in the north.} His own power base was Beiping, near the steppe. He renamed it Beijing, the northern capital, and in 1403 and 1404 ordered families to be moved there from other provinces, among them rich households from the south. Palaces were built over many years. On New Year's Day 1421 he received the court in the new hall. % ledger: emo:beijing
+% prose-ok: ordinary use of these words
+
+\textbf{A canal to feed it.} The north could not feed the court, the workers and the frontier army. In 1411 a stretch of 385~\emph{li}, about 200~km, was dredged in Shandong so that boats could again pass between the Yangzi and the north. Under his successors four million \emph{shi} of grain a year came up this way, on \num{11770} boats worked by \num{120000} soldiers. % ledger: emo:canal, emo:graintransport
+
+\textbf{A war in the south.} In 1406 an army entered Annam, the kingdom in the north of today's Vietnam, on the ground that a minister had killed its king and taken his place. In 1407 the country was made a province. Taxes, Chinese schools and offices followed, and also a eunuch, Ma Qi, sent to collect gold, spices and feathers. ``He searched greatly for the treasures of the land, and the people were disturbed'', says the \emph{Ming History}.
+Risings followed each other. After one battle in 1410 some two thousand prisoners were beheaded and their heads heaped in a mound. From 1418 Le Loi, who had held a post in the Ming police, led a war that the Ming could not win. In 1427, after two relief armies had been beaten, the court gave up the country. \num{86000} people came back; those killed or kept could not be counted. % ledger: emo:annam, emo:annam-cause, emo:annam1406, emo:leloi-post
+
+\textbf{Campaigns in the steppe.} Yongle marched against the Mongols five times in person, and died on the way back from the fifth. % ledger: emo:siu-cost
+
+\textbf{Fleets to the Western Ocean.} These were under the command of a eunuch of his own household. Zheng He was a Muslim from Yunnan, in the far south-west, which Ming armies had conquered in 1381--82. Eunuchs were men who had been castrated, often as boys, to serve in a palace; how he became one, the \emph{Ming History} does not say. He had served the prince before 1402 and fought in the civil war. % ledger: emo:zhenghe-life, emo:yunnan-1382
+
+The minister who had to find the means was Xia Yuanji. His biography lists the demands that fell on him together: soldiers against Annam, ``eunuchs building huge ships to open relations with the countries overseas'', and the palaces of the north. It says that the cost ran to ``hundreds of millions'', a phrase for a sum past counting, and that ``he reckoned with all his heart, and the state was not short''. % ledger: emo:yongle-cost
+
+\section{Seven voyages, 1405--1433}\label{sec:emo:ming-china-voyages-zheng:voyages}
+
+\subsection{Ships and people}
+
+The order of 1405 is in the annals of the reign, and the size of the fleet in Zheng He's biography: ``more than \num{27800} officers and men'' and 62 great ships. Ma Huan of Shaoxing, who sailed as an interpreter from 1413, has a list for one voyage. Of \num{27670} people, \num{26802} were soldiers and 868 officers;
+there were also 180 physicians, a fortune-teller, buyers, clerks and interpreters. It was an army on the water, and it carried gold and silk to give away. % ledger: emo:voyage1, emo:mahuan-list
+
+The ships are harder. Ma Huan's text says that the largest were 44~\emph{zhang} and 4~\emph{chi} long and 18~\emph{zhang} wide. Read with the measures of the time that is about 140 by 56~metres, as long as the \emph{Wyoming}, an American coal schooner of 1909 and the largest wooden ship on record. Her planks opened at sea, and she had a steam engine to pump out the water. % ledger: emo:mahuan-list, emo:ship-lengths, emo:wyoming-pumps
+The docks where the fleet was built can still be seen at Nanjing. One is 421~m long and 41~m wide, too narrow for a hull of 56~m. A rudder post found there in 1957 measures 11~m. A Chinese researcher who recorded the finds of thirty years concludes from the foundations in the docks that the hulls were about 60~m long. The planners of a modern replica settled on 71~m. % ledger: emo:dock, emo:rudder, emo:ship-lengths
+
+\begin{ommap}{Around the Indian Ocean in 1421; approximate borders. Line: the main route of the fleets, from Nanjing to Hormuz and to East Africa, simplified. Small states on the coasts are not drawn.}{\emph{Cliopatria} (2024); Natural Earth; route after the inscription of 1431 and Ma Huan}
+  \input{figdata/early-modern/02-ming-china-voyages-zheng/out/voyages-1421.tex}
+  \route[omThm]{(121.3,31.6) (122.5,29.5) (120.2,26.2) (117.5,22.8) (112,16) (109.8,13.6) (107,8.5) (104.6,2) (102.2,2.0) (99.5,4.2) (95.3,6.0) (88,5.6) (80.3,5.7) (77,7.6) (75.6,11.2) (70,16) (62,23.6) (57.6,25.5) (56.5,26.8)}
+  \route[omThm]{(75.6,11.2) (66,12) (55,13.2) (45.2,12.4)}
+  \route[omThm]{(80.3,5.7) (72,4) (58,3) (45.6,1.9) (40.4,-3.1)}
+  \place{118.8}{32.05}{left}{Nanjing}
+  \place{116.4}{39.9}{above}{Beijing}
+  \place{119.5}{25.95}{left}{Changle}
+  \place{109.2}{13.8}{right}{Champa}
+  \place{102.25}{2.2}{above}{Malacca}
+  \place{104.75}{-2.98}{below left}{Palembang}
+  \place{97.2}{5.1}{below left}{Samudera}
+  \place{80.2}{6.05}{below right}{Galle}
+  \place{75.78}{11.25}{left}{Calicut}
+  \place{56.45}{27.1}{above}{Hormuz}
+  \place{45.03}{12.8}{above}{Aden}
+  \place{45.34}{2.04}{below right}{Mogadishu}
+  \place{40.1}{-3.2}{below right}{Malindi}
+  \region{43.5}{27.5}{Mamluks}
+  \region{108}{30}{Ming}
+  \region{60}{35}{Timurids}
+  \region{77.5}{16.6}{Vijayanagara}
+  \region{100.5}{17.2}{Ayutthaya}
+  \region{113}{-10.2}{Majapahit}
+  \region{88.6}{24.6}{Bengal}
+  \sea{67}{-7}{Indian Ocean}
+\end{ommap}
+% ledger: emo:voyage-dates, emo:changle
+
+\begin{omchart}{Four lengths, in metres: the largest treasure ship as Ma Huan's text gives it, against an estimate from the docks, the design of a modern replica, and a ship that was measured. The \emph{Wyoming} was measured with her long bowsprit.}{\emph{Yingya shenglan}; Zhao Zhigang (2025); University of Houston, \emph{Engines of Our Ingenuity}}
+\begin{tikzpicture}
+\begin{axis}[omrecord, xbar, bar width=11pt, xmin=0, xmax=170, ymin=0.4, ymax=4.6, width=0.80\linewidth, height=0.30\linewidth, xlabel={metres},
+  ytick={1,2,3,4}, yticklabels={{hulls, from the docks}, {modern replica, design}, {\emph{Wyoming}, 1909}, {claimed: 44 zhang 4 chi}}, nodes near coords, nodes near coords style={font=\footnotesize, anchor=west}]
+\addplot[fill=omDef!55, draw=omDef] table[x=metres, y=row] {figdata/early-modern/02-ming-china-voyages-zheng/out/ship_lengths.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: emo:ship-lengths
+
+\subsection{What the fleets did}
+
+They sailed with the monsoon, out with the winter wind from the north and home with the summer wind from the south, and a voyage took about two years.
+
+\begin{timebars}{1400}{1440}{5}{The seven voyages and the reigns of two emperors. Beyond Champa and Malacca, voyages 1 and 2 went to Java, Siam and Calicut, 3 to Ceylon, 4 to Hormuz, 5 to Hormuz, Aden and East Africa; 6 took envoys home; 7 went to Hormuz}
+  \timebar[omExo]{1403}{1424}{Yongle}
+  \timebar[omExo]{1425}{1435}{Xuande}
+  \timebar[omThm]{1405}{1407}{1}
+  \timebar[omThm]{1407}{1409}{2}
+  \timebar[omThm]{1409}{1411}{3}
+  \timebar[omThm]{1413}{1415}{4}
+  \timebar[omThm]{1417}{1419}{5}
+  \timebar[omThm]{1421}{1422}{6}
+  \timebar[omThm]{1431}{1433}{7}
+\end{timebars}
+% ledger: emo:voyage-dates
+
+At each port the envoys read out the emperor's letter, gave robes and a seal to the ruler, and invited him to send an embassy. Rulers had reasons to agree. Malacca was a fishing settlement whose chief paid Siam forty ounces of gold a year. In 1409 he received a silver seal from Zheng He, and Siam, writes Ma Huan, ``did not dare to invade or disturb'' him afterwards. He travelled to China with his wife and sons.
+In return the fleet had a base: a stockade with four gates and watchtowers, and inside it a second wall around the stores. Ships that had gone to different countries met there, packed their goods, and waited for the south wind of the fifth month. % ledger: emo:malacca
+
+\omphoto{images/book5/emo-ming-china-voyages-zheng-giraffe.jpg}{0.30\linewidth}{A giraffe led by its keeper. The king of Bengal sent one to the court in 1414, and others came from Aden and East Africa. Officials called it a \emph{qilin}, the animal of legend that appears under a good ruler. The Philadelphia
+museum that owns this scroll now dates it to the sixteenth century.}{Wikimedia Commons, public domain}
+% ledger: emo:giraffe-aden, emo:giraffe-scroll
+
+Goods were bought as well as given. At Calicut the envoys sat down with the king's officers and the merchants, took everyone by the hand, and agreed on prices that nobody might change later. Pepper, gems, incense, medicines and dyewood went home. So did ostriches, zebras, lions and giraffes for the emperor. The coins that travelled the same way turn up in the ground: one of Yongle's reign was found on the island of Manda, in Kenya. It shows trade, not who carried it. % ledger: emo:calicut, emo:manda, emo:changle
+
+And three times the soldiers fought. In 1407 they destroyed the ships of Chen Zuyi, a man of Guangdong who had made himself chief at Palembang and robbed passing ships, and brought him home to be executed. In 1411 they brought back the king of Ceylon, Alagakkonara, who by the Chinese account had lured the envoys inland to demand gold and sent troops against their ships. Zheng He took the king's town with some two thousand men. The emperor pardoned
+the king and let him go. In 1415 it was a claimant to the throne of Samudera, in Sumatra, who had attacked the fleet because the presents had passed him by. ``Those who did not submit'', says the \emph{Ming History} of the voyages in general, ``were cowed by force.'' The chiefs of Palembang were given a Chinese title of office; elsewhere no land was annexed and no tax was laid. % ledger: emo:chen-origin, emo:palembang, emo:ceylon, emo:sumatra, emo:voyage1
+
+\subsection{What the fleets were for}
+
+The \emph{Ming History}, written three centuries later, gives two motives: Yongle suspected that his nephew had escaped abroad and wished to find his trace, and he wanted to ``show soldiers in foreign lands, and the wealth and power of China''. The first is doubtful, since nobody would look for a fugitive with \num{27000} men, seven times. The second fits a man who had seized the throne and wanted kings to kneel before it.
+A third motive lies in the cargo. Private trade with the south was forbidden, and pepper and dyewood brought by the emperor's eunuchs went to the emperor's own store, not to the ministry's. % ledger: emo:siu-cost, emo:voyage1
+
+\section{Why the voyages ended}\label{sec:emo:ming-china-voyages-zheng:end}
+
+In May 1421, three months after the court had moved into the new palace, its three great halls burnt down. A disaster of this kind was read as a sign from Heaven, and the emperor invited officials to speak freely. They did. Zou Ji, of the Hanlin Academy, wrote of workers ``counted by the million'', of people who stripped their mulberry trees for fuel, and of eunuchs sent abroad to buy horses who spent
+tens of millions and brought back a tenth or two of the value. The emperor stopped the voyages and the building of ships, and ordered a voyage again only in early 1424. Several critics went to prison or to posts in Annam. Later that year Xia Yuanji, the minister of revenue, spoke against another march into the steppe, and was locked up too. % ledger: emo:zouji, emo:halt-1421, emo:beijing, emo:xia
+
+When Yongle died in August 1424 his son went in person to the prison to ask Xia for advice. Xia's list was short: relieve the famine, cut taxes and labour, and ``stop the treasure ships to the Western Ocean''. The accession decree did so. The next emperor, Yongle's grandson, ordered one more voyage in 1430, as soon as Xia was dead. The order says that he had reigned for some years and that distant countries had not yet come with tribute. The boy who succeeded in 1435 was eight years old, and the officials governed for him. No fleet
+was ordered again; ships were broken up or put to other work. % ledger: emo:xia, emo:hongxi-stop, emo:order-1430, emo:siu-cost
+
+\begin{debate}[Why did the voyages stop?]
+\textbf{Money.} The voyages were one cost among many, and were stopped together with others by men who had to pay for them. Against this: the historian Yiu Siu argues that they were a small part of the state's spending, and that the court resold its pepper at a gain of 700 to \num{1900}~\%.
+\par \textbf{Who held the purse.} Siu's own explanation is that the profit went to the emperor's private treasury and the expense to the ministries. The officials ended the voyages to bring the emperor's money under rules; in 1436 they gave him a fixed yearly sum instead.
+\par \textbf{The northern frontier.} The capital now stood close to the steppe, and its defence came first. In 1449 an emperor who marched out against the Oirats was taken prisoner at Tumu, and the dead were put at several hundred thousand. But the voyages had ended sixteen years before that defeat.
+\par \textbf{Need.} Yongle's grandsons had been born to the throne and did not have to be recognised by Calicut. \par The four explanations can be true together. What is missing is a set of accounts: none of the sources of this chapter gives the cost of a voyage.
+\end{debate}
+% ledger: emo:siu-cost, emo:pepper-profit, emo:tumu, emo:goldfloral
+
+\section{Silver takes the place of grain}\label{sec:emo:ming-china-voyages-zheng:silver}
+
+\subsection{From 1436}
+
+In the south, grain was cheap and Beijing far away. Officers serving in Beijing had to draw their pay in rice at Nanjing; they bartered it on the spot, and got less than a tenth of its worth. In 1436 the court agreed to take silver instead of grain from seven southern provinces, at a quarter of a \omterm{def:emo:ming-china-voyages-zheng:tael}{tael} for each \emph{shi}. Four million \emph{shi} became a million \omterm{def:emo:ming-china-voyages-zheng:tael}{taels}. The money was called ``gold floral silver'' and went to the palace. The
+ban on paying in silver was relaxed in the same year. ``At court and in the country everyone used silver,'' says the \emph{Ming History}, ``and for small sums copper coin.'' % ledger: emo:goldfloral, emo:rice-tickets
+
+One change drew others after it. A family that could pay silver need not send a son to carry grain or guard a gate; the office took the money and hired somebody. By the middle of the sixteenth century a county might collect dozens of small dues, each with its own rate and season.
+
+\begin{definition}[Single-whip reform]\label{def:emo:ming-china-voyages-zheng:single-whip}
+The \emph{single-whip reform}\index{single-whip reform} joined the land tax, the labour services and the minor dues of a county into one sum, divided it over land and adult men, and collected it in silver. The name means ``one-item whip'': everything was tied into one item.
+\end{definition}
+
+It was tried here and there in the reign of the Jiajing emperor (1522--66). It was dropped and taken up again several times, and extended to the whole empire in 1581, under the grand secretary Zhang Juzheng. He governed for the young Wanli emperor from 1572 to 1582, judged officials by whether they finished what they had been ordered to do, had all the fields of the empire measured again from 1578, and left grain for ten years in the store and more than four million \omterm{def:emo:ming-china-voyages-zheng:tael}{taels} in the fund for horses. % ledger: emo:singlewhip, emo:zhangjuzheng, emo:landsurvey
+The reform made the tax easier to foresee. It did not last as designed. Within a few decades, wrote officials, services had been added again on top of the silver that had bought them off. It also needed silver every year. Much of the metal came from Japan and, after 1571, from America through Manila. How it moved around the world is told in the chapter on the first global trade. % ledger: emo:whip-complaints
+% prose-ok: ordinary use of these words
+
+\subsection{The coast opens at one place}
+
+Private ships had gone on sailing. In 1449 a rebel, Huang Xiaoyang, besieged Guangzhou with more than three hundred of them. Officials allowed coastal shipping again, in Fujian after 1452 and in Zhejiang in 1472, to let people fish and to help the towns there. Long voyages remained a crime. The families who paid for them were often families of officials, as the governor Zhu Wan found in 1547. He enforced the ban, had smugglers executed, and was accused by their friends at court; he lost
+his post. The worst years of the raids called ``Japanese'' came after that. Of the raiders, says the \emph{Ming History}, three in ten were Japanese and seven in ten were followers. % ledger: emo:private-sail, emo:wokou, emo:japanese-pirates
+
+In 1567 the court tried a different way. From Yuegang, a river port in Fujian, Chinese ships might sail to any country except Japan if they bought a licence. Foreigners might not come in there. A licence cost three \omterm{def:emo:ming-china-voyages-zheng:tael}{taels}; in 1589 there were 88 and in 1597 there were 137. The customs paid in Yuegang went from \num{3000}~\omterm{def:emo:ming-china-voyages-zheng:tael}{taels} a year to \num{29000} in 1592. % ledger: emo:yuegang, emo:yuegang-tax
+
+\begin{omchart}{Customs collected at Yuegang, in thousands of taels of silver. The years are those for which a sum is recorded, and are not evenly spaced.}{Zhou Meng, doctoral thesis, Universidad de Granada (2020), after the \emph{Dong xi yang kao}}
+\begin{tikzpicture}
+\begin{axis}[omrecord, ybar, bar width=20pt, ymin=0, ymax=35, xmin=0.4, xmax=6.6, width=0.80\linewidth, height=0.32\linewidth, ylabel={thousand taels},
+  xtick={1,2,3,4,5,6}, xticklabels={1575,1576,1583,1592,1599,1615}, nodes near coords, nodes near coords style={font=\footnotesize}]
+\addplot[fill=omProp!55, draw=omProp] table[x=row, y=thousand] {figdata/early-modern/02-ming-china-voyages-zheng/out/yuegang.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: emo:yuegang-tax
+
+\begin{measure}[What the licences were worth]
+\num{29000}~\omterm{def:emo:ming-china-voyages-zheng:tael}{taels} are little more than a tonne of silver. The gold floral silver alone brought the palace a million \omterm{def:emo:ming-china-voyages-zheng:tael}{taels} a year, about 35 times as much. The state did not open Yuegang to grow rich. It gained the names of ships and owners, and a reason for merchants to report smugglers who paid nothing. % ledger: emo:yuegang-tax, emo:goldfloral
+\end{measure}
+
+\section{How do we know?}\label{sec:emo:ming-china-voyages-zheng:evidence}
+
+The logbooks and accounts of the fleets are gone. A tradition blames an official who hid or burnt them in the 1470s, to keep a eunuch from starting again. What remains are the court annals, the books of Ma Huan and other men who sailed, a sea chart, and stones. The longest stone text was set up at Changle, on the coast of Fujian, in the winter of 1431, while the seventh fleet waited for the wind. % ledger: emo:liudaxia, emo:changle
+
+\begin{source}{Zheng He gives thanks to the goddess of the sea}{Inscription of the Celestial Consort, Changle, 1431, signed by Zheng He, Wang Jinghong and other envoys; \omourtranslation.}
+% rights: public domain (1431), our translation from the Chinese
+``The Emperor, approving of their loyalty, ordered us, He and the others, to lead several tens of thousands of officers and soldiers, on more than a hundred huge ships, and to take presents to them, so as to make his virtue known and to treat distant people with kindness. [\dots] When we came to foreign countries, those of their kings who were not respectful we took alive, and the robbers who attacked and plundered we wiped out. For this reason the sea road
+became clean and quiet, and the foreigners could rely on it. All of this is the gift of the goddess. [\dots] One: in the third year of Yongle we commanded the fleet to Calicut and other countries. At that time the pirate Chen Zuyi had gathered his band at Palembang and was robbing foreign merchants. He also came to attack our ships. Then there were divine soldiers who secretly helped, and at one beat of the drum he was destroyed.''
+\end{source}
+% ledger: emo:changle, emo:palembang
+
+Set this beside the biography of Zheng He printed in 1739. The two agree on the order of the voyages, on Palembang, Ceylon and Sumatra, and on ``more than thirty countries''. They were written for different readers. The stone speaks to a goddess and to the sailors who were about to leave. It explains success by her help and by the emperor's virtue, and it does not say what anything cost.
+The \emph{Ming History} was compiled by scholars in the service of the next dynasty. It places Zheng He in its chapter on eunuchs, whose preface says that for one good man among them there were a hundred who did harm. The end of its account is a balance: ``The nameless treasures that were brought back were beyond counting; but what China spent was also immense.'' It gives no figure for either side. % ledger: emo:changle, emo:zhenghe-life
+
+The Ceylon affair shows what is missing in both. Only the Chinese side tells of a trap. No account from the island describes how the king was taken, and the stone at Galle, made for the same visit, speaks of offerings. % ledger: emo:galle, emo:ceylon
+
+\begin{evidence}[From a copied book to a ship's length]
+Ma Huan's book survives in 27 copies and printings, and they differ. One says that Malacca paid Siam 40~ounces of gold a year, others say \num{5000}. The historian Wan Ming compared them all and found that the sizes of the ships stand neither in the first version nor in the last one that Ma Huan himself made, only in later copies. From such a copy, it seems, the number passed into the \emph{Ming History}.
+When a text and an excavated dock disagree, the first question is how the number came into the text. % ledger: emo:manuscripts, emo:mahuan-list, emo:dock
+\end{evidence}
+
+\begin{beforeafter}
+\textbf{Before.} In 1400 the Ming taxed in grain and labour, kept private merchants off the sea, and knew the Indian Ocean through the embassies that came from it.
+\textbf{After.} In 1581 taxes were paid in silver, much of it foreign, and Chinese merchants sailed with licences to Luzon, Siam and Malacca. The government had sent no fleet to the Indian Ocean for a century and a half. When Portuguese ships arrived there in 1498, no Chinese fleet had been seen for sixty-five years.
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:emo:ming-china-voyages-zheng:order}
+Put in order, with a year for each: the capture of the emperor at Tumu; the first paper notes of the Ming; the opening of Yuegang; the first voyage of Zheng He; the withdrawal from Annam; the first payment of southern land tax in silver. Which two events happened under the Yongle emperor's father or under his own rule?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:emo:ming-china-voyages-zheng:map}
+Use the map. (a) Name three states drawn on it whose coast the fleets passed. (b) Why was Malacca a good place for ships from China to meet ships from India? (c) The fleets left Fujian in winter. Which way does the winter monsoon blow in the South China Sea, and how can you tell from the text?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:emo:ming-china-voyages-zheng:notes}
+Use the chart of paper money. (a) By what factor did the number of notes for one \emph{shi} of rice rise between 1376 and about 1426? (b) A soldier is owed 10~\emph{guan} a month in both years. How much rice is that worth each time? (c) Which sentence of Chen Ying explains the change?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:emo:ming-china-voyages-zheng:ship}
+Ma Huan's text gives ships 44.4~\emph{zhang} long and 18 wide; the \emph{zhang} was about 3.15~m. (a) Work out the two sizes in metres. (b) Could such a ship have been built in a dock 421~m long and 41~m wide? (c) \num{27800} people on 62 ships: how many on each? Would hulls of 60~m be large enough if there were also many smaller ships? (d) What does a reader have to know about the text before using its numbers?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:emo:ming-china-voyages-zheng:galle}
+The stone at Galle gives equal presents to the Buddha, to a Hindu god and to a Muslim shrine, in three languages. (a) Whom did the envoys expect to read each text? (b) What does the choice of Persian tell you about the merchants of the Indian Ocean? (c) Two years later the same envoys took the king prisoner. Do the two facts contradict each other?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:emo:ming-china-voyages-zheng:silver-tax}
+In 1436 one \emph{shi} of tax grain was turned into 0.25 \omterm{def:emo:ming-china-voyages-zheng:tael}{tael} of silver. (a) How much silver did four million \emph{shi} bring? (b) Who gains, and who loses, if the price of rice on the market later rises to 0.5 \omterm{def:emo:ming-china-voyages-zheng:tael}{tael} while the rate stays the same? And if silver becomes dearer? (c) Why did a tax in silver make life easier for a government in Beijing?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:emo:ming-china-voyages-zheng:registers}
+The Ming counted 60.5~million people in 1393, 53.3~million in 1491 and 60.7~million in 1578. (a) Give two explanations of the fall: one in which the people disappeared, one in which only the entries did. (b) What other evidence would you look for to decide between them? (c) A household paid labour service for each adult man on the register. How does this affect the count, and would the \omterm{def:emo:ming-china-voyages-zheng:single-whip}{single-whip reform} change it?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:emo:ming-china-voyages-zheng:causes}
+Take the four explanations in the \emph{debate} box. (a) For each, name one fact in the chapter that supports it and one that is difficult for it. (b) Which could be tested if the fleet's accounts were found, and how? (c) Write six to eight lines that answer the question ``Why did the voyages stop?'' without using the word ``because'' more than once.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Did the voyages pay?]\label{pb:emo:ming-china-voyages-zheng:pay}
+Three texts on the fifteenth century and the chart of Yuegang speak about money and trade by sea. All translations from the Chinese are ours.
+
+\begin{source}{Document 1. How prices were made at Calicut}{Ma Huan, \work{Yingya shenglan} (``Wonders of the Ocean's Shores''), preface 1416.}
+% rights: public domain (15th century), our translation from the Chinese
+``When the treasure ships arrive, everything depends on the two chiefs, who conduct the buying and selling. The king sends a chief, a merchant and a clerk who reckons, together with the official broker; they meet the great eunuch who leads the ships and choose a day to fix the prices. On the day they first take the brocades and other goods that we have brought, discuss the price of each one, and when it is fixed write out a contract, and each side keeps a copy. The chief,
+the merchant and the eunuch then all clasp hands, and the broker says: `In such a month, on such a day, we have struck hands in the midst of all; dear or cheap, it will never be regretted or changed.' [\dots] Then the rich merchants bring gems, pearls and coral to be looked at and priced. This cannot be settled in one day: if quick, one month; if slow, two or three. [\dots] They reckon without an abacus, using only the two hands and two feet, twenty fingers and toes, and are never wrong by a hair.''
+\end{source}
+% ledger: emo:calicut
+
+\begin{source}{Document 2. A memorial after the palace fire}{Zou Ji, 1421, in the \work{Ming History}, ch.~164.}
+% rights: public domain, our translation from the Chinese
+``Your Majesty has built Beijing with an anxious heart for almost twenty years. The work is great and the cost heavy. [\dots] The men at work are counted by the million; they serve the whole year and cannot till their own fields. [\dots] Every year the court orders silk to be woven and coins to be cast throughout the empire, and sends eunuchs to buy horses among the foreigners. What goes out is always tens of millions, and what comes back is not one or two parts in ten. The horses that come are many, but most of them are poor.
+[\dots] Now Heaven's meaning is this: the people should not be made to toil. Your Majesty should return to the capital Nanjing. [\dots] Do not listen to small men and begin new works again.''
+\end{source}
+% ledger: emo:zouji
+
+\begin{source}{Document 3. A minister leaves prison, 1424}{Biography of Xia Yuanji, \work{Ming History}, ch.~149, printed 1739.}
+% rights: public domain, our translation from the Chinese
+``The crown prince ran to the place where he was held, called Yuanji out and told him, weeping. Yuanji lay on the ground and cried and could not rise. The prince ordered him to leave the prison and to discuss the funeral, and asked him also what the decree of pardon ought to contain. He answered: to help the starving, to lighten taxes and labour, to stop the treasure ships to the Western Ocean and the purchases in Yunnan and Annam, and the gold and silver quotas of the provinces. The prince followed him in everything.''
+\end{source}
+% ledger: emo:xia
+
+\textbf{Document 4.} The chart ``Customs collected at Yuegang'' in this chapter.
+
+\begin{enumerate}
+\item Document 1: list the people who take part in fixing prices, and say whom each of them works for.
+\item What is the purpose of clasping hands in public, and of the two copies of the contract?
+\item Why does it take up to three months to agree on gems when the brocades are settled in a day?
+\item Ma Huan admires a way of counting. What does this tell you about him, and what does it not tell you about the merchants of Calicut?
+\item Is what Document 1 describes tribute, gift or trade? Compare it with the Galle inscription and with the letter read out at each port.
+\item Document 2: what are Zou Ji's three main complaints? Which of them concerns relations with foreign countries?
+\item ``Not one or two parts in ten'': how could such a loss be measured? What would the emperor's store-keeper answer?
+\item Zou Ji does not name Zheng He's ships. Is it fair to use his memorial as evidence against the voyages? Give one reason for and one against.
+\item What happened to officials who answered the emperor's invitation to speak? What does this change in the way we read the texts that survive from his reign?
+\item Document 3: put Xia's five requests into two groups: spending at home, and spending beyond the old provinces.
+\item Document 3 was printed three hundred years after the event. Which details can the compilers have taken from the archives, and which look like a story told about a good minister?
+\item Xia died in 1430; the seventh voyage was ordered in the same year. What does the coincidence suggest, and why is it not proof?
+\item Document 4: compute the growth of the customs from 1575 to 1592. Who carried the cost of the ships at Yuegang, and who had carried it under Zheng He?
+\item Explain in a few lines the difference between a voyage that brings profit to the emperor, to the state, and to the people of a coast.
+\item Essay plan: ``Did the voyages of Zheng He pay?'' Give a plan in three parts, with at least one document and one fact from the chapter in each, and say what evidence you would still need.
+\end{enumerate}
+\end{problem}

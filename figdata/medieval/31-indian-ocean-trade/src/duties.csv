@@ -1,0 +1,6 @@
+place,percent,ledger
+Canton 851,30,med:port-duties
+Canton 1100 coarse,30,med:port-duties
+Canton 1100 fine,10,med:port-duties
+Quanzhou 1290,10,med:port-duties
+Calicut 1442,2.5,med:calicut-toll

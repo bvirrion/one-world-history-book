@@ -1,0 +1,301 @@
+\chapter{Electricity, steel and chemistry}\label{ch:g11:electricity-steel-chemistry}
+
+In October 1889 a lineman named Feeks died among the wires above a street in New York, while thousands of people looked on. Thomas Edison wrote that the current of his rivals ought to be forbidden by law. One of them, George Westinghouse, answered that Feeks had ``in all probability'' been killed by Edison's own kind of current, and that in the year before electricity had killed five people in the city, gas 23, and trams 64. % ledger: g11:el-feeks, g11:el-edison, g11:el-westinghouse, g11:el-ny-deaths
+
+Between 1856 and 1913 steel became cheap, power began to travel through wires, and chemists' dyes, medicines, fertiliser and explosives came out of factories. Nobody had voted for these things. Buyers wanted them, investors paid for them, and some people were killed or ruined by them. This chapter asks how each novelty worked, what it replaced and who bore the cost.
+
+\begin{recall}
+Coal and steam had freed industry from the limits of wood, wind and muscle (\cref{ch:g11:industry-living-standards}). Joint-stock companies had learned to collect millions for railways, and the telegraph already used small electric currents from batteries (\cref{ch:g11:steam-rail-telegraph}).
+\end{recall}
+
+\begin{chronology}{Steel, current and chemistry}
+  \event{1831}{Faraday makes a current with a magnet.}
+  \event{1856}{Bessemer's steel; Perkin's purple dye.}
+  \event{1866}{Nobel makes dynamite.}
+  \event{1876}{Otto's gas engine.}
+  \event{1878}{Thomas makes steel from ore with phosphorus.}
+  \event{1882}{Edison's power station in New York.}
+  \event{1891}{Current travels from Lauffen to Frankfurt.}
+  \event{1897}{Artificial indigo on sale.}
+  \event{1903}{The Wright brothers fly.}
+  \event{1913}{Ammonia from the air at Oppau.}
+\end{chronology}
+% ledger: nin:faraday, nin:bessemer-first, nin:perkin, g11:el-nobel, nin:engines, nin:thomas, nin:pearl-street, nin:frankfort, nin:indigo-road, nin:flight, nin:basf-size
+
+\section{Steel for everyone}\label{sec:g11:electricity-steel-chemistry:steel}
+
+Iron comes in three kinds. Cast iron is full of carbon, hard and brittle. Wrought iron has almost none and is soft. Steel lies between, hard and tough at once. Sheffield had long made it in small clay pots, at \gbp{50} to \gbp{60} a ton: good for a razor, too dear for a rail. % ledger: nin:bessemer-cost
+
+\begin{definition}[Bessemer process]\label{def:g11:electricity-steel-chemistry:bessemer}
+In the \emph{Bessemer process}\index{Bessemer process} air is blown through melted iron. The oxygen burns the carbon away, and this burning keeps the metal hot without any other fuel.
+\end{definition}
+
+Henry Bessemer sold licences for \gbp{27000} within a month. Then his buyers failed one after another. Their ores held phosphorus, which makes steel crack, and his own trials had by luck used a pure iron. It took twenty years and two more inventions before most of the world's ore was of use. % ledger: nin:bessemer-licences, nin:bessemer-failure
+
+\begin{center}\small
+\begin{tabular}{@{}p{0.23\linewidth}p{0.24\linewidth}p{0.42\linewidth}@{}}
+\toprule
+Process & People & What it gave, and its limit\\
+\midrule
+Converter, 1856 & Bessemer & steel in 15 to 20 minutes, without fuel; only from pure ore\\
+Open hearth, 1864 & the Siemens and Martin brothers & slower, easier to control, melts scrap as well\\
+Basic lining, 1878 & Thomas and Gilchrist & lime takes the phosphorus out; the slag is sold as fertiliser\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: nin:bessemer-cost, nin:bessemer-first, nin:open-hearth, nin:thomas
+
+Sidney Gilchrist Thomas was a clerk in a London police court, and he studied chemistry in the evening. His discovery helped Britain less than Germany and Luxembourg, whose great beds of ore were full of phosphorus. % ledger: nin:thomas
+
+\begin{ommap}{Along the Rhine in 1907: ore from Lorraine, coal from the Ruhr, and works that lived from science. The broken line is the power line of 1891; approximate borders.}{Natural Earth; borders: Cliopatria}
+  \input{figdata/grade-11/07-electricity-steel-chemistry/out/rhine.tex}
+  \draw[omDef, line width=1.2pt] plot[smooth, tension=0.5] coordinates {(9.2,47.66) (8.6,47.68) (8.2,47.6) (7.59,47.56) (7.75,48.5) (8.32,49.0) (8.46,49.49) (8.27,50.0) (7.9,49.97) (7.6,50.36) (7.1,50.73) (6.97,50.94) (6.77,51.22) (6.73,51.44) (6.6,51.66) (6.1,51.85) (5.3,51.95) (4.5,51.9) (4.1,51.98)};
+  \draw[omThm, very thick, densely dashed] (9.15,49.08) -- (8.68,50.11);
+  \place{7.01}{51.46}{above right}{Essen: Krupp's steel}
+  \place{6.96}{50.94}{left}{Cologne: Otto's engine}
+  \place{6.99}{51.05}{right}{Leverkusen: Bayer}
+  \place{8.68}{50.11}{above right}{Frankfurt}
+  \place{8.44}{49.48}{right}{Ludwigshafen: BASF}
+  \place{9.15}{49.08}{right}{Lauffen}
+  \place{8.40}{49.01}{below right}{Karlsruhe: Haber}
+  \place{5.95}{49.40}{below left}{Lorraine: iron ore}
+  \place{2.35}{48.86}{below right}{Paris}
+  \region{4.2}{47.6}{FRANCE}
+  \region{10.4}{48.3}{GERMAN EMPIRE}
+\end{ommap}
+% ledger: nin:krupp-firm, nin:engines, nin:aspirin, nin:basf-size, nin:haber-temp, nin:frankfort, nin:thomas
+
+\begin{omchart}{Shares of the world's steel, in per cent. World output rose from 4.2~million tons in 1880 to 50.4~million in 1907, so all three named countries made more.}{\emph{Encyclopædia Britannica}, 11th edition (1911)}
+\begin{tikzpicture}
+\begin{axis}[omrecord, ybar stacked, bar width=24pt, width=0.8\linewidth, height=0.29\linewidth, ymin=0, ymax=100, xmin=0.4, xmax=4.6,
+  xtick={1,2,3,4}, xticklabels={1880, 1890, 1900, 1907}, ylabel={per cent}, legend style={at={(1.02,0.5)}, anchor=west, legend columns=1}]
+\addplot[area legend, fill=omThm!65, draw=omThm] table[x=n, y=uss] {figdata/grade-11/07-electricity-steel-chemistry/out/shares.csv}; % ledger: nin:steel-output
+\addplot[area legend, fill=omMeth!50, draw=omMeth] table[x=n, y=des] {figdata/grade-11/07-electricity-steel-chemistry/out/shares.csv}; % ledger: nin:steel-output
+\addplot[area legend, fill=omDef!55, draw=omDef] table[x=n, y=gbs] {figdata/grade-11/07-electricity-steel-chemistry/out/shares.csv}; % ledger: nin:steel-output
+\addplot[area legend, fill=black!12, draw=black!50] table[x=n, y=rest] {figdata/grade-11/07-electricity-steel-chemistry/out/shares.csv}; % ledger: nin:steel-output
+\legend{United States, Germany, Britain, others}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+In Pennsylvania a ton of steel rails cost 107~dollars in 1870, in paper money that was worth less than gold, 32 in 1890 and 28 in 1906. % ledger: nin:rail-price
+A wall of brick can carry about ten storeys before it eats up the ground floor. A cage of metal carried the walls themselves, and American cities built to eighteen and nineteen storeys. Krupp of Essen had 122~workmen in 1845 and more than \num{40000} in 1902; it sold railway tyres, and it sold guns. In India the firm of the Tata family of Bombay raised its own money for a works at Jamshedpur, which gave its first steel in 1912. % ledger: g11:el-skeleton, nin:krupp-firm, nin:tata, war:tata
+
+\section{The chemist's cupboard}\label{sec:g11:electricity-steel-chemistry:chemistry}
+
+In 1856 William Perkin, eighteen years old, tried to make a medicine out of coal tar and got a purple dye. His father risked his savings on a works. Then firms on the Rhine took the lead. They hired chemists by the dozen and put them to a question that might take years. % ledger: nin:perkin, nin:dye-labs
+
+\begin{definition}[Research laboratory]\label{def:g11:electricity-steel-chemistry:laboratory}
+The \emph{research laboratory}\index{research laboratory} of a firm is a department whose scientists are paid to find new products and new ways to make them. Invention becomes a regular branch of the business.
+\end{definition}
+
+The greatest prize was indigo, the blue of working clothes. It came from a plant grown in India. Adolf Baeyer began to study it in 1865. It was July 1897 before the Badische Anilin- und Soda-Fabrik, or BASF, could sell an artificial blue as cheap as the plant. Then the change was quick. In ten years Indian exports fell to less than a fifth. The dyers and wearers of blue cloth gained. In Bihar the planters lost their factories and the labourers their work there. Not every farmer can have mourned the plant: from 1859 to 1862 those of Bengal had refused to go on growing it for planters who paid too little. % ledger: nin:indigo-road, nin:indigo-fall, nin:indigo-revolt
+
+By 1913 German firms made more than four fifths of the world's artificial dyes. Medicines came from the same benches. In 1897 Felix Hoffmann of Bayer made a pure and milder form of a drug known from willow bark, and the firm sold it as aspirin. % ledger: nin:dye-share, nin:aspirin
+
+\subsection{Dynamite}\label{sec:g11:electricity-steel-chemistry:dynamite}
+
+Chemistry also gave power to break things. Nitroglycerine, an oil, explodes at a knock. The Swede Alfred Nobel tried to tame it. In Stockholm an explosion killed several people, among them his younger brother Emil. The government banned the work inside the city, and Nobel went on aboard a barge. In 1866 he soaked a chalky earth with the oil and had a paste that could be handled: dynamite. % ledger: g11:el-nobel
+It cheapened tunnels, mines and harbours, and he had works in 90~places. Other explosives of the same family served artillery. Nobel, who sold to both, left most of his fortune for prizes, one of them for work for peace.
+
+\section{Current through a wire}\label{sec:g11:electricity-steel-chemistry:current}
+
+In 1831 Michael Faraday wound two separate wires round an iron ring and sent a current through the first. A needle beside the second wire jumped, and then ``soon came to rest in its natural position''. When he broke the contact, it jumped the other way. Only a \emph{change} in the magnetism made a current. % ledger: g11:el-faraday
+So a wire that is kept moving past a magnet gives current without end, and any engine or waterfall can turn it. For forty years such machines were weak. After 1870 dynamos were strong enough for work, and the same machine run backwards was a motor. % ledger: nin:gramme
+
+Light was the first thing to sell. Joseph Swan in Newcastle and Edison near New York both made lamps with a glowing thread of carbon. Edison sold a whole system: a station, cables under the street, meters. It started in lower Manhattan on 4~September 1882 and had \num{5000}~lamps by December. % ledger: nin:swan, nin:pearl-street
+But his 110~volts could not travel far. At low pressure much is lost in the wire, unless the copper is thick and dear.
+
+\begin{definition}[Alternating current]\label{def:g11:electricity-steel-chemistry:ac}
+An \emph{alternating current}\index{alternating current} changes its direction many times a second. A \emph{transformer}\index{transformer}, two coils on one piece of iron, can therefore raise its voltage for a long journey and lower it again for the house.
+\end{definition}
+
+Faraday's ring was already a \omterm{def:g11:electricity-steel-chemistry:ac}{transformer}. In 1891 a waterfall at Lauffen lit lamps in Frankfurt, 175~km away, over a line of \num{8500}~volts. In 1896 Niagara sent its power to Buffalo by \omterm{def:g11:electricity-steel-chemistry:ac}{alternating current}. Edison's opposition is the subject of the weekend problem. % ledger: nin:frankfort, nin:niagara
+
+\omrecon{images/book2/ai/g11-electricity-steel-chemistry-wires.jpg}{0.3\linewidth}{linemen at work above a street of New York about 1889. Telegraph, telephone and light companies each hung their own wires.}
+
+Cheap current did things that fire could not. Aluminium lies in every clay, but no furnace could free it at a fair price. In 1886 Charles Hall in the United States and Paul Héroult in France found, each alone, that a strong current does it. % ledger: nin:aluminium
+
+\begin{omchart}{Price of a pound (454~g) of aluminium in Britain, in shillings. The metal of 1859 to 1889 was made with sodium, that of 1891 with electricity.}{\emph{Encyclopædia Britannica}, 11th edition (1911)}
+\begin{tikzpicture}
+\begin{axis}[omrecord, ybar, bar width=20pt, width=0.62\linewidth, height=0.25\linewidth, ymin=0, ymax=72, xmin=0.4, xmax=4.6, ylabel={shillings},
+  xtick={1,2,3,4}, xticklabels={1859, 1888, 1889, 1891}, nodes near coords, every node near coord/.append style={font=\footnotesize}]
+\addplot[fill=omProp!45, draw=omProp] table[x=n, y=shillings] {figdata/grade-11/07-electricity-steel-chemistry/out/aluminium.csv}; % ledger: g11:el-aluminium-price
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+Electric trams ran from the late 1880s and let people live farther from their work. The telephone, patented in 1876, needed a person at every exchange to join the wires. In 1885 London had \num{3800}~subscribers, and the American Bell company \num{134000}. % ledger: nin:richmond, g11:el-telephone
+
+\omphoto{images/book6/nin-womens-lives-work-vote-telephone.jpg}{0.33\linewidth}{A new kind of work: women join the calls at a telephone exchange in New York, 1893. On the right, others sit and stand at a desk behind them.}{King's Handbook of New York City, 1893, Wikimedia Commons, public domain}
+
+\section{Bread and powder from the air}\label{sec:g11:electricity-steel-chemistry:nitrogen}
+
+Crops need nitrogen. The air is full of it, but in a form that wheat cannot use. In the 1890s farmers bought more than a million tonnes a year of nitrate, a salt dug from the desert of Chile, and chemists warned that the beds would be empty within a generation. Explosives are made from nitrate too. % ledger: nin:crookes-words, nin:nitrate
+
+\begin{definition}[Haber--Bosch process]\label{def:g11:electricity-steel-chemistry:haber-bosch}
+The \emph{Haber--Bosch process}\index{Haber--Bosch process} joins nitrogen from the air with hydrogen to make ammonia, under very high pressure and heat, with the help of a metal. Ammonia can be turned into fertiliser or into explosives.
+\end{definition}
+
+Fritz Haber, a professor at Karlsruhe, showed the reaction in 1908 with a few grams. Carl Bosch of BASF had to make it work by the tonne. Hot hydrogen took the carbon out of his steel tubes, and they burst after 80~hours. He lined them with soft iron and drilled small holes for the gas that leaked. The works at Oppau started in 1913. In the next year war cut Germany off from Chile. The same works then fed the guns, and in 1921 the British chemist Victor Lefebure judged that without them Germany could not have fought beyond 1915. % ledger: nin:bosch, nin:haber-temp, nin:basf-size, war:nit-crisis, war:nit-survival
+
+\section{Engines without a boiler}\label{sec:g11:electricity-steel-chemistry:engines}
+
+A steam engine needs a boiler, water and a stoker. Small workshops had no room for them.
+
+\begin{definition}[Internal combustion engine]\label{def:g11:electricity-steel-chemistry:engine}
+An \emph{internal combustion engine}\index{internal combustion engine} burns gas or oil inside the cylinder itself, and the hot gas pushes the piston.
+\end{definition}
+
+Nikolaus Otto of Cologne sold such engines from 1876. They ran on town gas. In 1885 and 1886 Gottlieb Daimler and Carl Benz, working apart, put light ones on wheels with petrol, until then an almost useless part of the oil that lit the world's lamps. Rudolf Diesel's engine of 1897 turned 26~per cent of its heat into work; a good steam engine managed about 10. On 17~December 1903 the brothers Wright flew with one for 37~metres, and later that day for 260. % ledger: nin:engines, nin:flight
+In 1859 the United States had raised \num{2000}~barrels of oil; in 1906 it raised 126~million. % ledger: nin:oil-output
+
+\section{Who paid, and by which rules?}\label{sec:g11:electricity-steel-chemistry:rules}
+
+These industries swallowed money for years before they earned any. Lawmakers feared that whoever owned the wires would own the town. In Britain an act of 1882 let a town buy up its electric company after 21~years for the bare value of the machines. Investors who had just put up 15~million pounds stayed away, and not one of the 62~schemes approved in 1883 was carried out. In 1888 the term became 42~years, and companies and towns began to build. % ledger: g11:el-supply-law
+
+Firms had a fear of their own: a fall in prices when they had borrowed for costly works.
+
+\begin{definition}[Cartel]\label{def:g11:electricity-steel-chemistry:cartel}
+A \emph{cartel}\index{cartel} is an agreement between independent firms of one trade to fix prices, limit output or share out markets.
+\end{definition}
+
+An observer counted 345 in Germany in 1897. Courts there enforced their contracts. The banker Jakob Riesser defended them: they had grown from the slump of 1873 and ended ruinous overproduction. Customers complained of their prices so loudly that the government held an inquiry from 1902 to 1905. American law forbade such agreements from 1890. % ledger: nin:cartels, nin:cartel-debate
+
+\begin{debate}[Did Britain fail?]
+In 1880 Britain made a third of the world's steel, in 1907 an eighth. The first dye was British; the dye industry became German. % ledger: nin:steel-output
+
+\textbf{A tired third generation.} David Landes wrote in 1969 that the grandchildren of the founders ``worked at play and played at work'', while Germans studied. \emph{Objection}: this is a judgement of character, and lazy heirs can be found in every country. % ledger: g11:el-decline
+
+\textbf{No failure at all.} For Deirdre McCloskey it was not a race. Others caught up, as growing children come to weigh more than a parent. In 1900 Germans still earned about half of what Britons earned. \emph{Objection}: an average can rise while a country misses new industries. % ledger: g11:el-decline
+
+\textbf{Bad rules.} Emile Garcke blamed the act of 1882, which frightened capital away from electricity. \emph{Objection}: Garcke managed a company of electric tramways, and dyes and steel had no such law. % ledger: g11:el-supply-law
+\end{debate}
+
+\section{How do we know?}\label{sec:g11:electricity-steel-chemistry:sources}
+
+Why did Haber do it? In June 1920 he explained his work in his Nobel lecture.
+
+\begin{source}{Stones into bread}{Fritz Haber, Nobel lecture, 2~June 1920; English translation published by the Nobel Foundation}
+% rights: public domain (author died 1934; the Nobel Foundation's copyright has expired)
+``Such practical uses were not the principal purpose of my investigations. \dots\ On the other hand I would hardly have concentrated so much on this problem had I not been convinced of the economic necessity of chemical progress in this field. \dots\ % ledger: g11:el-haber
+
+Let it suffice that in the meantime improved nitrogen fertilization of the soil brings new nutritive riches to mankind and that the chemical industry comes to the aid of the farmer who, in the good earth, changes stones into bread.''
+\end{source}
+
+\textbf{What it shows.} Haber names two motives, knowledge and need, and ranks them. He gives the reason for the need: Chile's nitrate would run out about the middle of the century. This agrees with what chemists wrote before 1914. % ledger: g11:el-haber, nin:crookes-words
+
+\textbf{What it does not say.} The lecture is long and exact about temperatures and metals. Of the war it says once that it has placed ``an overwhelming load on our scientific work''. It does not say that ammonia had gone into shells, or that Haber himself had directed Germany's gas warfare, which both sides waged in the end. Abroad the prize caused ``great consternation'' for that reason. % ledger: g11:el-haber, war:haber-prize, war:gas-before
+A silence is evidence too, but of what? He may have been ashamed, or proud and prudent, or he may have kept to the subject for which the prize was given. The text alone does not decide.
+
+\textbf{And the result?} One estimate is that by the end of the twentieth century artificial nitrogen fed some 44~per cent of mankind. The number compares the world with an imagined one that never had it, so it is a calculation and not a count. % ledger: g11:el-fertiliser
+
+\begin{beforeafter}
+\textbf{Before.} Coal gave heat, flames gave light, plants gave colours; power stayed beside its engine.
+
+\textbf{After.} Chemists turned to living things and disease (\cref{ch:g11:medicine-public-health}), steel ships and guns changed the balance between states (\cref{ch:g11:china-japan-meet-west,ch:g11:africa-trade-partition}), and cheap wheat, rails and wire opened distant plains (\cref{ch:g11:migration-new-scale}).
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:g11:electricity-steel-chemistry:replace}
+For each novelty say what it replaced and one group that lost by it: artificial indigo; cheap steel; the electric lamp; Chile's nitrate made needless by ammonia.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g11:electricity-steel-chemistry:map}
+Use the map. (a)~Between which two regions did ore and coal have to meet? (b)~Lorraine's ore had belonged to France until 1871. Which invention of 1878 made this more important? (c)~Why did so many works stand on the Rhine?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g11:electricity-steel-chemistry:faraday}
+Faraday joins his first wire to a battery at noon and leaves it until one. (a)~When does the needle of the second wire move? (b)~Why is this disappointing for somebody who wants a steady current? (c)~How do a turning magnet and an \omterm{def:g11:electricity-steel-chemistry:ac}{alternating current} each solve the difficulty?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g11:electricity-steel-chemistry:shares}
+World steel output was 4.2~million tons in 1880 and 50.4 in 1907. (a)~With the shares in the chart, work out Britain's output in both years. (b)~A newspaper of 1908 writes: ``British steel is dying.'' What is right and what is wrong in this? (c)~Which of the first two views in the debate does your answer help?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g11:electricity-steel-chemistry:loss}
+A town needs \num{20000}~watts through a line of 2~ohms. The current is the power divided by the voltage; the loss is the resistance times the square of the current. (a)~Find the loss at 200~volts and at \num{2000}~volts. (b)~What do you conclude for the first case? (c)~Why does this explain \omterm{def:g11:electricity-steel-chemistry:ac}{transformers}?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g11:electricity-steel-chemistry:law}
+In 1896 Britain had 38~electric companies with 6~million pounds and 33~towns with 2~million; in 1906, 187~companies with 32~million and 277~towns with 36~million. (a)~By what factor did each group grow? (b)~Give the town's reason for the rule of 1882 and the investor's reason to stay away. (c)~Do these figures show whether companies or towns did the job better? What would you need?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g11:electricity-steel-chemistry:cartel}
+Three people speak about a \omterm{def:g11:electricity-steel-chemistry:cartel}{cartel} of coal mines in 1901: a mine owner with loans to repay, a miner, and the owner of a small ironworks. Write two or three sentences for each. Then say which of their claims figures could settle.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:g11:electricity-steel-chemistry:inventor}
+``Bessemer invented cheap steel, Edison invented electric light, Haber invented artificial fertiliser.'' Correct each statement in two sentences. Then explain why such sentences are popular all the same.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:g11:electricity-steel-chemistry:nobel}
+Some say that the maker of a substance answers for its use; others say that the user does. Apply both rules to dynamite and to ammonia, with facts from the chapter. Where does each rule lead to a result that its friends would dislike?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:g11:electricity-steel-chemistry:essay}
+Plan an essay: ``Did the new industries of 1856--1913 come from science or from money?'' Three parts, two facts in each, and a conclusion that says what would be lost without either.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[The battle of the currents, 1889]\label{pb:g11:electricity-steel-chemistry:currents}
+After the death of the lineman Feeks, a New York review printed Edison's article in November 1889 and the answer of Westinghouse in December. Edison sold low, continuous current. Westinghouse sold \omterm{def:g11:electricity-steel-chemistry:ac}{alternating current}.
+
+\begin{source}{Document 1. Edison on the danger}{Thomas A. Edison, ``The Dangers of Electric Lighting'', \emph{North American Review}, November 1889}
+% rights: public domain (author died 1931)
+``The first [continuous current under 200 volts] is harmless, and can be passed through the human body without producing uncomfortable sensations. \dots\ the passage of the fourth, or alternating, current through any living body means instantaneous death. These are simple facts which cannot be disproved. There is a record of nearly one hundred deaths, which furnishes an unanswerable argument \dots'' % ledger: g11:el-edison
+\end{source}
+
+\begin{source}{Document 2. Edison on the motive of his rivals}{The same article}
+% rights: public domain (author died 1931)
+``There is no plea which will justify the use of high-tension and \omterm{def:g11:electricity-steel-chemistry:ac}{alternating currents}, either in a scientific or a commercial sense. They are employed solely to reduce investment in copper wire and real estate. \dots\ The electric-lighting company with which I am connected purchased some time ago the patents for a complete alternating system, and my protest against this action can be found upon its minute-book. \dots\ My personal desire would be to prohibit entirely the use of \omterm{def:g11:electricity-steel-chemistry:ac}{alternating currents}. \dots\ This is no argument in favor of monopoly.'' % ledger: g11:el-edison
+\end{source}
+
+\begin{source}{Document 3. Westinghouse on risk}{George Westinghouse, ``A Reply to Mr. Edison'', \emph{North American Review}, December 1889}
+% rights: public domain (author died 1914)
+``[The] shocking accident which has given rise to the present discussion was, in all probability, the result of a direct continuous current [\dots].
+
+Indeed, were it a question of prohibiting the use not merely of electricity, but of all other things dangerous to life, we would no longer have fires to warm us or light to enable us to see \dots\ the demand for the most economical methods will ultimately prevail, provided these can be made safe, as they most certainly can, by the exercise of proper precautions.'' % ledger: g11:el-westinghouse
+He adds that his current is brought down to 50~volts before it enters a house.
+\end{source}
+
+\begin{source}{Document 4. Deaths in the city of New York, 1888}{Figures given by Westinghouse in the same reply}
+% rights: public domain (author died 1914)
+\begin{center}\small
+\begin{tabular}{@{}lr@{}}
+\toprule
+Killed by & persons\\
+\midrule
+street-cars (trams) & 64\\
+omnibuses and wagons & 55\\
+illuminating gas & 23\\
+electric current & 5\\
+\bottomrule
+\end{tabular}
+\end{center}
+On 14~October 1889 the mayor of New York spoke of ``the numerous deaths caused by the electric light and power wires''.
+% ledger: g11:el-ny-deaths, g11:el-feeks
+\end{source}
+
+\begin{source}{Document 5. Edison eleven years earlier}{Edison to a reporter of the \emph{New York Tribune}, 28~September 1878, quoted by Westinghouse}
+% rights: public domain (author died 1931)
+``I don't care so much for a fortune, as I do for getting ahead of the other fellows.'' % ledger: g11:el-tribune
+\end{source}
+
+\begin{enumerate}
+\item Document~1: which four statements does Edison make? Which one could a reader test with a dead animal or a piece of meat?
+\item He speaks of ``nearly one hundred deaths''. What must you know about this number before you use it?
+\item Document~2: explain why low pressure needs more copper and more stations.
+\item Edison says that rivals only want to save money. Why does this not show that their system is unsafe?
+\item Why does he mention the minute-book and the word monopoly?
+\item Document~3: what would you need to know to decide whether Westinghouse is right about the death of Feeks? He also compares electricity with fire. How strong is this argument?
+\item What does his remark about 50~volts answer, and which people does it leave in danger?
+\item Document~4: does the table show that electricity was safer than gas? Name two numbers that are missing.
+\item Why might Westinghouse have chosen the year 1888 and not 1889?
+\item Document~5: what does it add? Is it fair to use it here?
+\item Both men had money at stake. Does this make both worthless as witnesses? Say how you would use them.
+\item Write about fifteen lines to the mayor of New York in 1889: forbid the \omterm{def:g11:electricity-steel-chemistry:ac}{alternating current}, bury the wires, or make rules? Use at least four documents, and state the best objection to your advice.
+\end{enumerate}
+\end{problem}

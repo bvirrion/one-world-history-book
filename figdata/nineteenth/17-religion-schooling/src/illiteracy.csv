@@ -1,0 +1,14 @@
+year,country,pct,ledger
+1870,US other,79.9,nin:illiteracy-chart
+1880,US other,70.0,nin:illiteracy-chart
+1890,US other,56.8,nin:illiteracy-chart
+1900,US other,44.5,nin:illiteracy-chart
+1910,US other,30.5,nin:illiteracy-chart
+1870,US white,11.5,nin:illiteracy-chart
+1880,US white,9.4,nin:illiteracy-chart
+1890,US white,7.7,nin:illiteracy-chart
+1900,US white,6.2,nin:illiteracy-chart
+1910,US white,5.0,nin:illiteracy-chart
+1871,Italy,73,nin:illiteracy-chart
+1881,Italy,67,nin:illiteracy-chart
+1901,Italy,56,nin:illiteracy-chart

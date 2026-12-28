@@ -1,0 +1,289 @@
+\chapter{The interwar economy}\label{ch:g12:interwar-economy}
+
+A coal miner in the Ruhr earned 40~marks and 50~pfennigs a week in 1913. In July 1923 he earned \num{1118664}~marks, which bought less than half as much. % ledger: war:wage-miner
+Ten years later prices in the United States had fallen by a quarter in four years, and one American worker in four had no job. % ledger: war:cpi-slump, war:unemp-peaks
+Money lost its value in the first case and gained value in the second. Both ruined people who had done nothing unusual. This chapter asks what governments and \omterm{def:g10:money-banks-public-debt:central}{central banks} did, and what economists have made of it since.
+
+\begin{recall}
+In the nineteenth century most trading countries tied their money to gold, and goods, capital and people moved with few barriers (\cref{ch:g11:industry-living-standards}). The First World War was paid for mostly by loans and new banknotes (\cref{ch:g12:first-world-war-depth}). \emph{\omterm{def:g10:silver-first-world-economy:inflation}{Inflation}} is a general rise in prices.
+\end{recall}
+
+\begin{chronology}{Money and jobs between the wars}
+\event{1921}{Reparations are set at 132~thousand million gold marks}
+\event{Jan.\ 1923}{French and Belgian troops enter the Ruhr}
+\event{Nov.\ 1923}{The German mark is replaced and stops falling}
+\event{Apr.\ 1925}{Britain returns to gold}
+\event{Oct.\ 1929}{Share prices collapse in New York}
+\event{May--July 1931}{Bank crisis in Austria and Germany}
+\event{Sept.\ 1931}{Britain leaves gold}
+\event{Mar.\ 1933}{All American banks are closed for a week}
+\event{Sept.\ 1936}{France, the last large country on gold, leaves it}
+\event{May 1937}{A new slump in the United States}
+\end{chronology}
+% ledger: war:repar-bonds, war:ruhr, war:rentenmark, war:gold-1925, war:crash-days, war:creditanstalt, war:gold-exits, war:holiday, war:slump-1937
+
+\section{Paying for the war}\label{sec:g12:interwar-economy:war}
+
+In 1920 consumer prices stood at twice the level of 1913 in the United States, at two and a half times in Britain, at more than three and a half in France, at ten in Germany. Public debt had grown with them. % ledger: war:cpi-1920, war:debt-gdp
+A state in this position has two ways out. Britain, the United States and Sweden brought prices down with high interest rates and balanced budgets. Lenders were paid in good money; unemployment jumped, in Britain from 2 to 11~per cent of the labour force in one year. France let prices rise further and paid its lenders in cheap money. Germany went to the end of this second road. % ledger: war:unemp-jst, war:franc
+
+\begin{definition}[Hyperinflation]\label{def:g12:interwar-economy:hyperinflation}
+\emph{Hyperinflation}\index{hyperinflation} is \omterm{def:g10:silver-first-world-economy:inflation}{inflation} so fast that people give up holding money. By a common rule it begins when prices rise by half or more within a month.
+\end{definition}
+
+The German state spent far more than it raised, and covered the gap with notes of the \omterm{def:g10:money-banks-public-debt:central}{central bank}. In 1921 the Allies added the bill for reparations: 132~thousand million gold marks in name, 50 of which were really asked for. In January 1923 French and Belgian troops occupied the Ruhr, the main district of coal and steel, to be paid on the spot. The government in Berlin called on the Ruhr not to work, and paid the wages with new notes. The occupiers drove more than \num{120000}~people from their homes; Germans blew up railway lines. In Berlin a kilogram of rye bread cost 163~marks at the start of the year and 467~thousand million in December. % ledger: war:deficit-treaty, war:repar-bonds, war:ruhr, war:prices-berlin-1923, war:bread-berlin
+
+\begin{omchart}{Germany, 1920--1923: the dollar, wholesale prices and money in circulation, as multiples of 1913. Each step of the grid multiplies by 100.}{Statistisches Reichsamt, 1925}
+\begin{tikzpicture}
+% ledger: war:dollar-1920, war:dollar-1921, war:dollar-1922, war:dollar-1923, war:whole-1920, war:whole-1921, war:whole-1922, war:whole-1923, war:money-1920, war:money-1921, war:money-1922, war:money-1923
+\begin{semilogyaxis}[omtime, log basis y=10, xmin=1920, xmax=1924.05, ymin=1, ymax=10000000000000, ytick={1,100,10000,1000000,100000000,10000000000,1000000000000}, yticklabels={1,$10^{2}$,$10^{4}$,$10^{6}$,$10^{8}$,$10^{10}$,$10^{12}$}, xtick={1920,1921,1922,1923,1924}, width=0.8\linewidth, height=0.4\linewidth, legend pos=north west, legend cell align=left]
+\addplot[omThm, thick] table[x=t, y=dollar] {figdata/grade-12/03-interwar-economy/out/monthly.csv};
+\addplot[omDef, thick, dashed] table[x=t, y=wholesale] {figdata/grade-12/03-interwar-economy/out/monthly.csv};
+\addplot[omMeth, thick] table[x=t, y=money] {figdata/grade-12/03-interwar-economy/out/monthly.csv};
+\legend{price of the dollar, wholesale prices, money in circulation}
+\end{semilogyaxis}
+\end{tikzpicture}
+\end{omchart}
+
+Who lost? Holders of war loans and savings books, widows and pensioners who lived on interest: the state's internal debt of 58.5~thousand million gold marks simply vanished. Who gained? Everybody who owed marks: farmers with mortgages, firms with bank loans, the state itself. A law of 1925 took a little back: old mortgages had to be repaid at a quarter of their value in gold, and holders of state loans received a small part. % ledger: war:debt-wiped, war:capital-share, war:revaluation
+In November 1923 a new note appeared with a fixed limit, and the \omterm{def:g10:money-banks-public-debt:central}{central bank} stopped lending to the government. Prices stood still within weeks. The cure cost jobs and taxes. % ledger: war:rentenmark, war:unemp-1923
+
+What had caused it? The economist Costantino Bresciani-Turroni, who worked in Berlin at the time, answered: the budget. Expenses under the treaty made up only a third of the deficits of 1920--1923, and \omterm{def:g10:silver-first-world-economy:inflation}{inflation} ended when the printing ended, though reparations were still owed. Carl-Ludwig Holtfrerich answers: the bill for reparations. Each fall of the mark followed a political shock about them, and no German government of the time could have taxed its voters for the victors and survived. Both agree that the notes were printed in Berlin. % ledger: war:deficit-treaty, war:deficit-before, war:morgan-1922
+
+\begin{definition}[Gold standard]\label{def:g12:interwar-economy:gold}
+Under the \emph{gold standard}\index{gold standard} a currency has a value in gold fixed by law, and the \omterm{def:g10:money-banks-public-debt:central}{central bank} gives gold for its notes at that rate. Exchange rates between two such currencies are then fixed too.
+\end{definition}
+
+By 1928 most countries were back on gold. It promised that no government would print again. Britain chose the rate of 1914, which by Keynes's reckoning made its goods about a tenth too dear; France chose a fifth of the old value, which made its goods cheap. American banks lent to Germany, Germany paid reparations to France and Britain, and these paid their war debts to the United States. The circle turned as long as Americans went on lending. % ledger: war:gold-1925, war:gold-keynes, war:franc, war:dawes, war:repar-1927, war:wardebts-us
+
+\section{The Great Depression, 1929--1933}\label{sec:g12:interwar-economy:slump}
+
+American factories sold 4.5~million passenger cars in 1929. In the summer output began to fall. In October share prices lost nearly a quarter in two days, and by 1932 the index stood 89~per cent below its peak. % ledger: war:carsales-us, war:fs-episodes, war:crash-days
+Such a slump was nothing new. What was new was that it went on for more than three years.
+
+\begin{definition}[Deflation]\label{def:g12:interwar-economy:deflation}
+\emph{Deflation}\index{deflation} is a general fall in prices. Debts, rents and interest, which are fixed in money, then weigh more.
+\end{definition}
+
+A farmer who had borrowed the price of \num{1000}~bushels of wheat in 1929 owed the price of \num{2700} in 1932. When he could not pay, his bank was in trouble. % ledger: war:wheat-price
+
+\begin{definition}[Bank run]\label{def:g12:interwar-economy:run}
+In a \emph{bank run}\index{bank run} many depositors ask for their money at once, because each fears to come too late. A bank keeps only a part of its deposits in cash, so a run can close even a sound one.
+\end{definition}
+
+The United States had tens of thousands of small banks. Some 600 a year had failed even in the 1920s. From November 1930 they failed in waves: of \num{25568} in 1929, \num{14771} were left in June 1933. The \omterm{def:g10:money-banks-public-debt:central}{central bank}, the Federal Reserve, had been founded to lend at such moments, and its regional banks disagreed about doing so. % ledger: war:banks-number, war:caldwell, war:mississippi
+In May 1931 the largest bank of Austria announced heavy losses. The panic moved to Germany, where the banks closed in July and foreign credits were frozen. British banks had lent there, so holders of pounds now asked London for gold; on 21~September Britain stopped giving it. In October gold left New York, and the Federal Reserve raised its interest rate sharply, in the middle of the slump. % ledger: war:creditanstalt, war:fs-episodes
+
+\omphoto{images/book7/war-great-depression-bank-run.jpg}{0.52\linewidth}{Depositors before the American Union Bank in New York after it had shut; the print is dated 26~April 1932.}{US National Archives; Wikimedia Commons, public domain} % ledger: war:photos-9-13
+
+Trade carried the slump everywhere. Between 1929 and 1932 the quantity of manufactures traded fell by 42~per cent. In 1930 the United States raised its tariff, against the advice of \num{1028} economists, and others answered in kind; the tariff itself explains only a small part of the fall, lost incomes most of it. % ledger: war:manuf-trade, war:smoot-hawley, war:petition
+Countries that sold raw materials were hit hardest. Output per person fell by 48~per cent in Chile, by 33 in the United States and Canada, by 17 in Germany, by 16 in France, by 7 in Britain and India, by 2 in Sweden. % ledger: war:gdppc-slump
+
+\begin{center}\small
+\begin{tabular}{@{}lrrl@{\hspace{2.2em}}lrrl@{}}
+\toprule
+ & 1929 & Highest & (year) & & 1929 & Highest & (year)\\
+\midrule
+United States & 3.2 & 24.9 & (1933) & Germany & 5.9 & 17.2 & (1932)\\
+Canada & 3.0 & 20.3 & (1933) & Britain & 7.3 & 15.6 & (1932)\\
+Australia & 6.7 & 19.7 & (1932) & Sweden & 4.2 & 9.6 & (1933)\\
+\bottomrule
+\end{tabular}\\[3pt]
+{\footnotesize Unemployed, per cent of the whole labour force. Source: Jordà--Schularick--Taylor Macrohistory Database.}
+\end{center}
+% ledger: war:unemp-peaks
+
+Behind the averages lives differed. Unemployment was far higher in some trades and regions than in others. Many people stayed out of work for years, and some European states paid them benefits while American cities ran out of money. For those who kept their wage, prices fell faster than pay. Fewer children were born in the United States and Germany; \omterm{def:g10:food-population-industry:life}{life expectancy} in the United States rose. % ledger: war:relief, war:life-1930s
+
+\section{Why was it so deep?}\label{sec:g12:interwar-economy:why}
+
+\begin{debate}[What turned a slump into the Great Depression?]
+\textbf{Too little money.} Milton Friedman and Anna Schwartz (1963): the American money supply shrank by nearly 30~per cent, and the Federal Reserve could have prevented it. \emph{Evidence}: output fell after each tightening and steadied when the Federal Reserve bought bonds in the spring of 1932. \emph{Against}: output was falling before the first bank panic.
+
+\textbf{Debts and broken banks.} Irving Fisher (1933): falling prices make debts heavier, forced sales push prices down further. Ben Bernanke (1983): failed banks no longer lent to small firms and farmers. \emph{Evidence}: the losses of debtors and the banks. \emph{Against}: this explains the length better than the start.
+
+\textbf{Too little spending.} John Maynard Keynes: firms and families spent less because they expected less, and lower wages would only cut spending again. \emph{Evidence}: car sales fell by three quarters although short-term loans cost only 2~per cent. \emph{Against}: with prices falling by 10~per cent a year such a loan really costs about 13, so money was dear after all.
+
+\textbf{A boom on cheap credit, and wages that could not fall.} Lionel Robbins (1934), a colleague of Friedrich Hayek in London: the credit of 1927 fed unsound investment, and efforts to hold up prices and firms delayed the cure. Lee Ohanian adds the wages that President Hoover asked industry to keep. \emph{Evidence}: in 22~countries wages lagged behind falling prices, and this cost jobs. \emph{Against}: prices had not risen much in the 1920s.
+
+\textbf{Gold.} Barry Eichengreen: a \omterm{def:g10:money-banks-public-debt:central}{central bank} that lost gold had to raise its interest rate, whatever the state of trade at home, and so passed the slump on. \emph{Evidence}: countries that left gold early recovered early. \emph{Against}: they were also countries that traded with one another. % ledger: war:lines-1930s, war:money-fall, war:fs-episodes, war:real-rate, war:carsales-us, war:keynes-slump, war:german-cuts, war:unemp-peaks, war:eich-sachs, war:gold-exits, g12:fisher
+\end{debate}
+
+The explanations can be combined, and most economists combine them. They differ in the weight of each part, and so in the advice that follows. If money is the cause, a \omterm{def:g10:money-banks-public-debt:central}{central bank} can stop a slump. If spending is, the state may have to spend. If wages and prices are too rigid, support can make things worse.
+
+\section{Ways out}\label{sec:g12:interwar-economy:ways}
+
+\begin{definition}[Devaluation]\label{def:g12:interwar-economy:devaluation}
+A \emph{devaluation}\index{devaluation} is a cut in the value of a currency in gold or in other currencies, decided by the state. Exports become cheaper for foreigners and imports dearer.
+\end{definition}
+
+\textbf{Leaving gold.} Britain did not choose this road; it was forced onto it. Freed from guarding its gold, the Bank of England cut its interest rate from 6 to 2~per cent, and people built houses. Sweden, Japan and most of the British Empire went the same way. The United States followed in 1933, at the price of setting aside contracts that promised payment in gold. France, Belgium and the Netherlands held on to gold, pushed prices and pay down instead, and stayed in the slump until 1935 or 1936. % ledger: war:bankrate-1932, war:houses-uk, war:sterling-fall, war:dollar-1934, war:gold-critics, war:goldbloc-output, war:gold-exits
+Tariffs rose as well, in Britain from 1932, and most of all where countries stuck to gold. % ledger: war:ottawa, war:eich-irwin
+
+\begin{ommap}{Currencies at the end of 1934, approximate borders. Blue: value in gold lowered, payments abroad mostly free. Orange: still at the old gold value. Green: foreign payments only with a permit, whether the currency had lost value (Japan, Brazil) or not (Germany). Unshaded: not classified here.}{Ellison, Lee and O'Rourke, 2020; League of Nations, 1932; Cliopatria; Natural Earth}
+  % ledger: war:blocs-1934
+  \input{figdata/grade-12/03-interwar-economy/out/money1934.tex}
+  \region{-101}{41}{United States}
+  \region{-104}{57}{Canada}
+  \region{-52}{-10}{Brazil}
+  \region{134}{-25}{Australia}
+  \region{79}{22}{India}
+  \region{3}{17}{French Africa}
+  \place{139.7}{35.7}{right}{Japan}
+  \region{95}{61}{Soviet Union}
+\end{ommap}
+
+\begin{omchart}{Output (GDP) per person, 1925--1939; 1929 $=$ 100. In brackets the year in which each country gave up the old gold value of its currency. Germany kept it on paper.}{Maddison Project Database 2023; Ellison, Lee and O'Rourke, 2020}
+\begin{tikzpicture}
+% ledger: war:measures, war:gold-exits
+\begin{axis}[omtime, xmin=1925, xmax=1939.2, ymin=62, ymax=136, xtick={1925,1927,1929,1931,1933,1935,1937,1939}, ytick={70,80,90,100,110,120,130}, height=0.4\linewidth, width=0.7\linewidth, legend pos=outer north east, legend cell align=left]
+\addplot[omDef, thick] table[x=year, y=GBR] {figdata/grade-12/03-interwar-economy/out/gdp.csv};
+\addplot[omMeth, thick] table[x=year, y=SWE] {figdata/grade-12/03-interwar-economy/out/gdp.csv};
+\addplot[omThm, very thick] table[x=year, y=USA] {figdata/grade-12/03-interwar-economy/out/gdp.csv};
+\addplot[omProp, thick, dashed] table[x=year, y=FRA] {figdata/grade-12/03-interwar-economy/out/gdp.csv};
+\addplot[omDebate, thick, densely dotted] table[x=year, y=DEU] {figdata/grade-12/03-interwar-economy/out/gdp.csv};
+\legend{Britain (1931), Sweden (1931), United States (1933), France (1936), Germany (---)}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+\begin{definition}[Public works]\label{def:g12:interwar-economy:works}
+\emph{Public works}\index{public works} are roads, dams, schools and similar projects paid for by the state. In a slump they are also a way of giving jobs.
+\end{definition}
+
+\textbf{The New Deal.} President Hoover had founded a public bank in January 1932 that lent to banks and railways, and from July to states for \omterm{def:g12:interwar-economy:works}{public works} and relief. % ledger: war:rfc
+Franklin Roosevelt became president of the United States in March 1933 with hardly a bank open. His \emph{New Deal}\index{New Deal} was a series of laws, not a plan made beforehand. Sound banks reopened within days, and deposits were insured. \omterm{def:g12:interwar-economy:works}{Public works} employed 3.5~million people at the end of 1935. Laws of that year strengthened \omterm{def:g11:industry-living-standards:trade-union}{trade unions} and created old-age pensions. Other laws let firms agree on prices and wages, and paid farmers to grow less; the Supreme Court struck these down. Farm prices rose, while many sharecroppers lost their place. % ledger: war:holiday, war:fdic, war:wpa, war:laws-1935, war:nira, war:us-butler, war:aaa, war:fishback
+In 1937, after four fast years, output per person was still 5.5~per cent below 1929. That spring the state cut its deficit and held back credit, and a new slump followed. % ledger: war:measures, war:slump-1937
+
+\textbf{Germany} closed its economy off. \omterm{def:g12:interwar-economy:works}{Public works} had begun in 1932; under Hitler armament took the greater part from 1934. Unemployment almost vanished. Free unions were banned, wages frozen, and in 1935 the output of consumer goods fell (\cref{ch:g12:fascism-national-socialism}). % ledger: war:german-works, war:german-spending, war:measures
+\textbf{Japan} let the yen fall and borrowed for villages and for the army; output rose by half in four years, wages fell. When the finance minister tried to slow down army spending, officers murdered him in 1936. % ledger: war:japan-output, war:takahashi
+\textbf{Sweden}, often quoted for its \omterm{def:g12:interwar-economy:works}{public works}, had left gold in 1931 and was recovering through exports before the works began. % ledger: war:sweden
+
+\begin{debate}[Did the New Deal end the Depression in the United States?]
+\textbf{It helped.} Price Fishback's review of local studies finds that a dollar of relief or works raised local income by about a dollar, and that infant deaths fell where relief was higher. \textbf{Money did it, not spending.} Christina Romer traces nearly all of the recovery to gold that flowed in after the dollar had been devalued; the deficits were small. \textbf{It slowed recovery.} Harold Cole and Lee Ohanian (2004) argue that after so deep a fall theory predicts a much faster return, and that the price and wage agreements prevented it. Robert Higgs adds that investors no longer knew how safe their property was.
+\textbf{What is agreed}: output grew fast from 1933 to 1937, from a very low point; one worker in seven was still without a regular job in 1937; full employment came with the war. % ledger: war:fishback, war:romer-1991, war:cole-ohanian, war:higgs, war:measures, war:unemp-1930s
+\end{debate}
+
+\section{How do we know?}\label{sec:g12:interwar-economy:how}
+
+\begin{measure}[How many were unemployed?]
+Nobody counted the jobless of the United States in 1933. Their number was worked out later, by estimating the labour force and taking away those at work. The result, 12.83~million, is a quarter of the labour force, but more than a third of those who worked for others outside farming. People on \omterm{def:g12:interwar-economy:works}{public works} are counted as unemployed in American figures; Germany stopped counting the men in the camps of its Labour Service in 1933. Counted the German way, American rates for 1934--1941 are 4 to 7~points lower. % ledger: war:unemp-us, war:lebergott, war:darby, war:de-labourservice
+\end{measure}
+
+Economists of the time argued in public. In October 1932, with about one British worker in six out of a job, two letters appeared in \emph{The Times} within three days. % ledger: war:unemp-peaks, g12:times-1932
+
+\begin{source}{Two letters to \emph{The Times}}{(a) J.~M. Keynes, A.~C. Pigou and four others, 17~October 1932. (b) F.~A. von Hayek, Lionel Robbins and two others, 19~October 1932}
+% rights: (a) Keynes d. 1946, joint letter, short extract; (b) short quotation (Hayek d. 1992, Robbins d. 1984)
+(a) ``In present conditions, private economy does not transfer from consumption to investment part of an unchanged national real income. On the contrary, it cuts down the national income by nearly as much as it cuts down consumption. \dots\ If the citizens of a town wish to build a swimming-bath, or a library, or a museum, they will not, by refraining from doing this, promote a wider national interest.''
+
+(b) ``We are of the opinion that many of the troubles of the world at the present time are due to imprudent borrowing and spending on the part of the public authorities. \dots\ At best they mortgage the Budgets of the future, and they tend to drive up the rate of interest \dots\ If the Government wish to help revival, the right way for them to proceed is, not to revert to their old habits of lavish expenditure, but to abolish those restrictions on trade and the free movement of capital \dots\ which are at present impeding even the beginning of recovery.'' % ledger: g12:times-1932
+\end{source}
+
+The two groups share more than the quarrel suggests. The second letter agrees that hoarding cash makes a slump worse and that investment is what is missing. They part on two questions. Do savings find their way into new factories when confidence is gone? Does public borrowing add to investment, or push it aside by raising the rate of interest? % ledger: g12:times-1932
+What followed does not declare a winner. Britain recovered from 1933 with a nearly balanced budget, not with the spending that the first letter hoped for, and behind new tariffs, which the second wanted to abolish. The cheap money that came with leaving gold is on neither list. % ledger: war:houses-uk, war:measures, war:ottawa
+
+\begin{method}[Reading a quarrel between experts]
+(1) List what both sides accept. (2) Find the exact point where they part: a fact, a mechanism, or a goal. (3) Ask what each would expect to see next. (4) Compare with what happened, and with countries that acted differently. (5) Beware of the winner of the last crisis: another crisis may have another cause.
+\end{method}
+
+\begin{beforeafter}
+\textbf{Before:} in 1914 and again in 1928 gold set the value of money, and most governments held that jobs were not their business. \textbf{After:} by 1939 the state decided what money was worth, deposits were insured in the United States, and trade ran through tariffs, quotas and permits. In 1944 the Allies tried to build a system that would keep the first change and undo the last (\cref{ch:g12:growth-trade-1945-1991}). % ledger: war:measures, war:ottawa
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:g12:interwar-economy:words}
+Which word of the chapter fits? (a) Prices double in a week. (b) A thousand people queue before a bank that is open. (c) The pound buys a quarter less gold than before, by decision of the government. (d) The price of a loaf falls from ten to eight cents while a mortgage stays the same.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g12:interwar-economy:winners}
+In Germany in 1923, who gained and who lost: a farmer with a mortgage of \num{20000}~marks from 1910; a widow with \num{20000}~marks of war loans; a factory owner with a large bank loan; a worker paid every Friday; the state? Give the reason in a few words each.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g12:interwar-economy:chart}
+Read the chart of output per person, 1925--1939. (a) Which country fell most, and by how much? (b) Which two had passed the level of 1929 by 1935 at the latest without having been far below it? (c) How long did France stay below 1929?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g12:interwar-economy:miner}
+In August 1923 the miner of the first paragraph earned 34.2~million marks a week, worth 31.80~marks of 1913; in July \num{1118664}~marks, worth 19.26. % ledger: war:wage-miner
+(a) By what factor did his wage rise in marks? (b) By what factor did prices rise? (c) What share of the wage of 1913 did he have in each month? (d) Why does the average of a month hide his real difficulty?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g12:interwar-economy:debt}
+A shop owner owes \num{5000}~dollars in 1929 and must pay 6~per cent interest a year. Prices fall by 24~per cent by 1933, and his sales in goods stay the same. (a) What is the interest in dollars? (b) If his income moved with prices, by what percentage has the interest become heavier for him? (c) He sells his stock at a low price to pay the debt. How does this affect other shops? Which economist of the debate described this?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g12:interwar-economy:gold}
+Explain in four or five steps how a run on banks in Vienna in May 1931 could cost a worker in New York his job in October. Use the words \emph{gold}, \emph{interest rate} and \emph{\omterm{def:g10:money-banks-public-debt:central}{central bank}}.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g12:interwar-economy:map}
+Use the map and the chart of output. (a) Which countries of the chart belong to which colour at the end of 1934? (b) What pattern do you see for the years 1931--1936? (c) Give two reasons why the pattern is not yet a proof that leaving gold brought recovery.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:g12:interwar-economy:explain}
+Choose three explanations of the Depression from the debate. For each, state what it predicts for a country that (a) left gold in 1931, (b) cut wages in 1931, (c) had few bank failures. Which predictions can be tested with the figures of this chapter?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:g12:interwar-economy:germany}
+``By 1938 Germany had beaten unemployment; the democracies had not.'' Which figures support the sentence? What do they leave out about work, wages, goods and freedom, and about how the unemployed were counted? Write twelve lines.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:g12:interwar-economy:essay}
+Plan an essay in three parts: ``Did governments cause, deepen or cure the crises of 1919--1939?'' Give each part a title and two arguments with facts from the chapter, and use at least four countries.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Advice to a president, 1932--1933]\label{pb:g12:interwar-economy:documents}
+Four people explain the slump and say what should be done. All write within seventeen months.
+
+\textbf{Document 1.} Herbert Hoover, president since March 1929, accepts the nomination for a second term, 11~August 1932. % ledger: g12:hoover-1932
+\begin{quote}
+``Two courses were open. We might have done nothing. That would have been utter ruin. Instead, we met the situation with proposals to private business and the Congress of the most gigantic program of economic defense and counter attack ever evolved in the history of the Republic. \dots\ I have insisted upon a balanced budget as the foundation of all public and private financial stability and of all public confidence.''
+\end{quote}
+
+\textbf{Document 2.} Franklin D. Roosevelt, president since March 1933, on the radio, 7~May 1933. % ledger: g12:fdr-may
+\begin{quote}
+``Two months ago we were facing serious problems. The country was dying by inches. \dots\ There were just two alternatives: The first was to allow the foreclosures to continue, credit to be withheld and money to go into hiding, and thus forcing liquidation and bankruptcy of banks, railroads and insurance companies and a recapitalizing of all business and all property on a lower level. This alternative meant a continuation of what is loosely called `\omterm{def:g12:interwar-economy:deflation}{deflation}' \dots''
+\end{quote}
+
+\textbf{Document 3.} Irving Fisher, professor at Yale, in an economic journal, 1933. % ledger: g12:fisher
+\begin{quote}
+``The very effort of individuals to lessen their burden of debts increases it, because of the mass effect of the stampede to liquidate in swelling each dollar owed. \dots\ The more the debtors pay, the more they owe. \dots\ By March, 1933, liquidation had reduced the debts about 20~per cent, but had increased the dollar about 75~per cent.''
+\end{quote}
+
+\textbf{Document 4.} John Maynard Keynes, open letter to Roosevelt, printed in the \emph{New York Times} on 31~December 1933. ``N.I.R.A.'' is the law that let firms agree on prices and wages. % ledger: g12:keynes-fdr
+\begin{quote}
+``You are engaged on a double task, Recovery and Reform \dots\ I cannot detect any material aid to recovery in N.I.R.A., though its social gains have been large. \dots\ N.I.R.A., which is essentially Reform and probably impedes Recovery, has been put across too hastily, in the false guise of being part of the technique of Recovery. \dots\ I lay overwhelming emphasis on the increase of national purchasing power resulting from governmental expenditure which is financed by Loans and not by taxing present incomes.''
+\end{quote}
+
+\textbf{Document 5.} The United States, 1929--1937. % ledger: war:measures, war:unemp-us
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+ & 1929 & 1932 & 1937\\
+\midrule
+GDP per person (1929 $=$ 100) & 100 & 70 & 94\\
+Consumer prices (1929 $=$ 100) & 100 & 80 & 84\\
+Unemployed, per cent of the labour force & 3.2 & 23.6 & 14.3\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{enumerate}
+\item For each of Documents 1 to 4: who speaks, to whom, and what does he want to achieve with the text?
+\item Hoover is often said to have done nothing. What does he say about this? What does the chapter report that he did?
+\item What does he insist on at the end of the extract? How does this fit with a ``gigantic program''?
+\item Which policy does Roosevelt reject, and by what name does he call it? Is it the policy that Hoover describes as his own in Document~1?
+\item Explain Fisher's paradox, ``The more the debtors pay, the more they owe'', with an example in numbers.
+\item With his figures compute what happened to the real burden of the debts: they fell to 80~per cent in dollars, and each dollar bought 1.75 times as much.
+\item By Document~5, consumer prices fell by 20~per cent up to 1932, so that a dollar bought 1.25 times as much. Fisher says 1.75. Suggest a reason. (Which prices had fallen most?)
+\item What does Keynes praise in the New Deal, and what does he criticise?
+\item Cole and Ohanian criticise the same law seventy years later. On what do they agree with Keynes, and where would they part from him?
+\item Which of the four authors would accept a budget deficit in 1933? Quote a word or phrase for each answer, or say that the text is silent.
+\item Judge from Document~5: was the recovery of 1937 fast, complete, both or neither? Explain your measure.
+\item Which explanation of the debate stands closest to each of Documents 2, 3 and~4?
+\item Write the plan of an answer in three parts: ``What did Americans of 1932--1933 think had gone wrong, what did they do about it, and what can the figures tell us about who was right?''
+\end{enumerate}
+\end{problem}

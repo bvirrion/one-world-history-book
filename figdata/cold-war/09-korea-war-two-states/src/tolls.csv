@@ -1,0 +1,6 @@
+pos,low,high,ledger
+1,128,250,cwd:kor-tolls
+2,245,1000,cwd:kor-tolls
+3,1000,2500,cwd:kor-tolls
+4,110,400,cwd:kor-tolls
+5,37,37,cwd:kor-tolls

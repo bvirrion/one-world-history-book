@@ -1,0 +1,10 @@
+region,firm,early,ledger
+asia,55000,,anc:manot
+asia,,180000,anc:early-exits
+europe,45000,,anc:bacho-kiro
+europe,,210000,anc:early-exits
+sahul,50000,,anc:sahul-young
+sahul,,65000,anc:madjedbebe
+siberia,31600,,anc:yana
+americas,14000,,anc:alaska
+americas,,23000,anc:white-sands

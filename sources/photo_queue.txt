@@ -1,0 +1,561 @@
+# part | stem | exact Commons name; run: python3 tools/photo_queue.py (main session only)
+# refused (licence GODL-India): 8B | cwd-bangladesh-surrender | File:1971 Instrument of Surrender.jpg
+5C | emo-colonial-north-america-peace | File:Grande Paix Montreal.jpg
+5C | emo-colonial-north-america-fairbanks | File:Fairbanks house dedham.jpg
+5A | emo-families-epidemics-death-bill | File:Bills of Mortality August 15 -22, 1665 Wellcome L0043360.jpg
+5A | emo-families-epidemics-death-serre | File:Michel Serre-Peste-Cours Belsunce.jpg
+5C | emo-enlightenment-geoffrin | File:Salon de Madame Geoffrin.jpg
+5C | emo-enlightenment-pins | File:Defehrt epinglier pl2.jpg
+5C | emo-why-growth-began-north-coalbrookdale | File:Philipp Jakob Loutherbourg d. J. 002.jpg
+5C | emo-seven-years-war-american-join | File:Benjamin Franklin - Join or Die.jpg
+5C | emo-seven-years-war-american-brant | File:Joseph Brant painting by George Romney 1776.jpg
+4C | med-indian-ocean-trade-ship | File:Maqamat 5847, f.119v- maqama 39 Abu Zayd and al-Harith sailing.jpg
+4C | med-indian-ocean-trade-cotton | File:Textile Fragment LACMA M.2002.1.694 (1 of 2).jpg
+4C | med-srivijaya-straits-kedukan | File:Prasasti Kedukan Bukit 1.jpg
+4C | med-srivijaya-straits-changsha | File:Changsha stoneware dish 830s Tang shipwreck IMG 9366.jpg
+4C | med-pagan-angkor-majapahit-myazedi | File:Myazedi-Inscription-Burmese.JPG
+4C | med-pagan-angkor-majapahit-angkorwat | File:Angkor Wat Aerial View Siem Reap Cambodia 2011.jpg
+4C | med-settlement-pacific-tongariki | File:Ahu Tongariki.jpg
+4C | med-settlement-pacific-nanmadol | File:Nan madol.jpg
+5A | emo-farming-food-enclosure-ridge | File:Cold Newton ridge and furrow.jpg
+5A | emo-farming-food-enclosure-drill | File:Jethro Tull seed drill (1762).png
+5B | emo-crafts-mines-horse-whim | File:Göpelwerk-Acricola.jpg
+5B | emo-crafts-mines-newcomen-plate | File:A Course of Experimental Philosophy, 1734, vol. 2 Plate 37.jpg
+5C | emo-colonial-north-america-secoton | File:John White - The town of Secoton, 1906,0509.1.7.jpg
+6A | nin-austria-hungary-balkans-banknote | File:AHK 20 1913 obverse.jpg
+6A | nin-austria-hungary-balkans-yenice | File:Muslim women leaving Yenice-i Vardar, October 1912.jpg
+6C | nin-chinese-revolution-1911-queue | File:Revolutie China Soldaten van het revolutionaire Guomindong-leger knippen (snijden) de vroeger, SFA002011346.jpg
+6C | nin-chinese-revolution-1911-hankou | File:Révolution chinoise, habitants de Hankow (Hankou) fuyant les rebelles vers Pékin (en train) - btv1b6917739k.jpg
+6A | nin-ottoman-empire-refugees | File:Turkish refugees sumla1877 wiki.jpg
+6A | nin-ottoman-empire-constitution | File:Greek lithograph celebrating the Ottoman Constitution.png
+6A | nin-ottoman-empire-hejaz | File:Bau der Ḥiğâzbahn Beschotterung des Bahnkörpers. 1906. LCCN96513597.jpg
+6C | nin-mexican-revolution-zapata | File:Emiliano Zapata, 1879-1919 LCCN2003670022.jpg
+6C | nin-mexican-revolution-train | File:"despedido de los constitucionalistas" (fired from the constitutionalists), Soldiers standing on top of railroad cars, of S.P.deM. train, during the Mexican revolution LCCN93515622 (cropped).jpg
+6A | nin-latin-americas-export-economies-coffee | File:Fotografia do Rego Conductor de Café aos terreiros Guatapará São Paulo.jpg
+6A | nin-latin-americas-export-economies-iquique | File:Escuela Santa María de Iquique hacia 1907.jpg
+6C | nin-great-migrations-trinidad | File:Newly arrived coolies in Trinidad.jpg
+# left out, undated, probably 1923: 6B | nin-weapons-navies-arms-industry-krupp | File:Before Krupp Works, Altendorfst, Essen LCCN2014716077.jpg
+6B | nin-alliances-july-crisis-arrest | File:Gavrilo Princip captured in Sarajevo 1914.jpg
+8B | cwd-gsu-inf-signing | File:Reagan and Gorbachev signing.jpg
+8B | cwd-gsu-termez-1989 | File:RIAN archive 58833 Withdrawal of Soviet troops from Afghanistan.jpg
+8B | cwd-gsu-baltic-way | File:Baltic Way near Širvintos.jpeg
+8A | cwd-cambodia-khmer-rouge-tuol-sleng | File:Tuol Sleng - S21 - Phnom Penh - 01.JPG
+8A | cwd-cambodia-khmer-rouge-khao-i-dang | File:Entrance to Khao I Dang Refugee Camp.jpg
+8B | cwd-r89-leipzig | File:Bundesarchiv Bild 183-1989-1023-022, Leipzig, Montagsdemonstration.jpg
+8B | cwd-r89-wall | File:BerlinWall-BrandenburgGate.jpg
+8B | cwd-esu-yeltsin | File:Boris Yeltsin 22 August 1991-1.jpg
+8B | cwd-esu-cis | File:RIAN archive 140800 Signing of Protocol on Establishing Commonwealth of Independent States.jpg
+8C | cwd-rockets-satellites-moon-earthrise | File:NASA-Apollo8-Dec24-Earthrise.jpg
+8C | cwd-rockets-satellites-moon-sputnik | File:Sputnik asm.jpg
+8A | cwd-forced-labour-twentieth-century-perm | File:The fence at the old GULag in Perm-36.JPG
+8C | cwd-energy-nuclear-power-environment-unit4 | File:IAEA 02790015 (5613115146).jpg
+8C | cwd-energy-nuclear-power-environment-smog | File:Nelson's Column during the Great Smog of 1952.jpg
+8C | cwd-religion-ideas-council | File:Second Vatican Council by Lothar Wolleh 005.jpg
+8B | cwd-lae-congress-1959 | File:Construção do Congresso Nacional Esplanada dos Ministérios 1959-1.jpg
+6C | nin-great-migrations-steerage | File:Welcome to the land of freedom 51996u.jpg
+1B | g4-greeks-runners | File:Three runners BM GR 1856.10-1.1.jpg
+1C | g7-ottoman-safavid-mughal-empires-taj | File:Taj Mahal, Agra, India edit2.jpg
+1C | g7-ottoman-safavid-mughal-empires-reservoir | File:Babur supervising the construction of a reservoir on the spring of Khwajah Sih Yaran near Kabul , 1598 CE, Baburnama, National Museum Collection.jpg
+1C | g7-ming-qing-china-tokugawa-palace | File:Verbotene-Stadt1500.jpg
+1C | g7-ming-qing-china-tokugawa-school | File:Xu Yang - Village school.jpg
+1C | g7-ming-qing-china-tokugawa-boats | File:Xu Yang - Commerce on the water.jpg
+1C | g7-ming-qing-china-tokugawa-hall | File:2015-03-15 Hall of Supreme Harmony (Forbidden City).jpg
+1B | g4-greeks-starting-line | File:Olympia stadium starting line.jpg
+1B | g4-greek-thinkers-builders-parthenon | File:The West Facade of the Parthenon on May 19, 2020.jpg
+1B | g4-alexander-persians-apadana | File:Persepolis stairs of the Apadana relief02.JPG
+1B | g4-rome-town-empire-bakery | File:Millstones and oven in the remains of a bakery Pompeii Walk.jpg
+1B | g4-great-religions-began-isaiah | File:Great Isaiah Scroll.jpg
+1A | g1-yesterday-last-year-long-birthday | File:Vindolanda tablet 291.jpg
+1A | g1-yesterday-last-year-long-family-tree | File:George Jamesone (1589-1590-1644) - Campbell of Glenorchy Family Tree - PG 2167 - National Galleries of Scotland.jpg
+1A | g1-when-great-grandparents-were-school | File:"Interior view of Oakdale School near Loyston, Tennessee. From 30 to 40 pupils usually attend." - NARA - 532648.jpg
+1A | g1-when-great-grandparents-were-marbles | File:André-Henri Dargelas - Boys Playing Marbles - Walters 371636.jpg
+1A | g1-getting-around-long-ago-porter | File:(Porter carrying clay pots strapped to A-frame on his back) (4095353619).jpg
+1A | g1-getting-around-long-ago-coach | File:George Hunt - Coaching, The Cambridge Telegraph, Starting from the White Horse - B1985.36.850 - Yale Center for British Art.jpg
+1A | g1-food-field-table-ice | File:Dock workers transporting ice on a pier in Philadelphia (20739600928).jpg
+1A | g2-hunters-gatherers-needle | File:Aiguille os 246.1 Global.jpg
+1C | g7-kings-parliaments-europe-versailles | File:Adam Perelle, Veüe generale du chateau de Versailles, 1680s.jpg
+1C | g7-farms-shops-money-machines-baker | File:Berckheyde, Job - The Baker - 1681.jpg
+1A | g1-getting-around-long-ago-flyer | File:Wright First Flight 1903Dec17 (full restore 115).jpg
+1A | g1-food-field-table-thresh | File:Two men threshing sheaf - Luttrell Psalter (c.1325-1335), f.74v - BL Add MS 42130 (cropped).jpg
+1A | g1-food-field-table-rice | File:A rice seller weighing out rice in an outdoor bazaar Wellcome V0045528.jpg
+1C | g7-scientific-revolution-moon | File:Galileo's sketches of the moon.png
+3C | anc-crisis-recovery-rome-tetrarchs | File:(Venice) Statue of the four tetrarchs St. Mark's Basilica.jpg
+3C | anc-crisis-recovery-rome-wall | File:Celio - le mura tra porta san Sebastiano e porta Ardeatina 1974.JPG
+3B | anc-early-southeast-asia-austronesian-drum | File:Co Loa drums.JPG
+3B | anc-early-southeast-asia-austronesian-lapita | File:PortVilaLapita.jpg
+3B | anc-teotihuacan-maya-moche-serpent | File:Teotihuacan-Temple of the Feathered Serpent-3031.jpg
+3B | anc-teotihuacan-maya-moche-stela | File:Tikal St31.jpg
+3B | anc-teotihuacan-maya-moche-portrait | File:Moche portrait ceramic Quai Branly 71.1930.19.162 n2.jpg
+3A | anc-first-metals-uluburun | File:Bodrum Museum Uluburun shipwreck reconstruction in 2015 3703.jpg
+3A | anc-first-metals-varna | File:20140611 Varna 02.jpg
+3A | anc-first-villages-chiefs-bush-barrow | File:Gold lozenge from Wilsford G5, Bush Barrow.jpg
+3A | anc-first-villages-chiefs-catalhoyuk | File:CatalHoyukSouthArea.JPG
+3A | anc-first-villages-chiefs-gobekli-tepe | File:Göbekli Tepe, Urfa.jpg
+3A | anc-hunter-gatherer-societies-lascaux | File:Lascaux painting.jpg
+3A | anc-hunter-gatherer-societies-sungir | File:Sunghir-tumba paleolítica.jpg
+3A | anc-origins-farming-teosinte | File:Maize-teosinte.jpg
+3B | anc-assyria-babylon-lachish-deportation | File:Detail of a gypsum wall relief depicting the deportation of the inhabitants of the city of Lachish by the Assyrian army. Reign of Sennacherib, 700-692 BCE, from Nineveh, Iraq, currently housed in the British Museum.jpg
+3B | anc-coins-credit-markets-croesus | File:British Museum gold coin of Croesus.jpg
+3B | anc-coins-credit-markets-spade | File:Square Shoulder Spade.jpg
+3B | anc-persian-empire-behistun | File:Behistun inscription reliefs.jpg
+3B | anc-persian-empire-cyrus-cylinder | File:Cyrus Cylinder.jpg
+3B | anc-phoenicians-israelites-levant-mesha | File:F4171 Louvre stele de Mesha AO5066 rwk.jpg
+3C | anc-alexander-hellenistic-kingdoms-mosaic | File:Battle of Issus mosaic - Museo Archeologico Nazionale - Naples 2013-05-16 16-25-06 BW.jpg
+3C | anc-athens-democracy-empire-ostraka | File:Ostraka against Themistocles, 482 BC, Agora Museum Athens, 080636.jpg
+3C | anc-greek-science-mathematics-antikythera | File:NAMA Machine d'Anticythère 1.jpg
+4A | med-arabia-beginnings-islam-dome | File:Ornament and writing at Dome of the Dome of the Rock inside 2.jpg
+4B | med-vikings-oseberg-ship | File:Osebergskipet 2016.jpg
+4C | med-song-china-qingming | File:Along the River During the Qingming Festival (detail of original).jpg
+4C | med-tang-china-stone-781 | File:Nestorian-Stele-Budge-plate-III (cropped).jpg
+5A | emo-ottoman-conquest-constantinople-rumeli-hisari | File:2007 0919 Bosporus Rumelihisarı.jpg
+5A | emo-portugal-africa-asia-elmina | File:ElMina AtlasBlaeuvanderHem.jpg
+5A | emo-portugal-africa-asia-nanban | File:Nanban-Screens-by-Kano-Naizen-c1600.png
+5A | emo-ships-maps-navigation-cantino | File:CantinoPlanisphere.png
+5B | emo-printing-gutenberg-bible | File:Gutenberg Bible, Lenox Copy, New York Public Library, 2009. Pic 01.jpg
+5B | emo-printing-plantin-presses | File:2007-05 PMM 05.jpg
+5B | emo-protestant-catholic-breu-indulgence | File:Jeorg Breu Elder A Question to a Mintmaker c1500.png
+5B | emo-reformations-cranach-predella | File:Lucas Cranach d.J. - Reformationsaltar, St. Marien zu Wittenberg, Predella.jpg
+5B | emo-renaissance-dome | File:Dome of Florence Cathedral viewed from top of bell tower (2014).jpg
+5B | emo-wars-religion-antwerp-1576 | File:De Spaanse Furie - De verwoesting van Antwerpen 1576 (Hans Collaert, 1577).jpg
+5B | emo-wars-religion-callot-hanging | File:Hanging from The Miseries and Misfortunes of War by Jacques Callot.jpg
+5B | emo-witch-trials-malefizhaus | File:Bamberger Malefizhaus 1627 Staatsbiblithek Bamberg.jpg
+5C | emo-indias-textiles-world-trade-ginning | File:Indian woman gining cotton.jpg
+5C | emo-indias-textiles-world-trade-palampore | File:Chintz palampore India 18th century.jpg
+5C | emo-marathas-sikhs-mughal-successors-raigad | File:Raigad Fort-Rigad.JPG
+5C | emo-marathas-sikhs-mughal-successors-shivaji | File:Shivaji British Museum.jpg
+5C | emo-mughal-empire-chittor | File:Akbarnama.jpg
+5C | emo-ottoman-empire-height-mohacs | File:1526-Sultan Suleiman during the Battle of Mohacs (double page)-Suleymanname.jpg
+5C | emo-ottoman-empire-height-suleymaniye | File:SüleymaniyeMosqueIstanbul (cropped).jpg
+6A | nin-directory-napoleon-goya | File:Plate 15 from "The Disasters of War' (Los Desastres de la Guerra)- And there is no help (Y no hai remedio) MET 270269.jpg
+6A | nin-french-revolution-1789-1794-assignat | File:FRA-A73-République Française-400 livres (1792).jpg
+6A | nin-haitian-revolution-toussaint | File:Toussaint Louverture by Marcus Rainsford.png
+6B | nin-electricity-steel-chemicals-oil-dynamo | File:Edisons Jumbo dynamo in Pearl Street NYC.jpg
+6B | nin-industry-spreads-tomioka | File:Tomioka Silk Mill Main Building.JPG
+6B | nin-physics-chemistry-become-professions-curies | File:Pierre Curie (1859-1906) and Marie Sklodowska Curie (1867-1934), c. 1903 (4405627519).jpg
+6B | nin-physics-chemistry-become-professions-mendeleev | File:Mendeleev's 1869 periodic table.png
+6B | nin-steam-railways-telegraph-great-eastern | File:Great Eastern cable laying 2 Harper's weekly (1865) (14578534199).jpg
+7A | war-first-world-war-europe-chateau-wood | File:Chateau Wood Ypres 1917.jpg
+7A | war-societies-war-1914-1918-chilwell | File:Women workers with shells in Chilwell filling factory 1917 IWM Q 30040.jpg
+7B | war-cars-radio-electric-homes-farm-radio | File:A Farm Family Listening to Their Radio - NARA - 5729282 (page 1).jpg
+7B | war-cars-radio-electric-homes-ford-line | File:Ford assembly line - 1913.jpg
+7B | war-great-depression-bank-run | File:Bank Run on American Union Bank.jpeg
+7B | war-great-depression-migrant-mother | File:Lange-MigrantMother02.jpg
+7B | war-how-countries-responded-blue-eagle | File:NewDealNRA.jpg
+7B | war-how-countries-responded-norris-dam | File:"A group of several hundred workers at Norris Dam construction camp site during noon hour." - NARA - 532734.jpg
+7B | war-inflation-recovery-1920s-hundred-billion-note | File:100-Billionen-Geldschein.jpg
+7B | war-relativity-quantum-nucleus-curie | File:Marie Curie c. 1920s.jpg
+7B | war-relativity-quantum-nucleus-eclipse | File:1919 eclipse negative.jpg
+7B | war-relativity-quantum-nucleus-solvay | File:Solvay conference 1927.jpg
+8A | cwd-course-cold-war-kitchen-debate | File:Kitchen debate.jpg
+8A | cwd-eastern-europe-communist-rule-budapest-1956 | File:Nagykörút - Üllői út kereszteződése, szemben a Ferenc körút a József körútról nézve. Kiégett szovjet T-34-85 harckocsi. Fortepan 24856.jpg
+8B | cwd-israel-fleeing | File:Flickr - Government Press Office (GPO) - Arab People fleeing.jpg
+8C | cwd-european-integration-schuman | File:Bundesarchiv Bild 183-19000-2453, Robert Schuman.jpg
+8C | cwd-long-boom-western-europe-walsum | File:Bundesarchiv B 145 Bild-F013071-0001, Walsum, Gastarbeiterfamilie.jpg
+8C | cwd-united-states-1945-levittown | File:LevittownPA.jpg
+8C | cwd-united-states-1945-march | File:Civil Rights March on Washington, D.C. (Leaders marching from the Washington Monument to the Lincoln Memorial) - NARA - 542010.jpg
+6A | nin-haitian-revolution-citadelle | File:The Citadelle Laferrière, Haiti (7761638618).jpg
+6A | nin-independence-spanish-america-brazil-morelos-coin | File:C243aMexico, Oaxaca, 8 Reales 1814, Obverse.jpg
+6A | nin-independence-spanish-america-brazil-acta-1821 | File:Acta Independencia Mexico 1821.jpg
+6A | nin-congress-system-1848-barricades | File:Barricades rue Saint-Maur. Avant l'attaque, 25 juin 1848. Après l’attaque, 26 juin 1848 (Original).jpg
+6A | nin-congress-system-1848-kennington | File:William Edward Kilburn - View of the Great Chartist Meeting on Kennington Common - Google Art Project.jpg
+4A | med-arab-conquests-perf558 | File:PERF 558, recto.jpg
+4A | med-umayyads-abbasids-dinar | File:Gold dinar of Abd al-Malik 697-98.png
+4A | med-umayyads-abbasids-samarra | File:Malweah.jpg
+4A | med-farming-towns-trade-islamic-noria | File:Noria of Hama 2, Hama, Syria.jpg
+4A | med-farming-towns-trade-islamic-tiraz | File:Tiraz Textile Fragment MET DP230030.jpg
+4A | med-farming-towns-trade-islamic-geniza | File:Fragment of the Cairo Genizah - Legal document.jpg
+4A | med-mathematics-astronomy-arabic-astrolabe | File:Khalili Collection Islamic Art sci 0430 front.jpg
+4A | med-mathematics-astronomy-arabic-samarkand | File:Ulughbek observatory interior.jpg
+4A | med-arab-conquests-drachm | File:Emperor Khosrow II and Caliph ʿAbd al-Malik on a Late Arab-Sasanian Drachm.jpg
+4A | med-mathematics-astronomy-arabic-algebra | File:Image-Al-Kitāb al-muḫtaṣar fī ḥisāb al-ğabr wa-l-muqābala.jpg
+8B | cwd-israel-maabara | File:Maabara1950.jpg
+8B | cwd-israel-treaty-1979 | File:Sadat Carter Begin handshake (cropped) - USNWR.jpg
+8B | cwd-oil-dhahran | File:Aerial view of Dhahran in 1947.jpg
+8B | cwd-oil-kuwait-fires | File:KuwaitiOilFires-STS037-152-91-(2).jpg
+8B | cwd-iran-mosaddeq | File:Dr Mohammad Mosaddeq.jpg
+8B | cwd-iran-demonstration | File:Demonstration (17 Shahrivar).jpg
+7C | war-china-between-empire-communism-may-fourth | File:Beijing students protesting the Treaty of Versailles (May 4, 1919).jpg
+8C | cwd-japan-south-korea-taiwan-shinkansen | File:Japan's first Shinkansen bullet train at the Kyoto Railway museum (48743495656).jpg
+8C | cwd-japan-south-korea-taiwan-pohang | File:Pohang Korea ISS020-E-09011 lrg.jpg
+7A | war-societies-war-1914-1918-berlin-queue | File:Bundesarchiv Bild 183-N0703-343, Berlin, Schlangestehen nach Lebensmittel.jpg
+7A | war-chemistry-aircraft-medicine-war-gassed | File:Sargent, John Singer (RA) - Gassed - Google Art Project.jpg
+7A | war-chemistry-aircraft-medicine-war-curie | File:Marie Curie - Mobile X-Ray-Unit.jpg
+7A | war-influenza-1918-camp-funston | File:Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603.jpg
+3A | anc-first-metals-varna-grave | File:Burial with gold treasure, 4600-4200 BC, AM Varna, Varm25.jpg
+3A | anc-sumer-akkad-standard-peace | File:Standard of Ur - peace side.jpg
+3A | anc-sumer-akkad-naram-sin | File:Victory stele of Naram Sin 9068.jpg
+3A | anc-writing-number-measurement-barley-tablet | File:Cuneiform tablet- administrative account of barley distribution with cylinder seal impression of a male figure, hunting dogs, and boars MET DT847.jpg
+3A | anc-writing-number-measurement-ybc7289 | File:YBC-7289-OBV-REV.jpg
+3A | anc-old-middle-kingdom-egypt-granary | File:Model of a Granary with Scribes MET DP351558.jpg
+3A | anc-indus-civilisation-weights | File:Poids cubiques harappéens - BM.jpg
+3A | anc-indus-civilisation-seal | File:Stamp seal and modern impression- unicorn and incense burner (?) MET DP23101.jpg
+3A | anc-indus-civilisation-street | File:A street from Mohenjodaro, Sindh, Pakistan, Indus Valley Civilisation, circa 2500 BCE.jpg
+3A | anc-china-erlitou-zhou-scapula | File:Shang dynasty inscribed scapula.jpg
+3A | anc-china-erlitou-zhou-owl-zun | File:Shang Bronze Owl Zun.jpg
+3A | anc-china-erlitou-zhou-li-gui | File:Li gui inscription.jpg
+6C | nin-ending-atlantic-slave-trade-missa | File:Missa 17 maio 1888.jpg
+6C | nin-slavery-africa-indian-ocean-tippu | File:Tippu Tip (Muhammed el Murjebi also Hemed bin Mohammed).jpg
+6C | nin-british-india-residency | File:Felice A. Beato (British, 1830-1906) - Gateway Leading into the Residency, held by Captain Aitken, 13th Bengal Native Infantry, commonly ca - 2019.170.12 - Cleveland Museum of Art.jpg
+6C | nin-indias-economy-british-rule-terminus | File:Victoriaterminus1903 (cropped).JPG
+6C | nin-african-states-partition-goldweights | File:Ashanti goldweights.JPG
+5A | emo-spain-americas-conquest-lienzo | File:Matanza de Cholula por conquistadores españoles Lienzo de Tlaxcala.jpg
+5A | emo-spain-americas-conquest-guaman-poma | File:POMA0386v.jpg
+4A | med-medicine-optics-philosophy-arabic-canon | File:Qanun Avicenna NLM.jpg
+4A | med-medicine-optics-philosophy-arabic-nuri | File:Bimaristan of nur al-din, damascus, syria, easter 2004 (1524490934).jpg
+7A | war-end-ottoman-empire-alphabet | File:Ataturk-September 20, 1928.jpg
+8B | cwd-sea-proclamation | File:Indonesia declaration of independence 17 August 1945.jpg
+8B | cwd-sea-new-village | File:New Village in Malaya, 1950s.jpg
+5A | emo-columbian-exchange-smallpox | File:Healer (ticitl) tending to people suffering from smallpox in 1520 in Book 12 of the Florentine Codex, 1577.jpg
+5A | emo-columbian-exchange-maize | File:Turcicum plant, from 'De historia...' Wellcome L0051254.jpg
+4A | med-al-andalus-maghreb-mezquita | File:Interior Mezquita Cordoba Spain.jpg
+4A | med-al-andalus-maghreb-dinar | File:Almoravid dinar 1138 631905.jpg
+6C | nin-partition-africa-adwa | File:Adwabattle-u30.jpg
+8B | cwd-nst-suharto | File:Major General Soeharto during a meeting.jpg
+8B | cwd-nst-philippines-1986 | File:1986 rally against the Marcos Dictatorship in which protesters hold up images of Escalante Massacre victims.jpg
+7A | war-russian-revolutions-civil-war-nevsky | File:19170704 Riot on Nevsky prosp Petrograd.jpg
+4A | med-egypt-syria-fatimids-mamluks-zuwayla | File:Cairo, bab zuweila 01.JPG
+4A | med-egypt-syria-fatimids-mamluks-lance | File:Horseman impales a bear, from Book three of Nihāyat al-su’l which gives instructions on using lances. Dated 773 (1371) Mamluk Egypt or Syria.jpg
+5A | emo-colonial-society-spanish-america-casta | File:De español e india, mestiza.jpg
+5A | emo-colonial-society-spanish-america-sao-miguel | File:Ruinas-saomiguel1.jpg
+6C | nin-colonial-rule-africa-railhead | File:Bahnbau in Railhead.jpg
+6C | nin-colonial-rule-africa-mengo | File:Interior of the Men's Ward, Mengo Hospital, Uganda Wellcome L0038283.jpg
+8B | cwd-eaf-lumumba | File:PatriceLumumba1960.jpg
+8B | cwd-eaf-kar | File:KAR Mau Mau.jpg
+7A | war-peace-settlements-league-signing | File:Treaty of Versailles Signing, Hall of Mirrors.jpg
+5A | emo-silver-world-trade-potosi | File:Cerro de Potosí. Grabado en madera, del libro Crónica del Perú, 1552, de Pedro Cieza de León.jpg
+4A | med-byzantium-justinian-cross | File:Istanbul Hagia Eirene Apse in 2016 08 0990.jpg
+4A | med-byzantium-justinian-nomisma | File:Nomisma histamenon di basilio II e costantino VIII, 976-1025, zecca di costantinopoli.JPG
+4A | med-byzantium-justinian-eagles | File:Abbaye Saint-Germain d'Auxerre-Suaire de saint Germain (1).jpg
+8B | cwd-afr-nyerere | File:Bundesarchiv B 145 Bild-F070296-0088, Bonn, Besuch Präsident von Tansania, Julius Nyerere.jpg
+8B | cwd-afr-relief | File:MASTER SGT. Edward Barnes, loadmaster from the 6th Military Airlift Squadron, directs the loading of one of 11 pallets of supplies onto a waiting truck during Ethiopian relief opera - DPLA - bc5b8b02657a68af0c663e43cc117927.jpeg
+6C | nin-java-indochina-burma-mandalay | File:British forces arrival mandalay1885.jpg
+6C | nin-java-indochina-burma-edict | File:Chieu Can Vuong.jpg
+7A | war-fascist-italy-march | File:Benito Mussolini marching into Rome.jpg
+8B | cwd-eco-akosombo | File:Akosombo Dam.jpg
+8B | cwd-eco-orapa | File:Orapa Diamond Mine, Botswana (ASTER).jpg
+5A | emo-west-central-african-states-plaque | File:Plaque- Warrior and Attendants MET DT1231.jpg
+7C | war-japan-parliament-army-rule-february-1936 | File:Troops occupying Nagata-cho 1.jpg
+7C | war-japans-war-asia-chongqing | File:轟炸重慶.jpg
+7C | war-war-europe-1939-1945-stalingrad | File:RIAN archive 602161 Center of Stalingrad after liberation.jpg
+7C | war-war-sea-africa-pacific-convoy | File:USS Neville (AP-16) underway in a convoy in the Atlantic Ocean in February 1942 (80-G-2408).jpg
+7C | war-war-europe-1939-1945-hamburg | File:Royal Air Force Bomber Command, 1942-1945. CL3400.jpg
+7C | war-war-sea-africa-pacific-indian-division | File:IWM-E-003660-4700-32.jpg
+7C | war-war-economies-willow-run | File:Production. Willow Run bomber plant. 8e11142v.jpg
+7C | war-war-economies-ration-book | File:WWII Food Rationing.jpg
+7C | war-radar-codes-rockets-atomic-colossus | File:Colossus.jpg
+7C | war-radar-codes-rockets-atomic-trinity | File:Trinity Test Fireball 16ms.jpg
+7C | war-occupation-collaboration-resistance-avis | File:Avis d'exécution de Samuel Tyszelman et d'Henri Gautherot.jpg
+7C | war-hunger-civilians-war-leningrad-water | File:RIAN archive 35 Leningradians taking water.jpg
+7C | war-holocaust-nazi-mass-murder-hoefle | File:The Hoefle Telegram.jpg
+7C | war-holocaust-nazi-mass-murder-ringelblum | File:Skrzynki i bańki po mleku Archiwum Ringelbluma.jpg
+7C | war-holocaust-nazi-mass-murder-birkenau | File:Auschwitz-Birkenau 25 August 1944.jpg
+4B | med-lords-vassals-peasants-domesday | File:Domesday Book - Warwickshire.png
+4B | med-church-medieval-europe-fontenay | File:Abbaye de Fontenay R01.jpg
+4B | med-farming-mills-population-watermill | File:Psalm 103; a watermill - Luttrell Psalter (c.1325-1335), f.181 - BL Add MS 42130.jpg
+4B | med-towns-trade-banking-florin | File:Fiorino 1347.jpg
+4B | med-towns-trade-banking-cog | File:Bremer Kogge im Schifffahrtmuseum Bremerhaven.jpg
+4B | med-crusades-krak | File:Krak des Chevaliers exterior from southwest 3325.jpg
+4B | med-kings-law-parliaments-magna-carta | File:Magna Carta (1215) - BL Cotton MS Augustus II 106.jpg
+4B | med-kings-law-parliaments-tallies | File:Medieval tally sticks.jpg
+4B | med-universities-scholasticism-literature-lecture | File:Laurentius de Voltolina 001.jpg
+4B | med-cathedrals-clocks-spectacles-clock | File:Clock Salisbury Cathedral 01.JPG
+4B | med-cathedrals-clocks-spectacles-hugh | File:Tommaso da modena, ritratti di domenicani (Ugo di Provenza) 1352 150cm, treviso, ex convento di san niccolò, sala del capitolo.jpg
+4B | med-cathedrals-clocks-spectacles-canterbury | File:Canterbury Cathedral Choir (40805457492).jpg
+4A | med-ghana-mali-sahara-trade-atlas | File:Catalan Atlas BNF Sheet 6 Mansa Musa.jpg
+4A | med-ghana-mali-sahara-trade-djenne | File:Statuette féminine-Région de Djenné-Mali.jpg
+4A | med-ethiopia-nubia-christian-africa-giyorgis | File:Bet Giyorgis church Lalibela 03.jpg
+4A | med-ethiopia-nubia-christian-africa-anne | File:Faras Saint Anne.jpg
+4A | med-swahili-coast-mosque | File:Great Mosque Kilwa Interior.jpg
+4A | med-swahili-coast-husuni | File:Husuni Kubwa, ruins of early 14th cent. sultan's palace on Kilwa Kisiwani (7) (29038615606).jpg
+4A | med-great-zimbabwe-kingdoms-interior-wall | File:Wall of the great enclosure, Great Zimbabwe.JPG
+4A | med-great-zimbabwe-kingdoms-interior-ife | File:British Museum Room 25 Head of a king Ife 17022019 5147.jpg
+4A | med-maya-toltecs-tula | File:Tula, Pyramid B (20660295926).jpg
+4A | med-maya-toltecs-dresden | File:Dresden p 74 large.jpg
+4A | med-maya-toltecs-kukulkan | File:Chichen Itza 03 2011 Templo Kukulkan (El Castillo) 1413.jpg
+6C | nin-colonial-rule-africa-bridge | File:Bridge on the Uganda Railway made of American steel and put in place under American direction, Africa LCCN93512856.jpg
+8B | cwd-bangladesh-refugees | File:Com L20-0933-0006-0001.jpg
+8B | cwd-nst-suharto-1967 | File:Inauguration of Suharto as Acting President.jpg
+5B | emo-dutch-republic-exchange | File:Job Adriaensz. Berckheyde 001.jpg
+5B | emo-dutch-republic-saenredam | File:Pieter Janszoon Saenredam Interior of the Church of St Bavo in Haarlem.jpg
+6C | nin-siam-philippines-chulalongkorn | File:Chulalongkorn LoC.jpg
+6C | nin-siam-philippines-water-detail | File:'water detail', Philippines, 1901.jpg
+6C | nin-australia-new-zealand-pacific-tiriti | File:Cook Strait (Henry Williams) Sheet, Te Tiriti o Waitangi (12195249795).jpg
+6C | nin-australia-new-zealand-pacific-jondaryan | File:StateLibQld 1 14202 Shearers and farm hands at Jondaryan Woolshed, ca. 1872.jpg
+6C | nin-china-opium-taiping-reform-lin | File:Commissioner Lin Zexu.jpg
+6C | nin-meiji-transformation-japan-iwakura | File:Iwakura mission.jpg
+6C | nin-korea-taiwan-wars-1894-portsmouth | File:Portsmouth Peace Conference LCCN2014681351.jpg
+8C | cwd-inflation-reform-1970-1990-nogas | File:"NO GAS" SIGNS WERE A COMMON SIGHT IN OREGON DURING THE FALL OF 1973, SUCH AS AT THIS STATION IN LINCOLN CITY ALONG... - NARA - 555416.jpg
+8C | cwd-inflation-reform-1970-1990-rally | File:Miners strike rally London 1984.jpg
+3C | anc-roman-republic-census | File:Altar Domitius Ahenobarbus Louvre n1.jpg
+3C | anc-roman-republic-bull | File:C. Papius Mutilus, denarius, 90 BC, Campana 100.png
+6B | nin-life-heredity-evolution-tree | File:Darwin tree.png
+6B | nin-life-heredity-evolution-mendels-darwin | File:Darwin from library of Mendel.jpg
+3A | anc-first-andean-mesoamerican-societies-caral | File:Mayor Pyramid and circular enclosure. Caral, Peru.jpg
+3A | anc-first-andean-mesoamerican-societies-head | File:Sanlorenzohead6.jpg
+3A | anc-first-andean-mesoamerican-societies-lanzon | File:El-lanzon.JPG
+6A | nin-united-states-1789-1861-douglass | File:Samuel J. Miller - Frederick Douglass - Google Art Project.jpg
+6A | nin-united-states-1789-1861-phoenix | File:Cherokee Phoenix first issue.jpg
+8A | cwd-how-planned-economies-worked-shop | File:Bundesarchiv Bild 183-R1216-403, Berlin, Kaufhalle Pappelallee.jpg
+4C | med-turks-seljuks-kultegin | File:Kultegin monument Mongolia.JPG
+4C | med-turks-seljuks-konya | File:Alaeddin Mosque (Konya) 4170.jpg
+4C | med-mongol-empire-paiza | File:Phagspa vinokurov tablet.jpg
+4C | med-delhi-vijayanagara-hampi | File:Chariot temple hampi.jpg
+4C | med-mongol-empire-note | File:Yuan dynasty banknote with its printing plate 1287.jpg
+4C | med-trade-travel-mongols-caravan | File:Caravane Marco Polo.jpg
+4C | med-trade-travel-mongols-tombstone | File:Yang Wengshe 1314.jpg
+4C | med-kingdoms-medieval-india-thanjavur | File:1010 CE Brihadishwara Shiva Temple, vimana, built by Rajaraja I, Thanjavur Tamil Nadu India.jpg
+4C | med-kingdoms-medieval-india-nataraja | File:Nataraja. Bronze statue from 12th Century, CE, Tamil Nadu.jpg
+4C | med-delhi-vijayanagara-colonnade | File:Corridors of Quwwat-ul-Islam mosque at New Delhi.jpg
+3B | anc-warring-states-qin-terracotta | File:51714-Terracota-Army.jpg
+3B | anc-warring-states-qin-weight | File:Qin Bronze Weight with 2 Imperial Edicts (14367061301).jpg
+5C | emo-ming-qing-oroi-jalatu | File:The Battle of Oroi-jalatu.jpg
+5C | emo-ming-qing-qianlong | File:The Qianlong Emperor in Ceremonial Armour on Horseback.jpg
+7B | war-insulin-vitamins-penicillin-banting-best | File:Photograph of F.G. Banting and C.H. Best with a dog on the roof of the Medical Building (12309019434).jpg
+7B | war-insulin-vitamins-penicillin-clevedon | File:Penicillin Production at the Royal Navy Medical School, Clevedon, Somerset, 1944 A25174.jpg
+8A | cwd-great-leap-famine-canteen | File:People's commone canteen3.jpg
+8A | cwd-great-leap-famine-furnaces | File:Backyard furnace4.jpg
+8A | cwd-maos-china-red-guards | File:1966-11 1966年红卫兵砸掉亨得利牌子.jpg
+8A | cwd-korea-war-two-states-refugee | File:KoreanWarRefugeeWithBaby.jpg
+8A | cwd-korea-war-two-states-armistice | File:80-G-436371 Korean War Armistice Negotiations, Panmunjom, Korea.jpg
+8A | cwd-wars-vietnam-boat | File:35 Vietnamese boat people.JPEG
+8B | cwd-rsa-durban-sign | File:DurbanSign1989.jpg
+8B | cwd-rsa-protest | File:Anti-Apartheid Protest 02 F.jpg
+7A | war-nazi-germany-1939-vote | File:Bundesarchiv Bild 102-13355, Berlin, Reichspräsidentenwahl, Wahlwerbung.jpg
+7A | war-nazi-germany-1939-synagogue | File:Wiesbaden Synagogue burning during Kristallnacht (4408567277).png
+7A | war-nazi-germany-1939-london | File:Bundesarchiv Bild 183-S69279, London, Ankunft jüdische Flüchtlinge.jpg
+5A | emo-ethiopia-east-southern-africa-gondar | File:Fasilidas' palace, Gonder, Ethiopia 03.jpg
+5A | emo-ethiopia-east-southern-africa-fort-jesus | File:Fort Jesus-Map-XVIIs.jpg
+3C | anc-roman-empire-government-army-tablet | File:Vindolanda tablet 291.jpg
+3C | anc-roman-empire-government-army-column | File:Trajan's Column - NMR - panel 009 C.jpg
+8C | cwd-green-revolution-borlaug | File:Norman Borlaug.jpg
+3B | anc-han-empire-tower | File:Pottery tower 6.JPG
+3B | anc-han-empire-edict | File:Edict documents on bamboo slips scroll in Han Dynasty.jpg
+3A | anc-late-bronze-age-collapse-lion-gate | File:Lion Gate, Hattusa 01.jpg
+3A | anc-late-bronze-age-collapse-linear-b | File:NAMA Linear B tablet of Pylos.jpg
+3A | anc-late-bronze-age-collapse-captives | File:Medinet Habu Ramses III14.JPG
+7B | war-religion-political-creeds-moscow | File:Cathedral of Christ the Saviour (destruction, 1931).jpg
+7B | war-religion-political-creeds-lateran | File:Signing Papal-Italian Accord, 1929 photo by International.jpg
+5A | emo-atlantic-slave-trade-brookes | File:Stowage of the British slave ship Brookes under the regulated slave trade act of 1788 LCCN98504459.jpg
+5A | emo-atlantic-slave-trade-equiano | File:Frontispiece and title page from- The interesting narrative of the life of Olaudah Equiano LCCN98501896.jpg
+8A | cwd-maos-china-fuzhou | File:CCP took over Foochow.jpg
+5B | emo-absolutism-rigaud | File:Portrait of Louis XIV of France in Coronation Robes (by Hyacinthe Rigaud) - Louvre Museum.jpg
+5B | emo-absolutism-fonseranes | File:Fonseranes 2.jpg
+3B | anc-science-technology-early-china-comets | File:Mawangdui Astrology Comets Ms.JPG
+3B | anc-science-technology-early-china-rods | File:Replica of Han Dynasty Counting rods in National Museum of Natural Science in Taiwan.JPG
+3A | anc-steppe-peoples-comb | File:Scythian gold comb with the image of a battle scene, from the Solokha kurgan, 430-390 BC (47362587962).jpg
+3A | anc-steppe-peoples-carpet | File:Pazyryk-5 carpet, horsemen detail.jpg
+3A | anc-steppe-peoples-buckle | File:Belt Buckle LACMA M.76.97.582.jpg
+6B | nin-germs-surgery-public-health-snowmap | File:Snow-cholera-map-1.jpg
+3C | anc-roman-economy-testaccio | File:Monte Testaccio Particolare.jpg
+3C | anc-roman-economy-baker | File:Sepolcro di Eurisace o Tomba del fornaio.jpg
+5C | emo-chinas-economy-population-suzhou | File:Xu Yang - Changmen street in Suzhou.jpg
+5C | emo-chinas-economy-population-canton | File:William Daniell - The European Factories, Canton - Google Art Project.jpg
+8B | cwd-lat-castro-1959 | File:Fidel Castro - MATS Terminal Washington 1959.jpg
+8B | cwd-lat-moneda-1973 | File:Golpe de Estado 1973.jpg
+8B | cwd-lat-madres-1982 | File:2ª Marcha de la Resistencia 9 y 10 diciembre 1982.jpg
+6A | nin-american-civil-war-reconstruction-antietam | File:Dead Confederate soldiers in the field in front of Dunker Church after Battle of Antietam.jpg
+6A | nin-american-civil-war-reconstruction-school | File:Freedmen's School, James Plantation, North Carolina.png
+7B | war-india-between-wars-bagh | File:Jallianwallah.jpg
+7B | war-india-between-wars-dandi | File:Gandhi at Dandi, 5 April 1930.jpg
+7A | war-stalins-state-canal | File:Canal Mer Blanche.jpg
+7A | war-stalins-state-meyerhold | File:MeyerholdMug.jpg
+7A | war-stalins-state-metro | File:Mayakovskaya (Moscow Metro) (19964678325).jpg
+8C | cwd-medicine-1945-respirator | File:Boy in Emerson Respirator (NCP 4145), National Museum of Health and Medicine (3300143156).jpg
+8C | cwd-medicine-1945-poster | File:Campagne variole.jpg
+3C | anc-roman-engineering-pont-du-gard | File:Pont du Gard BLS.jpg
+3C | anc-roman-engineering-pantheon | File:Einblick Panorama Pantheon Rom.jpg
+5A | emo-plantation-societies-post | File:Frans Post - Engenho de Pernambuco.jpg
+3A | anc-kush-nok-bantu-expansion-naga | File:Naga Löwentempel.jpg
+3A | anc-kush-nok-bantu-expansion-nok | File:Clevelandart 1995.21.jpg
+5B | emo-englands-newark | File:English Half-Crown Newark 1646.jpg
+5B | emo-englands-execution | File:The execution of King Charles I from NPG.jpg
+3B | anc-mauryas-ashoka-sarnath | File:Sarnath capital.jpg
+3B | anc-mauryas-ashoka-kalsi | File:Kalsi01.jpg
+6B | nin-standards-living-factory-work-hurrier | File:Hurrier Cobden 1853.jpg
+6B | nin-standards-living-factory-work-looms | File:Weaving shed, Queen Street Mill - geograph.org.uk - 680867.jpg
+6B | nin-standards-living-factory-work-trapper | File:Child trapper in UK coal mine.png
+8B | cwd-lae-brasilia | File:Construção de Brasília 1959-35.jpg
+7B | war-southeast-asia-between-wars-bangkok | File:Manopakorn and Crowd at Ananta Samakhom in Siamese Revolution 1932.png
+7A | war-collectivisation-famine-five-year-grain | File:RIAN archive 79113 Seizing grain from kulaks.jpg
+7A | war-collectivisation-famine-five-year-barracks | File:Магнитогорск. Спецпоселок Центральный. Бараки спецпереселенцев.jpg
+7A | war-collectivisation-famine-five-year-flat | File:Стахановец Магнитки в своей квартире за чтением литературы.jpg
+3C | anc-slavery-ancient-world-dougga | File:Dougga cup-bearers mosaïc.jpg
+3C | anc-slavery-ancient-world-collar | File:Inscribed bronze slave collar (Rome MNR 65043; CIL XV 7194).jpg
+6A | nin-united-states-becomes-largest-golden-spike | File:East and West Shaking hands at the laying of last rail Union Pacific Railroad - Restoration.jpg
+6A | nin-united-states-becomes-largest-breaker-boys | File:Breaker boys working in Ewen Breaker of Pennsylvania Coal Co. For some of their names see labels 1927 to 1930. LOC cph.3a15216.jpg
+4A | med-swahili-coast-pool | File:Husuni Kubwa - pool for bathing.jpg
+5A | emo-slavery-muslim-world-indian-cadi | File:Kadi van de Turkse slaven op Malta Cadi des Esclaves Turcs à Malte (titel op object) Voyage en Italie, en Sicile et à Malte - 1778 (serietitel), RP-T-00-494-6B.jpg
+5A | emo-slavery-muslim-world-indian-captives | File:Gefangene Schriften gegen Constantinopel gebracht - Schweigger Salomon - 1608.jpg
+5B | emo-russia-ilimsk | File:Taltsy Museum Irkutsk Ostrog Tower 200007280018.jpg
+5B | emo-russia-horseman | File:Bronze Horseman 02.jpg
+6B | nin-free-trade-gold-finance-league | File:1846 - Anti-Corn Law League Meeting.jpg
+6B | nin-free-trade-gold-finance-ferreira | File:Ferreira's Gold Mine in 1886.jpg
+3A | anc-vedic-india-cities-ganges-pgw | File:Painted Grey Ware - Sonkh - 1000-600 BCE - Showcase 6-15 - Prehistory and Terracotta Gallery - Government Museum - Mathura 2013-02-24 6461.JPG
+3A | anc-vedic-india-cities-ganges-rajgir | File:Rajgir - 002 Old City Walls (9242554013).jpg
+3A | anc-vedic-india-cities-ganges-sanchi | File:Aniconism of Buddha on Sanchi Stupa-1 gate 1.jpg
+8C | cwd-growth-population-sign | File:One child policy.jpg
+8C | cwd-growth-population-lima | File:Lima-barrios-El-Salvador-Peru-1975-05-Overview.jpeg
+7B | war-africas-colonial-economies-congo | File:Photographie de travailleurs forcés sur le chantier du chemin de fer Congo-Océan (1924-1925).jpg
+3B | anc-kushans-guptas-kanishka | File:Coin of Kanishka I.jpg
+3B | anc-kushans-guptas-deogarh | File:Deogarh01.jpg
+3C | anc-judaism-rise-christianity-titus | File:Arch Titus, relief Jerusalem treasure, Forum Romanum, Rome, Italy.jpg
+3C | anc-judaism-rise-christianity-p52 | File:P52 recto.jpg
+3C | anc-end-western-empire-stilicho | File:Diptych of Stilicho.jpg
+3C | anc-aksum-red-sea-stela | File:Aksum, stele 2 (stele di roma) 05.jpg
+3C | anc-byzantium-sasanian-persia-khosrow | File:Coin of Khosrow II, minted in Bishapur.jpg
+5C | emo-kingdoms-southeast-asia-ayutthaya | File:Three Chedi(s) of Wat Phra Si Sanphet.jpg
+5C | emo-kingdoms-southeast-asia-hoi-an | File:Japanese bridge Hoi An.jpg
+5C | emo-tokugawa-japan-turtle-ship | File:TurtleShip1795.jpg
+3C | anc-aksum-red-sea-ezana-coin | File:Ezana gold coin with cross. British Museum. 1921,0316.1.jpg
+6A | nin-unification-italy-germany-garibaldi | File:Garibaldi - btv1b8457696k.jpg
+6A | nin-unification-italy-germany-barricade | File:Barricade de la rue de Flandre ( Salle de la Marseillaise), 18 mars 1871. PH4142-167(1).jpg
+6A | nin-russia-1801-1914-commune | File:KorovinS NaMiru.jpg
+6A | nin-russia-1801-1914-kalganov | File:Sergei Prokudin-Gorskii, A.P. Kalganov with son and granddaughter, ca. 1910.jpg
+8B | cwd-crf-zhuhai-1983 | File:Zhuhai c 1983.jpg
+8B | cwd-crf-beijing-1987 | File:Beijing traffic in the city,1987.jpg
+4A | med-north-america-1492-monks-mound | File:Monks Mound in July.JPG
+4A | med-north-america-1492-pueblo-bonito | File:Chaco Canyon - Pueblo Bonito from cliff.JPG
+4A | med-aztecs-sun-stone | File:1479 Stein der fünften Sonne, sog. Aztekenkalender, Ollin Tonatiuh anagoria.JPG
+4A | med-aztecs-mendoza-founding | File:CodexMendoza01.jpg
+4A | med-wari-chimu-inca-khipu | File:Inca Quipu.jpg
+4A | med-wari-chimu-inca-chan-chan | File:Pelican Motif at Chan Chan.jpg
+4A | med-wari-chimu-inca-khipu-larco | File:52 Quipu Inca Larco Museum Lima Peru 1840.jpg
+4A | med-aztecs-mendoza-tribute | File:Codex Mendoza folio 47r.jpg
+4A | med-aztecs-mendoza-tribute-37r | File:Codex Mendoza folio 37r.jpg
+5C | emo-tokugawa-japan-nihonbashi | File:Hiroshige-53-Stations-Hoeido-01-Nihonbashi-MFA-02.jpg
+5C | emo-tokugawa-japan-dejima | File:View of Dejima in Nagasaki Bay Folding Screen by Kawahara Keiga c1836.jpg
+5C | emo-companies-southeast-asia-belgica | File:AMH-4725-NA Map and elevation of Fort Belgica on Banda Neira.jpg
+5C | emo-companies-southeast-asia-batavia | File:Andries Beeckman - The Castle of Batavia.jpg
+7A | war-spain-republic-civil-war-guernica | File:Bundesarchiv Bild 183-H25224, Guernica, Ruinen.jpg
+7A | war-spain-republic-civil-war-refugees | File:22NUM1PH2-28 Arrivée d'une colonne de réfugiés.jpg
+8A | cwd-wars-vietnam-helicopter | File:South Vietnamese helicopter is pushed over the side of the USS Okinawa during Operation Frequent Wind, April 1975.jpg
+7A | war-spain-republic-civil-war-monument | File:Fusilando sagrado corazon.jpg
+5B | emo-science-quadrant | File:Tycho-Brahe-Mural-Quadrant.jpg
+5B | emo-science-principia | File:NewtonsPrincipia.jpg
+3A | anc-indian-mathematics-astronomy-medicine-pillar | File:Iron Pillar, Delhi, May 2008.jpg
+8C | cwd-dna-new-biology-nirenberg | File:J. Heinreich Matthaei and Marshall Nirenberg (29819142523).jpg
+8C | cwd-dna-new-biology-cohen | File:Stanley Norman Cohen's Genetic Engineering Laboratory, 1973 - NMAH.jpg
+5A | emo-slave-systems-compared-contract | File:노비자매문서.JPG
+3B | anc-silk-roads-indian-ocean-coins | File:Roman gold coins excavated in Pudukottai India one coin of Caligula 31 41 and two coins of Nero 54 68.jpg
+3B | anc-silk-roads-indian-ocean-cup | File:Green glass Roman cup unearthed at Eastern Han tomb, Guixian, China.jpg
+7B | war-mandates-arab-lands-tacks | File:Arab strike 1936. Car with brooms to sweep away tacks thrown by strikers.jpg
+7B | war-mandates-arab-lands-pipes | File:I.P.C. (i.e., Iraq Petroleum Company). Welding pipes together, on Esdraelon stretch LOC matpc.16864.jpg
+7B | war-mandates-arab-lands-damascus | File:Une mitrailleuse en action dans les rues de Damas, 1925.jpg
+6B | nin-farming-world-food-market-dalrymple | File:BonanzaFarmRedRiverDT1876Haynes.jpg
+6B | nin-farming-world-food-market-skibbereen | File:Skibbereen by James Mahony, 1847.JPG
+6B | nin-farming-world-food-market-chincha | File:14085-2 18 Chincha Islands loading guano (cropped).jpg
+8C | cwd-computers-electronics-eniac | File:Two women operating ENIAC (full resolution).jpg
+8C | cwd-computers-electronics-4004 | File:Intel C4004.jpg
+5B | emo-medicine-chemistry-fabrica-skeleton | File:Vesalius Fabrica p164.jpg
+5B | emo-medicine-chemistry-harvey-veins | File:William Harvey ( 1578-1657) Venenbild.jpg
+7C | war-end-war-aftermath-hiroshima | File:Hiroshima aftermath.jpg
+7C | war-end-war-aftermath-dock | File:Defendants in the dock at nuremberg trials.jpg
+7C | war-end-war-aftermath-missouri | File:Surrender of Japan - USS Missouri.jpg
+5C | emo-east-india-company-bengal-hayman | File:Robert Clive and Mir Jafar after the Battle of Plassey, 1757 by Francis Hayman.jpg
+5C | emo-east-india-company-bengal-alivardi | File:Nawab Alivardi Khan with his grandson Siraj ud-Daulah.jpg
+5A | emo-money-banks-public-debt-billet | File:Billet de Law Dix livres 1720.jpg
+5A | emo-money-banks-public-debt-note1699 | File:Bank of England note 1699.jpg
+6B | nin-political-ideas-century-manifesto | File:Communist-manifesto.png
+6B | nin-political-ideas-century-degradation | File:Dégradation d'Alfred Dreyfus - Le Petit Journal (janvier 1895).jpg
+6B | nin-religion-schooling-japan-school | File:Japanese School Room, by Keystone View Company, c. 1905, from the Digital Commonwealth - 1 commonwealth rr173889x.jpg
+6B | nin-womens-lives-work-vote-petition | File:The 1893 Women's Suffrage Petition (16734429368).jpg
+6B | nin-womens-lives-work-vote-telephone | File:(King1893NYC) pg218 TELEPHONE OPERATING OR SWITCH-ROOM, METROPLOITAN TELEPHONE AND TELEGRAPH COMPANY.jpg
+6B | nin-weapons-navies-arms-industry-dreadnought | File:HMS Dreadnought 1906 H61017.jpg
+4C | med-hindu-muslim-religious-movements-saint | File:The Hindu Saint Manikkavacakar LACMA AC1997.16.1 (1 of 12).jpg
+4C | med-hindu-muslim-religious-movements-dargah | File:Dargah Hazrat Nizamuddin Auliya.jpg
+4B | med-medieval-slave-trades-zabid | File:Slaves Zadib Yemen 13th century BNF Paris.jpg
+4B | med-medieval-slave-trades-shackle | File:LSR Wikinger - Sklavenfessel.jpg
+4B | med-black-death-tournai | File:Doutielt3.jpg
+4B | med-world-plague-gur-emir | File:Amir Temur maqbarasi majmua 10.jpg
+4B | med-world-plague-nanjing-wall | File:2024Apr - Nanjing City Wall (south section) - img 05.jpg
+6C | nin-iran-egypt-arab-lands-dredger | File:KITLV A1124 - Baggermolen aan het werk in het Suezkanaal, KITLV 155601.tiff
+6C | nin-iran-egypt-arab-lands-legation | File:Brooklyn Museum - A Consultation of Refugees at the British Legation Demanding Constution I One of 274 Vintage Photographs.jpg
+7A | war-americas-between-wars-prohibition | File:Drankverboden Drooglegging (Prohibition) Verenigde Staten van Amerika de vernietiging van, SFA001005430.jpg
+7A | war-americas-between-wars-cristeros | File:Cristeros-regimento-castanon.jpg
+7A | war-americas-between-wars-commandos | File:Bolivian commandos in the Chaco. Unknown author. c. 1932–1935.png
+2A | g10-working-source-hyspana | File:Columbus Letter (Basel 1493) Illustration 1.jpg
+9A | crf-reading-old-handwriting-warrant | File:Death warrant of Charles I.jpg
+9A | crf-archives-libraries-schechter | File:Solomon Schechter studying the fragments of the Cairo Genizah, c. 1898.jpg
+9A | crf-reading-old-handwriting-kurrent | File:Deutsche Kurrentschrift.jpg
+9A | crf-reading-old-handwriting-domesday | File:Birmingham Domesday Book.png
+9B | crf-archaeology-historians-an-son | File:Stratigraphy in trench from An Son.jpg
+9B | crf-archaeology-historians-petrie-pottery | File:Evolution of Egyptian prehistoric pottery styles, from Naqada I to Naqada II and Naqada III, with Mesopotamian-style Naqada II straight-spouted jar, circa 3500 BCE.jpg
+9A | crf-facts-sources-inference-theophilus | File:Goleniscev Papyrus - Theophilus on Serapeion (crop).jpg
+9A | crf-criticising-document-donation | File:Sylvester I and Constantine.jpg
+1A | g2-fire-stone-tools-knapper | File:Nick flintknapping.jpg
+1A | g2-painted-caves-hands | File:SantaCruz-CuevaManos-P2210651b.jpg
+1A | g2-painted-caves-bison | File:AltamiraBison.jpg
+1A | g2-painted-caves-san | File:San Painting, Ukalamba Drakensberge 1.JPG
+1A | g2-across-whole-world-skulls | File:Replica skulls of Homo neanderthalensis & Homo sapiens, Lee Kong Chian Natural History Museum (101936).jpg
+1A | g2-first-farmers-villages-knife | File:Erntemesser.jpg
+1A | g2-first-farmers-villages-jomon | File:Clevelandart 1984.68.jpg
+1A | g2-first-farmers-villages-quern | File:Meule et broyeur - Orgnac.JPG
+1A | g3-mesopotamia-ziggurat | File:Ancient ziggurat at Ali Air Base Iraq 2005.jpg
+1A | g3-mesopotamia-stele | File:P1050763 Louvre code Hammurabi face rwk.JPG
+1A | g3-mesopotamia-game | File:Royal game of Ur,at the British Museum.jpg
+1A | g3-mesopotamia-reeds | File:Mandaeans of Iraq 05a - Reed-hut village.jpg
+1A | g3-writing-counting-edfu | File:Edfu Egyptian numerals.JPG
+1C | g8-doctors-germs-vaccines-cowpock | File:The cow pock.jpg
+9C | crf-account-books-tax-rolls-tally | File:Medieval tally sticks.jpg
+9B | crf-ancient-dna-bones-disease-egtved | File:Egtvedpigen.jpg
+9A | crf-archives-libraries-four-courts | File:Four Courts Conflagration.jpg
+9C | crf-prices-wages-living-standards-edict | File:Edict on Maximum Prices Diocletian piece in Berlin.jpg
+9B | crf-climate-evidence-ice-core | File:GISP2D1837 crop.jpg
+1A | g3-mesopotamia-war | File:Standard of Ur - War.jpg
+9A | crf-chronology-calendars-debucourt | File:Calendrier-republicain-debucourt.jpg
+9A | crf-chronology-calendars-concordance | File:Concordance des calendriers républicain et grégorien, pour 25 ans, G.29827.jpg
+1A | g3-egypt-pharaohs-pyramid | File:Great Pyramid of Giza - Pyramid of Khufu.jpg
+1A | g3-egypt-pharaohs-plough | File:Maler der Grabkammer des Sennudem 001.jpg
+1A | g3-egypt-pharaohs-heart | File:BD Weighing of the Heart.jpg
+1A | g3-egypt-pharaohs-bakery | File:Model Bakery and Brewery from the Tomb of Meketre MET DT208237.jpg
+1A | g3-cities-indus-well | File:A Tall well - Mohenjo-daro.jpg
+1A | g3-cities-indus-cart | File:Bullock cart with driver, National Museum, New Delhi.jpg
+1A | g3-cities-indus-bath | File:Great Bath of Mohenjo-daro.jpg
+1A | g3-early-china-pit | File:Oracle bones pit.JPG
+1A | g3-early-china-bone | File:Chinese oracle bone (16th-10th C BC) - BL Or. 7694.jpg
+1A | g3-copper-bronze-iron-axe | File:Iceman's Copper Axe.jpg
+1A | g3-copper-bronze-iron-ship | File:Bodrum Museum Uluburun shipwreck reconstruction in 2015 3703.jpg
+1A | g3-copper-bronze-iron-disk | File:Himmelsscheibe von Nebra - Landesmuseum für Vorgeschichte in Halle - HD.jpg
+1A | g3-copper-bronze-iron-malachite | File:1147 Malachit - Ľubietová.jpg
+2A | g10-gunpowder-empires-panipat | File:Vaki'at-i Baburi - The Battle of Panipat (1526) by Deo Gujarati.jpg
+1A | g3-egypt-pharaohs-mask | File:CairoEgMuseumTaaMaskMostlyPhotographed.jpg
+9A | crf-coins-seals-inscriptions-na-seal | File:King of Na gold seal faces.jpg
+9A | crf-coins-seals-inscriptions-facilis | File:RIB 200.jpg
+2A | g10-africa-slave-trades-job | File:William Hoare of Bath - Portrait of Ayuba Suleiman Diallo, (1701-1773).jpg
+9A | crf-images-film-photographs-revere | File:The bloody massacre perpetrated in King Street Boston on March 5th 1770 by a party of the 29th Regt. LCCN2008661777.jpg
+9A | crf-images-film-photographs-fenton-balls | File:Valley of the shadow of death.jpg
+9A | crf-images-film-photographs-fenton-clear | File:Valley of the Shadow of Death, 2.jpg
+9A | crf-images-film-photographs-palace | File:Stormningen av vinterpalatset.jpg
+9A | crf-images-film-photographs-antipov | File:Soviet censorship with Stalin2.jpg
+9C | crf-sampling-statistics-text-data-federalist | File:The Federalist (1st ed, 1788, vol I, title page).jpg
+1A | g2-painted-caves-bison | File:9 Bisonte Magdaleniense polícromo.jpg
+9A | crf-oral-history-tradition-king | File:Kuba-Bushoong king (British Museum).jpg
+9A | crf-oral-history-tradition-griots | File:GriotsSambala.jpg
+2B | g11-american-civil-war-westward-smalls | File:Robert Smalls - Brady-Handy.jpg
+2B | g11-american-civil-war-westward-joseph | File:Chief Joseph and Col. John Gibbon.jpg
+2B | g11-india-company-crown-canal | File:Head of the Ganges Canal, Hardwar, c1876.jpg
+2B | g11-china-japan-meet-west-landing | File:First landing of Americans in Japan, under Commodore M.C. Perry at Gore-Hama July 14th 1853 - W. Heine del. ; E. Brown Jr. direxit. ; lith. of Sarony & Co. N.Y. LCCN2007686806.jpg
+2B | g11-china-japan-meet-west-asai | File:浅井忠《旅順戦後の捜索》19世紀、明治時代、東京国立博物館.jpg
+2B | g11-africa-trade-partition-lewanika | File:Lewanika in Edinburgh.jpg
+2A | g10-enlightenment-plough | File:Joseph2pflug 1799.jpg
+2A | g10-enlightenment-cugoano | File:Richard and Maria Cosway, and Ottobah Cugoano 1784 (cropped).jpg
+9A | crf-chronicles-china-islam-europe-comet | File:Bayeux Tapestry scene32 Halley comet.jpg
+9A | crf-chronicles-china-islam-europe-draft | File:조선왕조실록(중초본).jpg
+9A | crf-chronicles-china-islam-europe-parker | File:ASC MS A 893.jpg
+9A | crf-chronicles-china-islam-europe-telleriano | File:MA D125 Details from the historical portion of the Telleriano-Remensis MS.jpg
+2B | g11-india-company-crown-naoroji | File:Dadabhai Naoroji, 1892.jpg
+2B | g11-india-company-crown-cookroom | File:CookRoomFamineReliefMadras1876.jpg
+2B | g11-india-company-crown-relief | File:FamineReliefAhmedabad1901.jpg
+2A | g10-food-population-interior | File:Washington NGA L Le nain interieur paysan.jpg
+1A | g3-cities-indus-priest-king | File:The Priest King of Moenjo Daro.jpg
+2B | g11-china-japan-meet-west-girls | File:First female study abroad students from Japan San Francisco Jan 1872.jpg
+2B | g11-china-japan-meet-west-boys | File:Six First Detachment students on arrival in California.jpg
+2A | g10-money-banks-public-debt-hogarth | File:The South Sea Scheme MET DP824513.jpg
+2A | g10-money-banks-public-debt-palmstruch | File:Sweden-Credityf-Zedels.jpg
+2A | g10-britain-france-balance-power-press | File:Caricature-1780-press gang.jpg
+2A | g10-britain-france-balance-power-rochefort | File:Rochefort Vernet vues des ports de France.jpg
+2A | g10-britain-france-balance-power-brisach | File:Aerial image of Neuf-Brisach (view from the southwest).jpg
+9C | crf-historians-to-1945-khaldun | File:Handwriting of Ibn Khaldūn, al-Muqaddima, MS Atıf Efendi 1936, f. 7a.png
+9C | crf-historians-to-1945-touch | File:Heures d'Henri II 107V Le toucher des écrouelles par le roi Henri II (BnF lat 1429). jpg.jpg
+9C | crf-historians-to-1945-ranke | File:1875 Jebens Portrait Leopold von Ranke anagoria.JPG
+9C | crf-historians-since-1945-manifest | File:Manifest of slaves on board, steamer from Charleston to Savannah, December 21, 1843.jpg

@@ -1,0 +1,349 @@
+% Book 3A, main region ME, main theme S.
+% Outline: first scripts, scribes, base sixty, weights, calendars, decipherment
+\chapter{Writing, number and measurement}\label{ch:anc:writing-number-measurement}
+
+``To divide 7 loaves among 10 men.'' So begins an exercise that the Egyptian \omterm{def:anc:writing-number-measurement:scribe}{scribe} Ahmose copied on a roll of papyrus shortly before \bc{1550}. The answer is not 0.7 of a loaf. Each man gets two thirds and a thirtieth. % ledger: anc:rhind
+Behind such a line stand two thousand years in which people had learnt to make words, numbers, weights and days visible. Most of the first writers were not poets. They were accountants. Who invented writing, how many times, and who could read it?
+
+\begin{recall}
+Uruk, about \bc{3100}, was a city of some 250~hectares. More than \num{5400} clay tablets lay in its rubbish. Temples, palaces and merchants had to know who had delivered what. Weights spread with the trade in metal.
+\end{recall}
+
+\begin{ommap}{Where writing first appears, with rounded dates. Squares: scripts probably invented without knowledge of another. Dots: scripts that began under the influence of an older one, or whose nature is uncertain.}{Natural Earth; dates after Woods (2010) and the
+chapter on the Indus}
+  \input{figdata/ancient/07-writing-number-measurement/out/world.tex}
+  \foreach \x/\y in {45.64/31.3, 31.9/26.2, 114.3/36.1, -95/17.5} \fill[omThm] (\x,\y) ++(-0.9,-0.9) rectangle ++(1.8,1.8);
+  \node[anchor=west, font=\scriptsize, align=left, inner sep=5pt] at (51.5,24.5) {Uruk\\3300 BC};
+  \draw[black!60] (46,30.6) -- (52.5,26.5);
+  \node[anchor=east, font=\scriptsize, align=right, inner sep=5pt] at (31.5,26.2) {Abydos\\3300 BC};
+  \node[anchor=west, font=\scriptsize, align=left, inner sep=5pt] at (115,33) {Anyang\\1200 BC};
+  \node[anchor=west, font=\scriptsize, align=left, inner sep=5pt] at (-94,18.5) {Mesoamerica\\between 1200 and 600 BC};
+  \place{48.26}{32.19}{above right}{Susa 3100 BC}
+  \place{72.87}{30.63}{right}{Harappa 2600 BC}
+  \place{25.0}{35.2}{above left}{Crete 1800 BC}
+\end{ommap}
+% ledger: anc:writing-dates, anc:indus-dates, anc:cretan-scripts
+
+\begin{chronology}{From counters to decipherment. All dates BC unless marked.}
+  \event{about 8000}{Small clay counters in south-west Asia.}
+  \event{about 3500}{Counters sealed in clay balls.}
+  \event{about 3300}{First signs for words, at Uruk and at Abydos.}
+  \event{about 2500}{\omterm{def:anc:writing-number-measurement:cuneiform}{Cuneiform} also used for Semitic languages, at Ebla and Akkad.}
+  \event{about 1750}{School tablets of Nippur; square roots and tables in base sixty.}
+  \event{shortly before 1550}{The Rhind Papyrus is copied.}
+  \event{AD 75 and 394}{Last dated \omterm{def:anc:writing-number-measurement:cuneiform}{cuneiform} tablet; last hieroglyphic inscription.}
+  \event{AD 1822 and about 1857}{\omterm{def:anc:writing-number-measurement:hieroglyph}{Hieroglyphs}, then \omterm{def:anc:writing-number-measurement:cuneiform}{cuneiform}, are read again.}
+\end{chronology}
+% ledger: anc:tokens, anc:writing-dates, anc:housef, anc:rhind, anc:champollion, anc:cuneiform-decipherment
+
+\section{Counting before writing}
+
+From about \bc{8000} villagers from Turkey to Iran made small things of clay: cones, balls, discs, little cylinders. Many were probably counters. A shepherd who hands over 12 sheep and lays 12 balls in a dish has no need of the word ``twelve''. About \num{3500} someone thought of closing such counters in a hollow ball of wet clay and rolling a seal over it,
+so that nobody could take one out unseen. Some balls bear on the outside the marks of the counters within. Who can read the outside no longer needs the inside. By \num{3400} there were flat tablets with nothing but number marks and seals. % ledger: anc:tokens
+
+\begin{debate}[Did writing grow out of clay counters?]
+\textbf{Yes, step by step.} Denise Schmandt-Besserat collected thousands of counters and proposed a single line of descent. Each shape stood for one kind of goods, a cone for a small measure of grain, a disc with a cross for a sheep. Pressed into clay, the shapes became signs, and the signs became writing. % ledger: anc:tokens
+
+\textbf{Only the numbers did.} Critics ask how one system could have held from the Mediterranean to Iran for five thousand years. The ``sheep'' counter, the best case, has been found fifteen times in all, while others read as ``nails'' are common. Did villagers count nails more often than sheep? What is certain is that the marks for numbers go back to pressed counters. The signs for things were
+something new. % ledger: anc:tokens-critics
+
+The question can still move. Of some 130 closed balls about 80 are unopened, and scanners can now look inside without breaking them. % ledger: anc:tokens-critics
+\end{debate}
+
+\section{Signs for words, signs for sounds}
+
+About \bc{3300} the accountants of Uruk began to scratch signs for things beside the numbers: an ear of barley, a fish, a jar. Nine of ten early tablets are accounts. The tenth is a list of words, of professions, vessels or fish, for learners. There is no letter, no law, no prayer and no king's boast among them. % ledger: anc:archaic
+
+\begin{definition}[Logogram and phonetic sign]\label{def:anc:writing-number-measurement:logogram}
+A \emph{logogram}\index{logogram} is a sign that stands for a word. A \emph{phonetic sign}\index{phonetic sign} stands for a sound, a syllable or a single consonant or vowel.
+\end{definition}
+
+\begin{omfigure}
+\begin{tikzpicture}[line width=0.8pt, font=\small]
+  % head
+  \begin{scope}
+    \draw (0,0) .. controls (-0.5,0.2) and (-0.6,1.2) .. (0.1,1.35) .. controls (0.7,1.4) and (0.8,1.0) .. (0.8,0.85) -- (1.05,0.6) -- (0.8,0.52) -- (0.85,0.3) -- (0.55,0.15) -- (0.5,-0.1);
+    \fill (0.5,0.9) circle (1.2pt); \node at (0.3,-0.5) {head};
+  \end{scope}
+  \node at (1.75,0.6) {$+$};
+  \begin{scope}[shift={(2.4,0.2)}]
+    \draw (0,0.8) -- (1.4,0.8) -- (1.1,0) -- (0.3,0) -- cycle; \draw (0.08,0.62) -- (1.32,0.62); \node at (0.7,-0.7) {bowl};
+  \end{scope}
+  \node at (4.45,0.6) {$=$};
+  \begin{scope}[shift={(5.4,0)}]
+    \draw (0,0) .. controls (-0.5,0.2) and (-0.6,1.2) .. (0.1,1.35) .. controls (0.7,1.4) and (0.8,1.0) .. (0.8,0.85) -- (1.05,0.6) -- (0.8,0.52) -- (0.85,0.3) -- (0.55,0.15) -- (0.5,-0.1);
+    \fill (0.5,0.9) circle (1.2pt);
+    \draw (1.15,0.75) -- (2.15,0.75) -- (1.95,0.2) -- (1.35,0.2) -- cycle; \node at (0.8,-0.5) {eat, hand out food};
+  \end{scope}
+  \begin{scope}[shift={(9.3,0)}]
+    \draw (0,0) -- (0,1.35); \draw (0,1.35) .. controls (0.3,1.5) .. (0.55,1.2); \draw (0,1.0) .. controls (0.35,1.15) .. (0.6,0.8); \draw (0,0.65) .. controls (0.35,0.8) .. (0.6,0.45);
+    \node at (0.3,-0.5) {reed: \emph{gi}};
+    \draw[->] (0.95,0.65) -- (1.75,0.65); \node[align=center] at (2.75,0.65) {any syllable\\\emph{gi}};
+  \end{scope}
+\end{tikzpicture}
+
+\smallskip{\small Two ways out of a picture script, drawn schematically. Left: two pictures together make a verb. The bowl is the coarse bowl in which workers at Uruk received their food. Right: the sign for one word is borrowed for its sound.}
+\end{omfigure}
+% ledger: anc:rebus
+
+A sign for ``reed'' is easy to draw. How does one draw ``to'', ``if'' or a man's name? The solution is a pun. The Sumerian word for reed was \emph{gi}, and so the picture of a reed could be written wherever the syllable \emph{gi} was heard. English could write ``belief'' with a bee and a leaf. Early \omterm{def:anc:writing-number-measurement:scribe}{scribes} used the trick seldom, chiefly for names; after \bc{3000} it became common, and after \num{2500} the signs
+followed the order of speech. Then anything that could be said could be written. % ledger: anc:rebus
+
+\begin{definition}[Cuneiform]\label{def:anc:writing-number-measurement:cuneiform}
+\emph{Cuneiform}\index{cuneiform} (from Latin for ``wedge-shaped'') is the writing of ancient Mesopotamia and its neighbours, pressed into clay with the corner of a cut reed. It mixes \omterm{def:anc:writing-number-measurement:logogram}{logograms} with signs for syllables.
+\end{definition}
+
+Curves are hard to draw in clay. \omterm{def:anc:writing-number-measurement:scribe}{Scribes} stopped scratching and pressed short strokes instead, and the pictures dissolved into wedges. The first \omterm{def:anc:writing-number-measurement:scribe}{scribes} had about \num{1200} signs. Seven centuries later a letter could be written with about 150. % ledger: anc:archaic
+The system also proved able to change its language. Made for Sumerian, it was used for Akkadian, a language of quite another kind, then for Eblaite, Hittite, Persian and others, as Latin letters today serve English, Turkish and Vietnamese. Assyrian merchants in Anatolia, about \bc{1850}, managed their letters home with little more than 100 signs. Over \num{20000} of their tablets have been found. % ledger: anc:archaic, anc:kanesh-script, anc:writing-dates
+
+\begin{omfigure}
+\omphoto{images/book3/anc-writing-number-measurement-barley-tablet.jpg}{0.42\linewidth}{An account of barley from southern Mesopotamia, about 3100--\bc{2900}, 5.5 by 6~cm. The round holes, pressed with a blunt stick, are numbers. Beside them stand ears of barley and other drawn signs. Below, on the left, is the print of a cylinder seal with an animal.}{Photograph: The Metropolitan Museum of Art, CC0.}
+\end{omfigure} % ledger: anc:barley-tablet
+
+\section{Egypt: another road}
+
+In a king's tomb at Abydos in Upper Egypt, of about \bc{3320}, some 200 small tags of bone and ivory and more than 100 inscribed jars were found. The tags have holes for a string. They carry numbers, or pictures that seem to name places, persons and offices, and probably told where a delivery came from. So the oldest Egyptian writing too served stores and deliveries. % ledger: anc:abydos
+Very soon it served kings as well, on palettes, maces and gravestones, and there the picture kept its beauty.
+
+\begin{definition}[Hieroglyph]\label{def:anc:writing-number-measurement:hieroglyph}
+A \emph{hieroglyph}\index{hieroglyph} is a sign of the Egyptian picture script. Some hieroglyphs stand for words, some for one, two or three consonants, some only show what kind of thing a word means. The faster form, written with a brush on papyrus, is called \emph{hieratic}\index{hieratic}.
+\end{definition}
+
+Was the idea borrowed from Uruk? In the middle of the twentieth century many scholars thought so: writing had been invented once and had travelled. The new dates from Abydos make the two about equally old, and the Egyptian signs show Egyptian things, birds, reeds and houses of the Nile. Today independent invention is the commoner view for Egypt, and certain or likely for China and Mesoamerica. Yet the two regions were in touch
+through trade, and both had young courts with stores to manage. Nobody can exclude that a traveller had seen that it could be done. The same question stands for Crete, whose own script, Linear~A, began about \bc{1800} and is still unread. In the related Linear~B the first Greek was written. % ledger: anc:egypt-origin, anc:writing-dates, anc:cretan-scripts
+
+Clay and papyrus have shaped what we know. A tablet that burns becomes a brick. Papyrus, light and smooth, rolled up in lengths of several metres, lasts only in dry sand. An official of about \bc{3000} was buried with a blank roll, ready for use; what he wrote in his life is lost. From the Nile's wet delta, for all its villages and fields, hardly a scrap survives. Mesopotamia left us its receipts, Egypt chiefly its tombs. % ledger: anc:papyrus-roll
+
+\section{The school of the scribes}
+
+\begin{definition}[Scribe]\label{def:anc:writing-number-measurement:scribe}
+A \emph{scribe}\index{scribe} was a person trained to write and reckon as a profession: a clerk, notary, surveyor, accountant or secretary, in the service of a temple, a palace, a merchant or whoever paid.
+\end{definition}
+
+In the winter of 1951--1952 excavators at Nippur filled some fifty petrol tins with broken tablets from one small house. House F covered about 48~m$^2$, with a courtyard and a handful of rooms. About \num{1425} tablets and fragments lay in its floors, benches and bins, most of them exercises that had been thrown away or were to be kneaded and used again. A teacher seems to have taught four or five
+pupils here before the house was given up about \bc{1739}. % ledger: anc:housef
+
+We can follow the lessons. First came the wedge alone, repeated over a whole tablet. Then syllables; then lists of thousands of words, from trees to towns; tables of measures and multiplication; model contracts; proverbs. At last came the Sumerian classics. Nobody had spoken Sumerian at home for some generations. It was learnt as Latin was in later Europe. ``My master said, `Your hand is not good', and beat me,'' says a
+pupil in a text that pupils had to copy. % ledger: anc:housef, anc:schooldays
+
+\begin{omchart}{What was written? Early tablets of Uruk (about 3300--\bc{3000}) and the tablets of House F (about \bc{1750}), in per cent.}{Woods (2010); Paulus (2023), after Robson}
+\begin{tikzpicture}
+\begin{axis}[omrecord, xbar stacked, bar width=14pt, width=0.74\linewidth, height=0.26\linewidth, xmin=0, xmax=100, ymin=0.4, ymax=2.6, xlabel={per cent}, ytick={1,2}, yticklabels={House F,Uruk}, ymajorgrids=false, legend style={at={(0.5,1.04)}, anchor=south, legend columns=3, draw=none, font=\scriptsize}]
+  \addplot[fill=omDef!45, draw=omDef] table[x=accounts, y=row, col sep=comma] {figdata/ancient/07-writing-number-measurement/out/written.csv};
+  \addplot[fill=omProp!40, draw=omProp] table[x=lists, y=row, col sep=comma] {figdata/ancient/07-writing-number-measurement/out/written.csv};
+  \addplot[fill=omThm!35, draw=omThm] table[x=literature, y=row, col sep=comma] {figdata/ancient/07-writing-number-measurement/out/written.csv};
+  \legend{accounts and contracts\quad,word lists and exercises\quad,literature}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: anc:archaic, anc:housef
+
+\begin{debate}[How many could read?]
+\textbf{Hardly anybody.} A common estimate for the first states is fewer than one person in a hundred. In 1960 Benno Landsberger wrote that priests, governors, judges and, with a few exceptions, kings could not read. A script of hundreds of signs, on this view, kept its secrets among professionals. % ledger: anc:literacy-low
+
+\textbf{More than we thought.} Dominique Charpin answers that few signs are needed for a letter in one's own language, and that the evidence for readers has grown. At Mari, about \bc{1770}, a king sends a general secret tablets with the order to read them himself. The chief musician seems to have written his own letters; a royal barber could read. Women \omterm{def:anc:writing-number-measurement:scribe}{scribes} worked in some temples. % ledger: anc:literacy-high
+
+Both may be right about different things: to compose in Sumerian was a profession, to spell out a letter a skill that merchants, officers and priests could pick up. Farmers, the great majority, met writing as something others did about them.
+\end{debate}
+
+\section{Writing enters the house: deeds and letters}
+
+For its first thousand years writing belonged above all to temples and palaces. After about \bc{2000} it entered private houses. In the \omterm{def:anc:writing-number-measurement:scribe}{scribes}' quarter of Nippur most houses, also those without a school, held a small archive: letters, loans, leases and, most carefully kept, the deeds of house and field. % ledger: anc:deeds
+
+\begin{definition}[Title deed]\label{def:anc:writing-number-measurement:deed}
+A \emph{title deed}\index{title deed} is a document that proves who owns a piece of property and how it was acquired.
+\end{definition}
+
+A Babylonian deed describes the property by its neighbours, names seller and buyer, states that the silver has been paid, and has both swear by the king never to go back on it. Then come the witnesses and the date. The people who gave up their right rolled their seals over the clay, and the tablet was put into an envelope, also of clay, with the same text. If somebody was suspected of having changed a number, a judge could break the envelope and
+compare. When a house was sold, its old deeds went with it, and so a family could show a chain of owners over several generations. In one case two men exchanged houses, and since one house was worth a little more, one \omterm{def:anc:writing-number-measurement:shekel}{shekel} of silver made it even. % ledger: anc:deeds
+
+Before this, a purchase lived as long as its witnesses. Now a widow could prove what her husband had bought, and a stranger could buy without knowing the family. Writing had begun as the memory of great households. It became a protection for small ones, provided that they could pay a \omterm{def:anc:writing-number-measurement:scribe}{scribe} and that a court would listen.
+
+\section{Sixty}
+
+The clerks of Uruk used at least five counting systems side by side, one for sheep and tools, another for grain, another for land. One of them went up by turns of ten and six: 1, 10, 60, 600, \num{3600}. % ledger: anc:archaic
+Out of it, some time before \bc{2000}, came an idea of great power.
+
+\begin{definition}[Place value]\label{def:anc:writing-number-measurement:place-value}
+In a system of \emph{place value}\index{place value} the same sign is worth more or less according to its place. In our numbers each place is worth ten times the next; in the Babylonian system, sixty times.
+\end{definition}
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\small]
+  \foreach \x/\t/\v in {0/1/{1}, 2.6/24/{$\frac{24}{60}$}, 5.2/51/{$\frac{51}{3600}$}, 7.8/10/{$\frac{10}{216000}$}}{
+    \node[draw=omDef, fill=omDef!10, minimum width=1.7cm, minimum height=0.8cm] at (\x,0) {\large \t};
+    \node at (\x,-0.95) {\v};}
+  \foreach \x in {1.3,3.9,6.5} \node at (\x,-0.95) {$+$};
+  \node[anchor=west] at (8.75,-0.95) {$= 1.4142129\ldots$};
+  \node[anchor=west] at (8.75,0) {\footnotesize as written: 1 24 51 10};
+\end{tikzpicture}
+
+\smallskip{\small A number in base sixty. Side of a square 1, diagonal 1~24~51~10. The true value of $\sqrt{2}$ is 1.4142135\ldots}
+\end{omfigure}
+% ledger: anc:sqrt2
+
+The figure shows what a learner wrote on a round tablet now at Yale. He, or she, drew a square with its diagonals, wrote 30 on a side, and below the diagonal 1~24~51~10 and 42~25~35. The first is the length of the diagonal if the side is 1. It is correct to the sixth figure. The second is the diagonal for a side of 30. Another tablet, Plimpton~322, lists sets of three whole numbers such that the square of one is the sum of the
+squares of the two others. All this is more than a thousand years older than Pythagoras. How the values were found the tablets do not say. % ledger: anc:sqrt2, anc:plimpton
+
+The system had a weakness. It had no mark to separate whole numbers from fractions and, as yet, none for an empty place. ``30'' could mean 30, \num{1800} or a half. The \omterm{def:anc:writing-number-measurement:scribe}{scribe} knew from the matter in hand which was meant. % ledger: anc:sqrt2
+Division was done by multiplying: to divide by 5, multiply by 12 and move a place. For this pupils learnt tables by heart. Sixty is kind to those who divide, for 2, 3, 4, 5, 6, 10, 12, 15, 20 and 30 all go into it. Our hour of sixty minutes and our circle come down from Babylonian numbers by way of the Greeks. % ledger: anc:archaic
+
+\begin{omfigure}
+\omphoto{images/book3/anc-writing-number-measurement-ybc7289.jpg}{0.36\linewidth}{The tablet with the square root of two, front and back. On the front: the square with its two diagonals; the wedges for 30 at the upper left side; the two long numbers along and under the horizontal diagonal. The figures on the back, inside a rectangle, are too worn to be read.}{Photograph: A.~Urcia, Yale Peabody Museum, CC0.}
+\end{omfigure} % ledger: anc:sqrt2, anc:ybc-back
+
+\begin{measure}[Reading 42 25 35]
+Take the side to be 30. The first group counts whole units, the next sixtieths, the next sixtieths of sixtieths:
+\[ 42 + \frac{25}{60} + \frac{35}{3600} = 42.42639 . \qquad \text{Check: } 30 \times 1.4142129 = 42.42639 . \]
+On a square of 30 by 30 cubits the error is less than a hundredth of a millimetre. For daily work \omterm{def:anc:writing-number-measurement:scribe}{scribes} used the shorter value 1~25, that is $1\frac{25}{60} = 1.4167$: wrong by less than two in a thousand. Exactness beyond use is a sign that somebody enjoyed it. % ledger: anc:sqrt2
+\end{measure}
+
+Egyptian \omterm{def:anc:writing-number-measurement:scribe}{scribes} reckoned quite differently. They counted in tens, with a stroke for one and other signs for ten, a hundred, a thousand and so on up to a million, each repeated as often as needed. Place did not matter. % ledger: anc:doubling
+To multiply, they needed to know only how to double.
+
+\begin{method}[Multiplying like Ahmose: 13 times 15]
+\begin{enumerate}
+  \item Write 1 beside 15 and keep doubling both: 1 and 15, 2 and 30, 4 and 60, 8 and 120. Stop before the left side passes 13.
+  \item Tick the lines whose left sides add up to 13: $1 + 4 + 8$.
+  \item Add their right sides: $15 + 60 + 120 = 195$.
+\end{enumerate}
+To divide 77 by 7, double 7 until the right side can make 77: $7 + 14 + 56$. The left sides give $1 + 2 + 8 = 11$. No table is needed, and the working can be checked by anybody who can add. % ledger: anc:doubling
+\end{method}
+
+\section{Rods, weights and days}
+
+A state that taxes, and a merchant who sells abroad, need units on which others agree. Bodies gave the first ones. In Mesopotamia 30 fingers made a cubit of about half a metre. In Egypt the royal cubit had 7 palms of 4 fingers, about 0.523~m; finely made rods of stone and wood from tombs agree to within a few millimetres. % ledger: anc:meso-units, anc:cubit
+
+\begin{definition}[Shekel and mina]\label{def:anc:writing-number-measurement:shekel}
+The \emph{shekel}\index{shekel} was a Mesopotamian unit of weight of about 8.3~g. Sixty shekels made a \emph{mina}\index{mina}, about half a kilogram; sixty minas made a talent, a load of about 30~kg.
+\end{definition}
+
+Weighed silver could now measure anything. A slave, a field, a wage, a fine: each had its number of \omterm{def:anc:writing-number-measurement:shekel}{shekels}, long before there were coins. The units were not laws of nature. Kings fixed them, and changed them. But the smaller weights stayed close to each other from the Indus to the Aegean for two thousand years, although no ruler governed so far. Merchants who weigh against each other correct each other. % ledger: anc:meso-units, anc:weights
+
+Time was harder, because sun and moon do not fit. Twelve moons make about 354 days, eleven days short of a year. The cities of Mesopotamia kept the moon and put in an extra month when the seasons had slipped too far. % ledger: anc:lunar-year
+The Egyptian state did the opposite. Its civil year had twelve months of 30 days and five days added at the end, always 365. No official could tamper with it, and every contract could be reckoned in advance. The price was a slow drift: the year lost one day against the sun every four years, so that after some seven centuries the ``season of flood'' fell in the dry months. Farmers looked at the river; clerks looked at the calendar. % ledger: anc:egypt-year
+
+\section{How do we know?}
+
+\begin{definition}[Decipherment]\label{def:anc:writing-number-measurement:decipherment}
+\emph{Decipherment}\index{decipherment} is the work of making an unknown script, or an unknown language, readable again.
+\end{definition}
+
+For some fourteen centuries nobody could read \omterm{def:anc:writing-number-measurement:hieroglyph}{hieroglyphs}, and for longer still nobody could read \omterm{def:anc:writing-number-measurement:cuneiform}{cuneiform}. The way back led through names. A stone found at Rosetta, near the mouth of the Nile, bears one decree in \omterm{def:anc:writing-number-measurement:hieroglyph}{hieroglyphs}, in a later Egyptian script and in Greek. Names of foreign kings must have been written by sound. In 1822 Jean-François Champollion explained to the secretary of the Paris academy how two of them had
+given him the first letters. % ledger: anc:champollion, anc:writing-dates, anc:rosetta-stone
+
+\begin{source}{Cleopatra against Ptolemy, 1822}{Jean-François Champollion, \work{Lettre à M. Dacier relative à l'alphabet des hiéroglyphes phonétiques} (Paris, 1822); \omourtranslation}
+% rights: public domain (author died 1832); our translation
+``The first sign of the name of Cleopatra, which shows a kind of quarter circle and which would stand for the K, was not to be found in the name of Ptolemy: and it is not there. The second, a lion at rest, which must stand for the L, is altogether like the fourth sign of the name of Ptolemy, which is also an L.\,[\dots] The fifth sign of the name of Cleopatra, which has the form of a parallelogram and must
+stand for the P, is likewise the first sign of the hieroglyphic name of Ptolemy. The sixth sign, answering to the vowel A of KLEOPATRA, is a hawk, and is not seen in the name of Ptolemy, as must indeed be so.''
+\end{source}
+% ledger: anc:champollion
+
+The strength of the letter lies in its negative tests. If the lion is an L, it has to stand second in Cleopatra and fourth in Ptolemy, and it does. If the hawk is an A, it must be missing from Ptolemy, and it is. A wrong guess would soon have hit a contradiction. Champollion also says where his key does not fit: the T is written with a hand in one name and with a half-circle in the other. He supposes that two signs can have one sound.
+That was right, but at this point it was a rescue, and only more names could show whether it held. % ledger: anc:champollion
+
+\omterm{def:anc:writing-number-measurement:cuneiform}{Cuneiform} gave way by the same door. In 1802 the schoolteacher Georg Grotefend guessed that a pattern repeated in Persian inscriptions must say ``Darius, great king, king of kings, son of \dots'' and fitted the names he knew from Herodotus. Henry Rawlinson, a British officer, copied on a cliff at Bisitun in Iran a long text in Persian, Elamite and Babylonian. With it Edward Hincks, an Irish clergyman, and he could read Babylonian by the end of the 1850s. % ledger: anc:cuneiform-decipherment
+Sumerian, whose very existence had been forgotten, came to light last, out of the word lists that pupils had copied in school. % ledger: anc:sumerian-rediscovery
+
+\begin{evidence}[Reading an account]
+\begin{enumerate}
+  \item What is counted, and in which unit? A tablet may use one number system for sheep and another for grain.
+  \item Is the number received, owed, planned or lost? The sign beside it matters more than its size.
+  \item For whom was it written, and for how long? Most accounts were thrown away within a few years.
+  \item What did nobody need to write down? Everyone in the room knew the year, the place and the price.
+\end{enumerate}
+\end{evidence}
+
+\begin{beforeafter}
+\textbf{Before:} memory, witnesses and clay counters. \textbf{After:} Egypt's kings had their names and deeds cut in stone, as the next chapter shows; the alphabet, in use from the 19th century BC, needed fewer than thirty signs; \omterm{def:anc:writing-number-measurement:place-value}{place value} returned much later with a zero.
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:anc:writing-number-measurement:order}
+Put in order and explain in one sentence each what was new: signs for syllables; clay balls with counters; numerical tablets; pictures of goods beside numbers; loose counters.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:anc:writing-number-measurement:signs}
+Are these \omterm{def:anc:writing-number-measurement:logogram}{logograms}, \omterm{def:anc:writing-number-measurement:logogram}{phonetic signs} or neither? (a) \& in ``salt \& pepper''; (b) the letter \emph{b}; (c) the figure 7; (d) a bee drawn for the first part of ``belief''; (e) a red hand on a door that means ``stop''.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:anc:writing-number-measurement:base}
+Write as ordinary numbers: 2~30 (hours and minutes); 1~0~0 with three places of whole numbers; 0;15 (nothing whole, fifteen sixtieths). Then write 200 and \num{4000} in base sixty.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:anc:writing-number-measurement:loaves}
+Follow Ahmose. (a) Check that $\frac23 + \frac1{30} = \frac7{10}$. (b) Cut 7 loaves so that each of ten men gets the same pieces. (c) Now cut every loaf at seven tenths instead. What do the first seven men get, and what the last three? What is the advantage of the \omterm{def:anc:writing-number-measurement:scribe}{scribe}'s way?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:anc:writing-number-measurement:divide}
+To divide by 5 the Babylonian multiplied by 12 and moved one place. (a) Show it for $70 \div 5$. (b) Which number replaces division by 4, by 8, by 15? (c) Why does the method fail for 7, and what could a \omterm{def:anc:writing-number-measurement:scribe}{scribe} do?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:anc:writing-number-measurement:calendar}
+The Egyptian civil year is a quarter of a day too short. (a) After how many years is it 30 days out? (b) After how many does it return to its place? (c) Give one reason for keeping such a calendar for three thousand years, and one group for whom it was a nuisance.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:anc:writing-number-measurement:literacy}
+What evidence would you look for to decide how many people in a town of \bc{1750} could read? Name four kinds, say what each could prove, and put them in order of value.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:anc:writing-number-measurement:invention}
+Woods counts four independent inventions of writing. In about 150 words: what must be shown before an invention can be called independent? Apply it to Egypt and to Mesoamerica.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[The accountant, the pupil and the code-breaker]\label{pb:anc:writing-number-measurement:codes}
+Work as an ancient clerk, as a teacher, and as a decipherer.
+
+\begin{source}{Document A. Rations for a crew}{The Rhind Papyrus, no.~65; from T.~E.~Peet, \work{The Rhind Mathematical Papyrus} (London, 1923), p.~109.}
+% rights: public domain (translator died 1934)
+``Example of reckoning out 100 loaves for 10 men, a sailor, a foreman and a watchman with double. Its working: You are to add up the crew, result 13. Reckon with 13 to find the hundred loaves.''
+\end{source}
+% ledger: anc:rhind
+
+\begin{enumerate}
+  \item Why does the \omterm{def:anc:writing-number-measurement:scribe}{scribe} say 13 and not 10?
+  \item The papyrus gives $7\frac23 + \frac1{39}$ loaves to an ordinary man. Check it. How much does the foreman get?
+  \item Express the difference in pay between a foreman and an ordinary man in one sentence. What does the exercise take for granted about work and rank?
+  \item No rule is stated, neither here nor in almost any problem of the roll. How did a pupil learn from it?
+  \item Ahmose says that he copied a work of the time of a king who lived some three centuries earlier. What does that tell us about Egyptian mathematics, and what about copying?
+\end{enumerate}
+
+\textbf{Document B. Two teaching libraries}
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+ & Uruk, about \bc{3200} & House F, about \bc{1750} \\
+\midrule
+tablets and fragments & over \num{5400} & \num{1425} \\
+accounts and contracts & 90~\% & 8~\% \\
+word lists and exercises & 10~\% & 42~\% \\
+literature & none & 50~\% \\
+\bottomrule
+\end{tabular}
+
+\smallskip{\footnotesize After the works cited in the chapter.}
+\end{center}
+% ledger: anc:archaic, anc:housef, anc:uruk-tablets
+
+\begin{enumerate}[resume]
+  \item About how many tablets of each kind does this make in each place?
+  \item ``Between \num{3200} and \num{1750} writing turned from business to poetry.'' Why does the table not prove this? Think of where the tablets were found.
+  \item Which kind of text is present in both, and why?
+\end{enumerate}
+
+\textbf{Document C. Two names.} In the ovals of the Rosetta Stone and of an obelisk from Philae, Champollion saw signs which we number here instead of drawing them. Name~1: \textbf{1 2 3 4 5 6 6 7}. Name~2: \textbf{8 4 6 3 1 9 10 11 9}. The Greek beside them has PTOLEMAIOS (Ptolemy) and KLEOPATRA.
+
+\begin{enumerate}[resume]
+  \item Name~2 begins with a sign that is not in Name~1. Whose name is it? Which letter is 8?
+  \item Which signs occur in both names? Give their letters. Which sound does the doubled sign 6 write in Name~1?
+  \item Sign 9 occurs twice in Name~2. Which letter is it, and why is its absence from Name~1 a good sign?
+  \item Sign 10 should be a T, but sign 2 is a T as well. What are the possible explanations? How could one decide between them?
+  \item After two names you know about ten letters. What would you look for next, and what would show you that you are wrong?
+  \item The Indus signs, in a later chapter, have never been read. From this exercise, say what is missing there.
+  \item Essay plan. ``Writing was invented to control people, and it ended by serving them.'' Discuss with the three documents, the letters of merchants and the debate on readers.
+\end{enumerate}
+\end{problem}
+% ledger: anc:champollion

@@ -1,0 +1,321 @@
+% Book 5C, main region W, main theme E.
+% Outline: what is to be explained, how it is measured, six explanations with evidence and objection, what each predicts, what is open
+\chapter{Why Growth Began in North-Western Europe}\label{ch:emo:why-growth-began-north}
+
+A ton of coal cost a London buyer in the late eighteenth century about four times its price at the pit near Newcastle. It had come some 400~kilometres, by sea. In north-western China in the same century, a ton of coal cost five times its price at the pit after 50~kilometres. It had come by cart. Is this small comparison the reason why the world's first industrial economy arose in Britain and not in China? Some historians think that it is a large part of it. Others say that England had always had cheap coal and that something else was new. This chapter sets out the problem, the numbers and six explanations. The question has been argued about since Adam Smith, and none of the answers has won.
+% ledger: emo:why-clark-coal, emo:why-dist, emo:why-pom-coal, emo:why-smith-china
+
+\begin{recall}
+Around 1600 China was the largest economy in the world, and its population grew fast in the eighteenth century (\cref{ch:emo:chinas-economy-population}). India sold cotton cloth on every coast (\cref{ch:emo:indias-textiles-world-trade}). The Dutch Republic had become the richest country in Europe (\cref{ch:emo:dutch-republic}). In England Parliament controlled taxes and the debt after 1688 (\cref{ch:emo:money-banks-public-debt}), each farm worker produced more and more (\cref{ch:emo:farming-food-enclosure}), and engines pumped water from the mines (\cref{ch:emo:crafts-mines-early-machines}).
+\end{recall}
+
+\begin{timebars}{1500}{1800}{50}{Who led, and who grew, according to the estimates used in this chapter. The bars show rough periods, not exact dates.}
+  \timebar[omProp]{1500}{1540}{Italy richest in Europe}
+  \timebar[omThm]{1540}{1800}{the Netherlands richest}
+  \timebar[omDef]{1650}{1800}{Britain grows steadily}
+  \timebar[omMeth]{1600}{1800}{India falls}
+  \timebar[omMeth]{1700}{1800}{China falls}
+\end{timebars}
+% ledger: emo:why-lead, emo:why-g1600, emo:why-g1650, emo:why-g1700, emo:why-g1800
+
+\section{What has to be explained}
+
+For most of history, a good invention made more people, not richer people. A better crop or tool fed more mouths, the population grew, and each family was soon about as poor as before. Economists call this a Malthusian world, after the English clergyman Thomas Malthus, who published his \emph{Essay on the Principle of Population} in 1798. Gregory Clark has estimated how fast the world learned to get more out of the same work, land and tools. Between 1500 and 1750 it was less than a twentieth of a per cent a year. In England from 1760 to 1860 it was about half a per cent. That still sounds slow. But it was about ten times faster, and in the richest countries it later went faster still.
+% ledger: emo:why-tfp, emo:why-malthus
+
+\begin{definition}[Malthusian limits]\label{def:emo:why-growth-began-north:malthus}
+An economy meets \emph{Malthusian limits}\index{Malthusian limits} when a gain in output is used up by a growing population, so that income per person does not rise for long.
+\end{definition}
+
+\begin{definition}[Total factor productivity]\label{def:emo:why-growth-began-north:tfp}
+\emph{Total factor productivity}\index{total factor productivity} is output compared with all the labour, land and capital used to make it. When it rises, the same means give more.
+\end{definition}
+
+\begin{omchart}{Growth of efficiency (total factor productivity), per cent a year: estimates.}{G. Clark, review essay, \emph{Journal of Economic Literature} (2012).}
+\begin{tikzpicture}
+\begin{axis}[omrecord, xbar, bar width=10pt, xmin=0, xmax=1.5, ymin=0.4, ymax=4.6, width=0.66\linewidth, height=0.32\linewidth, xlabel={per cent a year}, ytick={1,2,3,4}, yticklabels={{United States, recent 150 years},{England, 1760--1860},{world, 1500--1750},{world, 1000--1500}}, yticklabel style={font=\footnotesize}, nodes near coords style={font=\footnotesize, anchor=west}, point meta=explicit, nodes near coords={\pgfmathprintnumber[fixed, precision=3]{\pgfplotspointmeta}}]
+\addplot[fill=omProp!35, draw=omProp] table[x=growth, y=y, meta=growth] {figdata/early-modern/43-why-growth-began-north/out/efficiency.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: emo:why-tfp-world1, emo:why-tfp-world2, emo:why-tfp-england, emo:why-tfp-usa
+
+So there are two puzzles, and they are often mixed up. The first is a \emph{gap}: when and why did north-western Europe become richer than the richest parts of Asia? The second is a \emph{start}: why did efficiency keep rising from about 1760, and why in Britain? The gap opened before the machines. A country can be rich without starting: the Dutch were, in the seventeenth century.
+% ledger: emo:why-yangzi, emo:why-clark-ideas
+
+\begin{definition}[Great divergence]\label{def:emo:why-growth-began-north:divergence}
+The \emph{great divergence}\index{great divergence} is the growing gap in income per person between north-western Europe and the leading regions of Asia. Its date and its causes are disputed.
+\end{definition}
+
+\section{Measuring}
+
+Nobody in 1700 knew the income of a country. Today's figures are rebuilt from harvests, taxes, trade and wages, sector by sector, and then turned into one kind of money with the same buying power everywhere.
+
+\begin{definition}[Purchasing power parity]\label{def:emo:why-growth-began-north:ppp}
+Two sums of money in different countries are equal at \emph{purchasing power parity}\index{purchasing power parity} if they buy the same basket of goods.
+\end{definition}
+
+\begin{omchart}{Income per person in six countries, 1500--1800, in dollars of 1990 at purchasing power parity: estimates. The dots are the figures given, the lines only join them. Britain: England before 1700. Netherlands: Holland, its richest province, to 1750, and the whole country in 1800; Holland alone then had \num{2617}.}{S. Broadberry, H. Guan and D. D. Li (2017), table 8.}
+\begin{tikzpicture}
+\begin{axis}[omrecord, xmin=1490, xmax=1880, ymin=0, ymax=2700, width=0.92\linewidth, height=0.5\linewidth, xtick={1500,1600,1700,1800}, xticklabel style={/pgf/number format/1000 sep={}}, ylabel={dollars of 1990}, every node/.append style={font=\footnotesize}]
+\addplot[thick, omThm, mark=*, mark size=1.4pt] table[x=year, y=britain] {figdata/early-modern/43-why-growth-began-north/out/britain.csv} node[pos=1, right] {Britain};
+\addplot[thick, omDef, mark=square*, mark size=1.4pt] table[x=year, y=netherlands] {figdata/early-modern/43-why-growth-began-north/out/netherlands.csv} node[pos=1, right] {Netherlands};
+\addplot[thick, omMeth, mark=triangle*, mark size=1.7pt] table[x=year, y=italy] {figdata/early-modern/43-why-growth-began-north/out/italy.csv} node[pos=1, right] {Italy};
+\addplot[thick, omProp, mark=diamond*, mark size=1.7pt] table[x=year, y=china] {figdata/early-modern/43-why-growth-began-north/out/china.csv} node[pos=1, right, yshift=-1pt] {China};
+\addplot[thick, black!75, densely dashed, mark=o, mark size=1.4pt] table[x=year, y=japan] {figdata/early-modern/43-why-growth-began-north/out/japan.csv} node[pos=1, right, yshift=8pt] {Japan};
+\addplot[thick, black!50, mark=x, mark size=2pt] table[x=year, y=india] {figdata/early-modern/43-why-growth-began-north/out/india.csv} node[pos=1, right, yshift=-9pt] {India};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: emo:why-g1500, emo:why-g1600, emo:why-g1650, emo:why-g1700, emo:why-g1750, emo:why-g1800, emo:why-dutch1800
+
+The chart says four things. Holland pulled away first, before 1600. England almost doubled its income between 1650 and 1800. Italy, once the leader, stood still. In Asia, Japan rose a little, and India and China fell.
+% ledger: emo:why-g1500, emo:why-g1600, emo:why-g1650, emo:why-g1800
+
+A country as large as China should not be compared with one as small as Holland. The fair rival is the delta of the Yangtze, its richest region, with cities, canals, silk and cotton. The same authors put income there at up to 1.75 times the Chinese average. Then the delta was close to the leaders of Europe in 1700. By 1750 the Dutch were 42~per cent ahead. Kenneth Pomeranz first argued that the delta and England were still alike in 1750. He has since accepted an earlier date, the first half of the century. On this date at least the two camps have come closer.
+% ledger: emo:why-yangzi, emo:why-pomeranz11, emo:why-pom
+
+Wages give a second view, from below. A team led by Robert Allen asked how many cheap baskets of food and cloth, just enough to survive on, a labourer's yearly pay would buy for his family. In London and Amsterdam it was four or more, and workers ate beef and bread and drank beer. In Beijing, Canton and the delta it was far less, about as much as in Milan. So the line did not run between Europe and Asia. It ran around the North Sea.
+% ledger: emo:why-wages
+
+\begin{definition}[Real wage]\label{def:emo:why-growth-began-north:realwage}
+The \emph{real wage}\index{real wage} is what a wage can buy: the pay in money divided by the price of a basket of goods.
+\end{definition}
+
+\begin{measure}[How sure are these figures?]
+The wages are those of labourers in towns, many of them in building. Most people in Asia and Europe lived in the country and worked at least partly on their own land. The calculation assumes 250~days of paid work a year, for it is not known how many days people really worked. The income of China in 1700 depends on its population, and that is uncertain by many millions (\cref{ch:emo:chinas-economy-population}). What is safer is the order of the countries and the direction of change. Prices, wages, towns and trade, counted by different people, point the same way.
+\end{measure}
+% ledger: emo:why-wages, emo:why-250, emo:china-1700, emo:china-wages
+
+\section{Prices, coal and colonies}
+
+\subsection{High wages and cheap coal}
+
+Allen's own explanation is short: the machines were invented in Britain ``because it paid to invent it there''. British labour was dear and British coal was cheap. A machine that burned coal to save labour made a profit in Lancashire and a loss in France or India, and the costly years of making it work were worth while only where it would pay. Prices in turn came from Britain's success in trade after 1500, and from its coalfields. When later engineers had cut the use of coal, from 45~pounds for each horsepower and hour to two, the same engines paid in other countries, and the lead was gone.
+% ledger: emo:why-allen, emo:why-allen-coaluse
+% rights: Allen 2009, one clause quoted
+
+The objections concern dates and sums. Clark has followed the price of coal since 1300. It was always cheap in England, he finds, compared with a craftsman's wage; why then wait until 1712 for an engine? Nicholas Crafts recalculated Allen's figures for the spinning jenny. At the French wage and the \emph{English} price of the machine, it would have paid in France too, and in England it would have paid a hundred years earlier. And the breakthroughs in cotton, he adds, had nothing to do with coal.
+% ledger: emo:why-clark-coal, emo:why-jenny, emo:cra-newcomen, emo:why-crafts-coal
+
+\begin{ommap}{Two roads for coal, at the same scale. Squares: coal mines named in this chapter. Dots: towns that wanted fuel. By sea a load went from Newcastle to London. There was no such way from the mines of the north-west to the Yangtze delta.}{Natural Earth; places from Clark (2012) and Pomeranz (2000)}
+  \input{figdata/early-modern/43-why-growth-began-north/out/britain.tex}
+  \fill[black!85] (-1.75,54.87) rectangle (-1.45,55.05);
+  \node[left, font=\scriptsize] at (-1.75,54.96) {Newcastle};
+  \fill[black!85] (-2.63,52.55) rectangle (-2.33,52.73);
+  \node[left, font=\scriptsize] at (-2.63,52.64) {Coalbrookdale};
+  \place{-0.1}{51.5}{below}{London}
+  \place{4.9}{52.4}{below}{Amsterdam}
+  \route[omThm]{(-1.2,55.0) (0.3,54.0) (1.2,53.3) (2.1,52.6) (1.6,51.7) (0.4,51.5)}
+  \sea{3.6}{55}{NORTH SEA}
+\end{ommap}
+% ledger: emo:why-clark-coal, emo:why-dist, emo:cra-darby
+
+\subsection{Coal and colonies together}
+
+For Pomeranz, too, coal mattered, but as luck. China had mined and burned coal on a great scale seven centuries before. Then invasions, floods and plague ruined the north, and the centre of its economy moved south, away from the coal. English pits filled with water and called for pumps. Britain's second stroke of luck was America. Sugar, timber and cotton grew there on land that Britain did not have to find at home. By about 1830 this saved it 25 to 30~million acres, he calculates, more than the 17~million acres of all its ploughland. The delta had no America. It had to feed and clothe itself, and it did so with ever more work.
+% ledger: emo:why-pom, emo:why-pom-acres, emo:why-pom-coal
+% rights: figures, no quotation
+
+\begin{ommap}{China at the same scale as the map of Britain. The mines of Shanxi lie about \num{1000}~kilometres in a straight line from Suzhou; those of Xuzhou, near the Grand Canal, about 460. The lower Yellow River, which until 1855 reached the sea south of Shandong, is left out. Blue: the canal.}{Natural Earth; places from Pomeranz (2000)}
+  \input{figdata/early-modern/43-why-growth-began-north/out/china.tex}
+  \route[omDef]{(120.3,30.5) (120.1,31.3) (119.2,32.6) (118.6,34) (116.4,35.8) (116.6,38) (116.6,39.6)}
+  \fill[black!85] (112.35,37.78) rectangle (112.65,37.96);
+  \node[above, font=\scriptsize, align=center] at (112.5,37.96) {coal of Shanxi};
+  \fill[black!85] (117.05,34.17) rectangle (117.35,34.35);
+  \node[left, font=\scriptsize] at (117.05,34.26) {Xuzhou};
+  \place{120.6}{31.3}{below left}{Suzhou}
+  \place{116.4}{39.9}{right}{Beijing}
+  \place{118.8}{32.05}{left}{Nanjing}
+  \sea{121.6}{35.3}{YELLOW\\SEA}
+\end{ommap}
+% ledger: emo:why-pom-coal, emo:why-dist
+
+Two objections have been made. The great harvests of American cotton in this sum are those of 1815 and 1830, long after growth had begun. And land overseas helps only those who can use it. Spain had more colonies than Britain, as Joel Mokyr points out, and its income in 1800 was hardly higher than in 1600. Someone still had to invent the machines that spun the cotton.
+% ledger: emo:why-pom-acres, emo:why-mokyr, emo:why-spain
+
+\subsection{Slavery}
+
+In 1944 the historian Eric Williams argued that profits from the slave trade and the sugar islands gave Britain much of the capital for its industry. He did not claim that they did it alone: he also named the home market and the profits of industry itself. Stephan Heblich, Stephen Redding and Hans-Joachim Voth have tested the idea with the records of slave owners. In their model, wealth from slavery raised Britain's income by the equal of about ten years of growth, and by more than 40~per cent in the places most involved. Joseph Inikori moved the argument from profits to markets, above all West Africa, where Lancashire's cottons competed with those of India. His book is known here only through other studies.
+% ledger: emo:why-williams, emo:why-hrv, emo:why-inikori
+
+David Eltis and Stanley Engerman object that sugar and the slave trade ``were not particularly large'' among British industries and had no stronger links to the rest than others. Ships under the flags of Portugal and Brazil carried almost half of all the captives, against a quarter for Britain, and industry did not begin there. Deirdre McCloskey adds that slavery and trade were common in world history, and sustained growth was not. The two sides are partly answering different questions. That slavery made some British people and towns rich is agreed. Whether Britain would have started without it is not.
+% ledger: emo:ast-elteng, emo:ast-flags, emo:why-mccloskey
+
+\omphoto{images/book5/emo-why-growth-began-north-coalbrookdale.jpg}{0.78\linewidth}{Coalbrookdale at night, painted by Philip James de Loutherbourg in 1801. Flames and smoke rise behind the roofs. A painting shows what impressed a visitor, not how iron was made.}{Philip James de Loutherbourg; via Wikimedia Commons, public domain.}
+
+\section{Knowledge, rules and rivals}
+
+\subsection{Useful knowledge}
+
+Mokyr puts knowledge first. The \omterm{def:emo:enlightenment:enlightenment}{Enlightenment} (\cref{ch:emo:enlightenment}) taught that nature could be understood by experiment and that what was found should be published and put to use. Britain had many craftsmen who could turn a drawing into metal. Ideas and skilled hands together made one improvement lead to the next, where earlier inventions had stopped. McCloskey stresses respect rather than science. When ordinary people who traded and tinkered were given liberty and dignity, they tried new things. Coal, capital, law and empire had existed elsewhere without this result, she says.
+% ledger: emo:why-mokyr, emo:why-mccloskey
+
+Clark has listed what speaks against this. The \omterm{def:emo:enlightenment:enlightenment}{Enlightenment} also flourished in northern Italy, where output per person fell after 1760, and in Kant's East Prussia, which stayed a farming country of lords and peasants. The Dutch had science and freedom in 1650, and no industrial revolution. Of 79~British inventors studied by Allen, about half had some link with men of science. But the link was common in steam and rare in cotton, where the gains were largest. Respect and belief, finally, are hard to measure, so the claim is hard to test.
+% ledger: emo:why-clark-ideas, emo:why-inventors
+
+\subsection{Good rules}
+
+Douglass North and Barry Weingast made a constitutional argument in 1989. After 1688 the king could no longer break his promises, for Parliament held the purse. Property was safe, lenders trusted the state, and people invested. Parliament could also change property rights by law, so that a canal or a road could be built. Such acts numbered about 25 a year in the 1720s and 175 a century later.
+% ledger: emo:mon-debate, emo:why-acts
+
+Clark replies that the Dutch and the Venetians had safe property long before, that interest rates in England showed no break in 1688, and that eighty years is a long time for a cause to wait for its effect. Allen adds that property was as safe in France, perhaps even too safe, since one owner could block a canal. Patrick O'Brien looks at the same Parliament and sees a strong state rather than a small one. It taxed more heavily than France did, and up to 85~per cent of what it borrowed between 1688 and 1815 paid for wars. The navy guarded trade, colonies and the coast. Taxes rose only after 1688, Clark notes, and war, not investment, swallowed most of them.
+% ledger: emo:why-clark-inst, emo:why-allen-inst, emo:why-obrien, emo:mon-obrien
+
+\subsection{Rivals, farms and families}
+
+Europe was divided into many states that fought and copied one another. A thinker or craftsman who was driven out of one could work in the next, as the \omterm{def:emo:wars-religion-thirty-years:huguenot}{Huguenots} did (\cref{ch:emo:absolutism-limits}). China was one empire under one court (\cref{ch:emo:ming-qing}). One may see an advantage of Europe in this rivalry. Pomeranz agrees only in part. He thinks that constant war helped growth less at home than overseas, where it won markets and land by force. India in the eighteenth century had rival states, too, and it did not grow richer.
+% ledger: emo:why-pom-war, emo:cra-clocks, emo:abs-pr-elector, emo:why-india
+
+Two quieter changes came before all machines. In 1750 an English farm worker produced twice as much as in 1600, so fewer people were needed on the land. And in England and Holland people married late, worked for wages when they were young, and had savings. Whether late marriage helped growth is disputed (\cref{ch:emo:families-epidemics-death}). These changes made countries rich in the old way. By themselves they do not explain an endless stream of inventions.
+% ledger: emo:far-w1600, emo:far-w1750, emo:dth-demoor2, emo:dth-do
+
+\section{Testing the explanations}
+
+An explanation is worth something if it can fail. So ask of each one: what else should be true if it is right, and is it?
+
+\begin{center}\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.5cm}>{\raggedright\arraybackslash}p{3.8cm}>{\raggedright\arraybackslash}p{3.6cm}>{\raggedright\arraybackslash}p{3.8cm}@{}}
+\toprule
+Explanation & It predicts & What fits & What does not\\
+\midrule
+Dear labour, cheap coal & machines appear where they pay first & steam pumps at coal mines & jenny late by a century; cotton without coal\\\addlinespace
+Coal and colonies & land and fuel decide; rich regions elsewhere get stuck & delta and Holland did not start & most land gains after 1800; Spain\\\addlinespace
+Slavery & growth follows slave wealth & Liverpool's region; owners' districts & Portugal; small share of the economy\\\addlinespace
+Useful knowledge, dignity & inventions in many trades at once & farming, pottery, iron and cotton all changed & Italy and Prussia; hard to measure\\\addlinespace
+Good rules & growth follows safe property & Holland, then England & 80~years' delay; safe property in France\\\addlinespace
+Rival states & divided regions beat empires & Europe against China & India; the cost of wars\\
+\bottomrule
+\end{tabular}
+\end{center}
+{\small Table~1. Six explanations. Each entry is explained in the text above.}
+% ledger: emo:why-allen, emo:cra-mineengines, emo:why-jenny, emo:why-pom, emo:why-hrv, emo:ast-flags, emo:ast-elteng, emo:why-clark-ideas, emo:why-clark-breadth, emo:why-clark-inst, emo:why-india
+
+The list is not complete. Stephen Broadberry and Bishnupriya Gupta point to the competition of Indian cottons (\cref{ch:emo:indias-textiles-world-trade}): British wages were too high to copy Indian methods, and so spinners looked for machines. Others think of the revenue of Bengal (\cref{ch:emo:east-india-company-bengal}). Clark, whose objections are printed above, has an explanation of his own, from values that spread through families, and it is disputed like the rest.
+% ledger: emo:why-broad-gupta, emo:why-clark-own, emo:eib-drain
+
+\begin{debate}[Can the explanations be combined?]
+\textbf{Yes.} Crafts, who reviewed Allen and Mokyr together, thinks that they answer each other's gaps: prices told inventors what was worth trying, and knowledge gave them the means to succeed. A cause can also be necessary without being enough. Without cheap coal the engine would have stayed a toy; with coal alone China would have had it first.\par
+\textbf{No, or not so easily.} A list of six causes explains everything and predicts nothing. If ideas were decisive, coal was a detail, says McCloskey. If prices were decisive, the ideas would have come wherever they paid, says Allen. A good answer must say which cause, if taken away, would have stopped the start, and history cannot be run twice.\par
+\textbf{Where the matter stands.} In the estimates by Stephen Broadberry and others the gap in income with Asia is there before 1750. It is explained partly by the rise around the North Sea, partly by the fall in China and India. The start after 1760 has no agreed cause.
+\end{debate}
+% ledger: emo:why-crafts, emo:why-mccloskey, emo:why-allen-inst, emo:why-allen, emo:why-yangzi
+
+\section{How do we know?}
+
+\begin{source}{A Scottish professor explains China}{Adam Smith, \emph{The Wealth of Nations}, 1776, book~I, chapters 8 and~9.}
+% rights: public domain (1776)
+``China has been long one of the richest, that is, one of the most fertile, best cultivated, most industrious, and most populous, countries in the world. It seems, however, to have been long stationary. [\dots] The accounts of all travellers, inconsistent in many other respects, agree in the low wages of labour, and in the difficulty which a labourer finds in bringing up a family in China. [\dots] A country which neglects or despises foreign commerce, and which admits the vessel of foreign nations into one or two of its ports only, cannot transact the same quantity of business which it might do with different laws and institutions.''
+\end{source}
+% ledger: emo:why-smith-china, emo:smith-china
+
+Smith never went to China. He read travellers and noticed where they agreed, which is a sound method with poor material. He was right about wages: the study by Allen's team set out to test this page and confirmed it for London and Beijing, but not for the poorer half of Europe, where pay was no better than in China. He was wrong that China stood still, for its population was growing fast as he wrote. His explanation, laws and institutions, is the oldest on our list. It also served his argument at home for free trade and against monopolies.
+% ledger: emo:why-wages, emo:why-smith-china, emo:china-1700, emo:china-reg
+
+\begin{beforeafter}
+\textbf{Before.} Silk and cotton, silver and spices moved from Asia to Europe because Asia made what Europe wanted (\cref{ch:emo:silver-world-trade}).\\
+\textbf{After.} Mills, railways and factories spread from Britain to its neighbours and beyond, and the gap between continents grows wide in the nineteenth century (Book~6).
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:emo:why-growth-began-north:match}
+Match each author with the idea that he or she puts first.\\
+Authors: 1.~Robert Allen; 2.~Kenneth Pomeranz; 3.~Eric Williams; 4.~Deirdre McCloskey; 5.~North and Weingast.\\
+Ideas: (a)~promises that a king could no longer break; (b)~liberty and dignity for ordinary people; (c)~the prices of labour and fuel; (d)~lucky coal and land overseas; (e)~profits from the slave trade and sugar.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:emo:why-growth-began-north:terms}
+Explain in one sentence each: \omterm{def:emo:why-growth-began-north:divergence}{great divergence}, \omterm{def:emo:why-growth-began-north:realwage}{real wage}, \omterm{def:emo:why-growth-began-north:ppp}{purchasing power parity}, \omterm{def:emo:why-growth-began-north:malthus}{Malthusian limits}, \omterm{def:emo:why-growth-began-north:tfp}{total factor productivity}.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:emo:why-growth-began-north:maps}
+Use the two maps, which have the same scale. (a)~Which is longer: the way by sea from Newcastle to London, or the straight line from the mines of Shanxi to Suzhou? (b)~Which Chinese coal town of the map was best placed for the delta? (c)~What did the maps leave out that decides the price of coal?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:emo:why-growth-began-north:chart}
+Read the chart of income per person with these values: Britain \num{1110} in 1650 and \num{2080} in 1800; China \num{1103} in 1700 and 614 in 1800; Britain \num{1563} in 1700. (a)~By what per cent did Britain's income grow from 1650 to 1800? (b)~What was China's income as a share of Britain's in 1700 and in 1800? (c)~How much of the widening came from Britain's rise and how much from China's fall? Answer by imagining that only one of them had changed after 1700. (d)~Why is China's average a poor rival for Britain?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:emo:why-growth-began-north:basket}
+In an imaginary town a labourer earns 12~pence a day and works 250~days. A bare basket for one adult costs 250~pence a year. His family needs three such baskets, and rent adds 5~per cent to their cost. (a)~Work out his welfare ratio, that is his income divided by the family's needs. (b)~In another town the wage is 5~pence and the basket costs the same. What is the ratio there, and what does it mean? (c)~Name two things that the ratio does not tell us about the family.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:emo:why-growth-began-north:gapstart}
+Sort these facts: do they help to explain the gap, the start, both or neither? (a)~English farm workers produced twice as much in 1750 as in 1600. (b)~Newcomen's engine pumps a coal mine in 1712. (c)~China's income per person falls in the eighteenth century. (d)~The Dutch were rich in 1650. (e)~American cotton feeds British mills in 1830. Give a reason each time.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:emo:why-growth-began-north:test}
+``Britain grew rich because it had colonies.'' ``Britain grew rich because it was free.'' (a)~For each sentence, name one fact of this chapter that fits and one that does not. (b)~For each, invent a test: which other country should be looked at, and what should be found there if the sentence is right? (c)~Rewrite each sentence so that a careful historian could sign it.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:emo:why-growth-began-north:delta}
+You advise the governor of Suzhou in 1750. He has skilled weavers, good canals and dear fuel. Using the ideas of Allen, of Pomeranz and of Mokyr, write three short pieces of advice, and say for each why it might fail. Then explain why no ruler of the time could have asked for ``an industrial revolution''.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Would you buy a jenny?]\label{pb:emo:why-growth-began-north:jenny}
+The spinning jenny of the 1760s let one person spin many threads at once. Read the documents and the table, then answer the questions.
+
+\medskip\textbf{Document 1. A partner in a pottery.} ``[If] the price of labour comes to be advanced in a manufacturing and commercial country, more than in those of its commercial competitors, then that expensive nation will lose its commerce, and go to decay, if it doth not counterbalance the high price of labour, by the seasonable aid of mechanical inventions.''
+
+{\small Thomas Bentley, \emph{Letters on the Utility and Policy of Employing Machines to Shorten Labour}, 1780.}
+% rights: public domain (1780)
+% ledger: emo:why-bentley, emo:why-bentley-who
+
+\medskip\textbf{Document 2. A professor on high wages.} ``The wages of labour are the encouragement of industry, which, like every other human quality, improves in proportion to the encouragement it receives. [\dots] Where wages are high, accordingly, we shall always find the workmen more active, diligent, and expeditious, than where they are low.''
+
+{\small Adam Smith, \emph{The Wealth of Nations}, 1776, book~I, chapter~8.}
+% rights: public domain (1776)
+% ledger: emo:why-smith-wages
+
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+& England & France & India\\
+\midrule
+Daily wage of a spinner (pence) & 6.25 & 4.66 & ---\\
+Price of a jenny (pence) & 840 & \num{1450} & ---\\
+Yearly return on buying one (per cent) & 38 & 2.5 & $-$5.2\\
+\midrule
+\multicolumn{4}{@{}l}{\emph{If one thing is changed}}\\
+Own wage, price of the other country & 13.5 & 24 & ---\\
+Wage of 3.75 pence, own price & 15 & $-$5 & ---\\
+\bottomrule
+\end{tabular}
+\end{center}
+{\small Document~3. The jenny about 1780. The table assumes that a buyer wanted a return of at least 15~per cent, and that the machine was used for about 40~per cent of the day. After the figures of Allen as given by Crafts.}
+% ledger: emo:why-jenny, emo:why-jenny-375
+
+\medskip\textbf{Document 4. A writer on trade, about 1745.} The slave trade is ``the first principle and foundation of all the rest, the mainspring of the machine which sets every wheel in motion.''
+
+{\small Malachy Postlethwayt, who wrote for the African trade; quoted by Eric Williams, \emph{Capitalism and Slavery}, 1944.}
+% rights: public domain (Postlethwayt, 18th c.)
+% ledger: emo:why-postle
+
+\medskip\textbf{Document 5. The professor again.} ``Under the present system of management, therefore, Great Britain derives nothing but loss from the dominion which she assumes over her colonies.''
+
+{\small Adam Smith, \emph{The Wealth of Nations}, 1776, book~IV, chapter~7.}
+% rights: public domain (1776)
+% ledger: emo:why-smith-colonies
+
+\begin{enumerate}
+  \item Document~1: what danger does Bentley see for a country with high wages, and what is his remedy?
+  \item Bentley was a manufacturer. How might that have shaped his argument? Who might have disagreed?
+  \item Which historian of this chapter could take document~1 as his motto? Explain.
+  \item Document~2: what good effect of high wages does Smith see? How does it weaken the claim that English labour was dear?
+  \item Document~3: in which countries was the jenny worth buying, if a buyer wanted 15~per cent?
+  \item How many days' wages of a spinner did a jenny cost in England? In France?
+  \item Look at the changed cases. Is it the wage or the price of the machine that made the larger difference for a French buyer?
+\end{enumerate}
+\begin{enumerate}[resume]
+  \item English wages stood at 3.75~pence in about 1650. What does the table then say about the jenny in 1650, and why is this a problem for Allen's explanation?
+  \item If the French machine had been used for more hours, the return would have been 18~per cent. What does this teach about the assumptions behind such a table?
+  \item The table says when it paid to \emph{use} a jenny. What must be added to explain why someone \emph{invented} one?
+  \item Document~4: what does the author claim, and for whom did he write? Why does that not prove him wrong?
+  \item Documents~4 and~5 cannot both be fully right. What exactly does each speak about? Which figures would you need to judge between them?
+  \item Take the section on slavery in the chapter. Which modern authors stand nearer to document~4, and which nearer to document~5?
+  \item Essay plan: ``Prices, ideas or power: why did sustained growth begin in Britain?'' Give three parts, one piece of evidence and one objection for each, and your own conclusion.
+\end{enumerate}
+\end{problem}

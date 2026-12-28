@@ -1,0 +1,355 @@
+% Book 9A, main region W, main theme M.
+\chapter{Chronology and calendars}\label{ch:crf:chronology-calendars}
+
+In the year 1752 the people of England went to bed on Wednesday, 2 September, and got up on Thursday, the 14th. Nobody had slept for eleven days. Parliament had taken them out of the calendar, to bring the country into line with its neighbours, who had been counting differently for up to 170 years. In the years before, a letter that left Paris on 10 September could be read in London on the 3rd, a week before it was written. Every date in an old document is a date \emph{in some calendar}, and this chapter is about finding out which.
+% ledger: crf:chr-act, crf:chr-adopt, crf:chr-calc
+
+\begin{recall}
+In the earlier volumes: a \emph{regnal year} counts the years of a ruler; the \emph{Long Count} of the Maya counts days in units of 20, 360, 7200 and \num{144000}; the Han astronomers gave the month $29\frac{43}{81}$~days; the Muslim \omterm{def:crf:chronology-calendars:era}{era} counts from the emigration of 622. The exercise on the battle of Tondibi showed that a chronicler can be right about the weekday and wrong about the month.
+\end{recall}
+% ledger: anc:tmm-units, anc:sci-calendar, med:hijra-medina, emo:wca-sadi-date
+
+\begin{chronology}{Counting time, changing the count}
+\event{\bc{720}}{In Lu a scribe notes an eclipse with the name of the day.}
+\event{\bc{45}}{First year of Julius Caesar's calendar.}
+\event{6th c.}{Dionysius the Little counts the years from the birth of Christ.}
+\event{622}{The year from which the Muslim \omterm{def:crf:chronology-calendars:era}{era} counts.}
+\event{1079}{Omar Khayyam and others reform the solar year of Persia.}
+\event{1582}{Pope Gregory XIII drops ten days.}
+\event{1752}{Britain drops eleven.}
+\event{1793}{The French Republic starts again from the year 1.}
+\event{1912}{The Chinese Republic adopts the \omterm{def:crf:chronology-calendars:types}{solar calendar}.}
+\event{1918}{Soviet Russia drops thirteen days.}
+\end{chronology}
+% ledger: crf:chr-yin, crf:chr-720, crf:chr-caesar, crf:chr-dionysius, med:hijra-medina, med:seljuk-calendar, crf:chr-gregory, crf:chr-act, crf:chr-republic, nin:cr-calendar, crf:chr-decree
+
+\section{One day, many dates}
+
+Take the day on which the Bolsheviks took power in Petrograd. Here is the same Wednesday in seven systems.
+
+\begin{center}\small
+\begin{tabular}{@{}lll@{}}
+\hline
+\textbf{Where} & \textbf{Date} & \textbf{What is counted}\\ \hline\noalign{\vskip 2pt}
+Petrograd & 25 October 1917 & years of Christ, Julian calendar\\
+London & 7 November 1917 & years of Christ, Gregorian calendar\\
+Beijing & 7 November of the year 6 & years of the Republic, Gregorian months\\
+Beijing, by the old count & day \emph{guichou}, number 50 of 60 & days, in an endless cycle\\
+Cairo & 22 Muharram 1336 & years of twelve moons since 622\\
+Addis Ababa & 28 Teqemt 1910 & Ethiopian years of thirteen months\\
+An observatory & day \num{2421540} & days since 1 January \bc{4713}\\ \hline
+\end{tabular}
+\end{center}
+% ledger: crf:chr-calc, war:ru-october, nin:cr-calendar, crf:chr-jd
+
+None of these dates is more correct than the others. The first two differ by thirteen days and use the same words, which makes them the most dangerous pair in the table. The last one is the most useful, because it has no months, no years and no leap days: it only counts.
+
+\begin{definition}[Julian day number]\label{def:crf:chronology-calendars:jdn}
+The \emph{Julian day number}\index{Julian day number} of a day is the number of days that have passed since 1~January \bc{4713} in the Julian calendar. To pass from one calendar to another, turn the date into its day number, and turn that number into a date of the other calendar.
+\end{definition}
+
+\begin{example}[How long did it last?]\label{ex:crf:chronology-calendars:interval}
+A traveller leaves Petrograd on 1~January 1917 by the Russian calendar and arrives in Paris on 1~February by the French one. The day numbers are \num{2421243} and \num{2421261}. The journey took 18~days, not~31.
+\end{example}
+% ledger: crf:chr-calc
+
+Tables and programs do such sums in no time. They cannot tell you which calendar the writer used. That is the historian's part, and most errors are made there.
+
+\section{Moon, sun, or both}
+
+The sky offers three clocks that do not fit each other. A day is a turn of the Earth. From new moon to new moon passes a little more than $29\frac12$~days. The seasons return after a little less than $365\frac14$. Twelve moons make
+\[
+12\times 29.5306 = 354.37\ \text{days},
+\]
+which is 10.9~days short of a year. Every calendar is an answer to those eleven days.
+% ledger: crf:chr-moon
+
+\begin{definition}[Lunar, solar and lunisolar calendars]\label{def:crf:chronology-calendars:types}
+A \emph{lunar calendar}\index{calendar, lunar} follows the moon only: its year is twelve moons, and its months wander through the seasons. A \emph{solar calendar}\index{calendar, solar} follows the seasons only: its months have nothing to do with the moon. A \emph{lunisolar calendar}\index{calendar, lunisolar} keeps months by the moon and years by the seasons, and puts in a thirteenth month from time to time.
+\end{definition}
+
+\begin{definition}[Intercalation]\label{def:crf:chronology-calendars:intercalation}
+\emph{Intercalation}\index{intercalation} is the insertion of an extra day or month to keep a calendar in step with the sun or the moon.
+\end{definition}
+
+The Muslim calendar is lunar: a fast that falls in summer falls in winter some sixteen years later. The Julian, the Gregorian and the Ethiopian calendars are solar. The Chinese and the Jewish calendars, and those of ancient Babylon and Athens, are lunisolar. In China the extra month carried the number of the month before it, so a document may be dated in an ``intercalary fourth month'', and a careless reader is thirty days out.
+% ledger: crf:chr-hijri, crf:chr-china, crf:chr-moon
+
+\begin{example}[Seven months in nineteen years]\label{ex:crf:chronology-calendars:metonic}
+How often is a thirteenth month needed? In nineteen years the calendar loses $19\times10.88=207$~days, which is seven moons ($7\times29.53=207$). So $19\times12+7=235$ moons make nineteen years almost exactly: 6939.69~days against 6939.60. A document dated in a thirteenth month is therefore nothing strange. One dated in a thirteenth month two years in a row is.
+\end{example}
+% ledger: crf:chr-moon
+
+\begin{measure}[From the Hijra to the common era, on the back of an envelope]
+Subtracting 622 from the year of our \omterm{def:crf:chronology-calendars:era}{era} does not give the Muslim year, because Muslim years are shorter: 33 of them make 32 of ours. In units of solar years, a Muslim year lasts $354.37/365.24=0.970$. The year $H$ begins at
+\[
+G = 0.970224\,H + 621.58 .
+\]
+Constantinople fell in the Muslim year 857. $0.970224\times857+621.58=1453.06$: the year began in January 1453. In reverse, 29~May of Caesar's calendar is 7~June of ours, or $1453.43$, and $(1453.43-621.58)/0.970224=857.38$. The part after the point, times twelve, is 4.6: we are in the fifth month. The exact date is 20~Jumada~I, the fifth month.\par\smallskip
+The formula may be a day or two out. So may the calendar itself: months began when somebody \emph{saw} the new moon, and clouds or distance could make two cities differ by a day. Convert a Muslim date with a weekday if there is one, and otherwise write ``about''.
+\end{measure}
+% ledger: crf:chr-hijri, crf:chr-calc
+
+\section{Which year is it?}
+
+The day of the year is only half of a date. Thucydides wanted to say when the war between Athens and Sparta began, and he had no number for the year.
+
+\begin{source}{A year without a number}{Thucydides, \emph{History of the Peloponnesian War} 2.2, late fifth century~BC; translated by Richard Crawley, 1874}
+% rights: public domain (Crawley died in 1893)
+The thirty years' truce which was entered into after the conquest of Euboea lasted fourteen years. In the fifteenth, in the forty-eighth year of the priestess-ship of Chrysis at Argos, in the ephorate of Aenesias at Sparta, in the last month but two of the archonship of Pythodorus at Athens, and six months after the battle of Potidaea, just at the beginning of spring, a Theban force a little over three hundred strong [\dots] made an armed entry into Plataea.
+\end{source}
+% ledger: crf:chr-thuc
+
+Three of his six clues come from a list that one city kept: priestesses, ephors, archons. Such lists were the skeleton of ancient chronology. An \omterm{def:crf:chronology-calendars:era}{era} does away with them.
+
+Kings' years, which the volume on the ancient world used for Egypt, need a list as well, and one more question: when does year~1 begin? In England it began on the day on which the ruler came to the throne, so that the seventh year of a reign can start in any month. In China the year in which an emperor died kept his name to its last day, and the new reign began on the next New Year's Day. The Yongzheng emperor's last year is therefore 1735 and the first of Qianlong 1736. If you do not know the custom, you can be a year out.
+% ledger: crf:chr-regnal
+
+\begin{definition}[Era]\label{def:crf:chronology-calendars:era}
+An \emph{era}\index{era} is a count of years from one fixed starting point, which goes on through all changes of ruler.
+\end{definition}
+
+\begin{center}\small
+\begin{tabular}{@{}p{0.33\linewidth}p{0.27\linewidth}p{0.32\linewidth}@{}}
+\hline
+\textbf{\omterm{def:crf:chronology-calendars:era}{Era}} & \textbf{Year 1 begins} & \textbf{The year 1453}\\ \hline\noalign{\vskip 2pt}
+Creation of the world, as counted at Constantinople & 1~September \bc{5509} & 6961 until 31~August, then 6962\\[2pt]
+Foundation of Rome & \bc{753} & 2206\\[2pt]
+Birth of Christ & 1~January \ad{1} & 1453\\[2pt]
+Hijra & 16~July 622 & 857 from 12~January\\ \hline
+\end{tabular}
+\end{center}
+% ledger: crf:chr-eras, crf:chr-hijri, crf:chr-dionysius, crf:chr-calc
+
+Three traps lie here.
+
+\emph{There is no year zero.} The year after 1~BC is AD~1. From the murder of Caesar in March \bc{44} to March AD~14 passed $44+14-1=57$~years. Astronomers do use a zero and call \bc{44} the year $-43$; if you take a date from their tables, add one.
+
+\emph{The year need not begin in January.} In England it began on 25~March until 1751, in Scotland on 1~January from 1600. The order to execute King Charles~I, which you met in \cref{ch:crf:reading-old-handwriting}, is dated 29~January 1648; the neighbours in Scotland and in France already called the year 1649. In Constantinople and in old Russia it began on 1~September.
+% ledger: crf:chr-act, crf:chr-scotland, emo:eng-warrant, crf:chr-eras, emo:rus-calendar
+
+\emph{An \omterm{def:crf:chronology-calendars:era}{era} is also a statement.} The French Convention decided in October 1793 that history began anew on 22~September 1792, the first day of the Republic. Months had thirty days and names from the weather, weeks had ten days, and Sunday was gone. Napoleon gave it up from 1~January 1806. In China each emperor named his years. When Sun Yat-sen proclaimed the \omterm{def:crf:chronology-calendars:types}{solar calendar} in January 1912 he did not name the last emperor's year: he called the old year 4609, counted from the legendary Yellow Emperor, and the new one the first of the Republic. The Soviet government in 1929 abolished the common day of rest: in the commonest form people worked four days and rested on the fifth, in turns, so that the machines never stopped and Sunday lost its hold. By 1931 it had turned out that machines need rest too, and a week of six days with a common day off took its place. Sunday came back only in June 1940, by a decree that also made it a crime to leave one's job.
+% ledger: crf:chr-republic, crf:chr-sun, crf:chr-china, crf:chr-nepre, crf:chr-1940
+
+\omphoto{images/book9/crf-chronology-calendars-debucourt.jpg}{0.45\linewidth}{A calendar of the French Republic, engraved by Philibert-Louis Debucourt. The months have three weeks of ten days.}{Wikimedia Commons, public domain}
+\omphoto{images/book9/crf-chronology-calendars-concordance.jpg}{0.6\linewidth}{A printer's table to convert dates of the Republic into Gregorian ones, for 25 years. Contemporaries needed it as much as historians.}{Wikimedia Commons, CC0}
+
+\begin{example}[Two scribes, one receipt]\label{ex:crf:chronology-calendars:papyrus}
+In the first years of Arab rule in Egypt a commander took 65~sheep for his men and gave a receipt. The Greek scribe dated it ``30~Pharmouthi, first indiction''. Pharmouthi is an Egyptian month, and its 30th day is 25~April. The \emph{indiction} is a year of taxes from September to August, numbered from 1 to 15 and then from 1 again: the first could be 627--628, 642--643 or 657--658. So the Greek gives the day and leaves the year open. The Arab scribe wrote ``in the month Jumada~I of the year twenty-two''. The year~22 began in November 642, and its fifth month ran from the end of March to the end of April 643. The Arabic gives the year and leaves the day open. Together they leave a single day: 25~April 643.
+\end{example}
+% ledger: crf:chr-perf, med:perf558
+
+\omphoto{images/book4/med-arab-conquests-perf558.jpg}{0.62\linewidth}{The receipt for 65 sheep, papyrus PERF 558. Above, the Greek; below, the Arabic. Each half has its own calendar. Austrian National Library, Vienna.}{Wikimedia Commons, public domain}
+% ledger: med:perf558, crf:chr-perf
+
+\begin{example}[9 Thermidor, year II]\label{ex:crf:chronology-calendars:thermidor}
+On this day Robespierre fell. The months are Vendémiaire, Brumaire, Frimaire, Nivôse, Pluviôse, Ventôse, Germinal, Floréal, Prairial, Messidor, Thermidor, Fructidor. Year~I began on 22~September 1792 and had 365~days, so year~II began on 22~September 1793. Ten full months of thirty days and eight more days had passed: 308~days. From 22~September to the end of the year there are 100~days after the first, which brings us to 31~December; the remaining 208 bring us to the 208th day of 1794: 27~July.
+\end{example}
+% ledger: nin:thermidor, crf:chr-republic, crf:chr-calc
+
+\section{Eleven days}
+
+Caesar's year has $365\frac14$~days, which is eleven minutes too long. In 128~years this makes a day. When the bishops met at Nicaea in 325, day and night were equal on 21~March; by 1582 that point had slipped to 11~March, and Easter with it. Pope Gregory~XIII dropped ten days: after Thursday, 4~October 1582, came Friday, the 15th. To stop the drift, three leap days in 400~years are left out: 1700, 1800 and 1900 were no leap years, 2000 was.
+% ledger: crf:chr-caesar, crf:chr-gregory, crf:chr-calc
+
+Spain, Portugal and part of Italy changed on the day, France in December, the Catholic states of Germany the next year. Protestant and Orthodox governments would not take their calendar from a pope. The Protestant states of Germany held out until 1700, Britain until 1752, Russia until 1918. In between, the two halves of Europe were ten and then more days apart, as the chart shows.
+% ledger: crf:chr-adopt, crf:chr-decree
+
+\begin{omchart}{How many days the Gregorian calendar is ahead of the Julian one. The gap grows by a day in every century year that is a leap year for Caesar and not for Gregory.}{calculation for this book}
+\begin{tikzpicture}
+\begin{axis}[omrecord, width=0.86\linewidth, height=0.36\linewidth, xmin=1500, xmax=2100, ymin=8.5, ymax=15.2, xtick={1500,1600,1700,1800,1900,2000,2100}, xticklabel style={/pgf/number format/1000 sep=}, ytick={9,10,11,12,13,14}, xlabel={year}, ylabel={days}]
+\addplot[omDef, very thick] table[x=year,y=days]{figdata/craft/05-chronology-calendars/out/gap.csv};
+\addplot[only marks, mark=*, omThm, mark size=2pt] table[x=year,y=days]{figdata/craft/05-chronology-calendars/out/marks.csv};
+\node[font=\footnotesize, anchor=north] at (axis cs:1582,9.8) {Rome, Spain 1582};
+\node[font=\footnotesize, anchor=south east] at (axis cs:1699,11.1) {Protestant Germany 1700};
+\node[font=\footnotesize, anchor=north west] at (axis cs:1752,10.8) {Britain 1752};
+\node[font=\footnotesize, anchor=north west] at (axis cs:1918,12.8) {Russia 1918};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: crf:chr-adopt, crf:chr-gregory, crf:chr-decree
+
+\begin{definition}[Old Style and New Style]\label{def:crf:chronology-calendars:styles}
+\emph{Old Style}\index{Old Style} (O.S.) marks a date of the Julian calendar from the time after 1582, \emph{New Style}\index{New Style} (N.S.) a Gregorian one. In English history Old Style may also mean that the year is counted from 25~March.
+\end{definition}
+
+\begin{source}{How to lose eleven days by law}{Calendar (\omterm{def:crf:chronology-calendars:styles}{New Style}) Act, 24 George II, chapter 23, sections 1 and 2, passed by the British Parliament in 1751}
+% rights: public domain (statute of 1751)
+[\dots] the said Supputation, according to which the Year of our Lord beginneth on the 25th Day of March, shall not be made use of from and after the last Day of December 1751 [\dots] and that the natural Day next immediately following the said 2nd Day of September, shall be called, reckoned and accounted to be the 14th Day of September, omitting for that Time only the 11 intermediate nominal Days of the common Calendar.
+\end{source}
+% ledger: crf:chr-act
+
+``Nominal'' is the word that matters. The law took away eleven names, not eleven days. It then spends page after page on what hangs on names: fairs, rents, the opening of common pastures, the coming of age.
+
+\begin{method}[Giving a date from an old document]\label{met:crf:chronology-calendars:dates}
+(1)~Copy the date as it stands, with its \omterm{def:crf:chronology-calendars:era}{era}, its calendar and its weekday. (2)~Ask where and by whom it was written, and which calendar was in force there. A merchant or a diplomat may use that of his partner, or both: 5/15~November. (3)~Convert through the day number. (4)~Check with a second element of the document: weekday, feast, moon, year of the ruler. (5)~Print the converted date, and the original in brackets or in a note: ``8~February 1649 (29~January 1648~O.S.)''. (6)~In one work use one calendar, and say which.
+\end{method}
+
+\begin{example}[Landed before he sailed?]\label{ex:crf:chronology-calendars:torbay}
+William of Orange went on board in Holland and landed at Torbay in England on 5~November 1688. Dutch papers put the landing on 15~November. In the seventeenth century the gap is ten days: both are right. So a Dutch letter that sees the fleet still at anchor on 10~November does not contradict an English one that sees it land on the 5th.
+\end{example}
+% ledger: emo:eng-invasion, crf:chr-calc
+
+\begin{evidence}[Did the English riot for their eleven days?]
+Generations of schoolbooks told that in 1752 mobs marched through English towns shouting ``Give us our eleven days!'' Historians repeated it, and some named the towns. In the 1990s Robert Poole went through the papers of the time to find them. What he found is summed up by his colleague Penelope Corfield, who had believed the story herself: grumbling, and no riots. The slogan comes from a picture. In 1755 William Hogarth painted a comic election dinner, and on a placard lying on the floor one can read the demand. In the nineteenth century the placard became a cry, and the cry a crowd. The picture is good evidence that the calendar was a matter of party politics. For riots one needs a magistrate, a newspaper or a prisoner.
+\end{evidence}
+% ledger: crf:chr-riots
+
+\section{Counts that nobody breaks}
+
+Months and years are changed by popes, parliaments and conquerors. Some counts run on through all reforms. One is the week: in 1582 Friday followed Thursday, in 1752 Thursday followed Wednesday. The Maya counted single days.
+% ledger: crf:chr-act, crf:chr-calc, crf:chr-china
+
+\begin{example}[A date from Tonina]\label{ex:crf:chronology-calendars:maya}
+One of the last dates that a Maya city carved in stone is 10.4.0.0.0, at Tonina. In days:
+\[
+10\times\num{144000}+4\times\num{7200}=\num{1468800}.
+\]
+The zero of the Long Count is 11~August \bc{3114} by our calendar carried back, day number \num{584283}. The sum is \num{2053083}, which is 18~January 909. The arithmetic is exact. The zero is not: it was found by comparing Maya dates with those that Spaniards and Maya wrote down side by side in the sixteenth century, and some scholars put it two days later. Such an uncertainty shifts all dates together and leaves the distances between them alone.
+\end{example}
+% ledger: med:mt-lastdates, med:mt-units, crf:chr-maya, anc:tmm-convert
+
+China's count is older, and it is still in use.
+% ledger: crf:chr-china
+
+\begin{definition}[Sexagenary cycle]\label{def:crf:chronology-calendars:cycle}
+The \emph{sexagenary cycle}\index{sexagenary cycle} names days, months and years by pairs of signs, one from a row of ten and one from a row of twelve. Both rows move on by one each time, so that the same pair returns after sixty steps.
+\end{definition}
+
+The ten are \emph{jia, yi, bing, ding, wu, ji, geng, xin, ren, gui}; the twelve are \emph{zi, chou, yin, mao, chen, si, wu, wei, shen, you, xu, hai}. Day~1 is \emph{jiazi}, day~2 \emph{yichou}, day~11 \emph{jiaxu}, day~60 \emph{guihai}. For day number $N$ of the pair, take the remainders of $N$ by 10 and by 12. If $J$ is the \omterm{def:crf:chronology-calendars:jdn}{Julian day number}, $N$ is the remainder of $J-11$ by 60, plus one.
+% ledger: crf:chr-china, anc:cycle
+
+\begin{measure}[Has a day been lost in 2600 years?]
+The chronicle of the state of Lu, the \emph{Spring and Autumn Annals}, says for the third year of Duke Yin: ``Second month, \emph{jisi}, the sun was eclipsed'' (\omourtranslation{}).
+
+\emph{Ji} is sixth of ten, \emph{si} is sixth of twelve: \emph{jisi} is day~6. The third year of Duke Yin is \bc{720}. The astronomers' tables have an eclipse on 22~February of that year ($-719$ in their count). It was total far to the south-east, over the sea; in Lu, by our calculation, the sun rose and was soon covered to about four tenths. The day number is \num{1458496}. $\num{1458496}-11=\num{1458485}$; divided by 60 the remainder is 5; plus one makes 6. That is \emph{jisi}.\par\smallskip
+A wrong guess would fit once in sixty times. (A partial eclipse near sunrise is easily missed. Somebody was looking.) The scribe, the count and the moon agree. In the count of days as we have it, no day has been lost or doubled since.
+\end{measure}
+% ledger: crf:chr-yin, crf:chr-720, crf:chr-720-lu
+
+Such redundancy, a day given twice in two independent ways, is the best friend of the historian. A date alone can be wrong and nobody will notice. A date with a weekday or a day sign checks itself.
+
+\begin{method}[The weekday test]\label{met:crf:chronology-calendars:weekday}
+Divide the \omterm{def:crf:chronology-calendars:jdn}{Julian day number} by seven. Remainder 0 is Monday, 1 is Tuesday, and so on to 6, Sunday. Then compare with the weekday in the document. (1)~Agreement: a wrong date would pass in one case of seven, so the date is supported, not proved. (2)~Disagreement: try the other calendar, then the other beginning of the year, then a slip of one day or one month. (3)~If nothing fits, the writer was careless, the copy is corrupt, or somebody made the date up later.
+\end{method}
+% ledger: crf:chr-jd, crf:chr-calc
+
+\begin{example}[An invented letter]\label{ex:crf:chronology-calendars:forged}
+A dealer offers a letter dated ``London, Monday, 11~September 1752'' (invented for this chapter). There was no such day in London. A French writer in Paris could have written that date, and 11~September was indeed a Monday there. For a Londoner it is impossible. This is how forgers fall: they take the weekday from a modern table, and the table does not know the act of 1751.
+\end{example}
+% ledger: crf:chr-act, crf:chr-calc
+
+\section{How do we know?}
+
+How can one give a year to a king of Assyria? The scribes had no \omterm{def:crf:chronology-calendars:era}{era}. Each year bore the name of a high official, and lists of these names were kept. In the 1860s Henry Rawlinson found such lists among the tablets of Nineveh in the British Museum. They give a chain of years without a hook. This is a stretch of it:
+
+\begin{source}{Names of years}{Assyrian list of officials, clay tablets from Nineveh; translated by George Smith, \emph{The Assyrian Eponym Canon}, 1875 (shortened; Smith's spelling of the names)}
+% rights: public domain (Smith died in 1876)
+Esdu-sarabe, governor of Gozan: revolt in city of Assur, in month Sivan, sun was eclipsed.\\
+Dabu-bel, governor of Amida: revolt in city of Assur.\\
+Nabu-kin-uzur, governor of Nineveh: revolt in city of Arbaha. [\dots]\\
+Nergal-nazir, governor of Nisibin: revolt in the city of Calah.\\
+Nabu-bel-uzur, governor of Arbaha: in the month Iyyar, 13th day, Tiglath-Pileser the throne ascended.
+\end{source}
+% ledger: crf:chr-limmu
+
+\emph{The hook.} One eclipse of the sun is worth more than all the names, for the astronomers can say when it took place. The list has 18~steps from the year of the eclipse to the year in which Tiglath-Pileser became king. Find the eclipse, and every name in the chain has a date.
+
+\emph{Two candidates.} Rawlinson proposed the eclipse of 15~June \bc{763}. The French scholar Jules Oppert objected in 1868. The Books of Kings in the Bible give reigns that add up to a longer time than the Assyrian names. They also mention a King Pul of Assyria, who took tribute from Menahem of Israel (2~Kings 15:19), and no list knew a Pul. Oppert chose the eclipse of 13~June \bc{809}. The lists, he said, break off just before Tiglath-Pileser: Pul reigned there, and 47~years without officials are missing.
+% ledger: crf:chr-910, crf:chr-oppert, crf:chr-gap, crf:chr-pul
+
+\emph{The test.} Both days fit the month of Sivan, so something else had to decide.
+\begin{itemize}
+\item \emph{The careers.} The offices follow each other in the lists in a fixed order, and George Smith found that the order runs on across the supposed gap: after the governor of Nisibin comes the governor of Arbaha, as usual. He also looked for men who appear on both sides. The officer Vul-bel-ukin, as one copy spells him, gave his name to 748 and again to \bc{738}. With 47~years put in between, he would have been in high office for 57~years.
+\item \emph{The silence.} No inscription mentions the 47~years. This is an \omterm{def:crf:facts-sources-inference:silence}{argument from silence}, and Smith gave it last.
+\item \emph{The sky.} The eclipse of 763 was total, on a path just north of Assyria. That of 809 left a ring of sun uncovered, even at its best place, far to the north on the latitude of Kiev.
+\item \emph{The missing king.} Tiglath-Pileser's own annals say that he took tribute from Menahem. The list of kings of Babylon, handed down by the Greek astronomer Ptolemy, has a Porus at the time when Tiglath-Pileser ruled there. Pul was not a lost king. He was the same man under his Babylonian name.
+\end{itemize}
+% ledger: crf:chr-gap, crf:chr-airy, crf:chr-nasa809, crf:chr-pul
+
+\emph{The result.} With 763 as the hook, the lists date each year back to \bc{910}, and the Assyrian reigns in the volume on the ancient world hang on this one line. Oppert was wrong about the gap. But he had asked the right question, and the search for Pul helped to join the Assyrian, the Babylonian and the biblical lists into one chronology.
+% ledger: crf:chr-910
+
+\begin{omfigure}{One observed eclipse dates a chain of names. Marks: years of the list, \bc{763} to \bc{745}.}
+\begin{tikzpicture}[x=0.6cm, font=\footnotesize]
+\draw[thick] (-0.6,0) -- (18.6,0);
+\foreach \i in {0,...,18} \draw (\i,-0.12) -- (\i,0.12);
+\fill[omThm] (0,0) circle (3pt);
+\fill[omDef] (17,0) circle (2.4pt);
+\fill[omDef] (18,0) circle (2.4pt);
+\node[above, align=center] at (0.6,0.2) {eclipse\\ \bc{763}};
+\node[above, align=center] at (4,0.2) {pestilence\\ $763-4=759$};
+\node[above, align=right] at (15.4,0.2) {revolt at Calah\\ $763-17=746$};
+\node[below, align=center] at (16.6,-0.2) {Tiglath-Pileser king\\ $763-18=745$};
+\node[below, align=center] at (5,-0.2) {each stroke: the name of one official};
+\end{tikzpicture}
+\end{omfigure}
+% ledger: crf:chr-limmu
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:crf:chronology-calendars:styles}
+(a)~Isaac Newton was born on 25~December 1642~O.S. What was the date in Paris? (b)~A Russian newspaper is dated 18~February 1917. Give the date in \omterm{def:crf:chronology-calendars:styles}{New Style}. (c)~How many days did September 1752 have in England? And how many had the year 1751, which ran from 25~March to 31~December? (d)~In which year will the gap between the two calendars grow to 14~days?
+\end{exercise}
+% ledger: emo:sci-lives
+
+\begin{exercise}[$\star$]\label{exo:crf:chronology-calendars:hijri}
+Use $G=0.970224\,H+621.58$. (a)~When did the Muslim years 656 (the Mongols take Baghdad) and 1412 begin? Give the year and the season. (b)~Into which Muslim year falls 1~January 2000? (c)~A pilgrim says that he has fasted in Ramadan for 33~years and that ``Ramadan has gone once round the seasons''. Check.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:crf:chronology-calendars:zero}
+(a)~Augustus was born in September \bc{63} and died in August AD~14. How old was he? (b)~An astronomer's table gives an eclipse in the year $-584$. Which year BC is this? (c)~A temple was dedicated in \bc{20}. In which year was it 2000~years old? (d)~Why did many people celebrate a new millennium one year before a careful chronologist would have done so?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:chronology-calendars:olympiad}
+The Greeks counted by Olympiads of four years; the first began in July \bc{776}. For the second half of a year $B$~BC, compute $777-B$, divide by four, and count a started Olympiad as full. (a)~An eclipse of the moon frightened the Athenian army before Syracuse on 27~August \bc{413}. In which year of which Olympiad? (b)~Thucydides gives six clues for the attack on Plataea in the spring of \bc{431}. Which of them could a reader in Argos use, and which a reader in Egypt? (c)~What does an Olympiad offer that the list of archons does not?
+\end{exercise}
+% ledger: crf:chr-olymp
+
+\begin{exercise}[$\star\star$]\label{exo:crf:chronology-calendars:cycle}
+The \emph{Spring and Autumn Annals} go on after the eclipse of day \emph{jisi} (6): ``Third month, \emph{gengxu}, the king of Heaven died. Fourth month, \emph{xinmao}, the lady Jun died'' (\omourtranslation{}). (a)~Find the numbers of the two days in the cycle of sixty. (b)~How many days lie between the eclipse and the king's death, and between the two deaths? (c)~An eclipse of the sun can only happen at new moon, the first day of a month. Months have 29 or 30~days. Do the two days fall in the months that the chronicle gives? (d)~Give the dates in the Julian calendar. (e)~The oldest commentary, the \emph{Zuo}, says that the king really died on \emph{renxu}. The message to Lu named \emph{gengxu}, and so the scribe wrote that. (\emph{Ren} is ninth of ten, \emph{xu} eleventh of twelve.) Find the day. Can the calendar decide between the two?
+\end{exercise}
+% ledger: crf:chr-yin, crf:chr-zuo
+
+\begin{exercise}[$\star\star$]\label{exo:crf:chronology-calendars:weekday}
+Test these date lines, all invented, with the weekday. Known: 1~January 1900 (Gregorian) was a Monday. (a)~``Berlin, Thursday, 1~March 1900.'' (b)~``Saint Petersburg, Thursday, 1~March 1900.'' (c)~``Moscow, Monday, 5~February 1918.'' (d)~What if a letter passes?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:crf:chronology-calendars:undated}
+An invented letter from an invented kingdom, which uses the Gregorian calendar: ``Yesterday, the feast of Saint John, we danced till late, for being Sunday nobody had to rise for work, and today my head aches. [\dots] In this seventh year of our Queen's reign prices are worse than ever.'' The feast of Saint John is 24~June. The Queen came to the throne on 3~February 1758. (a)~24~June was a Saturday in 1758. In which years up to 1775 was it a Sunday? (b)~Date the letter to the day. (c)~The letter calls it the ``seventh year''. What if this country counted the first year of a reign only from the next New Year's Day? (d)~What else in the letter could be tested, and where?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:crf:chronology-calendars:power}
+Compare four reforms: 1582, 1793, 1912 and 1929 (with the six-day week that followed it). (a)~For each, who decided, and what was the stated or evident aim? (b)~Which made a calendar agree better with the sky, which with the neighbours, and which with a political idea? (c)~Two of them failed. What did these two have in common that the others lacked? (d)~Which sources would show what people really did on Sundays?
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Six date lines]\label{pb:crf:chronology-calendars:documents}
+Texts A to E are real; F is invented.
+\begin{description}
+\item[A] Order slip of the imperial workshops in Beijing: ``10th day of the 4th month, first year of Qianlong''. The goods were handed out on the 11th day of the 6th month. The editors convert: 20~May and 19~July 1736. % ledger: crf:chr-ticket
+\item[B] The British act on the calendar, section~6: nothing in this act shall ``accelerate or anticipate the Time of Payment of any Rent or Rents, Annuity or Annuities, or Sum or Sums of Money whatsoever''. % ledger: crf:chr-act
+\item[C] Treaty of peace between Italy and Ethiopia, translated from the French: ``The treaty concluded at Uccialli on 25~Miazia 1881 (corresponding to 2~May 1889) is and remains definitively annulled [\dots]. Italy recognises the absolute independence, without reserve, of the Ethiopian Empire [\dots]. Done at Addis Ababa, 17~Teqemt 1889 (corresponding to 26~October 1896)'' (\omourtranslation{}). % ledger: crf:chr-addis
+\item[D] Telegram of Sun Yat-sen, 2~January 1912: ``The Chinese Republic changes to the \omterm{def:crf:chronology-calendars:types}{solar calendar}. The 13th day of the 11th month of the year 4609 of the \omterm{def:crf:chronology-calendars:era}{era} of the Yellow Emperor is New Year's Day of the first year of the Chinese Republic'' (\omourtranslation{}). % ledger: crf:chr-sun
+\item[E] Decree of the Soviet government, 1918, shortened: ``(1)~The first day after January~31, this year, shall be reckoned, not as February~1, but as February~14.'' Debts due by the old calendar between 14~February and 1~July are due, ``given the agreement of both sides'', 13~days later; debts due from 1~July on are due ``on the same dates also under the new calendar''. Whoever is paid by the month receives for February the ``monthly pay minus thirteen thirtieths of it''. Until 1~July the old date is to be added in brackets. % ledger: crf:chr-decree
+\item[F] ``Norwich, Thursday, 7~September 1752. The mob has broken the windows of the town hall and cries for its eleven days. God knows what will happen on the 14th.''
+\end{description}
+\begin{enumerate}
+\item Name for A, C, D and E the kind of calendar (lunar, solar, lunisolar) and what the years are counted from.
+\item How many days passed between the two dates of A? How long, then, were the fourth and the fifth month together? Is this possible?
+\item Show without a table that the two days of A had the same sign in the cycle of sixty.
+\item The Ethiopian year has twelve months of 30~days and five extra days, six before a leap year. Miazia is the 8th month, Teqemt the 2nd. Count the days from 25~Miazia 1881 to 17~Teqemt 1889, if two of the years between had six extra days. Compare with the interval between the two dates in brackets.
+\item Why does C give every date twice? What would it have meant to give only one, and whose?
+\item According to D, in which year BC did the first year of the Yellow Emperor begin?
+\item What date by the emperor's reign would an official have written on that day before the revolution? (The last reign, Xuantong, counted 1909 as its first year.) Why did the telegram not mention it?
+\item Which day of the week was ``January~31'' in E, and which the ``February~14'' that followed?
+\item By E, a clerk with 90~roubles a month worked for how many days in February 1918, and what did he get? Did he gain or lose, compared with a normal February?
+\item By E, a debt was due on 25~June 1918 of the old calendar, another on 1~July. When was each due in the new one? Who gained by the second rule?
+\item By B, when had an English tenant to pay a rent that was due on 29~September 1752? Compare the British rule with the Russian one.
+\item What does B say about the story that people were robbed of eleven days' money?
+\item Find in F everything that cannot be right.
+\item Is F, if it were found in an old collection, worthless to historians? Of what would it be a source?
+\item \emph{Essay plan.} ``A calendar is a tool for counting days; everything else about it is politics.'' Discuss with at least five of the texts and cases of this chapter.
+\end{enumerate}
+\end{problem}

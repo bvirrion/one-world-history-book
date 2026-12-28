@@ -1,0 +1,112 @@
+% Solutions of Book 9C, chapter 22. Ledger: sources/ledger/book9C.md
+\section*{Chapter \ref{ch:crf:sampling-statistics-text-data} --- Sampling, statistics and text as data}
+
+\begin{solution}{exo:crf:sampling-statistics-text-data:share}
+\textbf{1.} $100/400=25$~per cent. \omterm{def:crf:scientific-dating:error}{Standard error} $\sqrt{0.25\times0.75/400}=0.0217$, about 2.2~points.
+
+\textbf{2.} Two \omterm{def:crf:scientific-dating:error}{standard errors} on each side: from about 20.7 to 29.3~per cent.
+
+\textbf{3.} Four times as many, 1600. (These would be more than a sixth of the register, so the true error would be a little smaller still.)
+
+\textbf{4.} The formula assumes that chance chose. Here the clerk's calendar did: every burial after 1743 had no chance at all. If there was an epidemic of small children in 1742, the share is that of the epidemic. A sample of three years may be a good study of three years; it is none of the register.
+\end{solution} % no-ledger: invented
+
+\begin{solution}{exo:crf:sampling-statistics-text-data:missing}
+\textbf{(a)} Those who could not write, those without a family that kept papers, those whose letters caused shame. Probably the war looks better mannered, and the soldiers better educated.
+
+\textbf{(b)} Those too short to be taken, and men with better things to do than enlist. The first makes the average too tall, the second may make it too small: a \omterm{def:crf:prices-wages-living-standards:truncated}{truncated sample} with a second fault.
+
+\textbf{(c)} Everyone without an account. The past looks richer and more orderly.
+
+\textbf{(d)} Families that had died out or had fled elsewhere, and those who had stayed at home. Families with no survivor report no dead, so the deaths come out too low; but the camps may hold the hardest hit, which pushes the other way.
+
+\textbf{(e)} Papers without surviving copies, papers in small languages, and often those still under copyright. Mostly different: more capital city, less village.
+\end{solution} % no-ledger: reasoning
+
+\begin{solution}{exo:crf:sampling-statistics-text-data:people}
+\textbf{1.} Ireland $12/401=29.9$ in 1000; Israel $14/1060=13.2$; United States $10/1322=7.6$.
+
+\textbf{2.} $\sqrt{12}=3.5$ words, or 8.6 in 1000; $\sqrt{14}=3.7$, or 3.5; $\sqrt{10}=3.2$, or 2.4. Ireland lies 16.7 above Israel. Independent errors add up as squares: $\sqrt{8.6^2+3.5^2}=9.3$, so the gap is 1.8 \omterm{def:crf:scientific-dating:error}{standard errors}, suggestive but not certain. Against the United States it is $22.3/8.9=2.5$, hard to put down to chance. Israel and the United States differ by $5.6/4.2=1.3$: nothing can be said.
+
+\textbf{3.} No. In the first case it is a nation with a will, in the second some persons. Print all 36 passages with ten words on each side, sort them by hand, and count again. With so few there is no need of a sample. % ledger: crf:decl-count
+\end{solution}
+
+\begin{solution}{exo:crf:sampling-statistics-text-data:napoleon}
+\textbf{1.} $\num{439000}/500=878$ men.
+
+\textbf{2.} $\sqrt{878}=29.6$ men in the sample, times 500: about \num{14800}. So \num{439000} is known to within some \num{30000}, 95 times in 100.
+
+\textbf{3.} Not returned: \num{706000} less \num{350000} or \num{300000}, that is \num{356000} to \num{406000}. With the known dead: \num{795000} to \num{845000}. The usual figure for Houdaille, \num{900000} to one million, is higher; he must have added other losses, or raised his figures for registers that are missing. One would have to look this up in his article.
+
+\textbf{4.} The doubt about the missing (\num{50000}, and more if the guess behind it is wrong) is larger than the error of the sample. A sample of one in 100 would bring the \num{14800} down to about \num{6600} and leave the missing as they are. Better: draw some hundred of the missing by lot and look for them in the marriage and death registers of their home villages. % ledger: nin:houdaille
+\end{solution}
+
+\begin{solution}{exo:crf:sampling-statistics-text-data:letters}
+\textbf{1.} $\sqrt{0.2\times0.8/429}=0.019$, 1.9~points; so 16 to 24 in 100.
+
+\textbf{2.} Each letter writer has a chance of 0.99 of \emph{not} being such a man; for all 429 it is $0.99^{429}=0.013$, about one in 75. So, if the sample were random, a share of 1~per cent or more would be unlikely. Zero in the sample does not mean zero in the army: a share of one in a thousand would pass unseen two times in three.
+
+\textbf{3.} The soldier had to write; the letter had to be kept by a family for generations and given to an \omterm{def:crf:archives-libraries:archive}{archive} or a printer; the historian had to choose the collection. Officers and slave-owning families pass more easily through all three.
+
+\textbf{4.} First reading: they had no opinion, or the matter was not on their minds. Second: they took it so much for granted that there was nothing to say. The silence does not choose. One would look for occasions on which the subject had to come up, such as the news of the Emancipation Proclamation, and count again there. % ledger: nin:cw-soldiers
+\end{solution}
+
+\begin{solution}{exo:crf:sampling-statistics-text-data:brazil}
+\textbf{1.} Averages 15.2 and 2.90. Sum of products 15.46, of squares 98.56 and 2.452. \[r=15.46/\sqrt{98.56\times2.452}=0.994.\]
+
+\textbf{2.} No. Both series grow in every decade. Any two things that grow steadily will show a \omterm{def:crf:sampling-statistics-text-data:correlation}{correlation} near 1.
+
+\textbf{3.} Compare changes, not levels, and by the year: did Swedish output rise faster in the years when Brazil grew faster? And look for a path: trade, ships, letters, prices. (Taking the four changes from decade to decade, one still finds 0.99 here, for both grew faster after 1890. Four points prove nothing.)
+
+\textbf{4.} With five points that rise anyway there is almost no way to get a low $r$. Hundreds of districts could have come out in any way at all, and there the common trend has been removed, because all are measured on the same day. % ledger: crf:st-madd, crf:st-calc
+\end{solution}
+
+\begin{solution}{exo:crf:sampling-statistics-text-data:ocr}
+\textbf{1.} $1500/60=25$ times.
+
+\textbf{2.} Printed words: $60/0.65=92$ and $1500/0.95=1579$. Per page: $92/2000=0.046$ and $1579/\num{40000}=0.039$. A page of 1890 has twice as many words, so for the same amount of text the second figure is halved: 0.020 against 0.046. The word has become rarer, at 43~per cent of its old frequency. A naive search showed a rise of 25 times.
+
+\textbf{3.} Draw some hundred pages at random from each year, read them with your own eyes, mark every \emph{cholera} and see how many the search had found.
+
+\textbf{4.} $0.98^{10}=0.82$, if the errors are independent. (They are not quite: a dirty page spoils many letters at once.)
+\end{solution} % no-ledger: invented
+
+\begin{solution}{exo:crf:sampling-statistics-text-data:invent}
+\textbf{1.} The \omterm{def:crf:sampling-statistics-text-data:fallacy}{ecological fallacy}. North: 20 of 100 families Protestant; 10 of them and 48 of the 80 Catholic families send children to school (50 and 60~per cent), 58 in all. South: 80 of 100 Protestant; 60 of them and 17 of the 20 Catholic families (75 and 85~per cent), 77 in all. The district with more Protestants has more pupils, and in both districts Catholic families send theirs more often.
+
+\textbf{2.} Towns, where schools were near; wealth; a prince who had founded schools in lands that also changed their faith; short distances in a plain; trades that needed writing.
+
+\textbf{3.} A list with the faith and the schooling of each child or each bridegroom: school visitations, or marriage registers with signatures. Count signatures by faith inside each district. For a share near one half, $\sqrt{0.25/n}=0.02$ gives $n=625$ for each faith.
+\end{solution} % no-ledger: invented
+
+\begin{solution}{pb:crf:sampling-statistics-text-data:publius}
+\textbf{1.} Both men and their friends: the essays had become famous, and the two had ended in opposite parties. Hamilton was dead in 1807 and could not be asked. Madison was in office, as secretary of state and then president; a public quarrel over a dead man's claim could have done him harm. Paul Ford answered that Madison's friends fought other quarrels for him in the newspapers in these very years. The silence stays a weak argument, but not an empty one. % ledger: crf:fed-quarrel, crf:fed-friends
+
+\textbf{2.} Both had worked for the same cause, knew the same authors and had agreed on what to say. A shared idea therefore does not point to one of them. For two strangers it would be stronger, though both might still have read the same book.
+
+\textbf{3.} Nobody chooses them on purpose, they occur in texts on any subject, and they are frequent enough to be counted. \emph{Army} tells what the essay is about. That depends on the plan of the series, not on the man.
+
+\textbf{4.} Hamilton $374/113.185=3.30$ in 1000; Madison $7/38.849=0.18$; disputed $3/24.133=0.12$.
+
+\textbf{5.} From Hamilton $24.133\times3.30=79.7$, about 80; from Madison $24.133\times0.18=4.3$.
+
+\textbf{6.} From 80: $(79.7-3)/\sqrt{79.7}=8.6$ \omterm{def:crf:scientific-dating:error}{standard errors}. From 4.3: $(4.3-3)/\sqrt{4.3}=0.6$. The count is what Madison would give; for Hamilton it is out of reach.
+
+\textbf{7.} Three groups in the order of the series. Hamilton's essays spread from 1.0 (number~25) to 7.5; Madison's lie between 0 and 1.2, most at zero; the disputed ones between 0 and 1.0. Numbers 50 and 54 come nearest to Hamilton: with one and two \emph{upon} they reach the bottom of his range, but Madison too has such essays.
+
+\textbf{8.} $2.044\times3.30=6.7$. A count that is 6.7 on average gives zero about once in a thousand times. Not impossible, but no Hamilton essay of the 51 has it. One word on one essay is still a thin thread.
+
+\textbf{9.} A second witness that cannot have learnt from the first. Hamilton writes \emph{while} (36 to 1), Madison \emph{whilst} (12 to 0), and the disputed essays have 9 and 0. From Madison one expects $24.133\times12/38.849=7.5$; from Hamilton 7.7 \emph{while}. This points the same way as \emph{upon}.
+
+\textbf{10.} Yes, a little: ten to twenty words an essay. If he put in his own habits he would have added \emph{upon} to Madison's essays, making them look more like his. Without him the difference would be greater, so the result stands. Only if he had \emph{removed} his \emph{upon} from these twelve, and from no others, would it fall.
+
+\textbf{11.} Compare a few essays, one from each group, word by word with pictures of the pages of 1788, for the four words above all. An editor may have changed \emph{whilst} to \emph{while}, or \emph{upon} to \emph{on}.
+
+\textbf{12.} Because the 51 and 14 known essays show the habit, whatever its cause. The argument goes from known texts to unknown ones. A guess at the reason adds nothing, and if it is false it does no harm.
+
+\textbf{13.} It would show whose hand wrote the sentences. It would not show whose ideas they were, or who had the plan. ``Author'' has more than one meaning.
+
+\textbf{14.} It asked other questions: single essays, with many features and other rules of decision. A single essay of 2000 words has few of any word, so chance weighs more than in the twelve together. The edition might print: ``claimed by both; Mosteller and Wallace give it to Madison with some doubt, a study of 2013 to Hamilton''. % ledger: crf:fed-mw
+
+\textbf{15.} \emph{Part 1, what counting did settle.} The twelve essays after a century and a half of quarrel: a habit that nobody watched, known texts to compare with, a difference of 18 to 1. Ford and Bourne could read as well as anyone and could not agree. \emph{Part 2, where counting misleads.} The unemployed of the German districts; the Korean ``right on our side''; India's sentence that no search finds; Sulivan's ``Eed Sea''. In each the number is exact and the conclusion is not. \emph{Part 3, how they work together.} Reading finds the question and says what a word means; counting tests whether an impression holds in all the texts and how large chance is; reading again looks at the odd cases (numbers 50, 54 and 55). \emph{Conclusion.} The sentence is true for questions that have been made countable by somebody who has read. % no-ledger: essay plan
+\end{solution}

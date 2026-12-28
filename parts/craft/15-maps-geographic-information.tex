@@ -1,0 +1,349 @@
+% Book 9B, chapter 15. Ledger: sources/ledger/book9B.md
+\chapter{Maps and geographic information}\label{ch:crf:maps-geographic-information}
+
+In 1812 the Bourbon king Ferdinand held Sicily, with British troops beside him, and Joachim Murat, put there by Napoleon, was king of Naples on the mainland. The collection of old borders from which the maps of this series are made gives Sicily to Murat. We noticed it while Book~6 was being written, because the text beside the map said the opposite. Nothing in the map itself looked wrong. % ledger: crf:clio-sicily, crf:clio-1812
+
+A map is the most trusting kind of page. It has no ``perhaps'', no footnote and no author's voice, and a border drawn from a treaty looks exactly like a border drawn from a guess. This chapter asks of maps what the earlier chapters asked of papers, bones and machines: who made this, from what, for whom, and how far off can it be? It measures a chart of 1502, opens the kitchen in which our own maps are cooked, and follows one frontier through a series of maps.
+
+\begin{recall}
+A captain could measure his latitude from the sun or the pole star; longitude he had to estimate until good sea clocks came (Book~5). The Cantino chart was made in Lisbon in 1502 for an agent of the Duke of Ferrara. In 1854 John Snow traced cholera in London to a street pump (Book~6). A source is asked first where it comes from (\cref{ch:crf:criticising-document}).
+\end{recall}
+
+\begin{chronology}{Maps of this chapter}
+  \event{about 150}{Ptolemy lists some 8000~places with their longitude and latitude.}
+  \event{1502}{The Cantino chart is made in Lisbon.}
+  \event{1569}{Mercator prints a world map on which a course is a straight line.}
+  \event{1718}{The survey of China ordered by the Kangxi emperor is published.}
+  \event{1744--1783}{The Cassinis, father and son, have France surveyed.}
+  \event{1755}{Mitchell's map of North America, used at the peace of 1783.}
+  \event{1842}{Britain and the United States divide the land in dispute in Maine.}
+  \event{1854}{Snow marks the deaths from cholera round Golden Square.}
+  \event{2026}{The file of borders used in this series is downloaded.}
+\end{chronology}
+% ledger: crf:map-early, emo:cantino, emo:mercator, crf:danville, crf:maine-mitchell, crf:snow-map, crf:maine-1842, crf:clio-readme
+
+\section{Who drew it, and for whom?}\label{sec:crf:maps-geographic-information:who}
+
+\begin{definition}[Scale]\label{def:crf:maps-geographic-information:scale}
+The \emph{scale}\index{scale of a map} of a map is the length on paper divided by the length on the ground. At 1:\num{1000000} one centimetre stands for ten kilometres. A scale sets a limit to what can be shown: a line half a millimetre wide is then five hundred metres of land.
+\end{definition}
+
+Each map leaves out nearly everything, and its purpose decides what. A pilot's chart gives headlands and shoals and hardly anything behind the coast. A tax map gives fields and owners and no hills. A map for a peace conference gives a line, and the villages that the line divides may be missing. So the first questions are those for any document: who paid, who measured, who was meant to see it, and who was not?
+
+\textbf{Surveyed or compiled?} This is the question that matters most, and the page seldom answers it. The French map of the Cassini family rests on surveys of the whole country from 1744 to 1783. The Kangxi emperor's map of 1718 rests on surveys made with the help of Jesuit missionaries. But most maps in books were made from other maps. The French geographer d'Anville drew his China after the map of 1718. For China he is therefore no second witness beside it (\cref{ch:crf:facts-sources-inference}). % ledger: crf:danville
+
+\textbf{What is a blank?} For a long time mapmakers disliked empty paper, and Jonathan Swift laughed at them in 1733: % ledger: crf:swift-maps
+
+\begin{quote}
+So geographers, in Afric maps,\\
+With savage pictures fill their gaps,\\ % prose-ok: Swift's word
+And o'er unhabitable downs\\
+Place elephants for want of towns.
+\end{quote}
+
+D'Anville did the reverse. He took out the invented lakes of Africa and left the paper white. His Africa shows less than the older ones and is better evidence, since every line on it now stands for some report. A filled map tells you what the maker believed; only a map with blanks can tell you what he knew. % ledger: crf:danville, crf:swift-maps
+
+\begin{method}[Questions to a map]\label{met:crf:maps-geographic-information:questions}
+\begin{enumerate}[nosep]
+  \item Title, maker, date, place, and the date of the \emph{information}, which may be much older than the print.
+  \item For whom, and what for? What would that reader need, and what would the maker rather not show?
+  \item Measured on the ground, compiled from other maps, or drawn from reports? Is this the same for all its parts?
+  \item Which projection, which \omterm{def:crf:maps-geographic-information:scale}{scale}? What is therefore stretched, and what is too small to appear?
+  \item What is blank, and does the blank mean ``nobody'', ``nobody knows'' or ``not agreed''?
+  \item Which line is a fact on the ground, which a claim, and which a guess? Look for the source of each.
+\end{enumerate}
+\end{method}
+
+\section{What every map gets wrong}\label{sec:crf:maps-geographic-information:projection}
+
+\begin{definition}[Map projection]\label{def:crf:maps-geographic-information:projection}
+A \emph{map projection}\index{map projection} is a rule that gives every point of the round Earth a place on flat paper. No projection keeps all distances right. Some keep the angles, some the areas, none both.
+\end{definition}
+
+Mercator wanted a map for sailors. On his world map of 1569 a ship that keeps the same compass course moves along a straight line. The meridians, which on a globe run together at the poles, are drawn parallel, so at latitude $\varphi$ everything is stretched from east to west by $1/\cos\varphi$. To keep the angles right Mercator stretched the map from north to south in the same proportion. He said so in the text printed on the map. At 60~degrees the factor is 2 in each direction, and areas are four times too large. % ledger: emo:mercator
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\footnotesize]
+  \input{figdata/craft/15-maps-geographic-information/out/outlines.tex}
+  \node at (0,-3.0) {Greenland}; \node at (3.6,-3.0) {Australia};
+  \node at (8.0,-3.0) {Greenland}; \node at (11.0,-3.0) {Australia};
+  \node[font=\small\bfseries] at (1.8,3.05) {on Mercator's projection};
+  \node[font=\small\bfseries] at (9.5,3.05) {at their true areas};
+\end{tikzpicture}
+\par\smallskip{\small Greenland has 2.1~million square kilometres and Australia 7.6. On Mercator's map they are drawn like 35 and 9.5~million. Both pairs have the same \omterm{def:crf:maps-geographic-information:scale}{scale} at the equator. Coasts: Natural Earth; own calculation.}
+\end{omfigure}
+% ledger: crf:mercator-areas
+
+This is no trick against anybody. The map does what it was made for, and becomes misleading only when it hangs in a classroom and is used to compare sizes. The question to a projection is always the same: what was it to keep?
+
+\begin{measure}[How far off are the maps in this series?]
+Our maps use the simplest projection there is. Degrees of longitude and latitude are drawn as a grid of equal oblongs, and the shape of an oblong is right for the middle latitude $\varphi_0$ of the map. East--west lengths at latitude $\varphi$ are then drawn too long by the factor $\cos\varphi_0/\cos\varphi$.
+
+Take a map of Europe and the Mediterranean from 24 to 56~degrees north. The middle is 40. At the northern edge the factor is $\cos 40/\cos 56=0.766/0.559=1.37$; at the southern edge $0.766/0.914=0.84$. The \omterm{def:crf:maps-geographic-information:scale}{scale} bar printed on the map is true at 40~degrees. In Denmark an east--west distance read with it comes out 37~per cent too long, and in Upper Egypt 16~per cent too short. On a map of one country the error is a few per cent; on a map of the world it is large.
+\end{measure}
+
+So distances are better calculated from coordinates than read with a ruler. One degree of latitude is 111~kilometres everywhere. One degree of longitude is $111\times\cos\varphi$.
+
+\section{An old map on a new one}\label{sec:crf:maps-geographic-information:control}
+
+How good is the Cantino chart of 1502? ``Remarkably good for its time'' is no answer. It can be measured.
+
+\begin{definition}[Control point, residual]\label{def:crf:maps-geographic-information:control}
+A \emph{control point}\index{control point} is a place that can be found both on an old map and on a modern one. Laying the old map over the new with the help of such points is called \emph{georeferencing}\index{georeferencing}. The distance that remains between the place where the old map puts a point and the place where it lies is its \emph{residual}\index{residual}.
+\end{definition}
+
+\omphoto{images/book5/emo-ships-maps-navigation-cantino.jpg}{0.72\linewidth}{The Cantino chart, 1502. The two long red lines are the tropics, the brown one between them is the equator. They slope a little: the parchment, or the photograph, is not quite straight.}{Unknown maker, Wikimedia Commons, public domain} % ledger: emo:cantino
+
+\begin{example}[Two points fix the scale, a third tests it]\label{ex:crf:maps-geographic-information:hand}
+In the picture printed above, 1600~points of the screen wide, the Strait of Gibraltar lies 230~points from the top and the Cape of Good Hope 657. Their latitudes are 36.0~degrees north and 34.4 south. So 427~points stand for 70.4~degrees: 6.07 for each degree. % ledger: crf:cantino-fit
+
+\emph{Test one.} Cape Palmas, where the coast of West Africa turns east, lies at 424. That is $(424-230)/6.07=32.0$ degrees south of Gibraltar: 4.0~north. The true latitude is 4.4. The error is 0.4~degrees, or 44~kilometres. % ledger: crf:cantino-fit
+
+\emph{Test two.} Cape Guardafui, the tip of the Horn of Africa, at 387. The same sum gives 10.1~north. True: 11.8. The error is 1.7~degrees, or 190~kilometres. % ledger: crf:cantino-fit
+
+\emph{But look at the slope of the lines.} We measured down the picture as if they were level. The chart brings a ruler of its own. Between its two tropics lie 296~points for 47~degrees, 6.3 for each, and its equator runs at 448 beside Cape Palmas and at 457 beside Guardafui. Measured from there the cape stands at $(457-387)/6.3=11.1$ north. The error shrinks from 1.7~degrees to 0.7. \emph{More than half of it was in our ruler.} % ledger: crf:cantino-lines
+
+\emph{Test three.} The eastern end of Cuba, at 254. The sum gives 32.0~north. True: 20.2. The error is almost twelve degrees, 1300~kilometres. This one can be seen without any sum. The chart has its own tropic, and Cuba is drawn wholly north of the line. It lies wholly south of it. % ledger: crf:cantino-fit
+\end{example}
+
+With more points one lets a computer find the best \omterm{def:crf:maps-geographic-information:scale}{scale}, turn and shift for all of them at once (the method of least squares). We took nine points round Africa. The table and the arrows on the map show what is left over.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{\textbf{true}} & \multicolumn{2}{c}{\textbf{on the chart}} & \textbf{\omterm{def:crf:maps-geographic-information:control}{residual}}\\
+ & longitude & latitude & longitude & latitude & km\\
+\midrule
+Gibraltar & $-5.6$ & 36.0 & $-5.8$ & 35.2 & 87\\
+Cape Bon (Tunisia) & 11.1 & 37.1 & 7.6 & 38.9 & 369\\
+Cape Verde & $-17.5$ & 14.7 & $-16.5$ & 14.7 & 104\\
+Cape Palmas & $-7.7$ & 4.4 & $-7.1$ & 3.7 & 104\\
+Cape Lopez & 8.7 & $-0.6$ & 11.5 & $-1.4$ & 325\\
+Mouth of the Congo & 12.4 & $-6.0$ & 14.3 & $-5.9$ & 208\\
+Cape of Good Hope & 18.5 & $-34.4$ & 16.4 & $-33.7$ & 209\\
+Mozambique & 40.7 & $-15.0$ & 37.7 & $-14.4$ & 326\\
+Cape Guardafui & 51.3 & 11.8 & 53.8 & 10.9 & 287\\
+\midrule
+\emph{not used:} southern tip of India & 77.5 & 8.1 & 73.8 & 3.8 & 627\\
+\emph{not used:} eastern end of Cuba & $-74.1$ & 20.2 & $-64.1$ & 30.2 & 1521\\
+\bottomrule
+\end{tabular}
+\par\smallskip{\small Degrees; west and south are negative.} % ledger: crf:cantino-fit
+\end{center}
+
+\begin{ommap}{The Cantino chart tested. Dots: where nine headlands, straits and river mouths are. Arrow heads: where the chart of 1502 puts them after the best fit of all nine. The tenth, southern India, was not used for the fit}{Natural Earth; positions on the chart read by us}
+  \input{figdata/craft/15-maps-geographic-information/out/africa1502.tex}
+  \place{-5.6}{36}{above left}{Gibraltar}
+  \place{11.05}{37.1}{above right}{Cape Bon}
+  \place{-17.5}{14.7}{below}{Cape Verde}
+  \place{-7.7}{4.4}{below left}{Cape Palmas}
+  \place{8.7}{-0.6}{above right}{Cape Lopez}
+  \place{12.4}{-6}{below left}{Congo mouth}
+  \place{18.5}{-34.35}{below}{Good Hope}
+  \place{40.7}{-15}{below right}{Mozambique}
+  \place{51.3}{11.8}{above}{Guardafui}
+  \place{77.5}{8.1}{above}{India}
+\end{ommap}
+% ledger: crf:cantino-fit
+
+\textbf{What do the leftovers say?} The typical \omterm{def:crf:maps-geographic-information:control}{residual} in Africa (the root of the mean square) is about 250~kilometres, on a continent \num{8000}~kilometres long. Look at the two directions apart. The latitudes are off by 0.7~degrees on average, the longitudes by 2.0. This is what one expects of pilots who could measure the one and had to guess the other. The table did not know that. It found it. % ledger: crf:cantino-fit
+
+\textbf{What do they not say?} Our reading of a cape is good to about two points of the picture, or 40~kilometres, and coasts and names are not always certain. The arrows also depend on the points chosen. Leave out Guardafui and fit the other eight: the chart now misses it by 828~kilometres and not by 287. A point that has been used for the fit has helped to pull the map towards itself. \emph{An honest test uses points that were not used for the fit.} And beyond the ring of points the fit is worth little. Cuba comes out 1500~kilometres off, and it would be rash to blame the chart alone: we are using the \omterm{def:crf:maps-geographic-information:scale}{scale} of Africa on the other side of an ocean. The chart's own tropic is the better witness here. % ledger: crf:cantino-fit
+
+\section{The kitchen of our own maps}\label{sec:crf:maps-geographic-information:database}
+
+\begin{definition}[Geographic information system, layer]\label{def:crf:maps-geographic-information:gis}
+A \emph{geographic information system}\index{geographic information system} (GIS) is a program that keeps things together with their position on the Earth and can answer questions about them. Each kind of thing, for instance coasts, rivers, borders or deaths, is a \emph{layer}\index{layer (map)} that can be laid over the others.
+\end{definition}
+
+The maps with borders in this series have three \omterm{def:crf:maps-geographic-information:gis}{layers}. Coasts and rivers come from Natural Earth, a free modern map, although in ancient times some coasts ran elsewhere. Names were typed by hand. The borders come from \work{Cliopatria}, a free collection made by a research project on world history. It is a table with one line for each state and span of years. The line gives a name, a first and a last year, and a list of corners: join them, and you have the outline. Our copy has \num{11504}~such outlines for 1551~names, from 3400~BC on. % ledger: crf:clio-readme, crf:clio-counts
+
+Its makers say what it is: ``these maps reflect only one version of the territory held by past polities''. A program that reads the file cannot see that sentence. It draws all \num{11504}~outlines with the same firm line, those of 1900 and those of 1900~BC. % ledger: crf:clio-readme, crf:clio-counts
+
+\begin{ommap}{The file as it is, 1812, before correction. Red, blue and green: what the file calls the ``First French Empire'', the ``Kingdom of Naples (Napoleonic)'' and the ``Confederation of the Rhine''. Approximate borders, and three errors}{Cliopatria; Natural Earth}
+  \input{figdata/craft/15-maps-geographic-information/out/raw1812.tex}
+  \place{2.35}{48.85}{above left}{Paris}
+  \place{13.4}{52.5}{above}{Berlin}
+  \place{14.25}{40.85}{above right}{Naples}
+  \place{13.36}{38.12}{below left}{Palermo}
+  \place{37.6}{55.75}{above}{Moscow}
+\end{ommap}
+% ledger: crf:clio-1812, crf:clio-sicily
+
+\textbf{Three errors of three kinds.} \emph{Sicily} is an error of fact: the king there was Murat's enemy. \emph{The strip towards Moscow} is an error of meaning. Napoleon's army did march along that road in 1812, and somebody turned the march into a possession. The strip has \num{83000}~square kilometres. In the file it lasts for the whole of 1812 and 1813, while the army was there for half a year. Holding land for some weeks is one thing and annexing it another. \emph{Berlin} is an error of name. The outline is right, but it is Prussia's, and Prussia did not belong to the Confederation. In Book~6 Sicily and the strip were taken out and Prussia was given its name. % ledger: crf:clio-1812, crf:clio-sicily, nin:retreat
+
+Other errors came to light in the same way, when a chapter's text and its map met on one page.
+
+\begin{center}\small
+\begin{tabular}{@{}p{0.29\linewidth}p{0.38\linewidth}p{0.25\linewidth}@{}}
+\toprule
+\textbf{Year and place} & \textbf{In the file} & \textbf{Kind of error}\\
+\midrule
+Germany, 1942 & 173~pieces, of which 162 are specks of a few kilometres strewn over Europe & leftovers of an earlier picture-map\\
+South-eastern Angola, up to 1913 & no state at all; Portuguese only from 1914 & a gap, or an open question\\
+Srivijaya, Sumatra, 718--1138 & the same outline for 420~years, in two entries & a guess that looks like a survey\\
+Kaifeng, China, 1135 & still under the Song, who had lost it for good early in 1130 & steps in time\\
+Czechoslovakia, 1969--1991 & part of the Soviet Union & an error of fact\\
+Leopoldville (Congo), 1900 & ``Belgian Congo'' & a later name: until 1908 the Congo Free State\\
+\bottomrule
+\end{tabular}
+\par\smallskip{\small Read in the copy of the file used for this series.} % ledger: crf:clio-specks, crf:clio-angola, crf:clio-towns, crf:clio-prague, crf:kaifeng-1130
+\end{center}
+
+In our own maps the specks are left out, Srivijaya is a row of ports without a border, the Song are shown for 1100 only, the Congo is Belgian from 1909 on, and the Soviet Union keeps its outline of 1968. The gap in Angola is hatched on our maps of 1913 in Books~1, 2 and~6. % ledger: crf:clio-prague
+
+\textbf{The gap in Angola} is worth a second look. When it closes in 1914, Portugal's lands grow in the file by \num{236000}~square kilometres overnight. No army had marched. Was the western limit of the Barotse kingdom, which Britain claimed to protect, unknown? It had been in dispute since the treaty of 1891, until the king of Italy as arbitrator drew it on 30~May 1905, mostly along a river, two meridians and a parallel. After 1905 the file could have coloured the land. Whether anybody from Luanda governed it is a third question, and neither the file nor the award answers that one. % ledger: crf:clio-angola, crf:barotse-award
+
+\begin{example}[An examination for a file]\label{ex:crf:maps-geographic-information:exam}
+Finding errors by accident tells us that there are errors, and not how many. So we gave the file an examination. We wrote down 45~questions of the form ``Who held this town in this year?'', from 300~BC to 1960, with answers that follow from Books~3 to~8: Babylon 550~BC, Toledo 1000 and 1090, Timbuktu 1350 and 1500, Cuzco 1500 and 1600, Manila 1850 and 1905, and so on. \emph{Then} we asked. % ledger: crf:clio-towns
+
+\begin{center}\small
+\begin{tabular}{@{}lr@{}}
+\toprule
+right state & 39\\
+right power, but another name (Harbin 1935, Jerusalem 1930, Leopoldville 1900) & 3\\
+``no state'': the town lies in the sea (Carthage 300~BC, Constantinople 1210) & 2\\
+wrong state (Kaifeng 1130) & 1\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\emph{The two towns in the sea.} The file's coast is drawn with few corners and passes a few kilometres inland of the real one. Twenty kilometres further on, the answers are right. Someone who counts ``ports held by Carthage'' with a program would find Carthage itself missing. % ledger: crf:clio-towns
+
+\emph{Kaifeng.} The outline of the Song is valid from 1056 to 1138. Inside this one step the city fell to the Jin in 1127, came back to the Song, was lost for good early in 1130, and became the seat of Qi, a state set up by the Jin. Our question was badly chosen too: we had written down ``Jin since 1127'', and 1130 is the very year in which the answer changed. For 1135 nobody could defend the file, for 1150 it is right. Half of the outlines in the file stand for eight years or fewer, but one in ten for 49 or more. The date of a map can be exact and its content old. % ledger: crf:clio-towns, crf:clio-counts, med:song-1127, crf:kaifeng-1130
+
+\emph{What the mark means.} 39 out of~45 is 87~per cent, and 42 if one forgives the names. But these were famous towns in famous years. They lie in the middle of states, where even a poor outline is right. Nobody should expect the same of a border district, or of the third century in Sudan. An examination tells you about the questions that were in it. The error about Czechoslovakia was not found by ours. A reader found it who asked of every coloured outline whether Prague lay in it. % ledger: crf:clio-towns, crf:clio-counts, crf:clio-prague
+\end{example}
+
+\begin{method}[Using a ready-made map file]\label{met:crf:maps-geographic-information:file}
+\begin{enumerate}[nosep]
+  \item Read what its makers say about it, and note the version and the day of the download.
+  \item Ask for the \emph{first and last year} of each outline, not only for what it shows in your year.
+  \item Compare every state you draw with a second source that does not come from the same file.
+  \item Look for areas that never change, that jump, or that are perfect circles.
+  \item Do not mend the line by hand in silence. Leave the state out, or draw your own area so that it can be seen to be yours (we use hatching), and say so in the caption.
+  \item Occupied, claimed, protected, annexed: use different colours, or words.
+\end{enumerate}
+\end{method}
+
+\section{Asking a map a question}\label{sec:crf:maps-geographic-information:question}
+
+\omphoto{images/book6/nin-germs-surgery-public-health-snowmap.jpg}{0.44\linewidth}{Snow's map of the outbreak round Golden Square, 1854. One black bar for each death at its address.}{Wikimedia Commons, public domain} % ledger: crf:snow-map
+
+A map can put a question. Snow's has two \omterm{def:crf:maps-geographic-information:gis}{layers} over the streets: deaths and pumps. The question that joins them is simple. For each death, which pump is the nearest?
+
+It is often told that this map led Snow to the pump. His own book tells it in another order. He suspected the pump first. Then he asked the Register Office for a \emph{list}: 83~deaths of three days, with addresses. With the list he went to the place, and found that only ten of the dead had lived in houses ``decidedly nearer'' to another pump than to that in Broad Street. That is already a strong pattern: 73 out of~83, or 88~per cent. But look at what he did next. He went to the ten houses. Five families told him that they always sent to Broad Street because they preferred its water, and three of the dead were children who went to school near it. Then he asked about the other 73. In 61~cases the dead had drunk from the pump, in six they had not, and in six nobody was left who could say. \emph{The addresses told him where to knock. The knocking gave the evidence.} % ledger: crf:snow-near, crf:snow-order
+
+The map shows another set, the deaths of six weeks. He drew it afterwards, for others to see what he had found. Maps find things out less often than people say; they ask, and they persuade. % ledger: crf:snow-order
+
+\begin{definition}[Gazetteer]\label{def:crf:maps-geographic-information:gazetteer}
+A \emph{gazetteer}\index{gazetteer} is a list of places with their positions, and for history also with their older names and the years in which these were used. The local histories of Chinese districts are called gazetteers too; they are descriptions, not lists of this kind.
+\end{definition}
+
+A program needs a \omterm{def:crf:maps-geographic-information:gazetteer}{gazetteer} to turn ``London'' into a point, and it will put London, Ontario, in England unless told otherwise. Danzig and Gdańsk, Constantinople and Istanbul, Batavia and Jakarta are each one point with two names. Tripoli is one name with two points, in Libya and in Lebanon. Most errors in maps made from texts arise here, before anything has been drawn.
+
+\textbf{A map of anything shows people first.} Mark every theft, every newspaper or every case of a disease in a country, and the big towns stand out, because people live there. To see more, one must divide by the number of those who could have been counted: houses, readers, inhabitants. Snow did this in his other study, south of the river, with deaths for each \num{10000}~houses served by each water company. That was his stronger case (Book~6). % ledger: nin:snow-table, nin:snow-doubt
+
+\section{How do we know?}\label{sec:crf:maps-geographic-information:know}
+
+\begin{source}{What is missing on my map}{John Snow, \work{On the Mode of Communication of Cholera}, 2nd edition, London 1855}
+% rights: public domain (Snow d. 1858)
+``There are necessarily some deficiencies, for in a few of the instances of persons who died in the hospitals after their removal from the neighbourhood of Broad Street, the number of the house from which they had been removed was not registered. [\dots] Indeed, the full extent of the calamity will probably never be known. The deficiencies I have mentioned, however, probably do not detract from the correctness of the map as a diagram of the topography of the outbreak; for, if the locality of the few additional cases could be ascertained, they would probably be distributed over the district of the outbreak in the same proportion as the large number which are known.''
+\end{source} % ledger: crf:snow-map
+
+\textbf{What he says is missing.} People who died elsewhere and whose address nobody wrote down. The map counts deaths by house, so a death without a house falls off it.
+
+\textbf{What he claims.} Not that the map is complete, but that the gaps do not bend it. This is the claim one needs, and it has a reason: he sees no cause why the lost addresses should lie in one street rather than another. The two words ``probably'' are his. % ledger: crf:snow-map
+
+\textbf{Can it be checked?} One would look for a cause. Suppose that the poorest were more often taken to hospital, and that the poorest lived in one corner of the district. Then that corner would be too white. The registers of the hospitals could answer this; the map cannot.
+
+\textbf{What he adds about distance.} The pump in Rupert Street, he writes, looks near to some streets on the map but was ``a good way removed, on account of the circuitous road to it''. A person who fetches water walks round corners. The straight line on paper is the wrong measure, and only somebody who had walked there knew it. % ledger: crf:snow-map
+
+Of the maps in this chapter only this one comes with such a page. A frontier on a treaty map, a chart sold to a duke and a file with \num{11504}~outlines all have gaps of the same kind. When the maker is silent about them, the reader must ask. % ledger: crf:clio-counts
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:crf:maps-geographic-information:scale}
+(a)~On a map at 1:\num{5000000} two towns are 6.4~cm apart. How far is that? (b)~The border is drawn 0.8~mm wide. How wide is this on the ground? (c)~A traveller goes from Lima ($-77.0$; $-12.0$) to Cuzco ($-72.0$; $-13.5$). Calculate the distance in a straight line. ($\cos 12.75^\circ=0.975$.) (d)~Why was his road much longer? Give a reason that the map of latitudes and longitudes does not show.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:crf:maps-geographic-information:blank}
+``Nobody there'', ``nobody knows'', ``not agreed'', or ``an error of the file''? Choose the most likely meaning for each blank and say what you would look up. (a)~D'Anville's inner Africa. (b)~South-eastern Angola in 1900 in our file. (c)~Carthage in 300~BC in our file. (d)~The Antarctic on a map of states of 1880. (e)~The interior of Sumatra on a Portuguese chart of 1550.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:crf:maps-geographic-information:mercator}
+(a)~By what factor does Mercator's projection enlarge lengths at 45, 60 and 75~degrees? ($\cos$: 0.707, 0.5, 0.259.) (b)~And areas? (c)~On a school map in this projection Sweden looks three times as large as Madagascar. Sweden lies near 62~degrees ($\cos=0.47$), Madagascar near 19 ($\cos=0.95$). Correct the comparison. (d)~What is Mercator's map good for?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:maps-geographic-information:cantino}
+Use the numbers of the example: Gibraltar 230 and 36.0~degrees, 6.07~points of the picture for a degree. (a)~The island of Mozambique lies at 541. Which latitude does the chart give? Compare with 15.0~south and give the error in kilometres. (b)~The mouth of the Congo is at 486. (c)~The fit with nine points gives other errors than this sum for the same places. Why? (d)~The southern tip of India is 4.3~degrees too far south in the table, though Vasco da Gama's pilots had been there. Name two possible explanations and what would test them. (Beside India the chart's own equator runs at 461; the cape lies at 433.)
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:maps-geographic-information:own}
+A map of this series shows India from 6 to 36~degrees north, with a \omterm{def:crf:maps-geographic-information:scale}{scale} bar. (a)~What is its middle latitude, and where is the \omterm{def:crf:maps-geographic-information:scale}{scale} bar true? (b)~By how much is an east--west distance at 34~degrees north too long or too short? And at 8~degrees? ($\cos 21^\circ=0.934$, $\cos 34^\circ=0.829$, $\cos 8^\circ=0.990$.) (c)~Do north--south distances have the same error? (d)~Write the sentence that would have to stand under the map if a reader wanted to measure on it.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:maps-geographic-information:audit}
+Practice answers of a map file, each with the years of its outline. Say for each whether it is right, stale, misnamed or doubtful, using this chapter or a volume of the series. (a)~Strasbourg 1900: ``German Empire'', 1900--1914. (b)~Palermo 1812: ``Kingdom of Naples (Napoleonic)'', 1811--1813. (c)~Kaifeng 1137: ``Northern Song'', 1056--1138. (d)~Harbin 1935: ``Empire of Japan'', 1932--1935. (e)~A village in inner Sumatra, 1000: ``Srivijaya'', 860--1138. (f)~An examination of 45~questions gives 39 right. In a second one, with 45 villages on frontiers, 27 are right. Which of the two results would you print, and how?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:crf:maps-geographic-information:border}
+A state is drawn as a circle with a radius of 400~kilometres. Its border is known only to 50~kilometres. (a)~Calculate the area and its lowest and highest value. (b)~The same uncertainty for a state with a radius of 100~kilometres. What do you notice? (c)~A book gives for this small state ``31\,400~km$^2$'' and \num{628000}~people, ``20 to the square kilometre''. What can be said? (d)~Someone draws the growth of an empire from a map file as a curve in steps. What in the curve may come from the file and not from history? Give two examples.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:crf:maps-geographic-information:thematic}
+A student marks on a map of London every court case for theft in 1850 and writes: ``Theft was a problem of the City and its edges.'' (a)~Which two \omterm{def:crf:maps-geographic-information:gis}{layers} are missing before anything can be said? (b)~The address in the court book is that of the \emph{theft}, or of the thief, or of the victim. What does each choice change? (c)~Some cases have no address. Use Snow's argument to say when this does harm and when not. (d)~Plan the study in six steps, one of them away from the map.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[One frontier on many maps]\label{pb:crf:maps-geographic-information:maine}
+In 1783 Great Britain recognised the United States. The treaty described the new frontier in words. In the north-east, between Maine and the British provinces of Nova Scotia (later New Brunswick) and Quebec, nobody could find the frontier on the ground for the next 59~years. The facts below are taken from the treaty itself and from the history that John Bassett Moore, an American lawyer, wrote for the government in Washington in 1898. % ledger: crf:maine-treaty, crf:maine-mitchell, crf:maine-1842
+
+\begin{source}{Document A: the words}{Treaty of Paris, 3~September 1783, article~2}
+% rights: public domain (treaty of 1783)
+``From the northwest angle of Nova Scotia, viz., that angle which is formed by a line drawn due north from the source of St.~Croix River to the highlands; along the said highlands which divide those rivers that empty themselves into the river St.~Lawrence, from those which fall into the Atlantic Ocean, to the northwesternmost head of Connecticut River''.
+\end{source} % ledger: crf:maine-treaty
+
+\begin{ommap}{Document B. The land in dispute, a sketch. Red dashes: the American claim. Blue dashes: the British claim. Black: the frontier of 1842. Pale blue: the river St~John}{Our own sketch after the descriptions in Moore (1898); coast: Natural Earth}
+  \input{figdata/craft/15-maps-geographic-information/out/maine.tex}
+  \place{-67.78}{45.94}{right}{source of the St Croix}
+  \place{-67.79}{46.52}{right}{Mars Hill}
+  \place{-67.79}{48.01}{right}{source of the Metis}
+  \place{-71.2}{46.8}{above right}{Quebec}
+  \place{-66.1}{45.3}{right}{Saint John}
+  \node[font=\footnotesize\itshape] at (-69.2,45.45) {Maine};
+  \node[font=\footnotesize\itshape] at (-66.5,47.15) {New Brunswick};
+\end{ommap}
+% ledger: crf:maine-survey, crf:maine-1842
+
+\textbf{Document C: Mitchell's map, 1755.} The negotiators in Paris had this map before them. It shows a northern branch of the St~John that rises in a ``Lake Medousa'', close to the streams that run to the St~Lawrence. No copy with the agreed line was joined to the treaty. % ledger: crf:maine-mitchell
+
+\textbf{Document D: the survey of 1817--1818.} Going due north from the source of the St~Croix, the surveyors met Mars Hill after 40~miles and crossed the St~John nearly forty miles further on. At 97~miles they came to a ridge between streams of the St~John and the Restigouche, which runs to the Gulf of St~Lawrence. At 143~miles they stood for the first time on a ridge from which water runs to the river St~Lawrence, near the head of the Metis. \emph{The American agent}: this is the angle. \emph{The British agent}: no. This ridge divides the St~Lawrence from the Restigouche, and that does not fall into the Atlantic Ocean, nor does the St~John, which falls into the Bay of Fundy; and it is a mere watershed, no highland. The angle is at Mars Hill. \emph{The answer of the Americans}: Mars Hill divides only two small streams of the St~John, and is a hundred miles from any source of a river of the St~Lawrence. % ledger: crf:maine-survey
+
+\textbf{Document E: the arbitrator, 10~January 1831.} The king of the Netherlands had been asked to decide. Neither side's arguments, he found, outweighed the other's, and the words of the treaty could not be carried out. He proposed a line of convenience along the rivers St~John and St~Francis. Of \num{12027}~square miles it gave 7908 to the United States and 4119 to Great Britain. The American envoy protested: the king had been asked where the line \emph{was}. % ledger: crf:maine-award
+
+\textbf{Document F: two maps in two drawers.} Early in 1842 the American historian Jared Sparks found in the \omterm{def:crf:archives-libraries:archive}{archives} in Paris a small map of 1746 with a red line. He also found a letter of 1782 in which Benjamin Franklin says that he has marked the frontier on a map ``with a strong red line''. The line on this map runs even further south than the British claim. Nothing on the map connects it with Franklin. Daniel Webster, the American secretary of state, showed it to the commissioners of Maine and later to the Senate, and had the search for maps stopped. To the British envoy, Lord Ashburton, he said nothing. At the same time there lay in the Foreign Office in London a copy of Mitchell's map from the negotiations. On it a bold red line, marked four times ``the boundary described by Mr~Oswald'', the British negotiator of 1782, runs just as the Americans had always claimed. The British government showed it to the American minister in March 1843, seven months after the treaty. % ledger: crf:maine-redline, crf:maine-oswald
+
+\textbf{Document G: the treaty of 9~August 1842.} The United States received 7015~square miles, Great Britain 5012. Webster told Maine that its part was ``in quantity seven-twelfths, in value at least four-fifths''. The Senate agreed by 39~votes to~9. In London the treaty was attacked as the ``Ashburton capitulation''. Asked in 1843 why he had kept silent about the map from Paris, Webster replied that he had not thought it ``a very urgent duty'' to go to Lord Ashburton with a doubtful piece of evidence. In return for the land Maine might float its timber down the St~John as if it were British, and the United States kept Rouses Point on Lake Champlain, which a survey of 1818 had put north of the frontier. % ledger: crf:maine-1842, crf:maine-redline, crf:maine-return
+
+\textbf{Document H: our file.} \work{Cliopatria} leaves the disputed land without any state up to 1841. From 1842 it divides it between the United States and the British colonies. % ledger: crf:clio-maine
+
+\begin{enumerate}
+  \item Which two natural features does Document~A use, and which geometrical line?
+  \item The treaty says ``highlands''. Which two meanings of the word do the agents use in Document~D? Which words of Document~A support each?
+  \item The source of the St~Croix lies at 45.94~degrees north. Calculate the latitudes of Mars Hill and of the point at 143~miles. (One mile is 1.609~km, one degree of latitude 111.2~km.) Compare with the map.
+  \item Where on the map does the British claim begin? Which part of the American objection can you check on the sketch, and which not?
+  \item What did the negotiators of 1782 believe about the source of the St~John? How far does Document~C explain the quarrel?
+  \item Is the map of 1755 a good source for the geography of Maine? And for the meaning of the treaty?
+  \item Check the sums of Documents~E and~G. Which share did each side receive in 1831 and in 1842?
+  \item How much land did the United States give up in 1842 compared with the proposal of 1831, against which its envoy had protested? What did Webster say about its value, and to whom?
+  \item What connects the map found by Sparks with Franklin? What is missing? Use the words \emph{\omterm{def:crf:criticising-document:provenance}{provenance}} and \emph{\omterm{def:crf:facts-sources-inference:corroboration}{corroboration}}.
+  \item Compare the two maps of Document~F. Which is the better evidence, and why?
+  \item Each government had a map that spoke against its own claim and did not show it to the other in time. Describe the conduct of both sides in two sentences that would still be fair if the names were exchanged.
+  \item Moore calls the British agent's reasoning on Mars Hill a feat of ``remarkable dexterity''. Which facts about Moore must a reader know? How could one check him?
+  \item Is the blank in Document~H an error? Compare it with that in Angola.
+  \item You draw a map of North America in 1820 for a school book. How do you show this frontier? Give the caption.
+  \item Essay plan: ``A frontier is made of words first, then of maps, and only at the end of stones.'' Use this set, and Barotseland.
+\end{enumerate}
+\end{problem}

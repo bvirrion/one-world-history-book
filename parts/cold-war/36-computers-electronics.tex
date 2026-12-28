@@ -1,0 +1,332 @@
+\chapter{Computers and electronics}\label{ch:cwd:computers-electronics}
+
+On 29 October 1969 a computer at the University of California in Los Angeles was to log in to another one at Stanford, some 500 kilometres away, over a telephone line. The far machine crashed. The second attempt worked. Much of what this chapter tells had come together there: machines that obey a program kept in their own memory, data that travel in small parcels, students who wrote the rules, and a defence department that paid the bill. Twenty years later one American household in seven had a computer of its own. % ledger: cwd:ce-arpanet, cwd:ce-home, cwd:ce-packet
+
+\begin{recall}
+Before 1945 a ``computer'' was a person who calculated, with a desk machine or with punched cards. In the war engineers used electronic valves, the glass tubes of radio sets, as very fast switches. At Bletchley Park Colossus helped to read German messages (Book 7). It stayed secret, and its builders could not speak of it. How a computer works inside is taught in the computer science books of this collection.
+\end{recall}
+
+\begin{timebars}{1945}{1995}{10}{Valves, \omterm{def:cwd:computers-electronics:transistor}{transistors} and \omterm{def:cwd:computers-electronics:chip}{chips}, 1945--1991. A bar shows when a kind of switch was the usual one in new computers; the ends are rounded.}
+  \timebar[omMeth]{1946}{1959}{valves}
+  \timebar[omProp]{1959}{1965}{\omterm{def:cwd:computers-electronics:transistor}{transistors}}
+  \timebar[omDef]{1965}{1991}{\omterm{def:cwd:computers-electronics:chip}{chips} (\omterm{def:cwd:computers-electronics:chip}{integrated circuits})}
+  \timemark{1946}{ENIAC shown to the press}
+  \timemark{1948}{first stored program runs, Manchester}
+  \timemark{1958.7}{first \omterm{def:cwd:computers-electronics:chip}{integrated circuit}}
+  \timemark{1964.3}{IBM System/360}
+  \timemark{1969.8}{first link of the ARPANET}
+  \timemark{1971}{processor on one \omterm{def:cwd:computers-electronics:chip}{chip}}
+  \timemark{1981.6}{IBM \omterm{def:cwd:computers-electronics:pc}{personal computer}}
+  \timemark{1991.6}{World Wide Web open to all}
+\end{timebars}
+% ledger: cwd:ce-eniac, cwd:ce-univac, cwd:ce-neac, cwd:ce-moore, cwd:ce-baby, cwd:ce-kilby, cwd:ce-360, cwd:ce-arpanet, cwd:ce-4004, cwd:ce-pc, cwd:ce-web
+
+\section{Machines that calculate}
+
+\subsection*{ENIAC}
+
+A gun needs a table that says how far it throws at each angle, in each wind. In 1943 the American army had more new guns than tables. To compute the path of one shell took a trained person about twelve hours with a desk calculator, and scores of young women with mathematics degrees did nothing else. At the University of Pennsylvania a teacher, John Mauchly, and a young engineer, Presper Eckert, offered to do it with valves. The army paid. In peacetime, a history of the university remarks, the idea would have been turned down as too dear. % ledger: cwd:ce-eniac, cwd:ce-eniac-people, cwd:ce-eniac-cost, cwd:ce-univac
+
+The machine was called ENIAC and was finished after the fighting. Its first work, in November 1945, was not for guns but for the plan of a hydrogen bomb. It filled a room of nine by fifteen metres, weighed 30 tons, held about \num{18000} valves and drew 150 kilowatts. It made \num{5000} additions a second, and computed the path of a shell in half a minute. When it was shown to the press in February 1946 the newspapers wrote about the engineers. The six women who had worked out how to set it for each problem were not mentioned, although two of them had prepared the demonstration. % ledger: cwd:ce-eniac, cwd:ce-eniac-people, cwd:ce-eniac-speed
+
+\omphoto{images/book8/cwd-computers-electronics-eniac.jpg}{0.62\linewidth}{Two of ENIAC's programmers, Betty Jennings (left) and Frances Bilas, prepare the machine for its demonstration in February 1946. The program is the pattern of cables and switches.}{US Army photograph, public domain.}
+
+ENIAC had one great weakness. Its program was not written down in the machine: it was wired. For a new problem the cables were pulled out and plugged in again, which could take days. Before the machine was even finished, its builders were discussing a better plan, and the mathematician John von Neumann set it out in a report that bore his name alone. If instructions are written as numbers, they can be kept in the memory like the data. To change the task one loads other numbers. % ledger: cwd:ce-stored, cwd:ce-eniac-speed, cwd:ce-baby
+
+\begin{definition}[Stored-program computer]\label{def:cwd:computers-electronics:stored}
+A \emph{stored-program computer}\index{stored-program computer} keeps its instructions in the same memory as its data. The same machine can therefore do any task that can be written as a list of instructions, and it can pass from one task to the next at the speed of its circuits.
+\end{definition}
+
+The plan needed a memory that was large and fast. The first solution came from Manchester, where two radar engineers, Freddie Williams and Tom Kilburn, stored \num{2048} binary digits as spots of charge on the screen of a cathode-ray tube. To test it they built a small computer round it, and on 21 June 1948 it ran a program from its own memory, the first ever to do so. In Cambridge Maurice Wilkes used tubes of mercury in which pulses went round and round. His EDSAC ran on 6 May 1949 and was the first such machine in regular service. % ledger: cwd:ce-baby, cwd:ce-edsac
+
+\subsection*{Who bought them?}
+
+The first customers were offices with too much paper. The American census bureau ordered a machine from Eckert and Mauchly, who had left the university to found a firm. UNIVAC was handed over in 1951, and counted part of the census of 1950. In all 46 were sold, at more than a million dollars each, to insurance companies, electricity companies and the armed forces. % ledger: cwd:ce-univac
+
+In Britain the first business computer belonged to a chain of teashops. J.\ Lyons and Company had 200 of them in London. Its managers had learned that a machine was being built at Cambridge, gave \pounds\num{3000} towards it, and built a copy for themselves. In November 1951 LEO, the Lyons Electronic Office, worked out the cost of a week's baking. It went on to the payroll. From 1953 the manageress of each shop telephoned her changes to the next day's order, a clerk punched them on cards, and LEO printed what each van should carry. % ledger: cwd:ce-leo, cwd:ce-edsac
+
+\section{From the valve to the chip}
+
+\subsection*{The transistor}
+
+Valves are large, hot, and burn out like light bulbs. The Bell Laboratories, which belonged to the American telephone company, wanted something better for their exchanges. The war had taught much about germanium and silicon, crystals that conduct electricity only under certain conditions. On 16 December 1947 John Bardeen and Walter Brattain, of a group led by William Shockley, pressed two gold contacts against a piece of germanium. A small current at one controlled a current up to a hundred times larger at the other. The three men shared the Nobel Prize in 1956. % ledger: cwd:ce-transistor
+
+\begin{definition}[Transistor]\label{def:cwd:computers-electronics:transistor}
+A \emph{transistor}\index{transistor} is a small piece of a semiconductor, such as silicon, in which a weak electric signal controls a stronger one. It can strengthen a signal, as in a radio, or act as a switch that is either open or closed, as in a computer. It has no hot wire and no glass, and nothing in it moves.
+\end{definition}
+
+A computer needs thousands of such switches, and in the 1950s each was soldered to its neighbours by hand. The more parts, the more joints, and the more joints that failed. Engineers spoke of a ``tyranny of numbers''. The American army paid for a scheme of small modules of equal size that snapped together. Two engineers found another way. % ledger: cwd:ce-tyranny
+
+\subsection*{Two inventors}
+
+Jack Kilby had joined Texas Instruments, a firm in Dallas, in 1958, because it was the only one that would let him work on the problem nearly full time. His idea was to make every part of a circuit, not only the \omterm{def:cwd:computers-electronics:transistor}{transistors}, out of the same slice of material. On 12 September 1958 he showed a working circuit cut from one piece of germanium. But the parts were still joined by fine gold wires. % ledger: cwd:ce-kilby
+
+The wires disappeared in California. At the firm of Fairchild Jean Hoerni had learned to make \omterm{def:cwd:computers-electronics:transistor}{transistors} flat, under a skin of oxide that protects the silicon like glass. In 1959 his colleague Robert Noyce saw that metal lines could be laid on that skin to join the parts beneath it. Then a whole circuit could be printed, layer by layer, many at a time. The two firms went to court over who had invented what, and ended by letting each other use both patents. % ledger: cwd:ce-noyce
+
+\begin{definition}[Integrated circuit]\label{def:cwd:computers-electronics:chip}
+An \emph{integrated circuit}\index{integrated circuit}, or \emph{chip}, is a complete electric circuit made in and on one piece of semiconductor, by printing and etching instead of by joining separate parts.
+\end{definition}
+
+\subsection*{More for less}
+
+The first \omterm{def:cwd:computers-electronics:chip}{chips} did little and cost much. The first one that Texas Instruments offered, in March 1960, replaced a handful of parts for 450 dollars. Only a customer for whom weight and reliability mattered more than money would buy that. There were two. The computers that steered the Apollo spacecraft contained about \num{4000} \omterm{def:cwd:computers-electronics:chip}{chips} each, and the programme bought \num{200000} of them at 20 to 30 dollars. Then the guidance of the Minuteman II missile took over as the largest buyer (\cref{ch:cwd:nuclear-weapons-arms-race,ch:cwd:rockets-satellites-moon}). As late as 1962 every \omterm{def:cwd:computers-electronics:chip}{chip} sold in the United States was sold to the government. % ledger: cwd:ce-kilby, cwd:ce-apollo, cwd:ce-gov
+
+By making many, the firms learned to make them cheaply. In April 1965 Gordon Moore of Fairchild drew a line through the few points he had. The number of parts at which a \omterm{def:cwd:computers-electronics:chip}{chip} was cheapest per part had doubled each year; it stood at about fifty. If that went on for ten years it would be \num{65000}. The article foresaw ``home computers''. The doubling slowed later to one in about two years, and did not stop. By 1970 a memory \omterm{def:cwd:computers-electronics:chip}{chip} held \num{1024} binary digits at a cent each. In 1971 Intel, the firm to which Moore had moved, put the whole working part of a small computer on one \omterm{def:cwd:computers-electronics:chip}{chip}, with \num{2300} \omterm{def:cwd:computers-electronics:transistor}{transistors}. By 1989 the number was over a million. % ledger: cwd:ce-moore, cwd:ce-memory, cwd:ce-4004, cwd:ce-486
+
+\begin{omchart}{Parts on one chip, 1964--1989. Each step up the scale is a multiplication by ten. Squares: bits in a memory chip; dots: transistors in a processor by Intel.}{Computer History Museum}
+\begin{tikzpicture}
+\begin{semilogyaxis}[omtimesten, width=0.78\linewidth, height=0.42\linewidth, xmin=1962, xmax=1992, ymin=10, ymax=3000000, clip=false, xtick={1965,1970,1975,1980,1985,1990}, ylabel={parts per chip}, yticklabel style={/pgf/number format/1000 sep={\,}}]
+\addplot[omThm, thick, mark=square*, mark size=1.5pt] table[x=year, y=parts] {figdata/cold-war/36-computers-electronics/out/memory.csv} node[below right, font=\scriptsize] {memory (bits)};
+\addplot[omDef, thick, mark=*, mark size=1.6pt] table[x=year, y=parts] {figdata/cold-war/36-computers-electronics/out/processor.csv} node[left, font=\scriptsize, xshift=-4pt] {processors (transistors)};
+\end{semilogyaxis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: cwd:ce-memory, cwd:ce-4004, cwd:ce-386, cwd:ce-486
+
+\omphoto{images/book8/cwd-computers-electronics-4004.jpg}{0.4\linewidth}{An Intel 4004 of the first years: a processor of \num{2300} \omterm{def:cwd:computers-electronics:transistor}{transistors} in a case with sixteen pins.}{Thomas Nguyen, CC BY-SA 4.0.}
+
+\begin{debate}[Did the state or the market make the chip?]
+This book has put the two cases together from a report to the American Congress and from what the inventors and Gordon Moore wrote. \textbf{The state.} The \omterm{def:cwd:computers-electronics:transistor}{transistor} grew out of research paid for in the war. The armed forces were looking for smaller electronics before anyone else, and paid for several projects. When the \omterm{def:cwd:computers-electronics:chip}{chip} came, the state at first bought all of it, at high prices. Those orders carried the firms down to a price at which others could buy. On this view the \omterm{def:cwd:computers-electronics:chip}{chip} would have come later without the missile and the Moon. % ledger: cwd:ce-gov, cwd:ce-apollo, cwd:ce-tyranny
+
+\textbf{The market.} Kilby and Noyce worked on the money of their firms, while the scheme that the army did pay for, the modules, was overtaken by theirs. The state was a customer, and did not tell the firms what to make. By 1965 most makers of business computers were designing machines with \omterm{def:cwd:computers-electronics:chip}{chips}, and it was the race for those customers that pushed the price from dollars to cents. The Soviet state wanted good \omterm{def:cwd:computers-electronics:chip}{chips} too. It had no such firms, \omterm{def:cwd:computers-electronics:chip}{chips} there were scarce and poor, and it stayed about ten years behind in computers. In western Europe states joined firms into one national champion. Britain did so in 1968, with \pounds17 million of public money for International Computers Limited; the lead stayed in America. % ledger: cwd:ce-icl, cwd:ce-gov, cwd:ce-kilby, cwd:ce-noyce, cwd:ce-mil65, cwd:ce-memory, cwd:ce-ryad
+
+\textbf{What remains.} The two accounts are about two different steps. A report for the American Congress gives both in one sentence: the invention was made ``without direct federal funding'', and government purchases ``supplied the initial demand''. How long the second step would have taken without the first buyer cannot be measured. % ledger: cwd:ce-gov
+\end{debate}
+
+\section{Machines that keep records}
+
+\subsection*{Screens, seats and cheques}
+
+When the Soviet Union tested an atomic bomb in 1949, the American air force asked how to see bombers coming in time. The answer, called SAGE, joined radar stations to computers in 27 centres by telephone lines. Officers sat before screens and touched a point of light with a light gun to ask what it was. IBM built the machines, 250 tons each. By the firm's own account the project brought in four fifths of its income from computers between 1952 and 1955, and showed it how to build machines that answer at once instead of overnight. It was complete in 1963 and stayed in use until 1984. % ledger: cwd:ce-sage
+
+The same knowledge sold aeroplane seats. In 1953 a salesman of IBM found himself on a flight beside the president of American Airlines. The airline then kept its bookings on cards in a revolving tray; to book a seat took an hour and a half. Sabre, in service in the 1960s, joined \num{2000} terminals in sixty cities to one computer centre and answered in seconds. In Japan a private railway booked its seats by computer from 1960. At the Bank of America from 1959 a machine read the account numbers that were printed on cheques in magnetic ink. Until then they had been entered by hand. % ledger: cwd:ce-sabre, cwd:ce-neac, cwd:ce-erma
+
+Each of these machines had programs of its own, which ran on no other. A firm that outgrew its computer had to write everything again. In April 1964 IBM announced the System/360: six computers of very different size and price that all ran the same programs. It cost the firm five billion dollars in four years, and replaced all the computers that it sold. More than a thousand were ordered in the first month. % ledger: cwd:ce-360
+
+\subsection*{A copy in the East}
+
+In the Soviet Union many types of computer were built, mostly for science. They could not share programs. In the mid-1960s the planners decided to build a family of machines, with the East European allies, that would run the programs of the IBM 360. To take over a tried design would save years. According to the American intelligence service, the Soviet Union began to copy after it had got hold of an unknown number of IBM's machines in secret, and East Germany did the same. The machines were called Ryad, ``row''. The service also kept count. Between 1971 and 1975, it wrote, the allies had made some \num{1700}, a tenth to a seventh of what had been foreseen, and only the smaller models. They held less and failed more often than the originals, and trained people were scarce. East Germany did best. How such orders passed through a planned economy is told in \cref{ch:cwd:how-planned-economies-worked}. % ledger: cwd:ce-ryad, cwd:ce-ryad-out, cwd:ce-ryad-use, cwd:ce-ibmgot
+
+\section{Machines that talk}
+
+\subsection*{Parcels of data}
+
+In 1966 Robert Taylor, who gave out money for computer research at ARPA, an agency of the American defence department, had three terminals in his office. Each was joined to one distant computer, and none could reach the others. In twenty minutes he obtained a million dollars from his chief to join them. % ledger: cwd:ce-arpa
+
+A telephone call keeps a line busy from the first word to the last. Computers send in bursts, with long silences. Two men had found the remedy separately: Paul Baran, at an American research institute that worked for the air force and was looking for a network that would still work after an attack, and Donald Davies, at the National Physical Laboratory in Britain. Davies found the word, \emph{packet}. ARPA's planners met both ideas in 1967. % ledger: cwd:ce-packet, cwd:ce-baran
+
+\begin{definition}[Packet switching]\label{def:cwd:computers-electronics:packet}
+In \emph{packet switching}\index{packet switching} a message is cut into small numbered parcels, each with the address of its destination. Every switching point passes each parcel on by whichever line is free. The parcels of many users share the same lines, and are put in order again on arrival.
+\end{definition}
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\footnotesize, >=stealth, sw/.style={draw=omDef, thick, fill=omDef!12, minimum size=0.75cm, circle}, host/.style={draw=black!60, thick, rounded corners=2pt, fill=black!4, minimum height=0.9cm, minimum width=1.7cm, align=center}]
+  \node[host] (a) at (0,0) {computer\\A};
+  \node[sw] (s1) at (2.6,0) {S};
+  \node[sw] (s2) at (5.6,1.3) {S};
+  \node[sw] (s3) at (5.6,-1.3) {S};
+  \node[sw] (s4) at (8.6,0) {S};
+  \node[host] (b) at (11.2,0) {computer\\B};
+  \draw[thick, black!50] (a)--(s1)--(s2)--(s4)--(b) (s1)--(s3)--(s4) (s2)--(s3);
+  \foreach \x/\y/\n in {3.6/0.43/1, 4.55/0.845/3}{\node[fill=omThm!80, text=white, inner sep=2pt, font=\scriptsize] at (\x,\y) {\n};}
+  \foreach \x/\y/\n in {3.8/-0.52/2, 6.9/-0.737/4}{\node[fill=omThm!80, text=white, inner sep=2pt, font=\scriptsize] at (\x,\y) {\n};}
+  \node[align=center, text width=3cm, font=\scriptsize] at (0.4,-1.35) {cuts the message into parcels 1, 2, 3, 4};
+  \node[align=center, text width=3cm, font=\scriptsize] at (10.9,-1.35) {puts them in order and asks again for any that is missing};
+\end{tikzpicture}
+
+\small \omterm{def:cwd:computers-electronics:packet}{Packet switching}. Each circle S is a small computer that only passes parcels on. If one line fails, the parcels take the other.
+\end{omfigure}
+% ledger: cwd:ce-packet, cwd:ce-rfc1
+
+The first four sites were joined in the autumn of 1969: Los Angeles, Stanford, Santa Barbara and Salt Lake City. By the end of 1971 there were nineteen working ones. The network, called ARPANET, had been planned for sharing expensive computers. People used it to write to one another. Ray Tomlinson, who worked for the firm that had built the switching machines, wrote a program for sending letters between machines, and needed a sign to separate the name of the person from that of the computer. He chose @, more or less at random among the signs of the keyboard that are not letters. % ledger: cwd:ce-arpanet, cwd:ce-rfc1, cwd:ce-mail
+
+\begin{ommap}{Sites of the ARPANET in a list of the computers' names, September 1971. The first four, of 1969, are named with their numbers. The Boston, Los Angeles, San Francisco and Washington areas had several sites each. Some of the 25 were not yet connected.}{Request for Comments 229; Natural Earth}
+  \input{figdata/cold-war/36-computers-electronics/out/arpanet.tex}
+  \place{-118.4}{34}{below left}{1 Los Angeles (4 sites)}
+  \place{-122.2}{37.4}{left}{2 Stanford, and near it (3)}
+  \place{-119.8}{34.4}{left}{3 Santa Barbara}
+  \place{-111.9}{40.8}{above}{4 Salt Lake City}
+  \place{-121.4}{38.7}{above}{Sacramento}
+  \place{-105.3}{40}{right}{Boulder}
+  \place{-96}{41.2}{above}{Omaha}
+  \place{-97.5}{35.5}{below}{Oklahoma City}
+  \place{-88.2}{40.1}{left}{Urbana}
+  \place{-81.6}{41.5}{above}{Cleveland}
+  \place{-80}{40.4}{below left}{Pittsburgh}
+  \place{-75.5}{40}{right}{Paoli}
+  \place{-75.4}{43.2}{above}{Rome (NY)}
+  \place{-71.1}{42.4}{right}{Boston (4)}
+  \place{-77.1}{39}{below right}{Washington (3)}
+\end{ommap}
+% ledger: cwd:ce-sites
+
+Other networks followed, by radio in Hawaii and by satellite to Norway and Britain, and none of them spoke the same language. In May 1974 Vinton Cerf and Robert Kahn published a set of rules by which networks of any kind could pass parcels to one another, a network of networks. % ledger: cwd:ce-mail, cwd:ce-satnet
+
+\subsection*{A web at Geneva}
+
+In March 1989 Tim Berners-Lee, an English programmer at CERN, the European laboratory for particle physics near Geneva, wrote a proposal for his chiefs. Several thousand people worked there, many of them for two years only, and when they left, what they knew left with them. He proposed notes on different computers, joined by links that anyone could add and follow, without a centre. At the end of 1990 the first server and the first program for reading such pages were running. In August 1991 he offered them to all on the networks. In December a server was running in California, the first outside Europe. The World Wide Web was still a tool for physicists and programmers. % ledger: cwd:ce-web, cwd:ce-tbl
+
+\section{A computer on the desk}
+
+\subsection*{Hobbyists, then offices}
+
+With a processor on a single \omterm{def:cwd:computers-electronics:chip}{chip}, a computer could be a thing for one person. The first buyers were hobbyists. In January 1975 a magazine for them put a kit on its cover, the Altair, and its small maker was swamped with orders. In 1977 three small machines came ready to use, among them the Apple II, by Steve Wozniak and Steve Jobs. A radio shop chain sold \num{10000} of its own, at 600 dollars, in the first month. In 1979 a business student, Dan Bricklin, and a programmer, Bob Frankston, wrote VisiCalc, a sheet of rows and columns that worked itself out again when one figure was changed. It made the Apple a machine for offices. % ledger: cwd:ce-apple, cwd:ce-visicalc, cwd:ce-kits
+
+\begin{definition}[Personal computer]\label{def:cwd:computers-electronics:pc}
+A \emph{personal computer}\index{personal computer} is a complete computer built round a processor on one \omterm{def:cwd:computers-electronics:chip}{chip}, cheap enough to be used by one person at a time, for whatever task that person chooses.
+\end{definition}
+
+IBM entered late, and in haste. To be ready in a year its team bought the processor from Intel, the operating system from a small firm called Microsoft, and the printer from Epson. It published the plans, so that others would write programs and build extensions. The IBM PC was shown on 12 August 1981, for \num{1565} dollars. It became the standard. But anybody could now buy the same parts, and dozens of firms made copies that ran the same programs. IBM's share of the market fell from about 80 per cent to 20 in ten years; Intel and Microsoft sold to everyone. In 1984 Apple's Macintosh replaced typed orders by pictures and a mouse, an idea tried out ten years before in a laboratory of the copier firm Xerox. % ledger: cwd:ce-pc, cwd:ce-mac
+
+\subsection*{Who used them, and for what?}
+
+In October 1989 the American census bureau put questions on computers to a sample of households. Fifteen in a hundred had one, against eight in 1984. The place where people met computers was work: 37 per cent of those with a job used one, half as many again as five years before. The most frequent use was the plainest, writing letters. % ledger: cwd:ce-home, cwd:ce-wordp
+
+\begin{omchart}{Workers who used a computer at work in the United States, October 1989, per cent of the men and of the women in each kind of job.}{Bureau of the Census, 1991}
+\begin{tikzpicture}
+\begin{axis}[xbar, bar width=5pt, width=0.6\linewidth, height=0.37\linewidth, xmin=0, xmax=74, ymin=0.4, ymax=6.6, ytick={6,5,4,3,2,1}, yticklabels={managers and professionals, {technical, sales, office}, crafts and repair, services, {operators, labourers}, {farming, forestry, fishing}}, xlabel={per cent}, axis lines=left, tick style={draw=none}]
+\addplot[fill=omThm!75, draw=none] table[x=women, y=pos] {figdata/cold-war/36-computers-electronics/out/work.csv};
+\addplot[fill=omDef!80, draw=none] table[x=men, y=pos] {figdata/cold-war/36-computers-electronics/out/work.csv};
+\node[font=\scriptsize, text=omDef, anchor=west] at (axis cs:57.6,6.17) {men};
+\node[font=\scriptsize, text=omThm, anchor=west] at (axis cs:58.4,4.8) {women};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: cwd:ce-occ
+
+The chart shows a machine of the office. Clerks and managers had it; the man at the lathe and the woman in the laundry did not. Women used it more than men, 43 per cent against 32, because more of them worked in offices, and there it had taken the place of the typewriter. % ledger: cwd:ce-occ, cwd:ce-wordp
+
+\subsection*{Chips from Asia}
+
+The industry had begun in the United States, which in the 1960s and early 1970s made about three fifths of the world's semiconductors. In the 1980s firms from Japan took most of the market for memory \omterm{def:cwd:computers-electronics:chip}{chips}. The American government said that the Japanese one had made this possible by protecting its market at home, where American \omterm{def:cwd:computers-electronics:chip}{chips} were hardly sold. In 1986 the two governments signed an agreement that was to open the Japanese market. In 1987 fourteen American firms founded a common laboratory, Sematech, half paid by the defence department. The National Academy of Sciences reported later that the industry widely thought it had helped a recovery after 1990. The head of a smaller firm, T.\,J.\ Rodgers, called it a present to large and rich companies: dues of at least a million dollars a year shut hundreds of small ones out. The auditors of Congress found that such a laboratory can raise the technical level of an industry, and that it was ``uncertain'' whether this could be done again elsewhere. % ledger: cwd:ce-japan, cwd:ce-rodgers, cwd:ce-usprod, cwd:ce-sema-judged
+
+Meanwhile a third way had been found in Taiwan. Its government brought home Morris Chang, who had made his career at Texas Instruments, to lead its institute for industrial research. In 1987 he founded a company, TSMC. It makes \omterm{def:cwd:computers-electronics:chip}{chips} that others design. The government gave grants and cheap loans, and the firm was run as a private one. How Asian states dealt with firms is told in \cref{ch:cwd:japan-south-korea-taiwan}. % ledger: cwd:ce-taiwan, cwd:ce-foundry
+
+\section{How do we know?}
+
+\begin{source}{The first note of a new network}{Steve Crocker, a student at the University of California, Los Angeles, \emph{Host Software}, circulated as ``Request for Comments 1'', 7 April 1969}
+% rights: published in the United States in 1969 without a copyright notice; distribution of the series is unlimited
+``During the summer of 1968, representatives from the initial four sites met several times to discuss the HOST software and initial experiments on the network. [\dots] I present here some of the tentative agreements reached and some of the open questions encountered. Very little of what is here is firm and reactions are expected. [\dots]
+
+As with any new facility, there will be a period of very light usage until the community of users experiments with the network and begins to depend upon it. One of our goals must be to stimulate the immediate and easy use by a wide class of users.''
+\end{source}
+% ledger: cwd:ce-rfc1
+
+\textbf{Who writes, and for whom?} A student, for a few dozen people at four places who had to make unlike machines work together. ``Host'' is the large computer at each site. \textbf{What does the tone show?} Nobody had been told to write the rules. The author asks for objections instead of giving orders, and the title of the series, ``Request for Comments'', stayed when it had become the law book of the network. \textbf{What does it not show?} Not why the state paid. The note does not mention defence at all; that proves only that these authors did not think of it as their business. For the reasons of the payer one needs the papers of ARPA. \textbf{What can it prove?} That in April 1969 the use of the network was expected to grow by habit, and that nobody yet spoke of letters between people. % ledger: cwd:ce-rfc1, cwd:ce-packet
+
+\begin{method}[Reading a company's or an inventor's own history]\label{met:cwd:computers-electronics:own}
+\begin{enumerate}
+  \item Ask who publishes it. Firms and laboratories keep the best archives of their own work, and choose what to tell.
+  \item Take dates, prices and technical data from it, and check them against a patent, a contract or a newspaper of the time.
+  \item Distrust the word ``first''. Ask first in what: planned, shown, sold, or in regular use?
+  \item Look for those who failed, and for those who were paid and not named.
+  \item Compare what the maker foresaw with what buyers did. The use of a machine is rarely the one it was built for.
+\end{enumerate}
+\end{method}
+
+\textbf{The word ``first''.} ENIAC was the first general electronic computer that everybody heard of. Colossus was earlier and secret. A machine by John Atanasoff in Iowa was electronic, and made for one kind of equation. The Manchester machine was the first to run a stored program, EDSAC the first to do so in regular service, and LEO the first to do it for a business. Each claim is true with its condition, and false without it. % ledger: cwd:ce-eniac, cwd:ce-baby, cwd:ce-edsac, cwd:ce-leo, cwd:ce-atanasoff
+
+\begin{beforeafter}
+\textbf{Before.} In 1890 the American census was counted with punched cards and electric counters, and offices ran on such machines until the 1950s. Radio made the valve, and the war made it a switch (Books 6 and 7). \textbf{After.} In 1993 students in Illinois wrote a program, Mosaic, that made the web easy to read, and the general public followed. \omterm{def:cwd:computers-electronics:chip}{Chips} went on doubling, and moved from computers into telephones, vehicles and factory machines.
+\end{beforeafter}
+% ledger: cwd:ce-univac, cwd:ce-after
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:cwd:computers-electronics:order}
+Put in order of time and give one sentence on each: the IBM \omterm{def:cwd:computers-electronics:pc}{personal computer}; the first stored program; the \omterm{def:cwd:computers-electronics:transistor}{transistor}; the World Wide Web open to all; the \omterm{def:cwd:computers-electronics:chip}{integrated circuit}; the first link of the ARPANET; ENIAC.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:cwd:computers-electronics:map}
+Look at the map. In which two regions do most of the sites lie? Name three kinds of institution that you would expect behind them, with the help of the chapter. Why were computers there in 1971?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:cwd:computers-electronics:eniac}
+(a) How many times faster than a person was ENIAC for the path of one shell? (b) A table needs \num{3000} paths. How long would one person need at eight hours a day, and how long ENIAC, without counting the time for setting it up? (c) Why is that last condition important?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:cwd:computers-electronics:moore}
+In 1965 a \omterm{def:cwd:computers-electronics:chip}{chip} was cheapest per part at about 50 parts. (a) How many would it be after ten doublings? Compare with Moore's forecast. (b) Use the chart: how many doublings were there between the memory \omterm{def:cwd:computers-electronics:chip}{chip} of 1964 and that of 1976, and how long did each take on average? (c) The same for the processors of 1971 and 1989 (one million).
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:cwd:computers-electronics:users}
+Look at the chart of 1989. (a) In which kinds of job did women use a computer more often than men? (b) Women as a whole used it much more often than men. Show that the differences inside each kind of job are too small to explain this. What does explain it?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:cwd:computers-electronics:usedfor}
+Make a table with three columns: what a machine or network was built for, who paid, what it was used for later. Fill it for SAGE, the ARPANET, the \omterm{def:cwd:computers-electronics:pc}{personal computer} and the web. What do you notice?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:cwd:computers-electronics:first}
+A museum label reads: ``The first computer in the world''. Use the method of the chapter to write a label of at most forty words that is true for each of these three machines: ENIAC, the Manchester machine, LEO. Which kind of document would you need to check each label?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:cwd:computers-electronics:state}
+Prepare the plan of an essay: ``Between 1945 and 1991, what did the American state do for the computer, and what did it not do?'' Give three parts, each with its facts, and say which statement you could not prove from this chapter.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Who needed computers, and who could build them?]\label{pb:cwd:computers-electronics:who}
+Five documents, 1959--1989.
+
+\begin{source}{Document 1. An inventor's claim}{Jack Kilby, patent for ``Miniaturized Electronic Circuits'', applied for on 6 February 1959, granted on 23 June 1964}
+% rights: patent of the United States, one sentence; official publication
+``In accordance with the principles of the invention, the ultimate in circuit miniaturization is attained using only one material for all circuit elements and a limited number of compatible process steps for the production thereof.''
+\end{source}
+
+\begin{source}{Document 2. A maker looks ahead}{Gordon Moore, director of research at Fairchild, in the magazine \emph{Electronics}, 19 April 1965}
+% rights: two sentences quoted from a text in copyright
+``Its techniques are almost mandatory for new military systems, since the reliability, size, and weight required by some of them is achievable only with integration. [\dots] \omterm{def:cwd:computers-electronics:chip}{Integrated circuits} will lead to such wonders as home computers---or at least terminals connected to a central computer---automatic controls for automobiles, and personal portable communications equipment.''
+\end{source}
+
+\begin{source}{Document 3. A rival's copy}{Central Intelligence Agency, \emph{Soviet RYAD Computer: A Program in Trouble}, report marked ``Confidential'', September 1977, released in 2001}
+% rights: work of the government of the United States, public domain
+``To cut development time and save resources, top-level planners chose to adopt the IBM series 360 logic design and software, using the engineering talents and production capacity of Soviet and East European countries. [\dots] Of the roughly \num{50000} industrial enterprises, fewer than 5 percent will be equipped with RYADs by 1980, that is, with a modern data processing capability. RYADs in place will continue to be used unproductively by US standards. Soviet computers are operated 11 to 12 hours a day, whereas 16 to 18 hours or more are considered necessary for economic use in Western economies.''
+\end{source}
+
+\begin{center}\small
+\begin{tabular}{lrrrrr}
+\toprule
+ & 1971 & 1972 & 1973 & 1974 & 1975 \\
+\midrule
+RYAD computers made, all allies & 10 & 40 & 206 & 559 & 886 \\
+\bottomrule
+\end{tabular}
+
+\nopagebreak\vspace{3pt}
+\textbf{Document 4.} Estimate in the same report. It adds that the total was 10 to 15 per cent of the number planned.
+\end{center}
+
+\begin{source}{Document 5. A laboratory that forgets}{Tim Berners-Lee, \emph{Information Management: A Proposal}, CERN, March 1989}
+% rights: two sentences quoted from a text in copyright
+``When two years is a typical length of stay, information is constantly being lost. [\dots] These [copyright enforcement and data security] are of secondary importance at CERN, where information exchange is still more important than secrecy.''
+\end{source}
+% ledger: cwd:ce-kilbypat, cwd:ce-moore, cwd:ce-mil65, cwd:ce-ryad, cwd:ce-ryad-out, cwd:ce-ryad-use, cwd:ce-tbl
+
+\textbf{Part A. Reading.}
+\begin{enumerate}[resume, beginpenalty=10000]
+  \item What is new in Kilby's circuit, according to Document 1? Which problem of the 1950s does it answer?
+  \item According to Document 2, who needed the \omterm{def:cwd:computers-electronics:chip}{chip} in 1965, and why?
+  \item Which of Moore's three predictions had come true by 1991, as far as the chapter tells?
+  \item In Document 3, what did the planners hope to gain by adopting a foreign design?
+  \item Compute the total of Document 4. How many machines had been planned, at least and at most?
+  \item What does Berners-Lee present as the main problem of his laboratory? What does he set aside?
+\end{enumerate}
+
+\textbf{Part B. Comparing.}\nopagebreak
+\begin{enumerate}[resume, beginpenalty=10000]
+  \item Document 4 shows output more than fourfold between 1973 and 1975, and the report calls the programme ``in trouble''. Are the two compatible?
+  \item What could the Central Intelligence Agency know well, and what could it only estimate? Which figure of Documents 3 and 4 would you trust least?
+    \item The report was not meant for the public. Does this make it more or less reliable than a public speech on the same subject? Give one reason on each side.
+  \item Compare Documents 3 and 5: how is knowledge meant to travel in each case?
+  \item Document 2 was written by a man who sold \omterm{def:cwd:computers-electronics:chip}{chips}. In which sentence does this matter, and in which not?
+  \item What did the makers of the System/360 and those of the Ryad have in common in their aim? Where did the difference in the result come from, according to the documents and the chapter?
+\end{enumerate}
+
+\textbf{Part C. Judging and writing.}\nopagebreak
+\begin{enumerate}[resume, beginpenalty=10000]
+  \item ``The Soviet Union could send a man into orbit but could not build its planned number of office computers.'' What does this comparison suggest about the kinds of task that a state could order, and what would you need to test it?
+  \item Prepare the plan of an essay, in two or three parts with their main facts: ``From 1945 to 1991, who decided what computers were for: those who paid, those who built, or those who used them?''
+\end{enumerate}
+\end{problem}

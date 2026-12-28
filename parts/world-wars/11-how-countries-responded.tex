@@ -1,0 +1,363 @@
+% Book 7B, main region W, main theme E.
+\chapter{How countries responded}\label{ch:war:how-countries-responded}
+
+On Saturday 19 September 1931 the Bank of England lost 10 million pounds in half a day. It had borrowed all that New York and Paris would lend. On Monday Parliament passed a law through all its stages in one sitting: the Bank would no longer sell gold. ``The crisis which we had striven to avert broke on our heads,'' said the chancellor, Philip Snowden. By 1933 Britain was recovering. In every
+country in this chapter governments did things which most of their ministers had thought impossible in 1929. The chapter compares what they did, what it cost and what followed, with the same measures for all. % ledger: war:snowden
+
+\begin{recall}
+In a slump on the gold standard, a central bank that loses gold must raise its interest rate. Prices fall, debts grow heavier and banks fail (\cref{ch:war:great-depression}). Leaving gold means that the bank no longer sells gold at a fixed price.
+\end{recall}
+
+\begin{chronology}{Ways out, 1931--1938}
+  \event{September 1931}{Britain and Sweden leave gold, Japan in December.}
+  \event{Summer 1932}{Ottawa agreements within the British Empire.}
+  \event{March--June 1933}{First laws of the New Deal in the United States.}
+  \event{January 1934}{Gold is fixed at 35 dollars an ounce.}
+  \event{March 1935}{Belgium devalues.}
+  \event{May 1935}{The Supreme Court strikes down the industrial codes.}
+  \event{June 1936}{The Popular Front governs in France.}
+  \event{September 1936}{France, the Netherlands and Switzerland leave gold.}
+  \event{May 1937}{A new slump begins in the United States.}
+\end{chronology}
+% ledger: war:gold-exits, war:ottawa, war:dollar-1934, war:nira, war:front-populaire, war:slump-1937
+
+\begin{ommap}{Currencies at the end of 1934; approximate borders. Blue: gold value lowered, payments abroad mostly free. Orange: the gold bloc, still at the old gold value. Green: exchange control, with or without a lower value. Unshaded lands are not classified here.}{Ellison, Lee and O'Rourke (2020), table~2; League of Nations (1932); Cliopatria; Natural Earth}
+  \input{figdata/world-wars/11-how-countries-responded/out/blocs.tex}
+  \region{-101}{41}{United States}
+  \region{-104}{57}{Canada}
+  \region{-52}{-10}{Brazil}
+  \place{-57.5}{-38}{right}{Argentina}
+  \region{134}{-25}{Australia}
+  \region{79}{22}{India}
+  \region{3}{17}{French Africa}
+  \place{139.7}{35.7}{right}{Japan}
+  \place{110}{-7}{below}{Dutch East Indies}
+  \region{95}{61}{Soviet Union}
+\end{ommap}
+% ledger: war:blocs-1934
+
+\section{Leaving gold}
+
+\begin{definition}[Devaluation]\label{def:war:how-countries-responded:devaluation}
+A \emph{devaluation}\index{devaluation} is a cut in the value of a currency in gold or in other currencies, decided by the state. Exports become cheaper for foreigners, and imports dearer. (When the value falls on the market without a decision, one speaks of \emph{depreciation}.)
+\end{definition}
+
+Britain did not choose to leave gold; it was forced off. The effects surprised those who had expected a disaster. Prices at home did not leap up: the cost of living even went on falling a little for two years. The Bank of England no longer had to guard its gold with a high interest rate, and lowered it from 6 per cent to 2 between September 1931 and June 1932. Debts became cheaper, first of all the state's.
+Builders borrowed: the League of Nations' figures for house-building rose by 73 per cent between 1932 and 1935. Unemployment fell from 15.6 per cent in 1932 to 7.8 in 1937, though far less in the old districts of coal, cotton and ships than in the south. The budget played little part, for the government balanced it with new taxes and pay cuts. % ledger: war:bankrate-1932, war:houses-uk, war:measures
+
+The Scandinavian countries, most of the Empire and Japan followed the pound, and most of them recovered early. The United States came next. In April 1933 President Roosevelt stopped the sale of gold, and citizens had to hand in their coins and bars to the banks. After months of moving the price up day by day, a law of January 1934 fixed it at 35 dollars an ounce instead of 20.67. The dollar had lost 41 per
+cent of its gold value. Contracts and government bonds that promised payment in gold were set aside; critics called this a ``flagrant violation of the solemn promises'' of the state, and the Supreme Court had to rule on it. Prices turned upwards in the spring of 1933, and gold flowed in from Europe, more and more of it as the danger of war grew. % ledger: war:gold-exits, war:dollar-1934, war:gold-critics
+
+\begin{definition}[Gold bloc]\label{def:war:how-countries-responded:goldbloc}
+The \emph{gold bloc}\index{gold bloc} is the group of countries that kept the old gold value of their currency after 1933: France, Belgium, the Netherlands, Switzerland, Poland and, for a time, Italy.
+\end{definition}
+
+The French remembered how inflation had ruined savers in the 1920s, and one cabinet after another refused a second \omterm{def:war:how-countries-responded:devaluation}{devaluation}. To sell abroad at world prices, France had to push its own prices down: decrees cut official salaries and pensions. Prices fell by a quarter between 1929 and 1935, and output did not recover. At the beginning of 1936 industry in the countries of the bloc still produced
+about 30 per cent less than in 1929. Belgium gave up in March 1935 and began to grow. In September 1936 France, the Netherlands and Switzerland followed. The old gold standard was dead, and money was from now on what each state decided. % ledger: war:goldbloc-output, war:gold-exits, war:measures
+
+\begin{omchart}{GDP per person, 1929--1939; 1929 $=$ 100. In brackets the year in which each country gave up the old gold value of its currency. Germany kept it on paper, behind exchange control.}{Maddison Project Database 2023; dates: Ellison, Lee and O'Rourke (2020)}
+\begin{tikzpicture}
+\begin{axis}[omtime, xmin=1929, xmax=1939.2, ymin=62, ymax=136, xtick={1929,1931,1933,1935,1937,1939}, ytick={70,80,90,100,110,120,130}, height=0.52\linewidth, width=0.74\linewidth, legend pos=outer north east, legend cell align=left]
+\addplot[omDef, thick] table[x=year, y=GBR] {figdata/world-wars/11-how-countries-responded/out/gdp.csv};
+\addplot[omMeth, thick] table[x=year, y=SWE] {figdata/world-wars/11-how-countries-responded/out/gdp.csv};
+\addplot[omExo, thick, densely dotted] table[x=year, y=JPN] {figdata/world-wars/11-how-countries-responded/out/gdp.csv};
+\addplot[omThm, very thick] table[x=year, y=USA] {figdata/world-wars/11-how-countries-responded/out/gdp.csv};
+\addplot[omEvidence, thick, dashdotted] table[x=year, y=BEL] {figdata/world-wars/11-how-countries-responded/out/gdp.csv};
+\addplot[omProp, thick, dashed] table[x=year, y=FRA] {figdata/world-wars/11-how-countries-responded/out/gdp.csv};
+\addplot[omDebate, thick] table[x=year, y=DEU] {figdata/world-wars/11-how-countries-responded/out/gdp.csv};
+\legend{Britain (1931), Sweden (1931), Japan (1931), United States (1933), Belgium (1935), France (1936), Germany (---)}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: war:gold-exits, war:measures
+
+\section{The New Deal}
+
+President Hoover had not stood still. In January 1932 he signed the law that founded a public bank, the Reconstruction Finance Corporation, which lent to banks, insurance companies and railways. From July it could also lend to states and cities, for \omterm{def:war:how-countries-responded:works}{public works} that would pay for themselves and for the relief of the unemployed. % ledger: war:rfc
+
+\subsection*{Banks, prices and codes, 1933}
+
+Roosevelt took office on 4 March 1933 with hardly a bank open. His programme, the \emph{New Deal}\index{New Deal}, was not a plan drawn up beforehand. It was a rapid series of laws, some of which pulled in opposite directions. The banks came first. Those judged sound reopened within days, and in June Congress added a guarantee. % ledger: war:holiday, war:fdic
+
+\begin{definition}[Deposit insurance]\label{def:war:how-countries-responded:insurance}
+\emph{Deposit insurance}\index{deposit insurance} is a guarantee, up to a fixed sum, that depositors will be paid if their bank fails. Banks pay for it by contributions to a common fund.
+\end{definition}
+
+Small country banks wanted this insurance. Large banks opposed it, since they would pay for the failures of the rest, and Roosevelt threatened a veto before he signed. \omterm{def:war:great-depression:run}{Bank runs} nearly ceased: 448 banks were suspended in the seven years from 1934 to 1940, against 659 in 1929 alone. % ledger: war:fdic, war:susp-1929
+
+\begin{definition}[Cartel code]\label{def:war:how-countries-responded:code}
+A \emph{cartel}\index{cartel} is an agreement between firms not to compete, on prices or quantities. The \emph{codes of fair competition}\index{code of fair competition} of 1933 were cartels approved by the state: the firms of each industry agreed on prices, output, hours and minimum wages.
+\end{definition}
+
+The National Industrial Recovery Act of June 1933 suspended the laws against \omterm{def:war:how-countries-responded:code}{cartels}. More than 500 industries wrote codes, and firms that signed displayed a blue eagle. The idea was that falling prices and wages had fed the slump, and that both had to be held up. In farming the same idea took another form: farmers were paid to grow less. The land under cotton shrank from 14.5 to 12.2 million hectares in
+one year, and that under wheat from 23.2 to 19.2, while part of the townspeople were short of food and clothing. Farm prices rose. Landowners received the payments; many of the sharecroppers who had worked the idle fields lost their place. % ledger: war:nira, war:aaa, war:fishback
+
+\omphoto{images/book7/war-how-countries-responded-nra-poster.jpg}{0.3\linewidth}{A sign of the National Recovery Administration (NRA) for a shop that kept its code, 1934. The eagle holds a cogwheel and flashes of lightning.}{US National Recovery Administration; National Archives; Wikimedia Commons, public domain}
+% ledger: war:photos-9-13, war:nira
+
+\subsection*{Relief, unions and pensions}
+
+\begin{definition}[Public works]\label{def:war:how-countries-responded:works}
+\emph{Public works}\index{public works} are buildings, roads, dams and similar projects paid for by the state. In a slump they are also a means of giving jobs to the unemployed.
+\end{definition}
+
+Relief of the unemployed had been left to cities, states and charities. In 1932 the federal government began to lend them money for it. From 1933 it paid, and it preferred to give work instead of gifts. At the end of 1935 the Works Progress Administration employed 3.5 million people on roads, schools, parks, and also on concerts and guidebooks. The Tennessee Valley Authority built dams against floods and for cheap electricity in one of the poorest regions of the country. In 1935 two laws outlasted the crisis. The
+Wagner Act made employers negotiate with the unions that their workers chose. The Social Security Act created old-age pensions and unemployment insurance out of contributions, much as Germany had done in the 1880s and Britain in 1911. % ledger: war:rfc, war:wpa, war:laws-1935
+
+In May 1935 the Supreme Court ruled unanimously that the codes were void: Congress could not hand its power to make laws to the president, nor regulate the local trade of a Brooklyn poultry firm. The farm act fell the next year, by six votes to three, for another reason: farming was a matter for the states. It was replaced. The quarrel between the president and the Court belongs to \cref{ch:war:americas-between-wars}. Federal spending rose from 3 per cent of GDP in 1929 to 8 in 1937, and
+the debt from 16 to 39 per cent. Then in May 1937 output turned down again. In thirteen months it lost 10 per cent, and industry almost a third; unemployment went back to 19 per cent. The government had just cut its deficit, and the central bank and the Treasury had acted to hold back credit. Business leaders blamed new taxes and strikes. Growth returned in 1938, when both policies were reversed. % ledger: war:nira, war:us-butler, war:slump-1937, war:measures, war:unemp-1930s
+
+\omphoto{images/book7/war-how-countries-responded-norris-dam.jpg}{0.66\linewidth}{Workers at the camp of the Norris Dam, Tennessee, in their noon hour, November 1933. Lewis Hine photographed them for the Tennessee Valley Authority.}{Lewis Hine, US National Archives; Wikimedia Commons, public domain.}
+% ledger: war:photos-9-13
+
+\section{Spending and arms}
+
+Three countries are often quoted as proof that state spending ends a slump. In each the state did spend, but not in the same way.
+
+\emph{Sweden} is the mildest case. Its government borrowed from 1933 for \omterm{def:war:how-countries-responded:works}{public works}, and backed the loans by higher death duties. The largest deficit was 3.5 per cent of GDP, in 1933. By 1936 the government proposed to repay all crisis loans and to lower the income tax. Yet the works came after the turn, as the League of Nations noted at the time: Sweden had left gold in 1931, exports had
+revived, and money was flowing in from abroad. % ledger: war:sweden, war:gold-exits
+
+\emph{Japan} went furthest and fastest. The finance minister Takahashi Korekiyo let the yen fall, lowered interest rates and sold government bonds to the central bank to pay for relief in the villages and for the army in Manchuria. Output rose by half between 1931 and 1935, and that of investment goods doubled, while wages fell. When recovery was complete he tried to slow down the borrowing, which meant refusing money to the
+army. Officers murdered him in February 1936 (\cref{ch:war:japan-parliament-army-rule}). % ledger: war:japan-output, war:takahashi
+
+\emph{Germany} kept the official gold value of the mark, and closed its economy off instead. The governments of 1932 had begun \omterm{def:war:how-countries-responded:works}{public works}. Hitler's enlarged them, and from 1934 armament took the greater part. It was paid with short-term bills that did not all appear in the published debt. State spending rose from 12 per cent of GDP in 1932 to 21 in 1937, and to 32 in 1938. Unemployment nearly vanished. Free unions had been banned, wages were frozen, and in 1935 the output
+of consumer goods even fell. \Cref{ch:war:nazi-germany-1939} examines how much of this recovery reached households. % ledger: war:german-works, war:german-spending, war:measures
+
+\begin{definition}[Exchange control]\label{def:war:how-countries-responded:control}
+Under \emph{exchange control}\index{exchange control} no one may buy or sell foreign money without a permit. The state decides which imports and which foreign debts will be paid.
+\end{definition}
+
+\begin{omchart}{Unemployment in five countries, 1929--1939, in per cent of the whole labour force. In the American figures people on relief work count as unemployed.}{Jordà--Schularick--Taylor Macrohistory Database}
+\begin{tikzpicture}
+\begin{axis}[omtime, xmin=1929, xmax=1939.2, ymin=0, ymax=26, xtick={1929,1931,1933,1935,1937,1939}, ytick={0,5,10,15,20,25}, height=0.44\linewidth, width=0.76\linewidth, legend pos=outer north east, legend cell align=left]
+\addplot[omThm, very thick] table[x=year, y=USA] {figdata/world-wars/11-how-countries-responded/out/jobs.csv};
+\addplot[omEvidence, thick, dashdotted] table[x=year, y=NLD] {figdata/world-wars/11-how-countries-responded/out/jobs.csv};
+
+\addplot[omDef, thick] table[x=year, y=GBR] {figdata/world-wars/11-how-countries-responded/out/jobs.csv};
+\addplot[omMeth, thick] table[x=year, y=SWE] {figdata/world-wars/11-how-countries-responded/out/jobs.csv};
+\addplot[omDebate, thick] table[x=year, y=DEU] {figdata/world-wars/11-how-countries-responded/out/jobs.csv};
+\legend{United States, Netherlands, Britain, Sweden, Germany}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: war:measures
+
+\section{Trade between friends}
+
+\begin{definition}[Imperial preference]\label{def:war:how-countries-responded:preference}
+\emph{Imperial preference}\index{imperial preference} is a system of lower customs duties between the parts of an empire than on goods from outside.
+\end{definition}
+
+\begin{definition}[Clearing agreement]\label{def:war:how-countries-responded:clearing}
+In a \emph{clearing agreement}\index{clearing agreement} two countries balance their trade without foreign money. Importers in each pay their own central bank in their own currency, and exporters are paid out of that account.
+\end{definition}
+
+Britain, the last large country with nearly free trade, adopted a general tariff in the spring of 1932, mostly between 10 and 33 per cent. That summer, at Ottawa, the governments of the Empire granted each other preferences. Germany signed \omterm{def:war:how-countries-responded:clearing}{clearing agreements} with the countries of south-eastern Europe, took
+their grain, tobacco and ores, and paid in goods which they had to choose from its catalogue. Import quotas multiplied. By 1935 world industry had almost regained the output of 1929, but trade lagged far behind. % ledger: war:ottawa, war:trade-1935
+
+Protection was not spread evenly. Countries that had left gold could let their currency absorb the shock. Those that kept to gold had no such cushion, and so raised more tariffs, quotas and controls. This finding of Barry Eichengreen and Douglas Irwin turns a familiar story round: protection was less a matter of pressure from special interests than a substitute for the \omterm{def:war:how-countries-responded:devaluation}{devaluation} which governments refused. % ledger: war:eich-irwin
+
+\section{Britain and France: parties, strikes and plans}
+
+In most of Europe parliaments gave way to dictators between the wars. Britain and France kept theirs, by different roads.
+
+\begin{definition}[General strike]\label{def:war:how-countries-responded:strike}
+In a \emph{general strike}\index{general strike} workers, and sometimes shopkeepers, of all trades stop work together, usually to force a government to act and not an employer.
+\end{definition}
+
+In Britain the Labour Party replaced the Liberals as the rival of the Conservatives, and first governed, without a majority, in 1924. The hardest test of these years came before the slump. In May 1926 coal owners, whose exports had suffered from the dear pound, demanded lower wages. The Trades Union Congress called out workers in transport, printing and heavy industry in support of the miners. About 3.5 million stopped work. Volunteers and troops
+kept food moving, and after nine days, on 12 May, the unions gave in. The miners held out until November, then went back for less pay and longer hours. In August 1931, in the crisis of the pound, the Labour prime minister, Ramsay MacDonald, formed a National Government with the leaders of the opposition. His own party left him. The Conservatives were its main force, and it won large
+majorities in 1931 and 1935. % ledger: war:general-strike, war:uk-politics, war:macdonald-1931
+
+France had many parties, and cabinets that fell every few months. The slump reached it late, in 1931, and stayed. On 6~February 1934, after a financial scandal, a crowd led mainly by right-wing leagues tried to cross the bridge to the Chamber of Deputies. The police fired. Fifteen people died, one of them a policeman, and the cabinet resigned the next day. The left drew the conclusion that it had to unite. Socialists, Radicals and Communists formed the Popular Front, won the election of May 1936, and Léon Blum
+became the first Socialist to lead a French government. By then a wave of strikes was spreading from the suburbs of Paris over most of industrial France, and workers occupied their factories. On 8 June employers and unions agreed on higher wages, and within weeks parliament voted laws on collective agreements, paid holidays and a week of forty hours. For many families that summer brought the first holiday of their lives. The franc was devalued in the autumn, but wages, hours and prices moved together, and part of the gain was lost: consumer prices rose by over 40 per cent from 1936 to 1938, and GDP per
+person by 5 per cent. % ledger: war:fevrier34, war:front-populaire, war:france-after
+
+Some people in both countries looked to the Soviet Union, whose published figures showed industry growing by leaps. The British socialists Sidney and Beatrice Webb called it ``a new civilisation'' in the title of a book. Guides took foreign visitors to the new dam on the Dnieper and to the new factories. Few of these visitors noticed the famine of 1932--1933, but some journalists reported it (\cref{ch:war:collectivisation-famine-five-year}). % ledger: war:pl-index, war:soviet-tourists, war:co-jones, war:pl-heavy
+
+\section{What brought recovery?}
+
+\begin{center}\small
+\setlength{\tabcolsep}{4.2pt}
+\begin{tabular}{@{}llrrrrrrrrrr@{}}
+\toprule
+ & Left & \multicolumn{2}{c}{GDP/person} & \multicolumn{2}{c}{Unemployed} & \multicolumn{2}{c}{Prices} & \multicolumn{2}{c}{Public debt} & \multicolumn{2}{c}{Spending}\\
+ & gold & \multicolumn{2}{c}{(1929 $=$ 100)} & \multicolumn{2}{c}{(per cent)} & \multicolumn{2}{c}{(1929 $=$ 100)} & \multicolumn{2}{c}{(\% of GDP)} & \multicolumn{2}{c}{(\% of GDP)}\\
+ & & 1932 & 1937 & 1932 & 1937 & 1932 & 1937 & 1929 & 1937 & 1929 & 1937\\
+\midrule
+Britain & 1931 & 94 & 113 & 15.6 & 7.8 & 91 & 93 & 171 & 159 & 17 & 18\\
+Sweden & 1931 & 98 & 117 & 9.3 & 4.5 & 92 & 96 & 18 & 18 & 7 & 9\\
+Japan & 1931 & 96 & 111 & 6.8 & 3.7 & 80 & 95 & 40 & 57 & 10 & 12\\
+United States & 1933 & 70 & 94 & 23.6 & 14.3 & 80 & 84 & 16 & 39 & 3 & 8\\
+Belgium & 1935 & 91 & 98 & 11.9 & 7.2 & 82 & 84 & 63 & 72 & 14 & 17\\
+France & 1936 & 84 & 95 & \textit{n/a} & \textit{n/a} & 88 & 101 & 139 & 107 & 14 & 21\\
+Netherlands & 1936 & 89 & 96 & 17.2 & 16.0 & 84 & 81 & 74 & 121 & 11 & 17\\
+Germany & --- & 83 & 116 & 17.2 & 2.7 & 79 & 81 & 24 & 34 & 10 & 21\\
+\bottomrule
+\end{tabular}\\[4pt]
+{\footnotesize Debt and spending of the central government. France has no unemployment figure on the same footing (\cref{ch:war:great-depression}). The Japanese spending figure leaves out part of the military accounts, the German debt part of the armament bills. Sources: Maddison Project Database; Jordà--Schularick--Taylor Macrohistory Database.}
+\end{center}
+% ledger: war:measures, war:gold-exits
+
+The table holds one strong regularity. Countries that left gold early lost less and recovered sooner; those that waited until 1935 or 1936 had grown little by 1937. The United States had fallen so far that four years of fast growth did not bring it back. Germany is the exception, and it had cut its money off from the rest of the world. The regularity is not a proof by itself: countries that left gold were also those that traded with one another. But a study of thirty depressions of these years finds the same sequence again and again: once gold was
+abandoned, people expected prices to rise, and output stopped falling. \omterm{def:war:how-countries-responded:control}{Exchange control} alone did not have this effect. A \omterm{def:war:how-countries-responded:devaluation}{devaluation} took buyers from the neighbours, as critics said at the time. Eichengreen and Jeffrey Sachs argue that if all had devalued together, all would have gained, for each central bank could then have lent more. % ledger: war:eich-sachs, war:ellison
+
+\begin{debate}[Did the New Deal end the Depression in the United States?]
+\textbf{It helped.} Output per person rose by 40 per cent between 1933 and 1937, a very fast rise. The panic in the banks was over in a week. Local studies reviewed by Price Fishback find that a dollar of relief or \omterm{def:war:how-countries-responded:works}{public works} raised incomes in the area by about a dollar, and that infant deaths fell where relief was higher.
+
+\textbf{It helped through money, not through spending.} For Christina Romer nearly all the recovery came from the growth of the money supply after gold was revalued and flowed in from Europe. The deficits were small beside the hole in demand.
+
+\textbf{It delayed recovery.} After so deep a slump, Harold Cole and Lee Ohanian wrote in 2004, economic theory predicts a fast recovery with low wages. In fact recovery was weak and wages in several industries rose. They find an important cause in the codes and in labour policy, which let firms act together if they paid high wages. Ellen McGrattan finds that new taxes on dividends and on profits kept in the firm explain much of the weak investment. Robert Higgs added in 1997 that between 1935 and 1940 many investors no longer knew how safe their property would be, and kept their money out of long-term projects.
+Private and public investment, 16 per cent of GDP in 1929, had fallen to 2 in 1932; it was back at 13 in 1937, then 8 in 1938.
+
+\textbf{What the figures allow.} In 1937, after four years of growth, American GDP per person was still 5.5 per cent below 1929, and one worker in seven had no regular job. Britain and Sweden were well above their old level, but they had fallen much less. Full employment came with the war (\cref{ch:war:war-economies}). The laws on banks, unions and pensions had other aims than recovery.
+\end{debate}
+% ledger: war:fishback, war:romer-1991, war:cole-ohanian, war:mcgrattan, war:higgs, war:invest-us, war:measures, war:nira
+
+\begin{beforeafter}
+\textbf{Before.} In 1929 most governments thought that they should balance the budget, keep the currency on gold and leave jobs to the market. \textbf{After.} By 1939 the value of money was decided by states, bank deposits were insured in the United States, and unemployment had become a question on which governments could fall. These changes outlived the war, together with habits of control over trade that took decades to undo.
+\end{beforeafter}
+
+\section{How do we know?}
+
+\begin{measure}[Jobless, or at work for the state?]
+In 1935 American statistics show 10.6 million unemployed, 20.1 per cent of the labour force. They include people who were building roads for the Works Progress Administration, because the statisticians counted relief work as relief. If these people are counted as employed, as in Germany, where from July 1933 men in the camps of the labour service were no longer counted as unemployed, the American rates for 1934 to 1941 fall by 4 to 7 points. The economist Michael Darby pointed
+this out in 1975. Neither count is false. The first answers the question ``how many had no ordinary job?'', the second ``how many had nothing to do?'' A comparison between countries must use one of them for all.
+\end{measure}
+% ledger: war:unemp-1930s, war:darby, war:de-labourservice
+
+\begin{source}{Congress explains the slump}{National Industrial Recovery Act, 16 June 1933, section~1.}
+% rights: act of the United States Congress, public domain
+``It is hereby declared to be the policy of Congress to \dots{} provide for the general welfare by promoting the organization of industry for the purpose of cooperative action among trade groups, \dots{} to eliminate unfair competitive practices, to promote the fullest possible utilization of the present productive capacity of industries, to avoid undue restriction of production (except as may be temporarily required), to increase the consumption of industrial and agricultural products by increasing purchasing power, to
+reduce and relieve unemployment, to improve standards of labor.''
+\end{source}
+% ledger: war:nira
+
+A law tells us what those who passed it wished to be seen doing. This list promises more output and, in brackets, less; competition is called unfair and cooperation good. Prices are not mentioned at all, though the codes were to raise them. To know what the act did, one needs the codes themselves, the prices in shops and the court cases. The poultry firm of the Schechter brothers was charged, among other things, with letting butchers pick their
+chickens one by one, and with paying less than the code's minimum wage. % ledger: war:nira, war:schechter-charges
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:war:how-countries-responded:map}
+Use the map, the table and the text.
+\begin{enumerate}
+\item Give for each of these countries its group at the end of 1934: Britain, France, Germany, the United States, the Dutch East Indies, Argentina.
+\item Why were the Dutch East Indies and French Africa in the \omterm{def:war:how-countries-responded:goldbloc}{gold bloc}?
+\item What did a German importer of cotton need in 1935 that a British importer did not?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:war:how-countries-responded:dollar}
+In January 1934 an ounce of gold went from 20.67 to 35 dollars.
+\begin{enumerate}
+\item By what percentage did the price of gold in dollars rise? By what percentage did the gold value of the dollar fall?
+\item A French buyer pays with gold for American cotton worth 700 dollars. How many ounces does it cost before and after? What does this do for American farmers?
+\end{enumerate}
+\end{exercise}
+% ledger: war:dollar-1934
+
+\begin{exercise}[$\star$]\label{exo:war:how-countries-responded:laws}
+Sort these measures by their aim (to save banks, to raise prices, to give work, to protect people for the long term): \omterm{def:war:how-countries-responded:insurance}{deposit insurance}, industrial codes, payments for reducing cotton fields, the Works Progress Administration, old-age pensions, the new price of gold. One of them fits more than one aim: say which, and why.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:war:how-countries-responded:clearing}
+In 1935 Germany buys Yugoslav maize for 30 million marks and sells Yugoslavia machines for 20 million, under a \omterm{def:war:how-countries-responded:clearing}{clearing agreement}.
+\begin{enumerate}
+\item How are the German importers' payments and the Yugoslav farmers' receipts settled?
+\item What is the position of Yugoslavia at the end of the year? What can it do about it?
+\item Which country has the stronger hand in such a system, and why?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:war:how-countries-responded:same}
+Use the table for Sweden, Germany and the Netherlands.
+\begin{enumerate}
+\item For each, give the change in GDP per person, in unemployment, in debt and in spending over the period shown.
+\item Which figures support the sentence ``state spending ended the slump''? Which do not?
+\item Name two things that matter to a worker and that the table does not show.
+\end{enumerate}
+\end{exercise}
+% ledger: war:measures
+
+\begin{exercise}[$\star\star$]\label{exo:war:how-countries-responded:popular}
+Compare the General Strike in Britain (1926) with the strikes in France in June 1936: cause, government in power, course and result.
+\end{exercise}
+% ledger: war:general-strike, war:front-populaire
+
+\begin{exercise}[$\star\star\star$]\label{exo:war:how-countries-responded:investment}
+American investment was 15.8 per cent of GDP in 1929, 1.7 in 1932, 13.1 in 1937 and 7.7 in 1938. A first historian concludes that business was frightened by the New Deal. A second concludes that the government stopped spending too early.
+\begin{enumerate}
+\item Which of the four figures does each historian rely on?
+\item What does each have to explain away?
+\item Describe one kind of evidence that would help to decide between them.
+\end{enumerate}
+\end{exercise}
+% ledger: war:invest-us
+
+\begin{exercise}[$\star\star\star$]\label{exo:war:how-countries-responded:neighbours}
+A minister of a small country says in 1935: ``To devalue is to steal our neighbours' customers.'' Discuss the statement for one country that devalues alone, then for all countries at once. Use the dates of the chapter, and say why the outcome of the second case was never tested in one step.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[What may a government do in a crisis?]\label{pb:war:how-countries-responded:crisis}
+Four speeches and judgements from three countries, and a table.
+
+\begin{source}{Document 1. Leaving gold}{Philip Snowden, chancellor of the exchequer, House of Commons, 21 September 1931.}
+% rights: parliamentary debate; author died 1937
+``Unfortunately, however, we could not present a united front. Speeches were made and articles were written by prominent people advocating inflation and repudiation, which had a most damaging effect. There was political uncertainty, and the news of the unrest that occurred in the Navy was recorded in scare headlines in every foreign newspaper. \dots{} In the last few days the withdrawals accelerated very sharply. On Wednesday, it was £\num{5000000}; on Thursday, £\num{10000000}; on Friday, nearly £\num{18000000}, and on Saturday, a half day, over £\num{10000000}. \dots{} We informed both the United States and the French Government confidentially of the position on Friday and asked their view as to the
+possibility of obtaining further credits. In both cases the replies, though friendly and sympathetic, afforded no prospect of assistance on the scale that by that time was obviously necessary. \dots{} Thus, with appalling suddenness, the crisis which we had striven to avert broke on our heads, and we had no alternative but to suspend the gold convertibility of the currency.''
+\end{source}
+% ledger: war:snowden
+
+\begin{enumerate}
+\item How much was withdrawn in these four days? Compare it with the total of more than 200 million pounds lost in two months.
+\item Whom does Snowden hold responsible? Whom does he not mention?
+\item ``We had no alternative.'' What had the government and the Bank tried before? Using the chapter, what became possible once gold was given up?
+\end{enumerate}
+
+\begin{source}{Document 2. A president asks for powers}{Franklin D.\ Roosevelt, inaugural address, 4 March 1933.}
+% rights: speech of a president of the United States, public domain
+``This Nation asks for action, and action now. Our greatest primary task is to put people to work. This is no unsolvable problem if we face it wisely and courageously. It can be accomplished in part by direct recruiting by the Government itself, treating the task as we would treat the emergency of a war. \dots{} But in the event that the Congress shall fail \dots{} I shall ask the Congress for the one remaining instrument to meet the crisis: broad Executive power to wage a war against the emergency, as great as the power that would be
+given to me if we were in fact invaded by a foreign foe.''
+\end{source}
+% ledger: war:fdr-inaugural
+
+\begin{enumerate}[resume]
+\item What comparison runs through the passage? What does it allow the president to ask for?
+\item From whom does he ask these powers, and under what condition? Why does this matter in a year when Germany's parliament also voted powers to its government?
+\item Which later measures answer the ``greatest primary task''?
+\end{enumerate}
+
+\begin{source}{Document 3. The Court answers}{Supreme Court of the United States, \work{Schechter Poultry Corporation v.\ United States}, May 1935, opinion of the Court.}
+% rights: judgement of a United States court, public domain
+``Extraordinary conditions may call for extraordinary remedies. But the argument necessarily stops short of an attempt to justify action which lies outside the sphere of constitutional authority. Extraordinary conditions do not create or enlarge constitutional power. \dots{} Congress cannot delegate legislative power to the President to exercise an unfettered discretion to make whatever laws he thinks may be needed or advisable for the rehabilitation and expansion of trade or industry.''
+\end{source}
+% ledger: war:nira
+
+\begin{enumerate}[resume]
+\item Does the Court say that the codes were bad for the economy? What does it say?
+\item Set the Court's first two sentences against Document 2. On what do the president and the Court agree, and where do they part?
+\end{enumerate}
+
+\begin{source}{Document 4. A programme for France}{Léon Blum, prime minister, Chamber of Deputies, 6 June 1936; \omourtranslation.}
+% rights: author died 1950; speech in parliament
+``At the beginning of next week we shall lay before the Chamber a set of bills \dots{} They will concern: an amnesty; the forty-hour week; collective agreements; paid holidays; a plan of great \omterm{def:war:how-countries-responded:works}{public works} \dots; the nationalisation of the manufacture of weapons of war; the wheat office \dots{} We are Socialists, but the country has not given a majority to the Socialist Party. \dots{} It has given a majority to the Popular Front. \dots{} Our aim is not to transform the social order; it is not even to apply the particular programme of the Socialist Party; it is to carry out
+the programme of the Popular Front. \dots{} We are in power by virtue of the constitutional pact and of the lawful institutions. We shall not abuse it.''
+\end{source}
+% ledger: war:front-populaire
+
+\begin{enumerate}[resume]
+\item Which of the measures resemble those of the New Deal? Which do not?
+\item Whom does Blum wish to reassure, and about what? What does he not say about the franc?
+\item A forty-hour week with the same weekly wage: what happens to the cost of an hour's work? What could make firms absorb it, and what happened to prices?
+\end{enumerate}
+
+\textbf{Document 5.} The table of eight countries in the section on recovery.
+
+\begin{enumerate}[resume]
+\item Rank the eight countries by their GDP per person in 1937 (1929 $=$ 100). Compare the order with the date of leaving gold. Which country does not fit?
+\item Which country increased its debt most as a share of GDP? Did it recover best? Why can a debt ratio rise without much new borrowing?
+\item \emph{Essay.} ``In the crisis of the 1930s democracies could act only by going beyond their own rules.'' Using the five documents and the chapter, write a detailed plan of an answer in three parts, with an introduction and a conclusion. Judge Britain, the United States, France and Sweden by the same questions.
+\end{enumerate}
+\end{problem}

@@ -1,0 +1,408 @@
+% Book 6B, main region EU, main theme S.
+% Outline: real wages, heights, hours, child labour, factory acts, unions
+\chapter{Standards of living and factory work}\label{ch:nin:standards-living-factory-work}
+
+In 1833 John Cowell, a commissioner of the British government, had \num{1933} children weighed and measured in the Sunday schools of Manchester and Stockport. Half of them worked in factories and half did not. He wanted to settle a quarrel with a pair of scales. Two years later Edward Baines, a friend of the manufacturers, printed the result and found that factory work made hardly any difference. Ten years after that Friedrich Engels, an enemy of the manufacturers, used the same tables
+and found that it stunted the young. % ledger: nin:cowell, nin:engels-cowell, nin:baines-book
+
+Both quoted correctly. This chapter follows their quarrel, which has never quite ended. Did the first industrial workers live better or worse than their parents? When did wages rise, and for whom? What changed the work of children: laws, machines, or their parents' pay? And how did workers in Europe protect themselves against sickness, accident and old age?
+
+\begin{recall}
+Britain was the first country to industrialise, between about 1760 and 1850 (\cref{ch:nin:britains-industrial-revolution}). Cotton spinning moved into mills, first driven by water and then by steam; weaving at home on hand looms lasted until the 1840s. The country's population grew faster than ever before. Large towns were unhealthy, for reasons explained in \cref{ch:nin:germs-surgery-public-health}. An \emph{enclosure} replaced open fields and commons by separate farms.
+\end{recall}
+
+\begin{chronology}{Work, wages and the law, 1793--1909}
+\event{1793}{Friendly societies recognised by law in Britain}
+\event{1802}{First British law on children in cotton mills}
+\event{1811}{Machine breaking begins near Nottingham}
+\event{1824}{British laws against unions repealed}
+\event{1833}{Factory Act with four inspectors}
+\event{1839}{Prussia limits children's work in factories}
+\event{1842}{Mines Act: no women or girls underground}
+\event{1847}{Ten Hours Act}
+\event{1883}{Compulsory sickness insurance in Germany}
+\event{1889}{London dock strike}
+\event{1909}{First state pensions paid in Britain}
+\end{chronology}
+% ledger: nin:friendly, nin:law-1802, nin:machine-riots, nin:unions-law, nin:law-1833, nin:laws-europe, nin:law-1842, nin:law-1844, nin:german-insurance, nin:strikes, nin:pensions
+
+\section{Did wages rise?}\label{sec:nin:standards-living-factory-work:wages}
+
+In a British cotton mill of 1833 a man earned about 35~pence a day, a woman 16 and a half, a child 10. % ledger: nin:wages-1833
+ What was that worth? A sum of money means nothing until it is set against prices. In the years of war with France bread was dear, and high wages bought little.
+
+\begin{definition}[Real wage]\label{def:nin:standards-living-factory-work:real-wage}
+A \emph{real wage}\index{real wage} is a wage measured by what it can buy. It is found by dividing the wage in money by a price index, that is, by the cost of a fixed or slowly changing basket of bread, meat, drink, rent, fuel and clothes.
+\end{definition}
+
+Measured in this way, the cotton workers of Britain were well paid for their time. Men and women earned about half as much again as French workers in the same trade, and Britain had been a country of high wages before it had any factories. The question is what happened next. % ledger: nin:wages-1833
+
+Output per worker in Britain grew by about 38~per cent between 1780 and 1840. Four careful estimates of real earnings over the same sixty years give 12, 18, 35 and 46~per cent. If the highest is right, workers did as well as the economy. If the lowest is right, where did the rest go? Robert Allen thinks that it went to the owners of capital: by his count the share of labour in the national income fell from 56~per cent in 1800 to 44 in 1860. Nicholas Crafts, who set the four estimates side by side, answers that this share hardly moved between 1770 and 1860. Profits rose from 17 to 31~per cent of the national income, he
+finds, at the expense of the rents of landowners, while the workers' food rose in price against the goods they made. % ledger: nin:wages-crafts, nin:labour-share, nin:profit-share
+
+\begin{omchart}{Real wages in Britain by decade, 1770s to 1860s. Clark: day wages of building workers in England. Allen: average earnings of British workers. The 1770s are set at 100.}{Clark, 2005, table 4 (craftsmen and helpers together); Allen, \emph{Pessimism Preserved}, appendix II (averages of ten years)}
+\begin{tikzpicture}
+\begin{axis}[omrecord, omtime, xmin=1770, xmax=1870, ymin=85, ymax=170, width=0.84\linewidth, height=0.42\linewidth, ylabel={1770s = 100}, xtick={1775,1795,1815,1835,1855}, xticklabels={1770s,1790s,1810s,1830s,1850s}, legend pos=north west]
+\addplot[omThm, thick, mark=*, mark size=1.4pt] table[x=mid, y=clark_i] {figdata/nineteenth/13-standards-living-factory-work/out/wages.csv};
+\addplot[omDef, thick, densely dashed, mark=square*, mark size=1.3pt, mark options={solid}] table[x=mid, y=allen_i] {figdata/nineteenth/13-standards-living-factory-work/out/wages.csv};
+\legend{Clark, Allen}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: nin:wages-clark, nin:wages-allen
+
+The chart shows what the experts share and what divides them. Both lines are higher in the 1860s than in the 1770s, by more than half. Both hardly move for a long time and then climb. They disagree about the pause. For Robert Allen, wages rose before 1800 and then stood still from the mid-1790s to the early 1830s. For Gregory Clark they did not pass the level of the 1760s until the 1820s, and then grew by one~per cent a year. % ledger: nin:wages-clark, nin:wages-allen, nin:wages-allen-words, nin:wages-clark-words
+
+\begin{measure}[One wage, two baskets]
+Charles Feinstein found that \omterm{def:nin:standards-living-factory-work:real-wage}{real wages} rose by 47~per cent from the 1770s to the 1860s; Clark by 75, though the table of his article, used in our chart, gives about 60. They hardly differ about wages in money. They differ about prices. How much of a poor family's budget was rent? Did the price of bread follow the price of wheat? Candles, gaslight and cotton cloth became far cheaper: how many did a labourer buy? A small change in each answer moves the result by a quarter. Feinstein also corrected his figures for unemployment, for the number of children to feed and
+for the cost of living in towns. The living standard of an average family then rose by less than 15~per cent between the 1780s and the 1850s. % ledger: nin:wages-clark-words, nin:wages-feinstein, nin:wages-allen-words
+\end{measure}
+
+An average also hides the losers. Hand-loom weavers of cotton earned 276~pence a week in 1805, when yarn was plentiful and looms were scarce, and 75~pence in 1830. There were still some \num{240000} of them in 1820. Their sons and daughters went into the mills, or into other trades, and by 1850 only \num{43000} were left. Machines brought riots: against stocking frames near Nottingham from the end of 1811, against cloth-finishing machines the year after, against threshing machines on the farms of the south in 1830 to 1832. % ledger: nin:weavers-wages, nin:machine-riots, nin:luddites
+
+\section{Bodies and homes}\label{sec:nin:standards-living-factory-work:bodies}
+
+Wages are not the whole of life. A second kind of evidence comes from soldiers, convicts and schoolchildren who stood against a measuring rod. A child who is short of food, often ill or worked hard grows less. The height of grown men therefore keeps a record of their childhood.
+
+The record is awkward for optimists. By the most recent count British working men born in the late eighteenth century were about 172~cm tall, among the tallest people in the world. Dutch soldiers averaged about 165~cm, emigrants from south China 163 to 164. Then the British shrank. Men born in the second quarter of the nineteenth century were shorter, and the workforce of the 1880s was shorter than that of the 1780s, although its wages were far higher. % ledger: nin:heights, nin:heights-europe
+
+Why? More children grew up in towns, where fevers and bowel diseases took what they ate. Food became dear in comparison with cloth and iron, and some families may have bought clothes and saved on milk. The gap between rising and dying trades had widened. The figures themselves are open to doubt as well. Most come from volunteers for the army, and when wages are good tall, strong men have better things to do than enlist. An earlier study of the same recruits put the average of 1750 at 165~cm, not 172. % ledger: nin:heights
+
+Deaths tell a similar, mixed story. In England and Wales life expectancy was higher in 1851 than in 1781, by about five years. In the towns children between one and five died in growing numbers from about 1830, in small places too, as scarlet fever became more deadly. Higher pay in towns was partly a payment for living there: by one estimate between 8 and 30~per cent of a town wage only made up for the dirt, the crowding and the danger. % ledger: nin:wages-nardinelli, nin:towns-health
+
+\begin{debate}[Optimists and pessimists]
+\textbf{The question.} Economic historians have long argued about the standard of living of the first industrial workers. Those who hold that ordinary British families gained early from industry are called optimists, those who hold that they gained late or lost at first are called pessimists.
+
+\textbf{The optimists' case.} \omterm{def:nin:standards-living-factory-work:real-wage}{Real wages} rose for almost everybody in the end, and in Clark's series they rose strongly from the 1820s, faster than in any earlier century on record. People left villages for mill towns by choice. Peter Lindert and Jeffrey Williamson, in the study of 1983 with which the modern debate began, had them double between 1819 and 1851; later series, Clark's among them, find about half as much. For Clark Nardinelli, an economist of this view, the argument is now about \emph{when} living standards rose and not about \emph{whether}. By his figures the poorer two thirds of the British gained more than 70~per cent in real income between 1760 and 1860, though their share of the total fell from 29 to 25~per cent. Population also grew fast. In earlier times, Crafts reckons, such growth would have cut \omterm{def:nin:standards-living-factory-work:real-wage}{real wages} by about a quarter by 1820; instead they rose a little. % ledger: nin:wages-clark-words, nin:wages-clark, nin:wages-nardinelli, nin:poorer-two-thirds, nin:population-pressure
+
+\textbf{The pessimists' case.} The gains came late. For Feinstein an average family gained less than 15~per cent in seventy years, while hours grew longer, children worked, towns killed and bodies grew shorter. Joel Mokyr notes that people did not drink more tea or eat more sugar, as better-paid people would; those whom no wage list shows may have lost what others gained. For Allen the still wage of the years 1795 to 1830 explains why the economists of the time believed that workers must always stay near bare existence. % ledger: nin:wages-allen-words, nin:wages-feinstein, nin:heights, nin:tea-sugar
+
+\textbf{Where it stands.} Few now defend either extreme. Nicholas Crafts, comparing the series, points out that output per worker itself grew slowly before 1830. There was not much to share out, whoever got it. After about 1840 every series rises. % ledger: nin:wages-crafts, nin:tfp
+\end{debate}
+
+\section{Work by the clock}\label{sec:nin:standards-living-factory-work:work}
+
+Before the factory a weaver or a nailer worked at home, by the piece, long hours at the end of the week and few at its beginning. London workmen kept ``Saint Monday''. A mill could not run like that. When the engine turned, every machine turned with it, and one absent spinner stopped several others. Matthew Crabtree, who had gone to the mill at eight, told Parliament that he was beaten when he came late and when he grew drowsy; the children, he said, ``must keep with the machine''. % ledger: nin:voth-hours, nin:sadler-crabtree
+
+Did people work more? Hans-Joachim Voth searched the records of criminal courts, where witnesses said what they had been doing at the time of the crime. He concluded that men in England worked about \num{3500} hours a year in 1800, 30~per cent more than in the 1750s. They did it by giving up Mondays and old feast days. Clark, who admires the method, doubts the sum: most of the witnesses were Londoners, and half of all men worked on farms. Builders' bills point the other way. Between 1790 and 1810 their day shrank from
+about twelve hours to about ten. % ledger: nin:voth-hours, nin:clark-day
+
+In the mills twelve hours was the rule. The Factory Commission of 1833 found not less than twelve at Leicester and Nottingham and twelve at Manchester, but ten or less in some cloth mills of the west, where a dry summer left the water wheel idle for half the day. Meals came on top. In a busy season a day could last from five in the morning to nine at night. % ledger: nin:commission-1833, nin:sadler-crabtree
+
+\omphoto{images/book6/nin-standards-living-factory-work-trapper.jpg}{0.48\linewidth}{A child sits in the dark beside the ventilation door of a coal mine; a loaded tub comes from the other side. Engraving from the reports on children in mines, 1842.}{Wikimedia Commons, public domain}
+
+Mines were older than mills and nobody inspected them. In 1842 a royal commission printed what miners had told it, with pictures. Betty Harris, 37, drew coal in a pit near Bolton from six in the morning to six at night. ``I have a belt round my waist, and a chain passing between my legs, and I go on my hands and feet.'' Sarah Gooder was eight. She opened and closed a ventilation door in the dark. ``I have to trap without a light and I'm scared,'' she said. ``Sometimes I sing when I've
+light, but not in the dark; I dare not sing then.'' % ledger: nin:mines-harris, nin:mines-gooder
+
+Most workers were in neither place. Even in 1851 textiles, metals and machines together gave work to about one Briton in seven. More people were farm labourers and servants, or sewed, nailed and wove at home and in small shops. There the hours were as long, the children as young and the pay often lower. No commission visited them until much later, and it is easy to forget them because they left fewer reports. % ledger: nin:tfp, nin:humphries
+
+\section{Children}\label{sec:nin:standards-living-factory-work:children}
+
+Children had always worked. They scared crows, minded babies, wound yarn for the family loom and went out as servants or apprentices at ten or twelve. What was new was the mill, which used them by the hundred, under strangers, at the speed of an engine. Its first child workers were often \emph{parish apprentices}: orphans and pauper children whom the officers of the poor, in London and elsewhere, bound to distant mill-owners until they were grown. Later most mill children were sent by their own parents and lived at
+home. % ledger: nin:reed, nin:law-1802
+
+Why did parents send them? Jane Humphries has read more than 600 autobiographies written by working men who were children in these years. Fathers died, went off to war or could not earn enough, and families were large. The first wage of an eldest boy fed the younger ones. In her sources child labour rose sharply between 1790 and 1850, on farms and in workshops as well as in mills. She calls their labour ``a kind of mastic holding the early industrial economy together''. Joshua Drake, a
+weaver, put it more shortly to Parliament in 1832: ``Necessity compels a man that has children to let them work.'' % ledger: nin:humphries, nin:sadler-drake
+
+\omrecon{images/book6/ai/nin-standards-living-factory-work-piecers.jpg}{0.66\linewidth}{a spinner and two piecers at a spinning mule, Lancashire, 1830s. The carriage rolled out and back several times a minute; the children tied the broken threads as it moved.}
+
+In the cotton mills themselves the share of the young was already falling. In 1788, by one survey, two thirds of the workers at the machines were children. In three Lancashire and Cheshire towns whose mills were counted twice, the share of workers under eighteen fell by a sixth to more than a third in less than twenty years, before any strict law was in force. Douglas Galbi explains it simply: at first no adult knew mill work, and the first generation of mill children grew up to be skilled adults. % ledger: nin:galbi, nin:galbi-why
+
+\begin{omchart}{Workers under eighteen as a share of all cotton-mill workers in three English towns, 1816--1819 and 1835.}{Galbi, 1994, from the parliamentary and factory reports}
+\begin{tikzpicture}
+\begin{axis}[omrecord, ybar, bar width=6mm, xmin=0.4, xmax=3.6, ymin=0, ymax=80, width=0.7\linewidth, height=0.36\linewidth, ylabel={per cent}, xtick={1,2,3}, xticklabels={Manchester, Stockport, Preston}, nodes near coords, legend style={at={(0.02,0.97)}, anchor=north west, legend columns=2}]
+\addplot[area legend, fill=omThm!70, draw=omThm] table[x=n, y=first] {figdata/nineteenth/13-standards-living-factory-work/out/young.csv};
+\addplot[area legend, fill=omDef!35, draw=omDef] table[x=n, y=last] {figdata/nineteenth/13-standards-living-factory-work/out/young.csv};
+\legend{1816--1819, 1835}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: nin:galbi
+
+\section{Laws}\label{sec:nin:standards-living-factory-work:laws}
+
+The first British law came in 1802, after a fever in the mills near Manchester had alarmed the magistrates. It covered only apprentices in cotton and woollen mills. The second, in 1819, covered all children in cotton, and hardly anyone enforced it. In 1832 Michael Sadler, a Tory member of Parliament, chaired a committee that heard workers who had been mill children. Elizabeth Bentley of Leeds had begun at six and stood at the frames, in busy times, from five in the morning till nine at night. Mill-owners protested that only one side had been heard, and the government sent a commission to the mills themselves. The law that followed was drawn up on its advice. It limited the hours of children and the young, and left grown men alone. % ledger: nin:law-1802, nin:law-1819, nin:sadler-man, nin:sadler-bentley, nin:law-1833
+
+\begin{table}[ht]
+\centering
+\caption{The chief British laws on hours in textile mills.}\label{tab:nin:standards-living-factory-work:laws}
+\begin{tabular}{lll}
+\toprule
+Year & Who was covered & Main rule \\
+\midrule
+1802 & apprentices in cotton and wool & 12 hours a day, no night work \\
+1819 & children in cotton & none under 9; 12 hours up to 16 \\
+1833 & all textiles, under 18 & none under 9; 9 hours for children, 12 for others \\
+1844 & women as well & 12 hours; children half the day at school \\
+1847 & women and those under 18 & 10 hours a day, 58 a week \\
+1874 & the same & no child under 10 \\
+\bottomrule
+\end{tabular}
+\end{table}
+% ledger: nin:law-1802, nin:law-1819, nin:law-1833, nin:law-1844
+
+\begin{definition}[Factory inspector]\label{def:nin:standards-living-factory-work:inspector}
+A \emph{factory inspector}\index{factory inspector} is an official of the state who may enter a factory at any time, question the workers and take the owner to court. Britain appointed the first four in 1833.
+\end{definition}
+% ledger: nin:law-1833
+
+The inspectors were what made the law of 1833 different. The fight then moved to ``ten hours''. Everyone knew that a limit for women and the young would stop the machines, and so limit the day of the men too. The men who led the campaign belonged to no single party. Richard Oastler and Lord Ashley were Tories and Anglicans, John Fielden a Liberal, a Quaker and the senior partner of what his opponents called the largest cotton firm in England. Bishops voted for them. % ledger: nin:tenhours-who, nin:law-1844, nin:bright
+
+Against them stood most mill-owners and many Liberals. On 22~May 1846 John Bright, a mill-owner himself, told the Commons that if labour were cut it was impossible ``that the owner of the capital or the workman could receive the same amount of profit and wages as at present''. Foreign mills, he said, worked longer. Masters and men should settle hours by agreement, as they had begun to settle the free Saturday afternoon. The historian Thomas Macaulay, a Liberal too, answered with Sunday. Nobody thought England poorer for
+resting one day in seven. ``The great instrument that produces wealth is man.'' The bill lost by ten votes. A year later it passed by 151 to 88. % ledger: nin:bright, nin:macaulay-1846, nin:tenhours-votes
+
+Other countries followed as their own mills grew. Prussia's law of 1839 set the age at nine and closed the mills to children who could not yet read. The general who prepared it warned that the factory districts would soon have no healthy recruits to send; a modern study thinks that the state cared more about its schools. In 1853 Prussia raised the age to twelve. Teachers complained that children came to school too tired to learn, and work at home was not limited until 1903. France excluded children under eight in 1841, and in 1848 it limited the day of grown men to twelve hours, which Britain did not do. The state of Massachusetts
+limited children under twelve to ten hours in 1842. % ledger: nin:laws-europe, nin:laws-prussia, nin:adult-hours
+
+\begin{ommap}{First national laws on children's work in factories, by year. In Switzerland some cantons had been earlier. The Prussian rules were taken over by the North German Confederation in 1869 and by the German Empire in 1878.}{Natural Earth; \emph{Encyclopaedia Britannica}, 1910--1911, ``Labour Legislation''; for Prussia, \emph{Aus Politik und Zeitgeschichte}, 2012}
+  \input{figdata/nineteenth/13-standards-living-factory-work/out/laws.tex}
+  \place{-2}{53.3}{above right, xshift=-6mm, yshift=1mm}{Britain 1802}
+  \place{13.4}{52.5}{above right}{Prussia 1839}
+  \place{2.3}{47.2}{below, yshift=-0.4mm}{France 1841}
+  \place{5.2}{52.3}{above, xshift=2mm, yshift=1mm}{Netherlands 1874}
+  \place{8}{46.9}{right, xshift=1mm}{Switzerland 1877}
+  \place{12.5}{42}{above right}{Italy 1886}
+  \place{4.4}{50.8}{right, xshift=1mm}{Belgium 1889}
+  \place{10}{60}{above right}{Norway 1892}
+  \place{-3.7}{40.4}{below}{Spain 1900}
+\end{ommap}
+% ledger: nin:laws-europe, nin:law-1802
+
+\begin{debate}[Laws or incomes?]
+\textbf{Incomes and machines.} For Clark Nardinelli, families could have refused the mills and chose them as the best that they could get. Children left when fathers earned more and when a schooled child became worth more. Peter Kirby gives credit to changes in machines and in the organisation of work, and none to laws and schools. The share of the young in cotton fell before the law was enforced. Lawrence Reed adds that the law of 1833 had a price: children turned away from inspected mills found work in smaller places, where nobody looked. % ledger: nin:reed, nin:galbi, nin:child-views
+
+\textbf{Laws and schools.} E.~P. Thompson called the work of small children in the mills ``one of the most shameful events in our history''. Carolyn Tuttle finds children still common in 1850, in some factories and in the country. For Jane Humphries their work rose until then and fed on itself: each family needed its children's pay because other families' children worked too. No family could end that alone, and a rule for all could. Inspectors ended the longest hours, and later in the century schooling became compulsory in many countries. % ledger: nin:humphries, nin:law-1833, nin:child-views, nin:thompson-children
+
+\textbf{What can be tested.} Both sides count the same returns. Before 1851 no census shows how many children worked in the country as a whole, and the later ones miss many, since parents and masters had reason to say nothing. % ledger: nin:tuttle
+\end{debate}
+
+\section{Unions, clubs and insurance}\label{sec:nin:standards-living-factory-work:unions}
+
+A worker who fell ill earned nothing. Long before the state took notice, men paid a few pence a week into a common box, at a club that was also a place for good company. % ledger: nin:friendly
+
+\begin{definition}[Friendly society]\label{def:nin:standards-living-factory-work:friendly-society}
+A \emph{friendly society}\index{friendly society} is a club whose members pay regular small sums and receive help from the common fund in sickness and old age, and a decent burial at the end.
+\end{definition}
+
+Britain gave such societies the protection of the law in 1793, and within a few years nearly a thousand were enrolled in the county of Middlesex alone. A century later one of them, the Manchester Unity of Oddfellows, could study the illnesses of \num{800000} members. Another kind of club kept shops. In December 1844 twenty-eight poor men of Rochdale, who had saved one pound each, opened a store in Toad Lane that sold sound flour, butter and sugar for cash and shared the profit among its customers. Co-operative
+shops on this model spread across Europe. % ledger: nin:friendly, nin:rochdale
+
+\begin{definition}[Trade union]\label{def:nin:standards-living-factory-work:trade-union}
+A \emph{trade union}\index{trade union} is a lasting association of wage-earners formed to improve, or to defend, their wages and conditions of work.
+\end{definition}
+
+Unions were at first unlawful. Parliament repealed the laws against combinations in 1824, was alarmed by a wave of strikes, and restricted them again a year later. In 1834 six farm labourers from Dorchester were transported to Australia for swearing members in by an oath. The unions that lasted were those of skilled men with regular pay, such as the engineers' society of 1851, which looked much like a \omterm{def:nin:standards-living-factory-work:friendly-society}{friendly society} with a strike fund. Laws of 1871, 1875 and 1876 made them safe. By 1906 the United Kingdom had
+2.1~million union members, and Germany's largest federation had nearly 1.9~million a year later. % ledger: nin:unions-law, nin:unions-members
+
+Strikes became larger. The London dockers of 1889 began with a union of 800 members and ended with one of over \num{20000}. In 1893 nearly \num{300000} coal miners stood idle rather than let wages follow the falling price of coal. In 1897 the engineers struck for eight hours and lost after 29~weeks. Yet the great majority of changes in wages, up and down, were by then settled without any strike. % ledger: nin:strikes, nin:strikes-peace
+
+\begin{definition}[Social insurance]\label{def:nin:standards-living-factory-work:social-insurance}
+\emph{Social insurance}\index{social insurance} is insurance against sickness, accident, disability or old age that the law makes compulsory for certain groups, paid for by workers, employers, the state, or all three.
+\end{definition}
+
+It was a conservative government that made insurance a duty. The German chancellor, Bismarck, had banned the socialists' associations in 1878. He did not want laws on hours or wages, which he thought an attack on the freedom of employers. He hoped instead that workers who drew benefits from the state would be loyal to it. Sickness insurance came in 1883, two thirds paid by the worker and one third by the employer; accident insurance in 1884, paid by employers alone; pensions from the age of 70 in 1889, with a grant from the
+state. By 1903 more than ten million Germans belonged to sick funds. Many of their local funds, above all in Saxony, had by then come under the control of the socialists. % ledger: nin:german-insurance, nin:german-insured
+
+Others chose differently. Denmark in 1891, New Zealand in 1898 and Britain in 1908 paid pensions out of taxes to old people with small means, without asking for contributions. In Britain Joseph Chamberlain had called a plan of 1899 for a pension to everybody ``a gigantic system of out-door relief for every one, good and bad, thrifty and unthrifty''. Its defenders replied that the poorest could never save enough. The act of 1908 shut out those on poor relief, recent prisoners, and people who had habitually refused work. By September 1909 there were \num{682768} pensioners, all aged 70 or more, with up to five shillings a week. % ledger: nin:pensions, nin:pensions-debate, nin:pensions-barred
+
+\section{After 1850}\label{sec:nin:standards-living-factory-work:after}
+
+From the middle of the century the doubts about wages fade. In Clark's series the \omterm{def:nin:standards-living-factory-work:real-wage}{real wage} of an English building worker rose by about 80 to 90~per cent between the 1860s and the 1900s. American wheat and frozen meat, the subject of \cref{ch:nin:farming-world-food-market}, made food cheaper while pay held up or rose. The chart shows the same climb in other industrial countries. It is steepest in Sweden and Germany, which industrialised later. In Britain it stops after 1900. % ledger: nin:wages-clark, nin:wages-jst
+
+\begin{omchart}{Real wages in five countries, 1870--1913, each with 1870 at 100. The lines compare growth and not levels: they do not show who was best paid.}{Jordà--Schularick--Taylor Macrohistory Database, release 6 (index of wages divided by consumer prices)}
+\begin{tikzpicture}
+\begin{axis}[omrecord, omtime, xmin=1870, xmax=1913, ymin=80, ymax=250, width=0.84\linewidth, height=0.42\linewidth, ylabel={1870 = 100}, xtick={1870,1880,1890,1900,1910}, legend pos=north west]
+\addplot[omDef, thick, dash dot dot] table[x=year, y=SWE] {figdata/nineteenth/13-standards-living-factory-work/out/after.csv};
+\addplot[omThm, thick] table[x=year, y=DEU] {figdata/nineteenth/13-standards-living-factory-work/out/after.csv};
+\addplot[black!65, thick, densely dotted] table[x=year, y=USA] {figdata/nineteenth/13-standards-living-factory-work/out/after.csv};
+\addplot[omDef, thick, densely dashed] table[x=year, y=GBR] {figdata/nineteenth/13-standards-living-factory-work/out/after.csv};
+\addplot[black!45, thick, dash dot] table[x=year, y=FRA] {figdata/nineteenth/13-standards-living-factory-work/out/after.csv};
+\legend{Sweden, Germany, United States, Britain, France}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: nin:wages-jst
+
+These people were also far more numerous. The world had about \num{1042}~million inhabitants in 1820, \num{1272}~million in 1870 and \num{1547}~million in 1900. In the older history of Europe, more people had meant lower wages. Now both grew at once, in one country after another. For most of Asia and Africa no series of the same kind reaches back so far, and the chart must be read as a history of the industrial countries only. % ledger: nin:world-pop
+
+Hours came down as well. The Saturday half-holiday became a British habit. In the Australian colony of Victoria laws limited work to 48~hours a week, and boards of employers and workers fixed the lowest wage for each trade. ``Eight hours'' was the demand of unions everywhere by 1890, and almost nowhere the law. % ledger: nin:adult-hours, nin:strikes
+\omphoto{images/book6/nin-standards-living-factory-work-looms.jpg}{0.45\linewidth}{The weaving shed of Queen Street Mill, Burnley, now a museum. Belts from the shafts under the roof drive the looms.}{Wikimedia Commons, Chris Allen, CC BY-SA 2.0}
+
+\section{How do we know?}\label{sec:nin:standards-living-factory-work:how}
+
+The reports of 1832, 1833 and 1842 are the best-known sources of this history. They are not neutral. Sadler's committee chose its witnesses and put leading questions to them. Friedrich Engels, no friend of the mill-owners, called its report ``emphatically partisan''. The commission of 1833 was asked for by the manufacturers. It came ``somewhat nearer the truth'', in his view, and erred ``in the opposite direction''. Each side then quoted what suited it, and later writers have quoted them in turn. % ledger: nin:sadler-note, nin:sadler-man, nin:engels-sadler
+
+\begin{source}{Engels reads a report}{Friedrich Engels, \work{The Condition of the Working-Class in England in 1844}, Leipzig, 1845, translated by Florence Kelley Wischnewetzky}
+% rights: public domain (Engels died 1895, the translator 1932)
+``And, finally, Dr.~Hawkins, in speaking of Manchester: `I believe that most travellers are struck by the lowness of stature, the leanness and the paleness which present themselves so commonly to the eye at Manchester, and above all, among the factory classes.' \dots
+
+That the growth of young operatives is stunted, by their work, hundreds of statements testify; among others, Cowell gives the weight of 46 youths of 17 years of age, from one Sunday school, of whom 26 employed in mills, averaged 104.5 pounds, and 20 not employed in mills, 117.7 pounds.'' % ledger: nin:engels-hawkins, nin:engels-cowell
+\end{source}
+
+Engels was 24, the son of a German manufacturer whose firm also worked in England. He had spent twenty-one months there and seen Manchester with his own eyes. For figures he turned to print. The title says 1844; Hawkins and Cowell wrote in 1833, before inspectors, before the nine-hour limit for children. A reader who does not look at the notes takes a picture of the past for one of the present. In 1892 Engels himself wrote that the state of things he had described belonged ``to-day, in many respects, to the past, as far as England is concerned''. % ledger: nin:engels-hawkins, nin:law-1833, nin:engels-man
+
+Baines quoted another inquiry, in which 837 spinners had answered questions about their families. Three in four called their own health good. Of their children who had worked in mills, one in 92 had been maimed by a machine. Baines read these figures as a defence of the mills. % ledger: nin:baines-spinners
+
+Then the measurements. Cowell weighed and measured \num{1933} children aged 9 to 17. Engels took 46 of them. Baines had printed the averages of all, and there the gap almost vanishes (\cref{tab:nin:standards-living-factory-work:cowell}). % ledger: nin:cowell, nin:engels-cowell
+
+\begin{table}[ht]
+\centering
+\caption{Children weighed and measured in Sunday schools of Manchester and Stockport, 1833. Metric values are converted from pounds and inches.}\label{tab:nin:standards-living-factory-work:cowell}
+\begin{tabular}{lcc}
+\toprule
+ & Weight & Height \\
+\midrule
+Boys in factories & 34.1 kg & 140.4 cm \\
+Boys not in factories & 35.7 kg & 141.1 cm \\
+Girls in factories & 33.9 kg & 139.6 cm \\
+Girls not in factories & 34.0 kg & 139.6 cm \\
+\midrule
+Engels's sample: youths of 17, in mills & 47.4 kg & not given \\
+Engels's sample: youths of 17, not in mills & 53.4 kg & not given \\
+\bottomrule
+\end{tabular}
+\end{table}
+% ledger: nin:cowell, nin:engels-cowell
+
+Did Engels cheat? Not by a false number. He chose an age at which the difference was large, and did not say so. % ledger: nin:engels-cowell
+ But Baines's average has a fault of its own. It mixes children who had been in a mill for a few months with youths who had stood there for eight years, and if the harm builds up it shows at 17 and not at 9. On the other side, 20 and 26 youths are very few, and strong boys of 17 may have left the mill for heavier and better-paid work. Nor were the other children of Manchester well fed and rested: many worked
+elsewhere. The table does not decide the quarrel. It shows how a true figure becomes an argument.
+
+Engels accused the other side of the same thing. Its writers, he said, relied on ``detached and garbled quotations'', trusting that nobody would open ``three large folio volumes''. He had a case. Andrew Ure, who wrote for the manufacturers in 1835, visited mills and saw children ``always cheerful and alert, taking pleasure in the light play of their muscles''; their work ``seemed to resemble a sport''. A doctor from Leeds, standing in a Manchester street at noon in the same years, saw them come out ``almost
+universally ill-looking, small, sickly, barefoot, and ill-clad''. % ledger: nin:engels-ure, nin:ure, nin:turner
+
+\begin{beforeafter}
+\textbf{Before:} around 1800 a working family in Europe lived by the labour of all its members from the age of seven or eight; hours were set by custom and daylight, or by the engine; and sickness or old age meant relatives, a club or the parish. \textbf{After:} by 1914 \omterm{def:nin:standards-living-factory-work:real-wage}{real wages} in the chief industrial countries were higher than in 1870 by a third in France, by half in Britain and by more in Germany and the United States, young children had left the factories and mines of north-western Europe, unions counted their members in millions, and several states ran insurance or pensions.
+On farms and in home workshops, and in most of the rest of the world, children still worked as before. % ledger: nin:wages-jst, nin:unions-members, nin:pensions
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:nin:standards-living-factory-work:weaver}
+A cotton hand-loom weaver earned 276~pence a week in 1805 and 75~pence in 1830.
+\begin{enumerate}
+\item By what percentage did his wage in money fall?
+\item Suppose that the prices he paid had fallen by a quarter in the same years. By what percentage did his \omterm{def:nin:standards-living-factory-work:real-wage}{real wage} fall?
+\item Why was the wage so high in 1805?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:nin:standards-living-factory-work:map}
+Use the map of the first factory laws and the table of British laws.
+\begin{enumerate}
+\item Put the countries in order. How many years separate Britain's first law from that of Spain?
+\item Compare the map with what you know from \cref{ch:nin:industry-spreads}. Do the countries that industrialised early also legislate early? Name one that does not fit.
+\item Why may a law of 1802 and a law of 1889 not be the same kind of thing, although both have a place on the map?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:nin:standards-living-factory-work:words}
+Explain the difference between the two terms in each pair, and give one example of each from the chapter.
+\begin{enumerate}
+\item a \omterm{def:nin:standards-living-factory-work:friendly-society}{friendly society} and a \omterm{def:nin:standards-living-factory-work:trade-union}{trade union};
+\item \omterm{def:nin:standards-living-factory-work:social-insurance}{social insurance} and a pension paid out of taxes;
+\item a wage in money and a \omterm{def:nin:standards-living-factory-work:real-wage}{real wage}.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:nin:standards-living-factory-work:series}
+Look at the chart of Clark's and Allen's \omterm{def:nin:standards-living-factory-work:real-wage}{real wages}.
+\begin{enumerate}
+\item Read both values for the 1800s, the 1820s and the 1860s.
+\item A pupil writes: ``The two lines end at almost the same point, so the two historians agree.'' What is right in this, and what is missing?
+\item Clark follows building workers in England, Allen an average of all kinds of British workers. How could this difference alone separate the lines?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:nin:standards-living-factory-work:scales}
+Use the table of children weighed in 1833.
+\begin{enumerate}
+\item By what percentage were boys in factories lighter than other boys? By what percentage were they shorter?
+\item Do the same for the weight of the youths of 17 in Engels's sample.
+\item Give one way in which the two results can both be true and factory work be harmful, and one way in which they can both be true and factory work be no more harmful than other work.
+\item What would you ask Cowell to measure in order to decide?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:nin:standards-living-factory-work:insurance}
+Three people are too old to work in 1910: a retired engineer in Britain, a member of a \omterm{def:nin:standards-living-factory-work:friendly-society}{friendly society} all his life; a widow of 72 in Britain who has cleaned houses and saved nothing; a German factory worker of 70.
+\begin{enumerate}
+\item What can each expect, and who has paid for it?
+\item What did Joseph Chamberlain dislike in 1899 about a pension for everybody? How far does it fit the pension that the widow receives? How could a defender answer?
+\item What did Bismarck hope to gain by his laws, and what, by 1903, had he not gained?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:nin:standards-living-factory-work:hours}
+Voth estimates that men in England worked 30~per cent more hours in 1800 than in the 1750s, and \num{3500}~hours a year in 1800.
+\begin{enumerate}
+\item How many hours a week is that, over 52~weeks? How many hours a year did men work in the 1750s, by this estimate?
+\item About half of all men worked on farms. Voth's courts gave him 54 observations of farm workers for 1800. Clark makes a test: suppose that farm workers had always worked a steady \num{3300}~hours. The rise for the whole country between 1750 and 1830 is then 8~per cent and not 20. Explain how one group can change the result so much, and what this says about the estimate.
+\item \omterm{def:nin:standards-living-factory-work:real-wage}{Real wages} per day hardly rose in England before 1800. If men worked more days, what happened to the income of a year? Is a family that earns more by working more better off? Give two answers.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:nin:standards-living-factory-work:heights}
+The heights of the past come mostly from army volunteers.
+\begin{enumerate}
+\item Explain why the average height of volunteers may \emph{fall} when wages for strong men in civil life \emph{rise}, even if the whole population stays the same.
+\item Many armies refused men below a certain height. In which direction does this push the average? What must a historian do about it?
+\item For which of these groups would the average height be a safer guide: conscripts in a country where every young man is measured; convicts; pupils of one Sunday school? Explain.
+\item Write five or six lines on this question: does the fall in British heights after 1820 prove that the living standard fell?
+\end{enumerate}
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Who should shorten the working day? Britain, 1832--1846]\label{pb:nin:standards-living-factory-work:documents}
+In these years Parliament argued whether the law should limit work in factories and mines. Read the four documents, then answer the questions.
+
+\textbf{Document 1.} Joshua Drake, a woollen weaver, before Sadler's committee, 1832.
+
+\begin{quote}
+``When they got 6s.\ or 7s.\ when they were pieceners, if they reduced the hours of labor, would they not get less?'' --- ``They would get a halfpenny a day less, but I would rather have less wages and less work.'' \dots\ ``Why do you allow your children to go to work at those places where they are ill-treated or over-worked?'' --- ``Necessity compels a man that has children to let them work.'' \dots\ ``Supposing there was a law passed to limit the hours of labour to eight hours a day \dots\ of course you are aware that a manufacturer could not afford to pay
+them the same wages?'' --- ``No, I do not suppose that they would, but at the same time I would rather have it, and I believe that it would bring me into employ; and if I lost 5d.\ a day from my children's work, and I got half-a-crown myself, it would be better.''
+\end{quote}
+% ledger: nin:sadler-drake
+
+\textbf{Document 2.} Thomas Wilson, owner of three collieries at Silkstone, to the commission on children in mines, 1842.
+
+\begin{quote}
+``The employment of females of any age in and about the mines is most objectionable, and I should rejoice to see it put an end to; but in the present feeling of the colliers, no individual would succeed in stopping it in a neighbourhood where it prevailed, because the men would immediately go to those pits where their daughters would be employed. \dots\ I object on general principles to government interference in the conduct of any trade, and I am satisfied that in mines it would be productive of the greatest injury and injustice.''
+\end{quote}
+% ledger: nin:mines-wilson
+
+\textbf{Document 3.} John Bright in the House of Commons, 22~May 1846, as reported in the third person.
+
+\begin{quote}
+``But if the capital were the same, and the labour were diminished, it would be impossible that the owner of the capital or the workman could receive the same amount of profit and wages as at present. \dots\ He alluded to the experiments on the one hand of Mr.~Horrocks at Preston, Mr.~Greg at Manchester, and Mr.~Eccles at Blackburn\dots\ [T]he exact amount of yarn or spun cotton turned out by any machine was in proportion to the number of the revolutions of the roller. \dots\ He believed, however, that a voluntary arrangement was possible, and that it would be come to within five years. There were symptoms that the masters and the men were disposed to make voluntary arrangements --- in the shutting of the warehouses in Manchester almost universally on the Saturday afternoon, thus giving the workpeople a half-holiday \dots''
+\end{quote}
+% ledger: nin:bright, nin:bright-trials
+
+\textbf{Document 4.} Thomas Macaulay in the same debate.
+
+\begin{quote}
+``I do not deny that a man will do a less quantity of work in eleven hours than in twelve hours \dots; but this I say, and believe, that a great society in which the children are made from an early age to begin to work for fifteen hours a day, will not produce so much in the course of a considerable space of time as a society where the hours of labour are much less. \dots\ If we have a fine horse, we do not use him exactly as a steam engine, and still less should we treat man so, more especially in his earlier years.''
+\end{quote}
+% ledger: nin:macaulay-1846
+
+\begin{enumerate}
+\item Who is speaking in each document, to whom, and what does each speaker have to gain or lose?
+\item In document~1, find a question that suggests its own answer. Why does this matter?
+\item What, according to Drake, would his family lose by a law on hours, and what would it gain?
+\item ``Necessity compels a man that has children to let them work.'' Which finding of Jane Humphries supports this sentence?
+\item In document~2, what does Wilson want to see ended, and what does he not want done about it?
+\item Explain in your own words why Wilson cannot simply stop employing women. Does his own reasoning point towards a law or away from one?
+\item What did Parliament do in the same year, 1842? Who among the witnesses in the chapter was affected, and how might she have judged it?
+\end{enumerate}
+
+\begin{enumerate}[resume]
+\item Restate Bright's argument about profit and wages in one sentence. On what evidence does he rest it, and what does he leave out?
+\item What evidence does Bright give that hours can fall without a law?
+\item On which point does Macaulay agree with Bright? On which does he differ?
+\item Macaulay compares man with a horse and with a steam engine. What does he want the comparison to show about time?
+\item Work out the change: if hours fall from 12 to 10, by how much must the output of each hour rise for the day's output to stay the same?
+\item What facts, gathered after 1847, would have helped to decide between Bright and Macaulay? Name two, and one difficulty with each.
+\item Plan an essay in three parts: ``Did the workers of Britain owe their better life in 1914 to laws, to rising output, or to their own associations?'' Give the main idea and two examples for each part, and say what the evidence cannot settle.
+\end{enumerate}
+\end{problem}

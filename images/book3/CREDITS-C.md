@@ -1,0 +1,31 @@
+# Photograph credits, Book 3, third C (written by tools/commons_image.py)
+
+| file | title | author | licence | page | accessed |
+|---|---|---|---|---|---|
+| anc-greek-city-states-chigi-vase.jpg | File:Pittore chigi, olpe chigi (corinto), formello, tumulo di monte aguzzo, 640 ac ca. 01.jpg | Sailko | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Pittore_chigi,_olpe_chigi_(corinto),_formello,_tumulo_di_monte_aguzzo,_640_ac_ca._01.jpg | 2026-12-24 |
+| anc-greek-city-states-gortyn-code.jpg | File:Gortyn code, ca 450 BC, Gortys, 145811.jpg | Zde | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Gortyn_code,_ca_450_BC,_Gortys,_145811.jpg | 2026-12-24 |
+| anc-athens-democracy-empire-ostraka.jpg | File:Ostraka against Themistocles, 482 BC, Agora Museum Athens, 080636.jpg | Zde | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Ostraka_against_Themistocles,_482_BC,_Agora_Museum_Athens,_080636.jpg | 2026-12-24 |
+| anc-alexander-hellenistic-kingdoms-mosaic.jpg | File:Battle of Issus mosaic - Museo Archeologico Nazionale - Naples 2013-05-16 16-25-06 BW.jpg | Berthold Werner (photograph) | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Battle_of_Issus_mosaic_-_Museo_Archeologico_Nazionale_-_Naples_2013-05-16_16-25-06_BW.jpg | 2026-12-24 |
+| anc-greek-science-mathematics-antikythera.jpg | File:NAMA Machine d'Anticythère 1.jpg | Marsyas | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:NAMA_Machine_d'Anticyth%C3%A8re_1.jpg | 2026-12-24 |
+| anc-alexander-hellenistic-kingdoms-rosetta.jpg | File:The Rosetta Stone.jpg | Book: Sir Ernest Alfred Wallis (1857-1934) Photo: Donald Macbeth | Public domain | https://commons.wikimedia.org/wiki/File:The_Rosetta_Stone.jpg | 2026-12-24 |
+| anc-greek-thought-theatre-history-epidaurus.jpg | File:Theatre of Epidaurus, 202508.jpg | Zde | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Theatre_of_Epidaurus,_202508.jpg | 2026-12-24 |
+| anc-greek-science-mathematics-euclid-papyrus.jpg | File:P. Oxy. I 29.jpg | Euclid | Public domain | https://commons.wikimedia.org/wiki/File:P._Oxy._I_29.jpg | 2026-12-24 |
+| anc-greek-thought-theatre-history-papyrus.jpg | File:P.Oxy. IX 1174 col. iv-v.jpg | The Egypt Exploration Fund | Public domain | https://commons.wikimedia.org/wiki/File:P.Oxy._IX_1174_col._iv-v.jpg | 2026-12-24 |
+| anc-roman-republic-census.jpg | File:Altar Domitius Ahenobarbus Louvre n1.jpg | Unknown artist Unknown artist | Public domain | https://commons.wikimedia.org/wiki/File:Altar_Domitius_Ahenobarbus_Louvre_n1.jpg | 2026-12-24 |
+| anc-roman-republic-bull.jpg | File:C. Papius Mutilus, denarius, 90 BC, Campana 100.png | The Trustees of the British Museum | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:C._Papius_Mutilus,_denarius,_90_BC,_Campana_100.png | 2026-12-24 |
+| anc-roman-empire-government-army-tablet.jpg | File:Vindolanda tablet 291.jpg | Fæ | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Vindolanda_tablet_291.jpg | 2026-12-24 |
+| anc-roman-empire-government-army-column.jpg | File:Trajan's Column - NMR - panel 009 C.jpg | Joe Mabel | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Trajan's_Column_-_NMR_-_panel_009_C.jpg | 2026-12-24 |
+| anc-roman-economy-testaccio.jpg | File:Monte Testaccio Particolare.jpg | Flazaza | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Monte_Testaccio_Particolare.jpg | 2026-12-24 |
+| anc-roman-economy-baker.jpg | File:Sepolcro di Eurisace o Tomba del fornaio.jpg | Byus71 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Sepolcro_di_Eurisace_o_Tomba_del_fornaio.jpg | 2026-12-24 |
+| anc-roman-engineering-pont-du-gard.jpg | File:Pont du Gard BLS.jpg | Benh LIEU SONG ( Flickr | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Pont_du_Gard_BLS.jpg | 2026-12-24 |
+| anc-roman-engineering-pantheon.jpg | File:Einblick Panorama Pantheon Rom.jpg | Stefan Bauer | CC BY-SA 2.5 | https://commons.wikimedia.org/wiki/File:Einblick_Panorama_Pantheon_Rom.jpg | 2026-12-24 |
+| anc-slavery-ancient-world-dougga.jpg | File:Dougga cup-bearers mosaïc.jpg | Dennis G. Jarvis | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Dougga_cup-bearers_mosa%C3%AFc.jpg | 2026-12-24 |
+| anc-slavery-ancient-world-collar.jpg | File:Inscribed bronze slave collar (Rome MNR 65043; CIL XV 7194).jpg | Mark Landon | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Inscribed_bronze_slave_collar_(Rome_MNR_65043%3B_CIL_XV_7194).jpg | 2026-12-24 |
+| anc-judaism-rise-christianity-titus.jpg | File:Arch Titus, relief Jerusalem treasure, Forum Romanum, Rome, Italy.jpg | Jebulon | CC0 | https://commons.wikimedia.org/wiki/File:Arch_Titus,_relief_Jerusalem_treasure,_Forum_Romanum,_Rome,_Italy.jpg | 2026-12-24 |
+| anc-judaism-rise-christianity-p52.jpg | File:P52 recto.jpg | Papyrologist Bernard Grenfell (1920), as preserved at the John | Public domain | https://commons.wikimedia.org/wiki/File:P52_recto.jpg | 2026-12-24 |
+| anc-end-western-empire-stilicho.jpg | File:Diptych of Stilicho.jpg | Carlodell | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Diptych_of_Stilicho.jpg | 2026-12-24 |
+| anc-aksum-red-sea-stela.jpg | File:Aksum, stele 2 (stele di roma) 05.jpg | Sailko | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Aksum,_stele_2_(stele_di_roma)_05.jpg | 2026-12-24 |
+| anc-byzantium-sasanian-persia-khosrow.jpg | File:Coin of Khosrow II, minted in Bishapur.jpg | User:LouisAragon (uploader | CC BY-SA 2.5 | https://commons.wikimedia.org/wiki/File:Coin_of_Khosrow_II,_minted_in_Bishapur.jpg | 2026-12-24 |
+| anc-aksum-red-sea-ezana-coin.jpg | File:Ezana gold coin with cross. British Museum. 1921,0316.1.jpg | Ismoon ( talk ) 21:55, 6 February 2020 (UTC | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Ezana_gold_coin_with_cross._British_Museum._1921,0316.1.jpg | 2026-12-24 |
+| anc-crisis-recovery-rome-tetrarchs.jpg | File:(Venice) Statue of the four tetrarchs St. Mark's Basilica.jpg | Didier Descouens | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:(Venice)_Statue_of_the_four_tetrarchs_St._Mark's_Basilica.jpg | 2026-12-24 |
+| anc-crisis-recovery-rome-wall.jpg | File:Celio - le mura tra porta san Sebastiano e porta Ardeatina 1974.JPG | user:Lalupa | Public domain | https://commons.wikimedia.org/wiki/File:Celio_-_le_mura_tra_porta_san_Sebastiano_e_porta_Ardeatina_1974.JPG | 2026-12-24 |

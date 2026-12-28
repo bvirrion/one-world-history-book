@@ -1,0 +1,344 @@
+% Book 6B, main region EU, main theme E.
+% Outline: Watt, railways, steamships, electric telegraph, cables
+\chapter{Steam, railways and the telegraph}\label{ch:nin:steam-railways-telegraph}
+
+On 26~August 1830 a young actress, Fanny Kemble, stood beside the engineer George Stephenson on a machine she compared to a small horse and travelled at 35~miles (56~km) an hour, ``swifter than a bird flies''. % ledger: nin:kemble
+Few people had ever moved so fast on land. Within a lifetime the speed was ordinary. A clerk of 1910 crossed the Atlantic in a week, sent a message round it in
+minutes, and set his watch by a line drawn through a London suburb. This chapter explains how the engine was made to do it, who paid, who dug, and what changed when goods, people and news no longer moved at the pace of
+a horse or the wind.
+
+\begin{recall}
+Newcomen's atmospheric engine of 1712 let steam into a cylinder and then cooled it with water. The steam shrank, and the weight of the air pushed the piston down. It burned a great deal of coal
+and could only pump. The volume on the early modern world describes it. Cotton mills began to use steam in the 1780s (\cref{ch:nin:britains-industrial-revolution}).
+\end{recall}
+
+\begin{chronology}{Steam and signals, 1769--1902}
+\event{1769}{Watt's patent for the \omterm{def:nin:steam-railways-telegraph:condenser}{separate condenser}}
+\event{1804}{Trevithick's locomotive runs on a tramway in Wales}
+\event{1825}{Stockton and Darlington Railway}
+\event{1830}{Liverpool and Manchester Railway, first line between two cities worked by locomotives}
+\event{1838}{\emph{Sirius} and \emph{Great Western} cross the Atlantic by steam}
+\event{1845--1847}{\omterm{def:nin:steam-railways-telegraph:mania}{Railway mania} and crisis in Britain}
+\event{1851}{Cable between Dover and Calais}
+\event{1866}{First lasting cable across the Atlantic}
+\event{1869}{Suez Canal; first railway across North America}
+\event{1884}{Conference in Washington chooses the Greenwich meridian}
+\event{1902}{Cable across the Pacific}
+\end{chronology}
+
+\section{A better engine}\label{sec:nin:steam-railways-telegraph:engine}
+
+James Watt made instruments for the university of Glasgow. In 1763 he was given a model of Newcomen's engine that would not run properly, and he measured where its heat went. The
+cylinder was heated by steam and cooled by water at every stroke, so most of the coal warmed iron again and again. His remedy was a second vessel. % ledger: nin:watt-model
+
+\begin{definition}[Separate condenser]\label{def:nin:steam-railways-telegraph:condenser}
+A \emph{separate condenser}\index{condenser, separate} is a cold vessel joined to the cylinder of a steam engine. Used steam rushes into it and turns to water there, so that the cylinder can stay hot all the time.
+\end{definition}
+
+\begin{omfigure}
+\begin{tikzpicture}[x=1cm, y=1cm, font=\small]
+  % Newcomen
+  \draw[thick, fill=omThm!10] (0,0) rectangle (1.8,2.8);
+  \draw[fill=black!45] (0,1.7) rectangle (1.8,1.95);
+  \draw[line width=1.6pt] (0.9,1.95) -- (0.9,3.5);
+  \draw[thick] (0.75,-0.7) -- (0.75,0) (1.05,-0.7) -- (1.05,0);
+  \draw[fill=omProp!20, thick] (0.1,-1.6) rectangle (1.7,-0.7);
+  \node at (0.9,-1.15) {boiler};
+  \draw[->, thick, omDef] (-0.9,0.5) -- (0.5,0.5);
+  \node[left, align=right] at (-0.95,0.5) {cold water\\sprayed in};
+  \node[above] at (0.9,3.5) {to the pump};
+  \node[align=center] at (0.9,1.05) {hot, then\\cold};
+  \node[below] at (0.9,-1.75) {\textbf{Newcomen, 1712}};
+  % Watt
+  \begin{scope}[xshift=6.2cm]
+  \draw[thick, fill=omThm!10] (0,0) rectangle (1.8,2.8);
+  \draw[fill=black!45] (0,1.7) rectangle (1.8,1.95);
+  \draw[line width=1.6pt] (0.9,1.95) -- (0.9,3.5);
+  \draw[thick] (0.75,-0.7) -- (0.75,0) (1.05,-0.7) -- (1.05,0);
+  \draw[fill=omProp!20, thick] (0.1,-1.6) rectangle (1.7,-0.7);
+  \node at (0.9,-1.15) {boiler};
+  \node[align=center] at (0.9,0.95) {always\\hot};
+  \draw[thick] (1.8,0.55) -- (3.4,0.55) (1.8,0.25) -- (3.1,0.25);
+  \draw[->, omThm, thick] (2.0,0.4) -- (3.0,0.4);
+  \draw[thick, fill=omDef!25] (3.1,-1.1) rectangle (4.3,0.55);
+  \node[align=center] at (3.7,-0.3) {always\\cold};
+  \draw[thick] (2.8,-1.4) -- (2.8,0.05) (4.6,0.05) -- (4.6,-1.4) -- (2.8,-1.4);
+  \node[right, align=left] at (4.65,-0.6) {condenser in\\a water tank};
+  \node[above] at (0.9,3.5) {to the beam};
+  \node[below] at (0.9,-1.75) {\textbf{Watt, 1769}};
+  \end{scope}
+\end{tikzpicture}
+\par\smallskip{\small Two ways of making steam pull a piston (diagram; valves and beam left out). Watt also closed the top of the cylinder, so that steam and not air pressed on the piston.}
+\end{omfigure}
+
+An early trial needed ``only about one-third'' of the coal of an ordinary engine for the same work. % ledger: nin:watt-condenser
+Watt had spent his savings and those of a first partner before Matthew Boulton, who owned a metal works near Birmingham, bought a share of the patent in 1775. Boulton had workers able to
+make close-fitting parts, and he sold the engine cleverly: customers in the Cornish mines paid for the material, and then every year a third of the value of the coal they saved. % ledger: nin:watt-condenser
+From the 1780s gears and a flywheel turned the up-and-down stroke into rotation, and the engine could drive a mill.
+
+The patent also blocked others until it ended in 1800. Then Richard Trevithick in Cornwall and Oliver Evans in Philadelphia built the kind of engine that Watt had thought too dangerous. % ledger: nin:highpressure
+
+\begin{definition}[High-pressure and compound engines]\label{def:nin:steam-railways-telegraph:high-pressure}
+A \emph{high-pressure engine}\index{high-pressure engine} works by the push of strongly heated steam, which it then lets out into the air. It needs no condenser and can be small enough to move itself. A \emph{compound engine}\index{compound engine} uses the same steam twice or
+more, first in a small cylinder and then in larger ones.
+\end{definition}
+
+In 1804 an engine of Trevithick's pulled wagons on a tramway in South Wales. Mine owners in Cornwall, who bought their coal from across the sea, published every month what each engine did with a hundredweight of it. Engineers competed
+openly, and from 1813 to 1844 the average work done with the same coal rose almost four times. % ledger: nin:duty
+
+\section{The first railways}\label{sec:nin:steam-railways-telegraph:rails}
+
+Horses had pulled coal wagons on wooden and iron rails for generations. The Stockton and Darlington Railway, opened on 27~September 1825 to bring coal to the river Tees, let one locomotive draw 34~vehicles weighing
+90~tons at 10 to 12~miles an hour. % ledger: nin:stockton
+Merchants of Liverpool and Manchester wanted more: a line for goods between a port and a cotton city, in competition with canals whose charges they thought too high. Owners of canals, roads and land opposed it. In
+1825 their lawyer Edward Alderson questioned Stephenson for days before a committee of the Commons. The plan, he said, was ``the most absurd scheme that ever entered into the head of man to conceive'': a railway across Chat Moss, a peat bog of twelve square
+miles. % ledger: nin:alderson, nin:chat-moss
+The bill was lost. A better survey helped to win the next one, and so did a thousand shares taken by the Marquis of Stafford, whose family had a great interest in the rival canal. % ledger: nin:stafford
+
+
+Stephenson floated the line over the bog on mats of heather and branches, on which earth was heaped until it stopped sinking. The directors were not sure of locomotives and offered a prize of \gbp{500}. At Rainhill in October 1829 two engines
+broke down. The \emph{Rocket} of George and Robert Stephenson ran 35~miles, to and fro on a short track, in an hour and 48~minutes, and then did it again. % ledger: nin:rainhill
+Many tubes carried the hot gases through its boiler, and the used steam, blown up the chimney, drew the fire. Locomotives kept this plan for a century.
+
+\omphoto{images/book6/nin-steam-railways-telegraph-rocket.jpg}{0.62\linewidth}{The \emph{Rocket} of 1829 in a nineteenth-century drawing. The slanting cylinder turns the large front wheel directly; the barrel behind the engine carries water.}{Wikimedia Commons, public domain.}
+
+The line opened on 15~September 1830. The first passenger train also caused the first widely reported death: William Huskisson, member of Parliament for Liverpool, stepped on to the rails and was struck by the \emph{Rocket}. % ledger: nin:huskisson
+Passengers, on whom the directors had hardly counted, soon brought in far more money than goods. The line had cost about \gbp{830000}. % ledger: nin:kemble
+
+\omrecon{images/book6/ai/nin-steam-railways-telegraph-cutting.jpg}{0.74\linewidth}{navvies dig a railway cutting in the English Midlands in the 1830s. A horse at the top of the slope pulls each loaded barrow up a plank while a man
+steadies it.}
+
+The men who dug were called navvies, after the ``navigators'' of the canal age. Ten or twelve of them took a piece of work together at a price and shared the pay. English gangs hired for the line to Rouen earned nearly double what French labourers did, and moved more earth. % ledger: nin:navvies
+They lived in huts beside the works and got no payment for an injury. The first tunnel at Woodhead, under the Pennine hills, was dug between 1839 and 1845; one account gives 32~men killed and 250 badly hurt, the county's record 22 killed. Parliament held an inquiry. % ledger: nin:woodhead, nin:woodhead-inquiry
+
+\section{Who paid?}\label{sec:nin:steam-railways-telegraph:capital}
+
+No firm of 1830 could pay for a railway from its own purse. In Britain a company needed an Act of Parliament, which gave it the right to buy land against the owner's will, and then sold shares to the public. The first lines paid well. In
+1844--1846 the hope of more ran far ahead of the traffic. % ledger: nin:mania, nin:rail-owners
+
+\begin{definition}[Railway mania]\label{def:nin:steam-railways-telegraph:mania}
+The \emph{railway mania}\index{railway mania} was the rush of 1844--1847 in Britain to found railway companies and buy their shares, often with a small first payment. The later payments fell due when money had become dear.
+\end{definition}
+
+\begin{omchart}{Capital that Parliament allowed railway companies to raise in each year, in millions of pounds. The figure for 1842 and 1843 is the average of the two years.}{Encyclop\ae dia Britannica, 11th edition (1911)}
+\begin{tikzpicture}
+\begin{axis}[omrecord, ybar, bar width=20pt, ymin=0, ymax=150, xmin=1841.4, xmax=1846.6, width=0.7\linewidth, height=0.32\linewidth, ylabel={million pounds},
+  xtick={1842,1843,1844,1845,1846}, xticklabel style={/pgf/number format/1000 sep={}}, nodes near coords, every node near coord/.style={font=\footnotesize}]
+\addplot[fill=omDef!55, draw=omDef] table[x=year, y=million] {figdata/nineteenth/07-steam-railways-telegraph/out/mania.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+Shareholders called upon to pay sold whatever they had, shares fell, and the crisis of 1847 followed. Many investors lost; the rails stayed. Britain had \num{1331}~miles of line in 1840 and \num{6635} in 1850. % ledger: nin:rail-uk
+Other governments chose other ways. Belgium built its main lines with public money from 1834. France laid down the routes and helped private companies to build them. In the United States almost any company that could raise the money was free to build, and Washington gave some of them public land along the line (\cref{ch:nin:united-states-becomes-largest}). Many German states bought or built their own. % ledger: nin:rail-owners
+Behind the private lines of America, Russia, Argentina and India stood savings from Europe, often with a government's promise of interest (\cref{ch:nin:free-trade-gold-finance}).
+
+At the end of 1907 the world had about \num{968000}~km of railway. More than half was in the Americas, a third in Europe, and 3~per cent in Africa. % ledger: nin:rail-world
+
+What did passengers gain? In 1834 a seat in an English coach cost about 5~pence a mile, and coaches made an average of 7.8~miles an hour. In 1873 the train cost about 1\textonehalf~pence a mile, and three passengers in four travelled third
+class. Few of these would have paid for a coach; they would have walked, or stayed at home. % ledger: nin:passengers-1873, nin:speeds
+
+\begin{omchart}{Railway line open in five countries, 1840--1900, in thousands of kilometres. Each step of the scale is ten times the one below. The American network was longer than those of the four others together.}{Encyclop\ae dia Britannica (1911); Modern History Sourcebook}
+\begin{tikzpicture}
+\begin{axis}[omrecord, omtimesten, ymode=log, xmin=1838, xmax=1903, ymin=0.02, ymax=600, width=0.86\linewidth, height=0.42\linewidth, ylabel={thousand km (log scale)},
+  xtick={1840,1860,1880,1900}, xticklabel style={/pgf/number format/1000 sep={}}, legend pos=south east]
+\addplot[omThm, thick, mark=*] table[x=year, y=km] {figdata/nineteenth/07-steam-railways-telegraph/out/rail_us.csv};
+\addplot[omDef, thick, mark=square*] table[x=year, y=km] {figdata/nineteenth/07-steam-railways-telegraph/out/rail_gb.csv};
+\addplot[omMeth, thick, dashed, mark=triangle*] table[x=year, y=km] {figdata/nineteenth/07-steam-railways-telegraph/out/rail_de.csv};
+\addplot[omProp, thick, dotted, mark=diamond*] table[x=year, y=km] {figdata/nineteenth/07-steam-railways-telegraph/out/rail_fr.csv};
+\addplot[omEvidence, thick, dash dot, mark=o] table[x=year, y=km] {figdata/nineteenth/07-steam-railways-telegraph/out/rail_ru.csv};
+\legend{United States, Great Britain, Germany, France, Russia in Europe}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+\begin{definition}[Social saving]\label{def:nin:steam-railways-telegraph:social-saving}
+The \emph{social saving}\index{social saving} of a new kind of transport is the extra cost of carrying the same goods and people by the best older means, usually given as a share of national income.
+\end{definition}
+
+\begin{measure}[How much did railways matter?] % ledger: nin:social-saving
+Robert Fogel asked in 1964 what American farm goods would have cost to move in 1890 without railways, by river, canal and wagon.
+
+The \omterm{def:nin:steam-railways-telegraph:social-saving}{social saving} was 2.7~per cent of national income: useful, but not indispensable. For goods in England and Wales in 1865 G.~R. Hawke found 3.0 to 3.4~per cent. Later authors measured more. Dave Donaldson and Richard Hornbeck, who counted every county's access to markets, found that without railways American farm land would have lost 60~per cent of its value in 1890, and that more canals would hardly have helped. Timothy Leunig added the time
+of passengers and reached over 13~per cent of British income by 1912. The method assumes that everything else would have stayed the same, and that is its weak point. % ledger: nin:social-saving
+\end{measure}
+
+\section{Steam at sea}\label{sec:nin:steam-railways-telegraph:sea}
+
+A steamer had to carry its own fuel, and early engines left little room for anything else. The \emph{Enterprise}, sent to Calcutta round the Cape in 1825, needed 103~days and used her sails for 39 of them. % ledger: nin:enterprise
+Steam therefore won first on rivers, on short crossings, and in the mail, for which governments paid by contract. In 1838 the \emph{Sirius} and the \emph{Great Western} reached New York from Britain in eighteen and fifteen days. % ledger: nin:atlantic-steam
+
+Four changes made the steamer pay as a carrier of heavy goods. Iron, and later steel, allowed longer hulls than wood. The screw worked better in a rolling sea than paddles. \omterm{def:nin:steam-railways-telegraph:high-pressure}{Compound engines}, first used successfully at sea by John Elder in 1854, cut the coal: 2 to 2\textonehalf~pounds for each horsepower and hour in 1872, about 1\textonehalf{} with
+triple expansion ten years later. % ledger: nin:compound
+Finally, the Suez Canal, opened in 1869, shortened the way to India by some thousands of kilometres. Sailing ships could hardly use it, because the winds of the Red Sea are wrong. In 1870 far more steam than sailing tonnage was added to the British register: \num{364860}~tons to \num{123910}. % ledger: nin:sail-steam
+Sail kept the cheap long hauls, such as Australian wool and Chilean nitrate, to the end of the century.
+
+Freight rates at sea fell for decades. C.~Knick Harley credits metal ships and steam rather than better organisation. % ledger: nin:freight
+American and Russian grain could now be sold in London (\cref{ch:nin:farming-world-food-market}), and emigrants crossed the Atlantic in about a week (\cref{ch:nin:great-migrations}). Armies moved in the same way: rails, steamers and wires decided how many soldiers a state could bring to a frontier, and how fast
+(\cref{ch:nin:weapons-navies-arms-industry}).
+
+\section{Messages without messengers}\label{sec:nin:steam-railways-telegraph:telegraph}
+
+In France since 1794 Claude Chappe's towers had passed signals with wooden arms from hill to hill, for the state only, by day and in clear weather. Electricity removed all three limits. In 1837 William Cooke and Charles Wheatstone tried an electric line along a railway out of London, and Samuel Morse worked on his in New York. The first users were
+railways, which had to know whether a line was free. % ledger: nin:cooke
+In Britain a message of twenty words cost a shilling within fifty miles and five shillings beyond a hundred. In November 1851, after a cable had been laid from Dover to Calais, the stock exchanges of London and Paris could compare their prices on the same day. % ledger: nin:cooke
+
+\begin{definition}[Submarine cable]\label{def:nin:steam-railways-telegraph:cable}
+A \emph{submarine cable}\index{submarine cable} is a telegraph wire laid on the sea bed. Its copper core was wrapped in gutta-percha, the hardened sap of trees from the Malay lands, and in a coat of iron wires.
+\end{definition}
+
+\begin{ommap}{The first long submarine cables, laid between 1866 and 1872. Land lines joined them across Europe, North America, Russia and India. The routes are simplified.}{Natural Earth; cables after C. Bright (1898)}
+  % ledger: nin:cable-routes
+  \input{figdata/nineteenth/07-steam-railways-telegraph/out/cables.tex}
+  \draw[omThm, thick] plot[smooth, tension=0.5] coordinates {(-10.3,51.9) (-30,52) (-53.4,47.9)};
+  \draw[omThm, thick] plot[smooth, tension=0.5] coordinates {(-4.6,48.4) (-30,46.5) (-49,43.5) (-56.2,46.6) (-62,43) (-70.7,42)};
+  \draw[omThm, thick] plot[smooth, tension=0.5] coordinates {(-5.7,50) (-10.2,45) (-10,38.7) (-8.8,36.6) (-5.4,36)};
+  \draw[omThm, thick] plot[smooth, tension=0.5] coordinates {(-5.4,36) (3,37.8) (10.5,37.8) (14.5,35.7) (22,34) (29.9,31.3)};
+  \draw[omThm, thick] plot[smooth, tension=0.5] coordinates {(32.5,29.7) (37.5,21.5) (42.6,13.5) (45,12.6) (55,14.5) (72.7,18.9)};
+  \draw[omThm, thick] plot[smooth, tension=0.5] coordinates {(80.4,13.1) (90,8) (95,6.6) (100.2,5.2) (101.5,2.8) (103.8,1.1)};
+  \draw[omThm, thick] plot[smooth, tension=0.5] coordinates {(103.8,1.1) (106,-2.5) (107.2,-5.6) (113,-6.3) (115.2,-8.8) (123,-11.2) (130.7,-12.3)};
+  \draw[omThm, thick] plot[smooth, tension=0.5] coordinates {(131.2,42.6) (131,38) (129.6,32.8) (126,31) (122,31)};
+  \draw[omThm, thick] plot[smooth, tension=0.5] coordinates {(122,31) (122.4,27) (118.5,23) (114.2,22.2)};
+  \place{-0.1}{51.5}{above right}{London}
+  \place{-53.4}{47.9}{above left}{Heart's Content}
+  \place{-70.7}{42}{left}{Duxbury}
+  \place{-10}{38.7}{below left}{Lisbon}
+  \place{32.5}{29.9}{above right}{Suez}
+  \place{45}{12.8}{below left}{Aden}
+  \place{72.8}{18.9}{above}{Bombay}
+  \place{80.3}{13.1}{below}{Madras}
+  \place{103.8}{1.3}{left}{Singapore}
+  \place{130.8}{-12.4}{below left}{Port Darwin}
+  \place{114.2}{22.3}{left}{Hong Kong}
+  \place{121.5}{31.2}{above left}{Shanghai}
+  \place{129.9}{32.8}{right}{Nagasaki}
+\end{ommap}
+
+The Atlantic took nine years. A company was founded in 1856 with \gbp{350000}. The first cable snapped in 1857. The second carried signals from 16~August 1858 to 20~October, weaker every day; the engineer in charge had used too high a voltage, and the insulation failed. The third was lost in mid-ocean in 1865. In July 1866 the
+\emph{Great Eastern}, the largest ship in the world and a failure as a liner, laid a cable in fourteen days, and then found and mended the lost one. % ledger: nin:atlantic-cable
+A message of twenty words cost \gbp{20} at first, more than a farm labourer earned in half a year. By the 1890s a word cost a shilling. % ledger: nin:cable-tariff
+
+Who used it at such a price? Merchants, bankers, newspapers and governments. Claudia Steinwender compared cotton prices in New York and Liverpool before and after 1866. The gap became smaller and steadier, and trade grew; she puts the gain at 8~per cent of the value of the cotton exported. % ledger: nin:cotton-telegraph
+By about 1897 there were \num{162000}~nautical miles of cable, three quarters paid for by British capital. % ledger: nin:cable-length
+Not everybody was asked. The shore ends of 1871 in China were ``secretly landed in drain-pipes'', because no permission had been given. % ledger: nin:cable-china
+For most routes, though, the largest saving had already come. Between 1820 and 1860 steamers, better roads and trains cut the time of news to about a third, before any ocean cable worked. % ledger: nin:kaukiainen
+
+\omphoto{images/book6/nin-steam-railways-telegraph-great-eastern.jpg}{0.56\linewidth}{Half of a double page of an American weekly, 1865. The \emph{Great Eastern}, with paddle wheel and sails, pays out the Atlantic cable. Top right: her stern, and the wheel over which the cable ran into the sea. Below it: Samuel Morse beside a globe.}{\work{Harper's Weekly}, 1865; Internet Archive Book Images, no known restrictions}
+
+\section{One time for all}\label{sec:nin:steam-railways-telegraph:time}
+
+Every town had kept its own noon, taken from the sun. A timetable could not. The railways of England came to use Greenwich time, those of France Paris time. On 18~November 1883 the railways of the United States and Canada replaced dozens of local times by a few hour-wide zones; no law ordered it. % ledger: nin:american-time, nin:railway-time
+
+\begin{definition}[Standard time]\label{def:nin:steam-railways-telegraph:standard-time}
+\emph{Standard time}\index{standard time} is one clock time used over a whole zone or country. Since the late nineteenth century it differs from the time of the Greenwich meridian, in most places, by whole hours.
+\end{definition}
+
+In October 1884 delegates of 25~states met in Washington to agree on one starting line for longitude. Greenwich won by 21~votes to one, because most of the world's ships already used British charts. Governments were free to follow or not, and they did so slowly. France still kept Paris time in 1910. % ledger: nin:meridian-vote, nin:railway-time
+
+\section{How do we know?}\label{sec:nin:steam-railways-telegraph:sources}
+
+\begin{source}{``I felt as if no fairy tale was ever half so wonderful''}{Frances Ann (Fanny) Kemble, letter from Liverpool, 26 August 1830, printed in her \work{Records of a Girlhood}, 1878}
+% rights: public domain (author died 1893)
+``We then came to a moss, or swamp, of considerable extent, on which no human foot could tread without sinking, and yet it bore the road which bore us. This had been the great stumbling-block in the minds of the committee of the House of Commons; but Mr.~Stephenson has succeeded in overcoming it \dots\ the road does float, for we
+passed over it at the rate of five and twenty miles an hour, and saw the stagnant swamp water trembling on the surface of the soil on either side of us \dots\ When I closed my eyes this sensation of flying was quite delightful, and strange beyond description; yet, strange as it was, I had a perfect sense of security, and not the slightest
+fear.'' % ledger: nin:kemble
+\end{source}
+
+Kemble was twenty and famous. The directors had invited her, three weeks before the opening, to a ride driven by the engineer himself. She wrote to a friend, not for print, and described what she saw with care: the engine burned coke and so made no smoke, a glass tube showed the level of the water. Her figures come from Stephenson, and she admits that she was ``most horribly in love'' with him. What is missing? The labourers appear nowhere, nor
+do the opponents, except as people proved wrong. She gives the cost, \textsterling \num{830000}, and adds that the line is ``already worth double that sum'', which is what a director would say. She published the letter in 1878, when everybody knew how the story had gone on. The letter is good evidence for the speed, for the engine and for the wonder of
+1830. For what the railway did to its neighbours one must turn to the committee's papers and to the parish registers beside the line. % ledger: nin:kemble, nin:kemble-life
+
+Travel books and encyclopaedias need the same care. One history of the Indian post says that the \emph{Enterprise} reached India in 54~days. The ship's voyage is described elsewhere as 103~days, 64 of them under steam. The shorter figure may have been copied from another
+voyage. Until the ship's log is found, the longer one is safer, since it comes with the days under steam and under sail. % ledger: nin:enterprise
+
+\begin{beforeafter}
+\textbf{Before:} news, goods and armies had moved at the speed of horses, rivers and winds since the first empires. \textbf{After:} steel and oil made ships and engines faster still (\cref{ch:nin:electricity-steel-chemicals-oil}); cheap transport joined markets for grain,
+labour and capital; and in July 1914 railway timetables and telegrams set the pace of the diplomats (\cref{ch:nin:alliances-july-crisis}).
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:nin:steam-railways-telegraph:order}
+Put in order, with a date for each: the Rainhill trials; the first lasting Atlantic cable; Watt's patent; the Stockton and Darlington Railway; the Washington conference; Trevithick's locomotive; the Suez Canal.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:nin:steam-railways-telegraph:map}
+Use the map of cables. (a) Name in order the places a message passed between London and Port Darwin in 1872. (b) Which parts of the way needed land lines? (c) Which two continents have no cable on this map, and what does that say about who paid for cables?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:nin:steam-railways-telegraph:condenser}
+Explain in three sentences why Watt's engine burned less coal than Newcomen's. Why could Trevithick's engine do without a condenser, and why did that matter for railways?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:nin:steam-railways-telegraph:railchart}
+Read the chart of railways and use these figures (thousand km): Britain 2.39 in 1840 and 30.1 in 1900; Germany 0.47 and 51.7. (a) By what factor did each network grow? (b) Great Britain and Germany had about 37 and 56~million people in 1900. Compute the length of line per \num{10000}~people. (c) What would you need to know to say which country was better served?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:nin:steam-railways-telegraph:fares}
+In 1834 coaches carried 30~million passengers in Britain, at 5~pence a mile and 7.8~miles an hour. In 1873 trains carried about 401~million, at 1\textonehalf~pence a mile; the average speed in 1870 was 23~miles an hour. (a) Find the cost and the time of a journey of 60~miles by each. (b) A labourer earned about 30~pence a day in 1870. What share of a day's pay was each fare?
+(c) Why can one not say that 371~million journeys were ``saved'' from the coach?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:nin:steam-railways-telegraph:evidence}
+What evidence would you look for, and in which kind of document, to test each statement? (a) ``Railway shareholders lost money in the 1840s.'' (b) ``The telegraph mattered more than the steamer for the speed of news.'' (c) ``Navvies died in large numbers.''
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:nin:steam-railways-telegraph:social-saving}
+Suppose that a country's railways carry 2~billion tonne-kilometres a year at 0.5~pence, and that canals and wagons would have cost 2.0~pence on average. National income is \gbp{600000000} (\num{240}~pence to the pound). (a) Compute the \omterm{def:nin:steam-railways-telegraph:social-saving}{social saving} in pounds and as a share of income. (b) Would people really have sent the same goods at the higher price? Is the
+result too high or too low for that reason? (c) Name one effect of railways that this method leaves out.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:nin:steam-railways-telegraph:states}
+Compare how Britain, Belgium and the United States built their railways. For each: who chose the routes, who risked the money, and one advantage and one risk of the method. Then explain what the mania of 1845 can and cannot prove about private railways.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Whose midnight? The Washington conference, 1884]\label{pb:nin:steam-railways-telegraph:documents}
+\textbf{Document 1.} Motion of the delegates of France: ``That the initial meridian should have a character of absolute neutrality. It should be chosen exclusively so as to secure to science and to international commerce all possible advantages, and in particular especially should cut no great continent --- neither Europe nor America.'' % ledger: nin:meridian-words
+
+\textbf{Document 2.} Cleveland Abbe, delegate of the United States: ``Is our metric system neutral? It was intended to be, but it is not; we are using a French system \dots\ We adopt it because it deserves our admiration, but it is not a neutral system.'' Another American delegate had said that the plates for charts based on Greenwich were worth ``probably 75 per cent. of the cost of all plates in the world for printing
+mariners' charts'', some ten million dollars. % ledger: nin:meridian-words
+
+\textbf{Document 3.} Jules Janssen, astronomer, delegate of France: ``When France, at the end of the last century, instituted the metre, did she proceed thus? Did she, as a measure of economy and in order to change nothing in her customs, propose to the world the `Pied de Roi' as a unit of measure? \dots\ It is by setting the example of self-sacrifice \dots\ that opposition is
+disarmed and true love of progress is proved.'' (The \emph{pied de roi}, ``king's foot'', was the old French foot.) % ledger: nin:meridian-words
+
+\textbf{Document 4.} Vote on the meridian of Greenwich, 13~October 1884. For: Austria, Chile, Colombia, Costa Rica, Germany, Great Britain, Guatemala, Hawaii, Italy, Japan, Liberia, Mexico, Netherlands, Paraguay, Russia, Spain, Sweden, Switzerland, Turkey, United States, Venezuela. Against: San Domingo. Abstaining: Brazil, France. % ledger: nin:meridian-vote
+
+\textbf{Document 5.} Days that mail needed on two routes. % ledger: nin:bombay-mail, nin:voyages
+\begin{center}\small
+\begin{tabular}{@{}lr@{\qquad\qquad}lr@{}}
+\toprule
+\multicolumn{2}{c}{London--Bombay} & \multicolumn{2}{c}{Britain--Australia}\\
+\midrule
+1845, record by way of Egypt & 30 & sailing ship, before steam & about 90\\
+1854, by contract & 28 & 1910, steamer & 30 or less\\
+1880, by contract & 17\textonehalf & \\
+1898, by contract & 14\textonehalf & \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{enumerate}
+\item What did the French delegates ask for in Document~1? Where on the globe could such a line run?
+\item How does Abbe answer the idea of neutrality? What kind of argument is it?
+\item Which practical reason for Greenwich does Document~2 give? Who would have paid for another choice?
+\item What does Janssen mean by ``did she proceed thus''? What is he accusing the majority of?
+\item Is Janssen's claim about the metre a fact, an opinion, or both? How could the fact be checked?
+\end{enumerate}
+Now use Document~4.
+\begin{enumerate}[resume]
+\item Count the votes. Which independent states of Asia and of Africa voted?
+\item Which large parts of the world had no delegate of their own? Give two examples and say who spoke for them, if anybody.
+\item San Domingo later explained that it had voted for equity, since the proposal of France had been refused. What does this show about how to read a single ``no''?
+\item A final record of the conference gives 22~votes in favour. Salvador had been absent on 13~October. Which number would you print, and with what note?
+\end{enumerate}
+Now use Document~5 and the chapter.
+\begin{enumerate}[resume]
+\item By what percentage did the mail time to Bombay fall between 1854 and 1880, and between 1880 and 1898?
+\item The Suez Canal opened in 1869, but the mail used it only from 1888. Suggest how mail had crossed Egypt before.
+\item What could a merchant in Bombay learn from a letter in 1880 that he could not learn from a telegram at more than 4~shillings a word?
+\item Why did railways and telegraphs, rather than farmers, need one common time?
+\item Plan an essay in three parts: ``Was the world made smaller by machines or by agreements?'' For each part give a title, two arguments and an example.
+\end{enumerate}
+\end{problem}

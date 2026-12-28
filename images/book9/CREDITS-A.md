@@ -1,0 +1,27 @@
+# Photograph credits, Book 9, third A (written by tools/commons_image.py)
+
+| file | title | author | licence | page | accessed |
+|---|---|---|---|---|---|
+| crf-reading-old-handwriting-warrant.jpg | File:Death warrant of Charles I.jpg | unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Death_warrant_of_Charles_I.jpg | 2026-12-24 |
+| crf-archives-libraries-schechter.jpg | File:Solomon Schechter studying the fragments of the Cairo Genizah, c. 1898.jpg | unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Solomon_Schechter_studying_the_fragments_of_the_Cairo_Genizah,_c._1898.jpg | 2026-12-24 |
+| crf-reading-old-handwriting-kurrent.jpg | File:Deutsche Kurrentschrift.jpg | unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Deutsche_Kurrentschrift.jpg | 2026-12-24 |
+| crf-reading-old-handwriting-domesday.jpg | File:Birmingham Domesday Book.png | Unknown 11th century surveyors | Public domain | https://commons.wikimedia.org/wiki/File:Birmingham_Domesday_Book.png | 2026-12-24 |
+| crf-facts-sources-inference-theophilus.jpg | File:Goleniscev Papyrus - Theophilus on Serapeion (crop).jpg | unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Goleniscev_Papyrus_-_Theophilus_on_Serapeion_(crop).jpg | 2026-12-24 |
+| crf-criticising-document-donation.jpg | File:Sylvester I and Constantine.jpg | Unknown medieval artist in Rome | Public domain | https://commons.wikimedia.org/wiki/File:Sylvester_I_and_Constantine.jpg | 2026-12-24 |
+| crf-archives-libraries-four-courts.jpg | File:Four Courts Conflagration.jpg | National Library of Ireland on The Commons | Public domain | https://commons.wikimedia.org/wiki/File:Four_Courts_Conflagration.jpg | 2026-12-24 |
+| crf-chronology-calendars-debucourt.jpg | File:Calendrier-republicain-debucourt.jpg | unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Calendrier-republicain-debucourt.jpg | 2026-12-24 |
+| crf-chronology-calendars-concordance.jpg | File:Concordance des calendriers républicain et grégorien, pour 25 ans, G.29827.jpg | Anonyme, imprimeur | CC0 | https://commons.wikimedia.org/wiki/File:Concordance_des_calendriers_r%C3%A9publicain_et_gr%C3%A9gorien,_pour_25_ans,_G.29827.jpg | 2026-12-24 |
+| crf-coins-seals-inscriptions-na-seal.jpg | File:King of Na gold seal faces.jpg | PHGCOM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:King_of_Na_gold_seal_faces.jpg | 2026-12-24 |
+| crf-coins-seals-inscriptions-facilis.jpg | File:RIB 200.jpg | Udimu | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:RIB_200.jpg | 2026-12-24 |
+| crf-images-film-photographs-revere.jpg | File:The bloody massacre perpetrated in King Street Boston on March 5th 1770 by a party of the 29th Regt. LCCN2008661777.jpg | Revere, Paul, 1735-1818, engraver | Public domain | https://commons.wikimedia.org/wiki/File:The_bloody_massacre_perpetrated_in_King_Street_Boston_on_March_5th_1770_by_a_party_of_the_29th_Regt._LCCN2008661777.jpg | 2026-12-24 |
+| crf-images-film-photographs-fenton-balls.jpg | File:Valley of the shadow of death.jpg | Roger Fenton (1819-1869 | Public domain | https://commons.wikimedia.org/wiki/File:Valley_of_the_shadow_of_death.jpg | 2026-12-24 |
+| crf-images-film-photographs-fenton-clear.jpg | File:Valley of the Shadow of Death, 2.jpg | Roger Fenton (1819-1869 | Public domain | https://commons.wikimedia.org/wiki/File:Valley_of_the_Shadow_of_Death,_2.jpg | 2026-12-24 |
+| crf-images-film-photographs-palace.jpg | File:Stormningen av vinterpalatset.jpg | unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Stormningen_av_vinterpalatset.jpg | 2026-12-24 |
+| crf-images-film-photographs-antipov.jpg | File:Soviet censorship with Stalin2.jpg | Unidentified Soviet photographer. | Public domain | https://commons.wikimedia.org/wiki/File:Soviet_censorship_with_Stalin2.jpg | 2026-12-24 |
+| crf-oral-history-tradition-king.jpg | File:Kuba-Bushoong king (British Museum).jpg | Ji-Elle | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Kuba-Bushoong_king_(British_Museum).jpg | 2026-12-24 |
+| crf-oral-history-tradition-griots.jpg | File:GriotsSambala.jpg | Pierre-Georges Jeanniot (gravure) [ 1 ] M. Barbier (photograph from | Public domain | https://commons.wikimedia.org/wiki/File:GriotsSambala.jpg | 2026-12-24 |
+| crf-chronicles-china-islam-europe-comet.jpg | File:Bayeux Tapestry scene32 Halley comet.jpg | Myrabella | Public domain | https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_scene32_Halley_comet.jpg | 2026-12-24 |
+| crf-chronicles-china-islam-europe-draft.jpg | File:조선왕조실록(중초본).jpg | Osidaj | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:%EC%A1%B0%EC%84%A0%EC%99%95%EC%A1%B0%EC%8B%A4%EB%A1%9D(%EC%A4%91%EC%B4%88%EB%B3%B8).jpg | 2026-12-24 |
+| crf-chronicles-china-islam-europe-parker.jpg | File:ASC MS A 893.jpg | unknown author | Public domain | https://commons.wikimedia.org/wiki/File:ASC_MS_A_893.jpg | 2026-12-24 |
+| crf-chronicles-china-islam-europe-telleriano.jpg | File:MA D125 Details from the historical portion of the Telleriano-Remensis MS.jpg | unknown author | Public domain | https://commons.wikimedia.org/wiki/File:MA_D125_Details_from_the_historical_portion_of_the_Telleriano-Remensis_MS.jpg | 2026-12-24 |
+| crf-reading-old-handwriting-mendoza-detail.jpg | File:Codex Mendoza folio 37r.jpg (two details, enlarged) | unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Codex_Mendoza_folio_37r.jpg | 2026-12-24 |

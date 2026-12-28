@@ -1,0 +1,418 @@
+\chapter{Iron}\label{ch:anc:iron}
+
+Around \bc{1250} a king of the Hittites, whose armies had fought Egypt to a standstill, had to write to a fellow king that he could not send the
+iron he had been asked for: there was none in store, and it was the wrong season to make it. He sent one dagger blade. Five hundred years
+later Assyrian palaces held iron by the tonne, and in the Aegean a farmer went to town to buy it. Iron ore lies almost everywhere, and the
+metal had been known for two thousand years. This chapter follows how a jewel became the material of axes, hoes and nails, in several parts of the world and by
+more than one road.
+% ledger: anc:iron-letter, anc:iron-khorsabad, anc:iron-iliad
+
+\begin{recall}
+Copper melts at \num{1085}~degrees and can be cast; with about a tenth of tin it becomes \omterm{def:anc:first-metals:bronze}{bronze}, the main metal of tools and weapons from the third
+millennium BC. \omterm{def:anc:first-metals:smelting}{Smelting} turns ore into metal in a charcoal fire and leaves \omterm{def:anc:first-metals:slag}{slag}, a glassy waste (\cref{ch:anc:first-metals}). About
+\bc{1200} the palace states of the eastern Mediterranean broke up (\cref{ch:anc:late-bronze-age-collapse}).
+\end{recall}
+
+\begin{ommap}{Early iron: some of the places named in this chapter. Filled points: iron or ironworking whose date is generally accepted. Open circles: finds whose
+date or meaning is disputed, or which cannot be dated closely.}{Natural Earth; sites after Erb-Satullo, Vansina, Breunig and Rupp, Tripathi, Liu and Wood}
+  \input{figdata/ancient/13-iron/out/early_iron.tex}
+  \place{33.8}{39.4}{above right}{Kaman-Kalehöyük}
+  \place{26.8}{38.7}{left}{Phokaia}
+  \place{33.0}{34.9}{left}{Cyprus}
+  \place{35.7}{32.2}{below right}{Tell Hammeh}
+  \place{43.2}{36.5}{right}{Khorsabad}
+  \place{111.2}{34.8}{below}{Sanmenxia}
+  \place{102.6}{34.9}{left}{Mogou}
+  \foreach \x/\y/\s/\n in {7.5/9/below/Taruga, -14/16.4/right/Walaldé, 11.3/16/above/Termit, 31.6/-1.5/right/Buhaya, 83/24.7/above/Raipura, 78/8.7/above/Sivagalai}
+    {\draw[omThm, thick, fill=white] (\x,\y) circle[radius=1.6pt]; \node[\s, inner sep=3pt, font=\scriptsize] at (\x,\y) {\n};}
+  \region{20}{25}{Sahara}
+  \sea{66}{12}{Indian\\Ocean}
+\end{ommap}
+
+\begin{timebars}{-2000}{0}{500}% after1991-ok: 2000 BC
+{Iron in five regions. Each bar begins with the first use that is more than a single find; the bar for Africa is the span
+inside which the oldest furnaces cannot be dated more closely; the bar for the Ganges covers the dates claimed for the first iron layers.}
+  \timebar[omExo]{-2000}{-1200}{Anatolia: rare smelted iron}% after1991-ok: 2000 BC
+  \timebar{-1100}{0}{Cyprus, the Levant: iron in common use}
+  \timebar[omMeth]{-840}{-420}{Africa: first furnaces}
+  \timebar[omProp]{-1800}{-1000}{Ganges plain: first iron layers}
+  \timebar[omThm]{-800}{-500}{China: \omterm{def:anc:iron:bloomery}{bloomery} iron}
+  \timebar[omThm]{-500}{0}{China: cast iron}
+\end{timebars}
+% ledger: anc:iron-kaman, anc:iron-canaan, anc:iron-cyprus-lc3, anc:iron-africa-dates, anc:iron-india-ganges, anc:iron-china-first, anc:iron-china-cast
+
+\section{A metal dearer than silver}
+
+The first iron came from the sky. Beads from a cemetery at Gerzeh in Egypt, buried between about \bc{3400} and \bc{3100}, are hammered sheets of
+meteorite, and so is the blade of the dagger laid on the body of Tutankhamun in the fourteenth century BC. Laboratories
+recognise this iron by its nickel, usually 6 to 20~per cent, which most smelted iron lacks. A meteorite needs no furnace; a smith heats it and beats it like copper. There
+was never enough of it to make more than ornaments and gifts.
+% ledger: anc:iron-gerzeh, anc:iron-tut, anc:iron-nickel
+
+Smelted iron appears in central Anatolia early in the second millennium BC. At Kaman-Kalehöyük, south-east of Ankara, objects of the twentieth to
+eighteenth centuries BC contain specks of \omterm{def:anc:first-metals:slag}{slag}, which a meteorite does not, and the excavators found a corroded lump of waste, three centimetres
+wide, that is the oldest known debris of ironworking anywhere. The clay tablets of the Assyrian merchants who traded at Kanesh, in the same region and period, speak of
+several kinds of iron, sold in tiny amounts, at up to forty times its weight in silver.
+% ledger: anc:iron-kaman, anc:iron-price-kanesh
+
+For most of a thousand years nothing much changed. Hittite \omterm{def:anc:writing-number-measurement:scribe}{scribes} of the fourteenth and thirteenth centuries list an iron throne, a sceptre and an iron
+basin of 45~kilograms, all belonging to kings and gods. Older books explained the power of the Hittites by a secret or a monopoly of iron weapons. No text and
+no arsenal shows one, and the idea has been given up. Why the metal stayed rare so long is not known. Perhaps early smelters obtained only small lumps, by
+accident, while \omterm{def:anc:first-metals:smelting}{smelting} copper, whose ores are often mixed with iron.
+% ledger: anc:iron-basin, anc:iron-monopoly
+
+\section{From ore to bloom, from bloom to steel}
+
+\begin{definition}[Bloomery]\label{def:anc:iron:bloomery}
+A \emph{bloomery}\index{bloomery} is a clay furnace in which iron ore is turned into metal with charcoal without the iron ever melting. Air is blown in
+through a clay pipe, the \emph{tuyère}\index{tuyère}. The product is a \emph{bloom}\index{bloom}, a spongy lump of iron mixed with \omterm{def:anc:first-metals:slag}{slag}.
+\end{definition}
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\footnotesize, >=Stealth]
+  % furnace in section
+  \fill[omProp!18] (-1.5,0) -- (-1.05,3.4) -- (-0.65,3.4) -- (-0.75,0.25) -- (0.75,0.25) -- (0.65,3.4) -- (1.05,3.4) -- (1.5,0) -- cycle;
+  \draw[omProp!70!black] (-1.5,0) -- (-1.05,3.4) -- (-0.65,3.4) -- (-0.75,0.25) -- (0.75,0.25) -- (0.65,3.4) -- (1.05,3.4) -- (1.5,0) -- cycle;
+  \fill[black!12] (-0.745,0.4) -- (-0.66,3.15) -- (0.66,3.15) -- (0.745,0.4) -- cycle;
+  \foreach \x/\y in {-0.4/2.9,0.1/2.95,0.45/2.8,-0.15/2.6,-0.5/2.45,0.3/2.4,0/2.15,-0.4/1.95,0.45/2.0,0.15/1.75,-0.25/1.55,0.4/1.55} \fill[black!75] (\x,\y) circle[radius=2.2pt];
+  \foreach \x/\y in {-0.2/2.95,0.3/2.65,-0.4/2.7,0.05/2.4,-0.25/2.2,0.45/2.25,-0.1/1.85,0.25/1.95} \fill[omThm!70] (\x,\y) circle[radius=1.8pt];
+  \fill[black!45] (-0.55,0.75) .. controls (-0.5,1.25) and (0.3,1.3) .. (0.5,0.8) .. controls (0.3,0.55) and (-0.3,0.5) .. cycle;
+  \fill[omProp!70!black] (-0.745,0.25) rectangle (0.745,0.45);
+  \draw[line width=3pt, omProp!70!black] (2.0,1.35) -- (0.62,1.05);
+  \draw[->, thick, omDef] (3.4,1.75) -- (2.15,1.42);
+  \draw (-0.1,3.05) -- (1.6,3.75) node[right] {ore (red) and charcoal (black), added from the top};
+  \draw (2.0,1.35) -- (2.6,0.95) node[right] {clay pipe (tuyère)};
+  \node[right] at (3.4,1.8) {air from bellows};
+  \draw (0.1,0.85) -- (-2.1,1.4) node[left] {bloom, never molten};
+  \draw (-0.4,0.35) -- (-2.1,0.45) node[left] {molten slag};
+  \draw (-1.05,2.4) -- (-2.1,2.6) node[left] {clay wall};
+\end{tikzpicture}
+
+{\small A \omterm{def:anc:iron:bloomery}{bloomery} in section, during the smelt. Drawn after experimental furnaces about a metre high; ancient ones varied in shape and size.}
+\end{omfigure}
+
+In a \omterm{def:anc:iron:bloomery}{bloomery} the burning charcoal does two things. It heats the shaft, to more than about 900~degrees, and its gas, carbon monoxide, takes the oxygen out of the ore. The stony
+part of the ore melts with some of the iron oxide and runs off as \omterm{def:anc:first-metals:slag}{slag}; the iron stays solid and collects near the air pipe. Experiments in small clay
+furnaces show the cost. A smelt of about five hours takes 15 to 20~kilograms of roasted ore and as much charcoal. From 15~kilograms of ore it gives a \omterm{def:anc:iron:bloomery}{bloom} of about
+1.5~kilograms, a quarter of the iron that was there; the rest is lost in the \omterm{def:anc:first-metals:slag}{slag}. The \omterm{def:anc:iron:bloomery}{bloom} must then be hammered hot to squeeze the \omterm{def:anc:first-metals:slag}{slag} out.
+% ledger: anc:iron-weald
+
+\omphoto{images/book3/anc-iron-bloom.jpg}{0.5\linewidth}{A \omterm{def:anc:iron:bloomery}{bloom} just taken from an experimental \omterm{def:anc:iron:bloomery}{bloomery} and about to be hammered, Virginia, 2006. No
+ancient \omterm{def:anc:iron:bloomery}{bloom} looks so fresh, but the process is the same.}{Morgan Riley, Wikimedia Commons, CC BY-SA 3.0}
+
+What comes out is wrought iron, which is soft: without further treatment it is not much harder than a \omterm{def:anc:first-metals:bronze}{bronze} with ten per cent of tin, and a \omterm{def:anc:first-metals:bronze}{bronze} blade can be cast in one
+pour, while each iron one must be forged. Two more steps make iron better than \omterm{def:anc:first-metals:bronze}{bronze}.
+
+\begin{definition}[Steel]\label{def:anc:iron:steel}
+\emph{Steel}\index{steel} is iron with a little carbon, roughly 0.3 to 1~per cent. A \omterm{def:anc:iron:bloomery}{bloom} takes up some carbon from the charcoal by chance; a smith adds
+more by keeping the iron in glowing charcoal, a treatment called \emph{carburisation}\index{carburisation}.
+\end{definition}
+
+\begin{definition}[Quenching]\label{def:anc:iron:quenching}
+\emph{Quenching}\index{quenching} is the sudden cooling of red-hot \omterm{def:anc:iron:steel}{steel} in water. It makes the \omterm{def:anc:iron:steel}{steel} very hard, and brittle unless it is gently warmed again.
+\end{definition}
+
+The \work{Odyssey}, a poem of the eighth or seventh century BC, takes for granted that its hearers know the sound: the eye of the Cyclops hisses round the burning stake
+``as a blacksmith plunges an axe or hatchet into cold water to temper it---for it is this that gives strength to the iron''.
+% ledger: anc:iron-odyssey, anc:iron-weald, anc:iron-hardness
+
+\section{How iron became ordinary, 1200--700 BC}
+
+Iron objects multiply in Cyprus and the Levant after \bc{1200}. In Cyprus archaeologists count two for the two and a half centuries before that
+date and 88 for the century and a half after it, most of them knives, many with rivets of \omterm{def:anc:first-metals:bronze}{bronze}. Weapons and tools become numerous after \bc{1050} (chart below). In the southern Levant iron
+served no ordinary purpose before the late twelfth century, and it became the main metal only in the tenth and ninth centuries, when workshops began to
+produce it regularly. The same smiths often worked both metals. At Tell Hammeh in the Jordan valley, near a source of ore, people came in season for about a hundred years to
+smelt, making perhaps 50 to 100~kilograms of iron a year; nothing links them to a palace.
+% ledger: anc:iron-cyprus-lc2, anc:iron-cyprus-lc3, anc:iron-cyprus-cg1, anc:iron-cyprus-cg2, anc:iron-canaan, anc:iron-hammeh
+
+\begin{omchart}{Iron objects found in Cyprus, by kind. The three periods have different lengths, and nearly all the objects come from
+graves.}{Palermo (2018), as given by Liu and Wood, \work{Internet Archaeology} 69 (2025), table 2}
+\begin{tikzpicture}
+\begin{axis}[omrecord, ybar stacked, bar width=34pt, width=0.76\linewidth, height=0.42\linewidth, ymin=0, ymax=140, xmin=0.4, xmax=3.6,
+  xtick={1,2,3}, xticklabels={1200--1050 BC,1050--950 BC,950--900 BC}, ylabel={objects}, xmajorgrids=false,
+  legend style={at={(1.03,0.98)}, anchor=north west}, reverse legend]
+\addplot[fill=omDef!60, draw=omDef] table[x=pos,y=blades]{figdata/ancient/13-iron/out/cyprus.csv};
+\addplot[fill=omThm!55, draw=omThm] table[x=pos,y=weapons]{figdata/ancient/13-iron/out/cyprus.csv};
+\addplot[fill=omMeth!50, draw=omMeth] table[x=pos,y=tools]{figdata/ancient/13-iron/out/cyprus.csv};
+\addplot[fill=ocYellow!80, draw=ocYellow!60!black] table[x=pos,y=ornaments]{figdata/ancient/13-iron/out/cyprus.csv};
+\addplot[fill=black!20, draw=black!50] table[x=pos,y=other]{figdata/ancient/13-iron/out/cyprus.csv};
+\legend{knives and swords, other weapons, tools, ornaments, other}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+Elsewhere it came later. In Anatolia the burnt level of Gordion, of the late ninth century BC, held a large stock of iron, and by the seventh and sixth centuries the people
+of Kerkenes used it for farm tools, nails and arrowheads. In western Georgia graves fill with iron only between the eighth and the sixth centuries; in Egypt, next door to the Levant, it spread only in the seventh.
+\omterm{def:anc:first-metals:bronze}{Bronze} did not go away: its makers did finer work than before, and in several kinds of everyday object \omterm{def:anc:first-metals:bronze}{bronze} even became commoner in the early first millennium.
+% ledger: anc:iron-bronze-goes-on, anc:iron-gordion, anc:iron-kerkenes, anc:iron-colchis
+
+Assyria shows the change in the words of its kings, who had the tribute of beaten rulers written down. Under Ashurnasirpal~II (ruled 883--859~BC) a small prince
+of the Khabur gave one talent of iron, just under 30~kilograms, and the king of Carchemish 250. Half a century later Adad-nirari~III claimed \num{5000}~talents from Damascus alone. In the late
+eighth and the seventh centuries these lists mention iron less often, while excavators at Khorsabad found it in heaps in a palace of that very time. Perhaps it had become too common to boast of; perhaps the kings now fought in lands that had little of it.
+% ledger: anc:iron-tribute-884, anc:iron-tribute-858, anc:iron-tribute-adad, anc:iron-khorsabad, anc:iron-talent
+
+\begin{omfigure}
+\small
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+King of Assyria & Tribute from & silver & copper & iron \\
+\midrule
+Ashurnasirpal II (883--859 BC) & Carchemish & 20 & 100 & 250 \\
+ & Hattina (lower Orontes) & 20 & --- & 100 \\
+ & Bit-Zamani (upper Tigris) & 2 & 100 & 300 \\
+Shalmaneser III (858--824 BC) & Hattina & 100 & 300 & 300 \\
+ & Carchemish & 70 & 30 & 100 \\
+Adad-nirari III (810--783 BC) & Damascus & \num{2300} & \num{3000} & \num{5000} \\
+\bottomrule
+\end{tabular}
+
+\smallskip
+{\small Metals in talents, as the kings' inscriptions give them. Two copies of the same king's text can give different figures: these are claims, not accounts.}\par
+{\footnotesize\itshape\color{black!70}Source: Luckenbill, \work{Ancient Records of Assyria and Babylonia}, vol.~1 (1926), §§466, 476, 477, 601, 740}
+\end{omfigure}
+% ledger: anc:iron-tribute-884, anc:iron-tribute-858, anc:iron-tribute-adad, anc:iron-tribute-other
+
+\omrecon{images/book3/ai/anc-iron-smelting.jpg}{0.72\linewidth}{\omterm{def:anc:first-metals:smelting}{smelting} iron on a mound in the Jordan valley, ninth century BC. The furnace is a low shaft of
+clay; square clay pipes and foot bellows bring the air, donkeys the ore, baskets the charcoal.}
+
+\begin{debate}[Why did iron replace bronze?]
+\textbf{\omterm{def:anc:first-metals:bronze}{Bronze} ran short.} When the palace states fell, the long roads that brought tin broke, and smiths turned to the ore at their door. This was the usual answer from the 1970s. Against it, \omterm{def:anc:first-metals:bronze}{bronzes} of the
+twelfth and eleventh centuries in Greece, Cyprus and the Levant hold as much tin as before, and the copper works of Cyprus seem to have grown.
+
+\textbf{Iron became better.} Once smiths could carburise and quench, iron cut better than \omterm{def:anc:first-metals:bronze}{bronze}. Of 51 early Cypriot objects cut open for study most were carburised, and two knives were
+perhaps quenched. Against it, most early iron from the Levant has under 0.3~per cent of carbon, corrosion hides the traces of \omterm{def:anc:iron:quenching}{quenching}, and in
+Anatolia hardness did not grow along with use.
+% ledger: anc:iron-cyprus-metallography, anc:iron-hardness, anc:iron-anatolia-hard
+
+\textbf{Iron was there and could be made in small places.} The earth's crust holds about a thousand times more iron than copper, so a district with wood and ore needed no
+merchant fleet and no king. The new small states and villages after \bc{1200} fit this, and so does Tell Hammeh. But the ore had been there all along, so this
+explains where iron spread better than why it spread then.
+% ledger: anc:iron-abundance, anc:iron-hammeh
+
+The evidence does not yet decide between the second and the third, and they can both be true.
+\end{debate}
+% ledger: anc:iron-tin-shortage, anc:iron-cyprus-metallography, anc:iron-hardness, anc:iron-abundance, anc:iron-hammeh
+
+\section{Four other histories}
+
+\subsection*{The Aegean and Europe}
+
+A smith worked at Phokaia on the coast of Asia Minor in the eleventh century BC. Iron brooches, rings and knives lie in graves of Athens and of Lefkandi on Euboea from the same century on, and by the ninth iron was the usual metal of the Aegean. Within four hundred years poets thought of iron as the metal of their own bad times: Hesiod, who placed races of gold, silver and \omterm{def:anc:first-metals:bronze}{bronze} before his, wrote ``now
+truly is a race of iron, and men never rest from labour and sorrow by day''. He also knew how it was made: ``softened by glowing fire in mountain glens''. \omterm{def:anc:first-metals:smelting}{Smelting} thus took place in the hills, near ore and
+trees, and not in the towns. \omterm{def:anc:iron:bloomery}{Bloomery} iron remained the only kind made in Europe until the first blast furnaces, about the fourteenth century~AD.
+% ledger: anc:iron-phokaia, anc:iron-aegean, anc:iron-hesiod, anc:iron-europe-cast
+
+\subsection*{Africa south of the Sahara}
+
+The oldest \omterm{def:anc:first-metals:smelting}{smelting} places form a belt from Walaldé on the Senegal river through Termit in Niger and Taruga in Nigeria to the Great
+Lakes. The British archaeologist Bernard Fagg dug furnaces at Taruga among the clay figures of the Nok Culture, whose makers grew pearl millet and cowpeas in central Nigeria from about \bc{1500} to the last
+century~BC. They made their first figures about \bc{900}; iron came at least a century after them (\cref{ch:anc:kush-nok-bantu-expansion}).
+% ledger: anc:iron-africa-dates, anc:iron-nok, anc:nok-dates, anc:nok-life
+
+Did Africans invent \omterm{def:anc:first-metals:smelting}{smelting}, or did it cross the Sahara? Several archaeologists and linguists hold that it was invented, some before \bc{1000}, on two grounds: some dates reach back into the second millennium BC, and nobody has
+shown the road by which the craft would have come from the north. Others answer that the earliest dates come from old wood, or from charcoal whose tie to a furnace is unclear. The physics of dating keeps the question open: nearly all the oldest sites fall in the one stretch of time,
+between about 840 and \bc{420}, inside which radiocarbon cannot put them in order (last section). True dates well before \bc{800} would strengthen the case for invention; later ones would leave both answers open. In either case African smelters later worked out processes of their own.
+% ledger: anc:iron-killick, anc:iron-africa-invention, anc:iron-africa-dates
+
+\subsection*{India}
+
+The Vindhya hills south of the Ganges have ore, wood and a few families who still know how to smelt in the old way. Excavations there and on the plain have found iron, furnaces, clay pipes and \omterm{def:anc:first-metals:slag}{slag} in layers dated between 1800 and
+\bc{1000}, as early as anywhere outside Anatolia. If the older end is right, India found iron by itself. A far bolder claim was made for
+the deep south: at Sivagalai in Tamil Nadu charcoal and pottery found with iron objects in a burial ground gave dates of up to about 3300~BC. Most studies begin the \omterm{def:anc:iron:iron-age}{Iron Age} of southern India about
+\bc{1200}, and what the new dates rest on is taken up in the last section.
+% ledger: anc:iron-raipura-smelters, anc:iron-india-ganges, anc:iron-raipura, anc:iron-sivagalai, anc:iron-south-india
+
+\subsection*{China}
+
+China went a different way. A single iron bar from a grave at Mogou, in the north-west, is of the fourteenth century BC. In the eighth century nobles of the small state of Guo, near Sanmenxia, were buried with weapons that had \omterm{def:anc:first-metals:bronze}{bronze} handles
+and iron blades, three of meteorite and three of \omterm{def:anc:iron:bloomery}{bloomery} iron. Then, in the sixth and fifth centuries, Chinese founders, heirs to a thousand years of large \omterm{def:anc:first-metals:bronze}{bronze} castings, ran furnaces with more air and more charcoal, and the iron
+took up so much carbon that it melted. Poured into moulds, this cast iron made many equal pieces at once. It is brittle; the adzes and hoes of the fifth century BC found at Laohekou were kept in the heat for days until their skin had turned to
+\omterm{def:anc:iron:steel}{steel}. The \omterm{def:anc:iron:bloomery}{bloomery} lost its place, though small ones may have lasted in the countryside. How cast iron was made, and what it did for farming and for the state, belongs to a later chapter (\cref{ch:anc:science-technology-early-china}).
+% ledger: anc:iron-china-first, anc:iron-china-cast, anc:iron-laohekou, anc:iron-china-small
+
+\section{What iron changed, and how slowly}
+
+The \emph{idea} of an iron age is modern.
+
+\begin{definition}[Iron Age]\label{def:anc:iron:iron-age}
+The \emph{Iron Age}\index{Iron Age} is the period in which iron is the usual metal of tools and weapons in a region. The name became usual through the Danish museum keeper
+C.~J.~Thomsen, whose guidebook of 1836 arranged the finds by stone, \omterm{def:anc:first-metals:bronze}{bronze} and iron. It begins at a different date in each region, and it has no common end.
+\end{definition}
+% ledger: anc:iron-thomsen
+
+A label does not say that iron caused what happened in its age. Three changes can be shown from the evidence.
+
+\textbf{Farmers got metal.} The shares, coulters, axes and mattocks of a biblical story (Document~A
+below) are farm tools, and the prize that Achilles offers in the \work{Iliad} is iron for a ploughman and a shepherd (Document~B). How much more land was cleared is another matter. Forest felled with iron axes is often assumed, in the Ganges plain
+as in Europe; pollen and seeds rarely tell which metal felled it, and fire and grazing cleared land before.
+% ledger: anc:iron-samuel, anc:iron-iliad
+
+\textbf{Smiths multiplied and dispersed.} A village smith with charcoal, a stone anvil and bars bought elsewhere could mend a plough. The \omterm{def:anc:iron:bloomery}{bloom} could be made by a few people in a season; no state had to
+organise a mine, a caravan of tin and a palace workshop. States soon came in all the same, as buyers: the heaps of Khorsabad were a royal reserve.
+% ledger: anc:iron-khorsabad, anc:iron-hammeh
+
+\textbf{Armies could be larger, not at once better armed.} A spearhead takes little iron and can be reforged when it bends. But the first iron blades were no better than \omterm{def:anc:first-metals:bronze}{bronze} ones, and the once common idea that invaders with iron swords
+brought down the \omterm{def:anc:first-metals:bronze-age}{Bronze Age}, put forward in the 1930s, rested on almost nothing but speculation.
+% ledger: anc:iron-hardness, anc:iron-invaders
+
+\section{How do we know?}
+
+\begin{source}{A king explains why there is no iron}{Letter of the Hittite king Hattusili~III, clay tablet from Hattusa in the Akkadian language, thirteenth century BC (KBo~I~14, obverse,
+lines 20--24), translated by D.~D. Luckenbill, 1921}
+% rights: public domain (translator d. 1927)
+``As to the good iron about which thou hast written to me: There is no good iron in my \mbox{`sealed'} house in Kissuwadna. It is a bad (time) to make iron, but I have written (ordering) them to make good iron. So far they
+have not finished it. When they finish it, I will send it to thee. Behold, now, I am sending thee an iron dagger-blade.''
+\end{source}
+% ledger: anc:iron-letter
+
+The tablet is broken and the name of the addressee is lost. Its translator of 1921 thought of a king of Egypt; it is now read as a letter to a king of Assyria. It
+shows that iron was \emph{made}, not found; that it was made at certain times, perhaps when farm work left hands free; that a king kept it under seal in Kizzuwatna, near the southern coast, and had to wait for the makers; and that ``good''
+iron was a grade of its own. It does not show how much was made, or how; nor whether ``no good iron'' was the truth or a polite refusal. A letter between kings is
+diplomacy, and the rest of this one is a list of grievances.
+% ledger: anc:iron-letter
+
+\begin{evidence}[Telling smelted iron, cast iron and meteorite apart]
+A polished section under the microscope shows specks of \omterm{def:anc:first-metals:slag}{slag} drawn out by the hammer in \omterm{def:anc:iron:bloomery}{bloomery} iron, a network of carbon-rich crystals in cast iron, and nickel in a meteorite. \omterm{def:anc:first-metals:slag}{Slag} from
+\omterm{def:anc:first-metals:smelting}{smelting} and \omterm{def:anc:first-metals:slag}{slag} from a blacksmith's hearth look alike, and iron rusts away. For the Middle East before \bc{1000} there are iron objects and texts but no accepted \omterm{def:anc:first-metals:smelting}{smelting} furnace at all.
+\end{evidence}
+% ledger: anc:iron-no-smelt, anc:iron-nickel
+
+Dates are the harder problem. Radiocarbon dates charcoal, and charcoal has the age of the \emph{tree rings} it was burnt from, which may be centuries older than the
+fire. The sign $\pm$ behind a result gives the span in which the true value lies about two times in three. The result must then be converted into years with a curve measured on tree rings of known age. Between about 750 and \bc{420} that curve is nearly flat: trees that grew three centuries apart hold almost the same amount of
+radiocarbon.
+% ledger: anc:iron-curve
+
+\begin{omchart}{What a laboratory measures (vertical) and the calendar year it stands for (horizontal). A result of 2450 $\pm$ 30 fits most of the years between about 745 and 420~BC, in several pieces; a
+result of 2650 $\pm$ 30 fits only about 813 to 800~BC.}{IntCal20, Reimer and others (2020); calculation for this book}
+\begin{tikzpicture}
+\begin{axis}[omtime, width=0.92\linewidth, height=0.46\linewidth, xmin=-1000, xmax=-200, ymin=2100, ymax=2900,
+  xtick={-1000,-800,-600,-400,-200}, xticklabel={\pgfmathtruncatemacro{\y}{-\tick}\y}, xlabel={calendar year BC}, ylabel={radiocarbon age}]
+\fill[omThm!18] (axis cs:-1000,2420) rectangle (axis cs:-200,2480);
+\fill[omMeth!22] (axis cs:-1000,2620) rectangle (axis cs:-200,2680);
+\addplot[omDef, very thick] table[x=year,y=c14_age]{figdata/ancient/13-iron/out/curve.csv};
+\node[anchor=west, font=\footnotesize, text=omThm] at (axis cs:-395,2450) {2450 $\pm$ 30};
+\node[anchor=west, font=\footnotesize, text=omMeth] at (axis cs:-395,2650) {2650 $\pm$ 30};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+\begin{measure}[Five thousand years at Sivagalai]
+The dates announced in 2025 by the archaeological service of Tamil Nadu were made by three laboratories on charcoal and on the pottery itself. They
+date what lay beside the iron. To date the iron, one would measure the carbon inside it, or find a furnace of the same age. Until then the find is a claim that would make southern India the first
+iron-using country in the world by more than a thousand years, in a region where most studies place the first iron two thousand years later.
+\end{measure}
+% ledger: anc:iron-sivagalai, anc:iron-south-india
+
+\begin{method}[Checking a claim to be first]\label{met:anc:iron:first}
+\begin{enumerate}[nosep]
+\item What exactly was dated: the object, or something near it?
+\item Could that thing be older or younger than the object (old wood, a later pit)?
+\item How wide is the calendar range after conversion?
+\item Is there one find or a series, and is there waste from the making?
+\end{enumerate}
+\end{method}
+
+\begin{beforeafter}
+\textbf{Before:} tin \omterm{def:anc:first-metals:bronze}{bronze} and the long trade that fed it (\cref{ch:anc:first-metals,ch:anc:late-bronze-age-collapse}). \textbf{After:} cast iron and \omterm{def:anc:iron:steel}{steel} in China (\cref{ch:anc:science-technology-early-china}); crucible \omterm{def:anc:iron:steel}{steel} in India
+(\cref{ch:anc:indian-mathematics-astronomy-medicine}); furnaces driven by water wheels in the volume on the medieval world, and coke in place of charcoal in the volume on the nineteenth century.
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:anc:iron:order}
+Put in order of date, with the century: the dagger of Tutankhamun; the graves of Guo; the letter of Hattusili~III; the beads of Gerzeh; the first cast iron in regular use in China; the burnt level of Gordion.
+Which two contain iron that fell from the sky?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:anc:iron:map}
+On the map of early iron, name the sites south of the Tropic of Cancer (23.4°~N). What do their marks have in common, and what does the caption say about it?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:anc:iron:terms}
+Explain in one sentence each why (a) a \omterm{def:anc:iron:bloomery}{bloomery} does not produce liquid iron; (b) a wrought-iron knife may be no better than a \omterm{def:anc:first-metals:bronze}{bronze} one; (c) \omterm{def:anc:iron:quenching}{quenching} a blade of pure iron is of little use.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:anc:iron:cyprus}
+Use the chart of Cyprus and the totals 88, 124 and 82. (a) Compute the number of objects per hundred years in each period. (b) Does iron become rarer after \bc{950}? (c) Give two reasons why these
+figures do not measure the use of iron among the living.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:anc:iron:charcoal}
+Take the experimental figures of this chapter: 15~kg of ore and 15 to 20~kg of charcoal for a \omterm{def:anc:iron:bloomery}{bloom} of 1.5~kg. (a) How many such smelts give the yearly output estimated for Tell Hammeh? (b) How much charcoal is that? (c) Why is the result only an order of magnitude?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:anc:iron:plateau}
+Three pieces of charcoal from three furnaces give the radiocarbon ages 2450, 2460 and 2470, each $\pm$~30. A newspaper writes: ``Three furnaces of the same date, 500~BC.'' Correct the sentence with the help of the curve, and say what kind of evidence could put the furnaces in order.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:anc:iron:shortage}
+``After \bc{1200} there was no more tin, so people had to use iron.'' List what this statement would lead you to expect in the finds, compare each point with the evidence given in the chapter, and write a corrected version in two or three sentences.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:anc:iron:plan}
+Plan an answer (introduction, three parts with their evidence, conclusion) to the question: \emph{Was iron invented once or several times?}
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Who controls the iron?]\label{pb:anc:iron:control}
+Four documents from three regions show iron as a thing that people depend on others for, or that rulers want to hold.
+
+\begin{source}{Document A. No smith in Israel}{First Book of Samuel 13.19--22, King James Version (1611). The story is set in the eleventh century BC; the book reached its present form several centuries later}
+% rights: public domain
+``Now there was no smith found throughout all the land of Israel: for the Philistines said, Lest the Hebrews make them swords or spears: But all the Israelites went down to the Philistines, to sharpen every man his share, and his coulter, and his
+ax, and his mattock. Yet they had a file for the mattocks, and for the coulters, and for the forks, and for the axes, and to sharpen the goads. So it came to pass in the day of battle, that there was neither sword nor spear found in the hand of any of the
+people that were with Saul and Jonathan: but with Saul and with Jonathan his son was there found.''
+\end{source}
+
+\begin{source}{Document B. A prize for the strongest arm}{Homer, \work{Iliad}, book~23, eighth or seventh century BC, translated by Samuel Butler, 1898}
+% rights: public domain (translator d. 1902)
+``Achilles next offered the massive iron quoit which mighty Eetion had erewhile been used to hurl, until Achilles had slain him and carried it off in his ships along with other spoils. He stood up and said among the Argives, `Stand forward, you who
+would essay this contest. He who wins it will have a store of iron that will last him five years as they go rolling round, and if his fair fields lie far from a town his shepherd or ploughman will not have to make a journey to buy iron, for he
+will have a stock of it on his own premises.'\,''
+\end{source}
+
+\begin{enumerate}
+\item In Document A, which objects do the Israelites bring to the Philistine smiths? Which kind of object do they lack?
+\item What reason does the text give for the policy of the Philistines? What did the policy bring them besides safety?
+\item The word ``iron'' does not occur in these verses. Which facts of this chapter make it likely that iron tools are meant, and which make it possible that some were \omterm{def:anc:first-metals:bronze}{bronze}?
+\item The books of Samuel were written down centuries after the events. What follows for the use of Document A as evidence (a)~for the eleventh century; (b)~for the time of its writers?
+\item In Document B, in what form is the iron, and what is it to be used for?
+\item Who sells iron in Document B, and who needs it? What does the poet take for granted about the trade in iron?
+\item The \work{Iliad} tells of heroes who fight with \omterm{def:anc:first-metals:bronze}{bronze} weapons. Suggest why the poet gives them iron as a prize for a farmer. What does this show about dating a society from a poem?
+\end{enumerate}
+
+\begin{source}{Document C. Laws on an iron tripod, 513 BC}{\work{Zuozhuan}, a Chinese chronicle finished after 453~BC, Duke Zhao, year 29; \omourtranslation. ``Zhongni'' is Confucius (551--479~BC)}
+% rights: public domain (ancient text), our translation from zh.wikisource
+``In winter Zhao Yang and Xun Yin of Jin led an army to wall a place on the bank of the Ru. They then levied from the state of Jin one \emph{gu} of iron, to cast penal tripods, and put on them the book of punishments that Fan Xuanzi had made. Zhongni said: `Jin is going to perish! It has lost its measure. [\dots] The people
+will be at the tripods: why should they still honour the noble? What will be left for the noble to guard? If noble and low have no order, how can there be a state?'\,''
+\end{source}
+
+\begin{omfigure}
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Pit or layer & Finds & Calendar date of the charcoal \\
+\midrule
+Pit sealed by layer 4, 90~cm & with iron & 1720 $\pm$ 220 BC \\
+Pit sealed by layer 3, 85~cm & without iron & 2410 $\pm$ 140 BC \\
+Pit sealed by layer 4, 100--105~cm & without iron & 2510 $\pm$ 180 BC \\
+Pit sealed by layer 4, 150--155~cm & without iron & 2710 $\pm$ 90 BC \\
+\bottomrule
+\end{tabular}
+
+\smallskip
+{\small Document D. Four radiocarbon dates from Raipura, an iron workshop in the Vindhya hills, India}\par
+{\footnotesize\itshape\color{black!70}Source: V.~Tripathi, \work{ISIJ International} 54 (2014), table~6}% after1991-ok: date of a publication
+\end{omfigure}
+% ledger: anc:iron-zuo-date, anc:iron-raipura, anc:iron-samuel, anc:iron-iliad, anc:iron-zuozhuan
+
+\begin{enumerate}[resume]
+\item In Document C, how do the two ministers obtain their iron, and what do they do with it? Which technique does the word ``cast'' point to, and why is the passage often quoted in the history of iron?
+\item What does the speaker object to: the metal, the levy or the publication of the laws? Quote the words that show it.
+\item The chronicle was finished after 453~BC, the year in which three noble families had destroyed the fourth and held Jin between them. Why does that matter for the prophecy, and why much less for the levy of iron?
+\item In Document D, write the date of the pit with iron as a range. Does it support the statement ``iron was smelted in the Vindhya hills before \bc{1500}''?
+\item Apply the four questions of the method box to that date.
+\item Using Documents A to C and the table of Assyrian tribute, write the plan of an essay: \emph{Did iron free ordinary people from those who controlled metal, or give rulers a new thing to control?}
+\end{enumerate}
+\end{problem}

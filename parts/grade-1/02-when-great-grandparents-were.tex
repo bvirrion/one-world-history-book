@@ -1,0 +1,215 @@
+% Book 1A, main region W, main theme S.
+% Outline: homes, school and work about a hundred years ago
+\chapter{When great-grandparents were young}\label{ch:g1:when-great-grandparents-were}
+
+It is dark, and the lamp is empty. Somebody must take it down, fill it with oil, cut the black end off the wick, and wipe the glass. Only then is there light on the kitchen table.
+
+This was an evening in a farmhouse about a hundred years ago. That is one big step into the past. Great-grandmother Rosa was not born yet. Her mother lived like this, and told her about it. People had trains, newspapers and photographs. Some had a car. Yet many things that come out of a wall today, such as water and light, had to be carried in
+by hand.
+
+\begin{chronology}{About a hundred years ago}
+  \event{1882}{France makes a law: all children from six to thirteen must have lessons.}
+  \event{1920}{A report counts what American farm homes have, and what they do not have.}
+  \event{1922}{Only a few American homes own a radio set.}
+  \event{1930}{Most American town homes have electric light. Most farms do not.}
+  \event{1933}{A photographer visits a small school in Tennessee.}
+\end{chronology}
+% ledger: nin:ferry-laws, g1:farm-survey, war:radio-homes, war:electric-homes, war:electric-urban, g1:oakdale
+
+\section{Water, fire and light}
+
+You turn a tap, and water comes. On most farms there was no tap. There was a well, or a pump in the yard. You put a pail under it and worked the handle up and down. Then you carried the pail to the house.
+
+A pail of water is heavy. If it holds ten litres, it weighs ten kilograms, as much as a big one-year-old child. And one pail is not enough. The family wants to drink, to cook, to wash the plates, to wash themselves. The cow and the hens are thirsty too.
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\small, >=Stealth]
+  % house
+  \draw[thick, fill=omProp!20] (0,0) rectangle (3,1.9); \draw[thick, fill=omThm!45] (-0.3,1.9) -- (1.5,3.2) -- (3.3,1.9) -- cycle;
+  \draw[thick, fill=ocYellow!60] (0.4,0.8) rectangle (1.1,1.45); \draw[thick, fill=omProp!60] (1.95,0) rectangle (2.65,1.35);
+  \node at (1.5,2.35) {\textcolor{white}{\textbf{house}}};
+  % pump
+  \draw[line width=4pt, black!65] (12,0) -- (12,1.5); \draw[line width=3pt, black!65] (12,1.2) -- (11.45,1.2) -- (11.45,0.95); \draw[line width=2.4pt, black!65] (12,1.45) -- (13,1.9);
+  \fill[omDef!70] (11.15,0) -- (11.75,0) -- (11.85,0.55) -- (11.05,0.55) -- cycle; \node[below] at (12,-0.1) {pump};
+  \draw[thick, omMeth!70!black] (-0.6,0) -- (13.6,0);
+  % path
+  \foreach \x in {3.6,4.4,...,10.6} {\fill[black!35] (\x,0.16) ellipse[x radius=0.13, y radius=0.05]; \fill[black!35] (\x+0.3,0.3) ellipse[x radius=0.13, y radius=0.05];}
+  \draw[<->, thick, omDef] (2.7,0.75) -- (11,0.75) node[midway, above] {12 metres, and 12 metres back};
+  \foreach \i in {0,...,9} {\fill[omDef!70] (4.0+\i*0.62,1.75) -- (4.36+\i*0.62,1.75) -- (4.42+\i*0.62,2.1) -- (3.94+\i*0.62,2.1) -- cycle; \draw[black!60] (3.94+\i*0.62,2.1) arc[start angle=180, end angle=0, radius=0.24];}
+  \node[above] at (7,2.4) {ten pails: ten times there and back};
+\end{tikzpicture}
+\par\smallskip{\small The way to the water. Twelve metres was the average distance in a report about American farms. In some places it was much longer.}
+\end{omfigure}
+% ledger: g1:farm-water
+
+Who carried it? The report asked. On six farms out of ten where water had to be carried, it was the women's work. Children helped. % ledger: g1:farm-water
+
+Fire came from wood or coal. A stove stood in the kitchen. Somebody got up first, in the cold, and lit it. In the winter the family lived mostly in the kitchen, because it was the warm room. The bedrooms were cold. % ledger: g1:farm-water
+
+\begin{definition}[Kerosene lamp]\label{def:g1:when-great-grandparents-were:lamp}
+A \emph{kerosene lamp}\index{lamp!kerosene} burns a clear oil called kerosene. The oil climbs up a strip of cloth, the wick, and burns at the top inside a glass.
+\end{definition}
+
+Electric light had already been invented. It needs wires, and wires cost money. In a town many houses stand close together, so one wire is enough for many homes. On the land the farms lie far apart. The wire came to them much later.
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\small,
+  pics/home/.style args={#1/#2}{code={\draw[thick, fill=#1] (0,0) rectangle (0.8,0.6); \draw[thick, fill=#2] (-0.1,0.6) -- (0.4,1.05) -- (0.9,0.6) -- cycle;}}]
+  \node[right] at (0,2.35) {\textbf{In towns}};
+  \foreach \i in {0,...,7} \pic at (3.2+\i*1.08,2.05) {home=ocYellow!90/omThm!55};
+  \foreach \i in {8,9} \pic at (3.2+\i*1.08,2.05) {home=black!55/black!70};
+  \node[right] at (0,0.45) {\textbf{On farms}};
+  \pic at (3.2,0.15) {home=ocYellow!90/omThm!55};
+  \foreach \i in {1,...,9} \pic at (3.2+\i*1.08,0.15) {home=black!55/black!70};
+\end{tikzpicture}
+\par\smallskip{\small Homes with electric light in the United States in 1930. Yellow houses have it, dark houses do not. In towns it was a little more than 8 homes out of 10. On farms it was 1 out of 10.}
+\end{omfigure}
+% ledger: war:electric-urban, war:electric-homes
+
+A man called Carl told later how the light came to his family's farm. There was a chain hanging from the lamp. His father pulled it, and the light went on. He pulled again, and it went off. He stood there, and held on to the chain. % ledger: war:rea
+
+\section{Wash day}
+
+Washing the clothes took a whole day, and hard hands. First you carry the water. Then you heat it on the stove. You rub every shirt with soap on a board with ridges. You rinse it in clean water. You twist it until the water runs out. You hang it on a line and hope that it does not
+rain.
+
+The next day comes the ironing. The iron was a real piece of iron. Some weighed nearly three kilograms. You put it on the hot stove, and when it had cooled down, you took a second one. % ledger: war:rea
+
+\omrecon{images/book1/ai/g1-when-great-grandparents-were-washday.jpg}{0.76\linewidth}{wash day in a farmyard, about 1920. Look for the pump, the tub, the board with ridges, and the line.}
+
+In 1919 the American government sent out question sheets to women on farms. About ten thousand of them answered. Here is what they said. % ledger: g1:farm-survey
+
+\begin{omchart}{American farm homes in 1919. A bar that reaches 100 would mean: every home.}{F. E. Ward, \work{The Farm Woman's Problems}, US Department of Agriculture, 1920}
+\begin{tikzpicture}
+\begin{axis}[omrecord, xbar, bar width=11pt, xmin=0, xmax=108, ymin=0.4, ymax=8.6, width=0.68\linewidth, height=0.5\linewidth, xlabel={homes out of 100},
+  ytick={1,2,3,4,5,6,7,8}, yticklabels={bathtub, running water, washing machine, car, telephone, kerosene lamps, own bread, own washing}, nodes near coords, every node near coord/.style={font=\footnotesize}]
+\addplot[fill=omDef!55, draw=omDef] table[x=homes, y=y] {figdata/grade-1/02-when-great-grandparents-were/out/farm.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: g1:farm-survey
+
+Look at the two short bars at the bottom. Only 20 farm homes out of 100 had a bathtub. In the others, people washed in a wash tub in front of the stove, or in a basin. Now look at the car. More farms had a car than had water from a tap. And the washing machine? Most of these machines had a handle, and somebody had to turn it. % ledger: g1:farm-survey, g1:farm-day
+
+\section{One long day}
+
+How long did a farmer's wife work? The report asked that too. In summer it was about 13~hours a day, and in winter about ten and a half. % ledger: g1:farm-day
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\small]
+  % 24 h = 14.4 cm, 0.6 cm per hour, from 4 in the morning
+  \draw[fill=ocBlue!30] (0,0) rectangle (0.6,0.9); \draw[fill=ocYellow!75] (0.6,0) rectangle (2.7,0.9); \draw[fill=omMeth!30] (2.7,0) rectangle (3.3,0.9);
+  \draw[fill=ocYellow!75] (3.3,0) rectangle (6.0,0.9); \draw[fill=omMeth!30] (6.0,0) rectangle (6.9,0.9); \draw[fill=ocYellow!75] (6.9,0) rectangle (9.9,0.9);
+  \draw[fill=omMeth!30] (9.9,0) rectangle (10.5,0.9); \draw[fill=ocBlue!30] (10.5,0) rectangle (14.4,0.9);
+  \node at (0.3,0.45) {}; \node at (1.65,0.45) {work}; \node at (4.65,0.45) {work}; \node at (8.4,0.45) {work}; \node at (12.45,0.45) {sleep};
+  \foreach \x/\h in {0.6/5, 3/9, 4.8/12, 6.6/3, 9.6/8, 14.4/4} \draw (\x,0) -- (\x,-0.12) node[below] {\h};
+  \draw[->] (1.65,1.45) node[above] {lamp, stove, breakfast, cows, washing up} -- (1.65,0.98);
+  \draw[->] (8.4,1.45) node[above] {garden, sewing, hens, supper, mending} -- (8.4,0.98);
+  \node[below, omMeth!70!black] at (3,-0.55) {rest and food are green};
+\end{tikzpicture}
+\par\smallskip{\small A summer day of 13~hours' work, from 5~in the morning. The hours of work are from the report. The way they are shared out here is only an example.}
+\end{omfigure}
+% ledger: g1:farm-day
+
+Bread did not come in a bag. In 94 farm homes out of 100 the family baked its own. Milk did not come in a bottle. It came from the cow, morning and evening, also on Sundays. In more than half of these homes somebody made butter from the cream. % ledger: g1:farm-survey, g1:farm-day
+
+The men were in the fields. Their work changed with the season. In the house it was the same again every morning. When a farmer had bought a machine for the field, the report said, it was often still a long time before one came into the kitchen. % ledger: g1:farm-day
+
+\section{Going to school}
+
+Many children walked to school. On the American farms in the report the way was 2~and a half kilometres long, on average. That is more than half an hour for short legs, and the same again in the afternoon. % ledger: g1:farm-water
+
+\begin{definition}[One-room school]\label{def:g1:when-great-grandparents-were:school}
+In a \emph{one-room school}\index{school!one-room} all children sit in one room, the small ones and the big ones, and one teacher teaches them all.
+\end{definition}
+
+In 1930 more than half of the public schools for young children in the United States had only one teacher. While the big children did sums, the small ones learnt their letters, and everybody could hear everything. % ledger: g1:one-teacher
+
+\omphoto{images/book1/g1-when-great-grandparents-were-school.jpg}{0.72\linewidth}{Oakdale School in the hills of Tennessee, October 1933. Count the children on one bench. The photographer wrote that 30 to 40 children usually came.}{Lewis Hine, US National Archives; Wikimedia Commons, public domain.}
+% ledger: g1:oakdale
+
+Far away in Japan, children sat in rows too, with a book in front of them. The next picture was made about 1905. It is really two pictures, side by side. People looked at such a card through a holder with two lenses, one for each eye. Then the classroom seemed deep, as if you could walk in. % ledger: g1:japan-school
+
+\omphoto{images/book6/nin-religion-schooling-japan-school.jpg}{0.86\linewidth}{A class in Japan, about 1905. The two pictures are almost the same. The boys wear Japanese clothes. The teacher wears a European suit.}{Keystone View Company; Wikimedia Commons, public domain.}
+% ledger: g1:japan-school
+
+There was a time when most children did not go to school at all. Then, one after another, countries made laws. In France the law came in 1882. Every child from six to thirteen had to have lessons. In other countries it came earlier, or much later. % ledger: nin:ferry-laws, nin:school-laws
+
+\section{Children who worked}
+
+Nearly every child helped at home. They fed the hens, looked for eggs, brought in wood, and held the baby. Some children had to earn money as well.
+
+\omphoto{images/book6/nin-united-states-becomes-largest-breaker-boys.jpg}{0.66\linewidth}{Boys at a coal mine in Pennsylvania in the United States, 1911. There is coal dust on their faces.}{Lewis Hine, Library of Congress; public domain.}
+% ledger: g1:breaker
+
+These boys worked at a coal mine. Coal came sliding past them, and they picked out the stones with their fingers. The air was full of dust. Lewis Hine took this picture because he wanted people to see it. He worked for a group that asked for laws against such work. % ledger: g1:breaker
+
+Why did families send their boys to such a place? The money a boy brought home paid for bread and rent. Such work went away slowly. Laws forbade it. And parents came to earn more, so that a family could live without a child's wages. % ledger: nin:reed, nin:child-views
+
+\section{Playing, ringing, listening}
+
+Children played with what they had: a hoop, a rope, a ball of rags, a few marbles. Marbles are small balls of glass or clay. You roll yours, and try to hit the others.
+
+If you wanted to tell your aunt something, you wrote a letter, and waited for hers. Many American farms had a telephone on the wall. Then came the radio. A voice from a town far away spoke in the kitchen. In 1922 there were
+\num{60000} American homes with a radio. Eight years later there were nearly 14~million. % ledger: g1:farm-survey, war:radio-homes
+
+People went to the cinema. India alone had 309 cinemas in 1927. The pictures on the screen moved, but most films had no sound yet. A pianist or a small band played in the hall. % ledger: war:cinema-india, war:jazzsinger
+
+One thing was much harder than today. When a child had a bad infection, a doctor could do little. The medicine called penicillin kills many of the germs. It came into use only in the 1940s. % ledger: war:penicillin-output
+
+And some things were just as they are now. Children lost their teeth and got new ones. They were cross with their brothers. They wanted one more story before the lamp went out.
+
+\omphoto{images/book1/g1-when-great-grandparents-were-marbles.jpg}{0.36\linewidth}{Boys playing marbles, drawn in France about 1860. That was before Rosa's great-grandmother was grown up.}{Andr\'e Henri Dargelas, Walters Art Museum; Wikimedia Commons, public domain.}
+% ledger: g1:marbles
+
+\omphoto{images/book7/war-cars-radio-electric-homes-farm-radio.jpg}{0.54\linewidth}{An American farm family and its radio, about 1930. The radio is the big wooden box. The government made this picture, and wanted to show a modern farm.}{US Department of Agriculture, Extension Service; Wikimedia Commons, public domain.}
+% ledger: war:photos-9-13
+
+\section{How do we know?}
+
+A great-grandmother can tell what she saw, and what her own mother told her. But no one person knows how \emph{all} the others lived. So it helps when somebody asks many people the same questions, and counts the answers. That is what the American report of 1920 did. Its writer, Florence Ward, read the answers of about ten thousand women. % ledger: g1:farm-survey
+
+\begin{source}{Water from a tap}{Florence E. Ward, \work{The Farm Woman's Problems}, US Department of Agriculture, Circular 148, 1920}
+% rights: public domain (work of the United States government, 1920)
+``No one single thing brings so much relief to farm women in meeting their endless tasks as does the use of running water. It is undoubtedly the greatest need in rural-home life to-day on more than two-thirds of the farms.''
+\end{source}
+% ledger: g1:farm-water
+
+``Rural'' means: on the land, not in the town. ``Relief'' means that a heavy thing becomes lighter. So the report says this: a tap would help most of all, and on two farms out of three there was none. % ledger: g1:farm-water
+
+Can you trust the report? It is a good witness for the farms that answered. But a woman who was very poor, or could not read, or had no time, may never have sent the sheet back. The report itself says that the farms in it were probably a little better off than the others. And it tells
+about one country only. Farms in other countries were different again. % ledger: g1:farm-water
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:g1:when-great-grandparents-were:lamp}
+What must you do to a \omterm{def:g1:when-great-grandparents-were:lamp}{kerosene lamp} before you can use it? Name two things. What do you do today when you want light?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g1:when-great-grandparents-were:order}
+Put wash day in the right order: hang the clothes on the line, heat the water, carry the water, rub the clothes with soap, rinse them.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g1:when-great-grandparents-were:chart}
+Look at the bars of the farm homes. How many homes out of 100 had a telephone? How many had running water? Which had more homes: the car or the washing machine?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g1:when-great-grandparents-were:school}
+What is a \omterm{def:g1:when-great-grandparents-were:school}{one-room school}? What could a small child hear there while the big children had their lesson?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g1:when-great-grandparents-were:wire}
+Why did the farms get electric light later than the towns?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g1:when-great-grandparents-were:photo}
+Look at the picture of the Japanese class. Name one thing that is like your classroom, and one thing that is different.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g1:when-great-grandparents-were:pails}
+A family needs ten pails of water. Each time you carry one pail. It is 12~metres to the pump and 12~metres back. How many metres do you walk for one pail? How many for ten?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g1:when-great-grandparents-were:ask}
+You want to know how people in your family lived when they were seven. Write down three questions for the oldest person you can ask. Then say why it is good to ask a second person too.
+\end{exercise}

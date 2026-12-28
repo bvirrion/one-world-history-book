@@ -1,0 +1,292 @@
+% Book 9C, chapter 18. Ledger: sources/ledger/book9C.md
+\chapter{Prices, wages and living standards}\label{ch:crf:prices-wages-living-standards}
+
+In the second half of the eighteenth century a building labourer in London earned, by the usual figures, some 11.5~grams of silver a day. In Beijing a labourer on the emperor's works was paid 2.8. The Londoner had four times as much. Did he live four times as well? In kilograms of the cheapest grain he was 2.5 times as well off; in the bare necessities of a year, 3.5 times. All three answers come from the same records. % ledger: crf:allen-lab, crf:five-wage, crf:five-basket, crf:five-beijing
+
+Wages and prices are among the commonest numbers that the past has left us. They are easy to copy and hard to compare. In this chapter we turn a day's pay into silver, into grain and into a \omterm{def:crf:prices-wages-living-standards:basket}{basket of goods}, build a \omterm{def:crf:prices-wages-living-standards:index}{price index} by hand, and look at what becomes of the answer when one assumption moves.
+
+\begin{recall}
+\emph{Inflation} is a rise in the general level of prices. The \emph{real wage} is what a wage will buy (Book~4). In 301 the emperor Diocletian fixed maximum prices for goods and labour (Book~3). Prices rose for more than a century after 1500 (Book~5). British wages between 1780 and 1840 are disputed between Feinstein and Clark (Book~6). Pounds, shillings and pence, and accounts such as that of Cuxham, are in \cref{ch:crf:account-books-tax-rolls}.
+\end{recall} % ledger: anc:edict-prices, emo:price-rise, nin:wages-clark-words
+
+\begin{chronology}{Prices and wages in this chapter}
+  \event{301}{Diocletian's list of maximum prices}
+  \event{1316}{A dear year at Cuxham in Oxfordshire}
+  \event{1501--1650}{Prices rise seven-fold in southern England}
+  \event{1769}{China sets down wages for public works, district by district}
+  \event{1776}{Adam Smith compares China and Europe}
+  \event{1795}{Frederick Eden collects the budgets of poor families in England and Wales}
+\end{chronology} % ledger: anc:edict-prices, crf:dear-years, emo:price-rise, crf:five-wage, crf:smith-china, crf:eden-price
+
+\omphoto{images/book9/crf-prices-wages-living-standards-edict.jpg}{0.5\linewidth}{A piece of Diocletian's edict on maximum prices, in Latin. The right-hand column has slaves by sex and age, then, under the title \emph{De pretio iumentorum}, horses, mules, camels, donkeys, cattle, sheep and goats. The prices stand at the edge in Roman numerals; a line above a numeral means thousands. These are the prices that sellers were allowed to ask. Pergamon Museum, Berlin.}{MatthiasKabel, Wikimedia Commons, CC BY-SA 3.0} % ledger: anc:edict-prices (the words read on the photograph)
+
+\section{A price is not a number}\label{sec:crf:prices-wages-living-standards:price}
+
+``Wheat, 16~shillings'' says little. In the Cuxham account of 1316--1317 it means: a quarter of eight bushels, sold by a manor, in the dearest year of the century, in English silver pennies. Change one of these and the number means something else. % ledger: crf:cux-sales, crf:dear-years
+
+\begin{method}[Before you copy a price or a wage]\label{met:crf:prices-wages-living-standards:copy}
+\begin{enumerate}[nosep]
+  \item \textbf{What?} Quality, and the measure with its size today. A bushel, a pint and a pound differ from town to town.
+  \item \textbf{Which price?} Asked, paid, fixed by law, or paid by an institution that bought in bulk for years at the same rate?
+  \item \textbf{Where in the chain?} At the farm, wholesale or by the slice.
+  \item \textbf{When?} After the harvest or before it; in a good year or in a famine.
+  \item \textbf{In what money?} The coin or the \omterm{def:crf:account-books-tax-rolls:money}{money of account}, and how much silver was in it that year.
+  \item \textbf{For a wage:} by the day or by the piece, with or without food, for how many days, for whom else in the family.
+\end{enumerate}
+\end{method}
+
+Diocletian's list gives a farm labourer 25~denarii a day ``with food'', and wheat at 100~denarii a \emph{camp modius} of 17.5~litres. Two warnings are already in these words. The food was a good part of his pay. And both numbers are \emph{ceilings}: they say what an emperor forbade people to exceed. A Christian writer hostile to him, Lactantius, tells us that goods then vanished from sale. For the prices really paid in 301 the edict is a poor witness. For what stood next to what, a barber's fee beside a pound of pork, it is a very good one. % ledger: anc:edict-prices, anc:edict-lact
+
+\section{Three ways to compare two wages}\label{sec:crf:prices-wages-living-standards:three}
+
+\begin{definition}[Silver wage]\label{def:crf:prices-wages-living-standards:silver}
+A \emph{silver wage}\index{silver wage} is a money wage converted into the weight of fine silver in the coins.
+\end{definition}
+
+\begin{definition}[Grain wage]\label{def:crf:prices-wages-living-standards:grain}
+A \emph{grain wage}\index{grain wage} is the weight of grain that a day's pay would buy.
+\end{definition}
+
+The \omterm{def:crf:prices-wages-living-standards:silver}{silver wage} needs only the coinage, so it can be had for many places. It answers the question of a foreign merchant: what does labour cost me here? The \omterm{def:crf:prices-wages-living-standards:grain}{grain wage} needs one price more. It answers a question of hunger.
+
+\begin{example}[London and Beijing]\label{ex:crf:prices-wages-living-standards:two}
+The regulations of 1769 allow an unskilled man on public works at Beijing 0.077~tael a day. A tael was about 37~grams of silver: $0.077\times 37=2.85$ grams. The London labourer of 1750--1799 had 11.5. % ledger: crf:five-wage, crf:allen-lab
+
+\begin{center}\small
+\begin{tabular}{lrrr}
+\toprule
+about 1750 & London & Beijing & London : Beijing\\
+\midrule
+\omterm{def:crf:prices-wages-living-standards:silver}{silver wage}, grams a day (London 1750--1799) & 11.5 & 2.85 & 4.0\\
+cheapest grain, silver a kilogram & 0.76 (oats) & 0.48 (sorghum) & \\
+\omterm{def:crf:prices-wages-living-standards:grain}{grain wage}, kilograms a day & 15.1 & 5.9 & 2.5\\
+bread, silver a kilogram & 1.28 & 0.95 & \\
+bread for a day's pay, kilograms & 9.0 & 3.0 & 3.0\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: crf:allen-lab, crf:five-wage, crf:five-basket, crf:five-beijing, crf:five-kcal
+
+The gap narrows, because the cheapest grain cost less in Beijing. It narrows less for bread. The European loaf was not sold in Beijing, and its price there had to be \emph{calculated} from the price of wheat. A wage in the food of the other place answers a question that nobody there would have asked. The first line is itself in dispute: if the London wage is lowered as Judy Stephenson proposes (see the end of the chapter), 4.0 becomes 2.8 to 3.2. % ledger: crf:five-kcal, crf:steph-wage
+\end{example}
+
+Grain is not all of life, and it is a restless measure. At Cuxham twenty men weeded for eight days at a penny a day. With wheat at 16~shillings a quarter of some 218~kilograms, a penny bought 1.1~kilograms. In a year when wheat stood at 6~shillings it would have bought 3. The wage in pence had not moved. If we read living standards from the \omterm{def:crf:prices-wages-living-standards:grain}{grain wage} of single years, we mostly read the weather. Averages over ten years or more are safer. % ledger: crf:cux-cost, crf:cux-sales, nin:corn-quarter
+
+The third way fills a basket.
+
+\begin{definition}[Basket of goods]\label{def:crf:prices-wages-living-standards:basket}
+A \emph{basket of goods}\index{basket of goods} is a fixed list of quantities of food, clothing, fuel and other things for one person or family for a year. Its cost can be followed through time or compared between places.
+\end{definition}
+
+The economic historian Robert Allen and his colleagues use two. The \emph{respectable} basket has bread, meat, beer, butter, cheese, soap and candles, as a building worker in northern Europe might wish. The \emph{bare-bones} basket gives about the same 1940~kilocalories a day from the cheapest grain of the region, with a few kilograms of meat and fat, three metres of cloth, a little soap and fuel. About 1750 it cost 213~grams of silver in London and 183 in Beijing; the respectable one 559 and 499. London was dearer by a sixth, no more. % ledger: crf:five-basket, crf:five-kcal, crf:allen-method
+
+\section{Building an index}\label{sec:crf:prices-wages-living-standards:index}
+
+\begin{definition}[Price index]\label{def:crf:prices-wages-living-standards:index}
+A \emph{price index}\index{price index} gives the cost of a basket in each year or place as a percentage of its cost in one of them, the base, which is set at 100. The quantities in the basket are its \emph{weights}.
+\end{definition}
+
+A single price is easy. With two prices that move apart, everything depends on the weights.
+
+\begin{example}[Did prices rise or fall? (invented)]\label{ex:crf:prices-wages-living-standards:laspeyres}
+In a village the price of a loaf goes from 1.0 to 1.5 pence in thirty years, and that of a yard of cloth from 20 to 12, since a mill has opened. At the start a family uses 300~loaves and 10~yards a year; at the end 250~loaves and 30~yards. % no-ledger: invented
+
+\begin{center}\small
+\begin{tabular}{lrrr}
+\toprule
+cost of the basket, in pence & at old prices & at new prices & index\\
+\midrule
+old basket (300 loaves, 10 yards) & $300+200=500$ & $450+120=570$ & 114\\
+new basket (250 loaves, 30 yards) & $250+600=850$ & $375+360=735$ & 86\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+With the old basket prices \emph{rose} by 14~per cent; with the new one they \emph{fell} by 14. Both sums are right. An index with the weights of the start is named after Laspeyres, one with the weights of the end after Paasche. Fisher's compromise is the square root of their product, here 99. The spread between the first two tells you how far the answer is a matter of choice.
+\end{example}
+
+People buy more of what has become cheaper. So the old basket overstates a rise in the cost of living, and the new one understates it. The same holds between places: a London basket makes Beijing look dear, and the other way round. In real work three more troubles come up. New goods (tea, sugar, potatoes) stand in no old basket. Rents are seldom known. And the series that survive are often wholesale prices paid by hospitals, colleges and navies. % ledger: crf:five-kcal
+
+\begin{example}[Feinstein against Clark, as a sum]\label{ex:crf:prices-wages-living-standards:clark}
+Between the 1770s and the 1860s real wages in Britain rose by 47~per cent according to Feinstein and by 75 according to Clark. By Clark's account the difference lies almost wholly in the cost of living, and hardly in wages. How large is the quarrel? If the wages are the same, the two price indices differ by $1.75/1.47=1.19$, that is, by 19~per cent over ninety years. That is 0.2~per cent a year. A few items with a different price, or a different weight for rent, make up such a gap. The table of Clark's own article gives only about 60 (Book~6). Then the indices differ by 9~per cent, or 0.1 a year. A long, loud debate can live on one or two parts in a thousand a year. % ledger: nin:wages-clark-words, nin:wages-clark
+\end{example}
+
+\section{From a day's wage to a family's year}\label{sec:crf:prices-wages-living-standards:year}
+
+\begin{definition}[Welfare ratio]\label{def:crf:prices-wages-living-standards:ratio}
+The \emph{welfare ratio}\index{welfare ratio} is the yearly earnings of a worker divided by the yearly cost of a fixed basket for a family. At 1 the family can just buy the basket.
+\end{definition}
+
+\begin{measure}[Allen's welfare ratio]
+\[ \text{ratio}=\frac{\text{daily wage}\times 250}{3.15\times\text{cost of one man's basket}} \]
+The 250 are days of work in a year. A family of man, wife and two young children is taken to need three men's baskets, and 5~per cent is added for rent: $3\times 1.05=3.15$. For London and the bare-bones basket: % ledger: crf:allen-method
+\[ \frac{11.5\times 250}{3.15\times 213}=4.3,\qquad\text{for Beijing}\quad\frac{2.85\times 250}{3.15\times 182.6}=1.2. \] % ledger: crf:allen-lab, crf:five-wage, crf:five-basket
+
+The Beijing labourer could just keep a family alive. With the respectable basket the two stand at 1.6 and 0.45. (In Allen's article of 2001, with averages for fifty years, London has 1.4.) % ledger: crf:allen-wr, crf:five-basket, crf:allen-lab, crf:five-wage
+
+Allen writes that this rests on ``arbitrary assumptions about the size of the family, who earned income, and the number of days worked per year''. As they are the same for every city, the \emph{comparison} suffers less than the level. That is so only if days, families and women's earnings really were alike. % ledger: crf:allen-method
+\end{measure}
+
+\begin{omchart}{Building labourers in seven cities, 1750--1799, London = 100. Light: their wage in silver. Dark: their welfare ratio with the respectable basket.}{Allen, 2001, tables 2 and 6; our percentages}
+\begin{tikzpicture}
+\begin{axis}[omrecord, xbar, bar width=6pt, xmin=0, xmax=112, ymin=0.4, ymax=7.6, width=0.74\linewidth, height=0.52\linewidth, xlabel={London = 100},
+  ytick={1,2,3,4,5,6,7}, yticklabels={Krakow, Vienna, Strasbourg, Naples, Paris, Amsterdam, London}, nodes near coords, nodes near coords style={font=\scriptsize}]
+\addplot[fill=omThm!80, draw=omThm] table[x=ratio100, y=row] {figdata/craft/18-prices-wages-living-standards/out/labour.csv};
+\addplot[fill=omProp!30, draw=omProp] table[x=silver100, y=row] {figdata/craft/18-prices-wages-living-standards/out/labour.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: crf:allen-lab, crf:allen-wr
+
+A labourer in Krakow had a quarter of the silver of a Londoner, and three fifths of his comfort. Food was cheap where silver was scarce. Amsterdam and London were level once prices are counted. In most of these cities the ratio itself was under 1. The families cannot all have lived on air. Either wives and children earned, or men worked more than 250~days, or people ate oats and rye in place of the respectable loaf. Every one of these happened somewhere. A ratio below 1 is an invitation to look for the rest of the income. % ledger: crf:allen-wr, crf:allen-lab
+
+\begin{method}[Testing a welfare ratio]\label{met:crf:prices-wages-living-standards:test}
+\begin{enumerate}[nosep]
+  \item Write out all assumptions: days, mouths, earners, rent, basket.
+  \item Change one at a time to the lowest and the highest value that sources of the period support.
+  \item Note which change can turn the conclusion round. If 250~days become 300 in one city only, its ratio rises by a fifth.
+  \item Ask who the wage-earner stands for. Most people in 1750 were peasants, servants or craftsmen at home, and drew no day wage.
+\end{enumerate}
+\end{method}
+
+\section{Bodies as a record}\label{sec:crf:prices-wages-living-standards:heights}
+
+Where wages fail, or cover only men in towns, bodies may help. How tall adults become depends on their parents and on food, work and illness in the years of growth. Averages over many people even out the parents. Armies measured recruits, prisons and ship captains measured people so as to recognise them. % no-ledger: general explanation
+
+The difficulty is who was measured.
+
+\begin{definition}[Truncated sample]\label{def:crf:prices-wages-living-standards:truncated}
+A \emph{truncated sample}\index{truncated sample} is one from which all cases beyond some limit have been left out, so that the record does not show how many there were.
+\end{definition}
+
+\begin{omchart}{A thousand invented men with a mean height of 165~cm. The army takes none under 162~cm (light bars). Those who are taken have a mean of 168.4~cm.}{simulated by us: normal distribution, standard deviation 6.5~cm}
+\begin{tikzpicture}
+\begin{axis}[omrecord, ybar, ybar=0pt, bar width=5.2pt, bar shift=0pt, xmin=147, xmax=184, ymin=0, ymax=69, width=0.88\linewidth, height=0.38\linewidth, xlabel={height in centimetres}, ylabel={men}, xtick={150,155,160,165,170,175,180}]
+\addplot[fill=omProp!25, draw=omProp!70] table[x=height, y=refused] {figdata/craft/18-prices-wages-living-standards/out/recruits.csv};
+\addplot[fill=omThm!55, draw=omThm] table[x=height, y=taken] {figdata/craft/18-prices-wages-living-standards/out/recruits.csv};
+\node[font=\footnotesize] at (axis cs:155.2,50) {refused};
+\node[font=\footnotesize] at (axis cs:174.5,50) {on the rolls};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% no-ledger: simulated
+
+\begin{example}[What a minimum does (invented)]\label{ex:crf:prices-wages-living-standards:minimum}
+In the figure the rolls overstate the mean by 3.4~cm. Worse, they hide change. Let the true mean fall from 165 to 163~cm. The mean of those taken falls from 168.4 to 167.6, less than half as much. And if the army lowers its minimum in a war, the rolls ``shrink'' though nobody has become shorter. A careful historian looks at the \emph{shape}: the full bell on the right side tells where the missing left side would have been. % no-ledger: simulated
+\end{example}
+
+In a volunteer army there is a second filter. When trade is good, tall and strong young men find better work; the army gets the rest. Rolls may then show shorter men in a time of rising wages. This is one reason why British heights and British wages of the early nineteenth century tell different stories (Book~6). % ledger: nin:heights
+
+\section{How do we know?}\label{sec:crf:prices-wages-living-standards:know}
+
+\begin{source}{China and Europe}{Adam Smith, \emph{The Wealth of Nations}, London, 1776, book~I, chapter~11}
+% rights: public domain (1776)
+China is a much richer country than any part of Europe, and the difference between the price of subsistence in China and in Europe is very great. Rice in China is much cheaper than wheat is any where in Europe. [\dots] The difference between the money price of labour in China and in Europe, is still greater than that between the money price of subsistence; because the real recompence of labour is higher in Europe than in China, the greater part of Europe being in an improving state, while China seems to be standing still.
+\end{source} % ledger: crf:smith-china
+
+Smith never saw China. He read travellers and merchants, and gives no figure here. Yet he reasons as we do, from money wage and food price to the real wage, and so his claims can be tested. % ledger: crf:smith-china
+
+\begin{evidence}[Smith against the numbers of 2011]
+\textbf{``Rice in China is much cheaper than wheat in Europe.''} Not by these figures. In silver the bare-bones basket of Beijing or Suzhou lay in the middle of the European range. So grain, its largest part, cannot have been much cheaper than in most of Europe. London was dear. % ledger: crf:five-smith
+
+\textbf{``The money price of labour differs still more.''} For London against Beijing, yes: 4 to 1 in wages, 1.2 to 1 in the basket. But in Milan or Leipzig the \omterm{def:crf:prices-wages-living-standards:silver}{silver wage} was hardly above that of Beijing. The authors call him ``half right''. % ledger: crf:five-smith, crf:allen-lab, crf:five-wage, crf:five-basket
+
+\textbf{``The real recompence is higher in Europe.''} In London and Amsterdam, by a wide margin. In much of southern and central Europe, no. ``Europe'' and ``China'' are too large to have one wage. % ledger: crf:five-smith, crf:allen-wr
+
+\textbf{The authors' conclusion} has two edges. Only England and the Low Countries stood out; much of the rest of Europe lived no better than China. But other historians hold that the Yangtze delta still equalled England in 1750 (Book~5). Against them the authors write that ``Adam Smith's pessimism looks closer to the truth than the revisionists' optimism''. % ledger: crf:five-end
+\end{evidence}
+
+And the numbers of 2011? The wage of Beijing comes from a government rule book. Its author says that he inquired into market rates, yet a rule for paying public labour may lag behind the street. The authors ask for ``extreme caution'', since hundreds of districts have one and the same wage. So they set market wages beside it: 0.08 to 0.11~tael a day at Canton and Suzhou, a little more than the rule of Beijing. In most provinces the rule was only 0.03 to 0.05. The food prices for the south are those that European trading companies paid to provision ships. The basket was drawn up from surveys of the twentieth century. Each link is defended in the article, and each may be attacked. Elsewhere Smith gives the warning himself: the price of labour ``cannot be ascertained very accurately anywhere, different prices being often paid at the same place and for the same sort of labour''. % ledger: crf:five-wage, crf:five-kcal, crf:smith-wage, crf:five-rule, crf:five-caution
+
+The wage of London has its own doubt. Judy Stephenson read the building accounts behind it. They record, she argues, what contractors charged for a man's day, with their own costs and profit inside. The men got 20 to 30~per cent less. Then the \omterm{def:crf:prices-wages-living-standards:ratio}{welfare ratio} of London falls from 4.3 to between 3.0 and 3.4, and until 1780 the city paid little more than its neighbours on the Continent. It is the second question of our first method: \emph{which} price? % ledger: crf:steph-wage
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:crf:prices-wages-living-standards:edict}
+Diocletian's list allows a farm labourer 25~denarii a day with food, a carpenter 50 with food, and an elementary teacher 50 a month for each pupil. Wheat is 100~denarii a camp modius, about 13~kilograms. (a)~Give the \omterm{def:crf:prices-wages-living-standards:grain}{grain wage} of the labourer and of the carpenter. (b)~How many pupils does the teacher need to earn as much as a carpenter who works 25~days a month? (c)~Why is the comparison not quite fair to the teacher?
+\end{exercise} % ledger: anc:edict-prices, anc:edict-modius
+
+\begin{exercise}[$\star$]\label{exo:crf:prices-wages-living-standards:words}
+Which measure would you use, and why: \omterm{def:crf:prices-wages-living-standards:silver}{silver wage}, \omterm{def:crf:prices-wages-living-standards:grain}{grain wage} or \omterm{def:crf:prices-wages-living-standards:ratio}{welfare ratio}? (a)~A shipowner of 1700 decides where to hire sailors. (b)~You ask whether labourers went hungry in the dear year 1316. (c)~You ask whether masons lived better in Paris in 1780 than in 1500.
+\end{exercise} % ledger: crf:dear-years
+
+\begin{exercise}[$\star$]\label{exo:crf:prices-wages-living-standards:audit}
+A published table gives the bare-bones basket for London in kilograms and in grams of silver a kilogram: oats 155 at 0.76; meat 5 at 3.19; butter 3 at 6.45; soap 1.3 at 6.36; linen 3~metres at 4.87; candles 1.3 at 5.4; lamp oil 1.3 at 2.8; fuel 3~units at 5.59. The total printed is 213. (a)~Add it up. (b)~Another table of the same article lists 20~kilograms of beans in this basket, at 0.5. What has happened? (c)~Which method of \cref{ch:crf:account-books-tax-rolls} have you just used?
+\end{exercise} % ledger: crf:five-basket
+
+\begin{exercise}[$\star\star$]\label{exo:crf:prices-wages-living-standards:index}
+Invented prices: rye 2 (year~1) and 3 (year~2) a unit; meat 10 and 12. A labourer's family buys 100 rye and 4 meat; a merchant's family 60 rye and 50 meat. (a)~Compute an index for each family. (b)~Wages and profits both rise by 40~per cent. Who gains? (c)~What does this say about ``the'' \omterm{def:crf:prices-wages-living-standards:index}{price index} of a country?
+\end{exercise} % no-ledger: invented
+
+\begin{exercise}[$\star\star$]\label{exo:crf:prices-wages-living-standards:strasbourg}
+In 1745--1754 the respectable basket cost 414.9~grams of silver at Strasbourg. A building labourer there had 2.9~grams a day in the first half of the century. (a)~Compute his \omterm{def:crf:prices-wages-living-standards:ratio}{welfare ratio}. (b)~Repeat with 300~days; then with 300~days and a wife who earns a third of his wage. (c)~Repeat (a) with a basket at 45~per cent of the cost. (d)~Which of your four numbers would you print, and with what words?
+\end{exercise} % ledger: crf:allen-method, crf:allen-lab
+
+\begin{exercise}[$\star\star$]\label{exo:crf:prices-wages-living-standards:spain}
+Between 1501--1510 and 1646--1650 a \omterm{def:crf:prices-wages-living-standards:basket}{basket of goods} rose to 3.71~times its price in Spain if prices are counted in silver, and to 4.95~times in Spanish copper money. (a)~Express the second rise as a rate a year over 143~years. (b)~What does the quotient 4.95/3.71 measure? (c)~A Spanish wage rose four-fold in copper money. What happened to the \omterm{def:crf:prices-wages-living-standards:silver}{silver wage} and to the real wage?
+\end{exercise} % ledger: emo:price-rise
+
+\begin{exercise}[$\star\star\star$]\label{exo:crf:prices-wages-living-standards:heights}
+Invented rolls: men taken in 1790 have a mean of 168.4~cm, in 1810 of 167.6. (a)~Give three explanations: one by living conditions, one by the rule for admission, one by the market for labour. (b)~For each, say what else you would expect to see in the rolls or outside them. (c)~Prisoners were measured without any minimum. What new problem do they bring?
+\end{exercise} % no-ledger: invented
+
+\begin{exercise}[$\star\star\star$]\label{exo:crf:prices-wages-living-standards:smith}
+``The Londoner of 1750 was four times as rich as the man of Beijing.'' Rewrite this sentence so that it is true. Then write a second paragraph, of at most 120~words, which tells the reader on which three assumptions your version rests and which of them you trust least.
+\end{exercise} % ledger: crf:five-basket, crf:allen-lab
+
+\section*{Weekend problem}
+
+\begin{problem}[Two families in 1795]\label{pb:crf:prices-wages-living-standards:eden}
+In the dear year 1795 Sir Frederick Eden gathered reports on parishes all over England and Wales. Among them, printed in 1797 in \emph{The State of the Poor}, are budgets of single families. Here are two, set out by us; the quotations are Eden's. % ledger: crf:eden-price, crf:eden-comber
+
+\textbf{Document 1. Monmouth.} Samuel Price, labourer, 52, has a wife and nine children: a girl of 17, ``subject to fits, and not able to work'', a boy of 16 in service elsewhere, boys of 15 and 14, girls of 12, 10 and 8, boys of 3 and~1\textonehalf. His wife is pregnant. % ledger: crf:eden-price
+
+\textbf{Document 2. Leicester.} A woolcomber, 50, has a wife and two sons, 13 and~9. % ledger: crf:eden-comber
+
+\begin{center}\small
+\begin{tabular}{lr@{\hspace{2em}}lr}
+\toprule
+\multicolumn{2}{l}{Price, Monmouth} & \multicolumn{2}{l}{Woolcomber, Leicester}\\
+\midrule
+he, 8s.\ a week and beer; more in harvest & £21 3s. & he, 9s.\ a week & £23 8s.\\
+boy of 15, errands & £2 12s. & elder son, with a bricklayer & £8 9s.\\
+wife, bread baked for sale & £1 5s. & wife, spinning and seaming & £3 18s.\\
+\emph{income} & £25 0s. & \emph{income} & £35 15s.\\
+\midrule
+bread, 9s.\ a week & £23 8s. & bread, 3s.\ a week & £7 16s.\\
+butter and cheese & £1 6s. & meat, 10~lb a week & £6 10s.\\
+tea and sugar & 17s.\ 4d. & potatoes and vegetables & £3 18s.\\
+potatoes & £1 6s. & milk & £3 1s.\ 4d.\\
+fuel & 8s.\ 8d. & ale and beer & £3 18s.\\
+rent & £2 2s. & butter, 2~lb a week & £3 18s.\\
+soap, candles, thread & £1 6s. & cheese, 3\textonehalf~lb a week & £4 11s.\\
+ & & tea, sugar and the like & £3 18s.\\
+ & & clothes and fuel & £6 0s.\\
+ & & rent & £3 18s.\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: crf:eden-price, crf:eden-price-exp, crf:eden-comber, crf:eden-comber-exp
+
+\textbf{Document 3. Remarks on Price.} He uses ``neither meat nor beer''; his children mostly go without shoes; the clothes are given by charitable people; his employer allows him three pints of milk a day. ``The man says, his family is little more than half supplied with what they could eat.'' His tools and some furniture have been seized for rent and sold. He asked the parish for relief, ``which they offered, on condition that he would come into the poor-house with all his family; which he has hitherto refused to do''. ``The man is honest and industrious.'' His children, ``having been bred up in idleness'', are ``so saucy, that no person will employ them''. Bread at Monmouth cost 8d.\ the quartern loaf, or 1s.\ for 5\textonehalf~lb. % ledger: crf:eden-price-more, crf:eden-monmouth, crf:eden-price-parish
+
+\textbf{Document 4. Remarks on the woolcomber.} The 3s.\ for bread is what he paid ``before the present scarcity; at present 7s.\ a week''. The account ``it is probable, is erroneous in some particulars, for the man has not lately received any assistance from the parish. He stated his various expenses with every appearance of veracity.'' Why does he earn only 9s.\ ``in a place where wages are high''? ``He often spends 2 or 3 days in the week, in an ale-house, lamenting the hardness of the times. [\dots] The improvidence of the family is glaring: not a sixpence is laid by, to provide against sickness, or old age; and it is probable, that the temporary incapacity arising from the one, or the inevitable effects of the other, will ultimately throw them on the parish.'' A few pages earlier the same report gives the pay of woolcombers at Leicester: ``from 9s.\ to 12s.\ a week''. % ledger: crf:eden-verdict, crf:eden-comber-exp, crf:eden-comber-trade
+
+\begin{enumerate}[nosep]
+  \item Add up both columns of expenses. What is each family short of?
+  \item What share of all spending goes to bread in each? And to food and drink in all?
+  \item Redo the woolcomber's total with bread at the price of the day. What does this say about the date of the ``budget''?
+  \item How many people eat at Price's table? Do not forget the boy in service.
+  \item With 1s.\ for 5\textonehalf~lb (0.4536~kg to the pound), how much bread is there for each of them a day? At 2450~kilocalories a kilogram, how much energy?
+  \item Compare with the 1940~kilocalories of the baskets. Does the document agree with itself?
+  \item Compute Price's earnings a day over 300~days, and the pounds of bread that this buys.
+  \item Both families spend more than they earn. Give four explanations that do not suppose a lie.
+  \item And one that does. Who might gain by it?
+  \item The writer trusts one part of the woolcomber's story and not the rest. What is his argument from the parish? Is it good? Compare with Price, who had asked.
+  \item The man earns 9~shillings in weeks of which he ``often'' spends two or three days in the ale-house. What would he earn in six full days? Compare with the pay of the trade. Whose observation is the ale-house, and how could it be checked?
+  \item In Documents~3 and~4, what is observation and what is judgement? Find three judgements, and rewrite one of them as an observation.
+  \item What do these budgets tell you that no \omterm{def:crf:prices-wages-living-standards:ratio}{welfare ratio} can? And the other way round?
+  \item Could you build the weights of a \omterm{def:crf:prices-wages-living-standards:index}{price index} from them? What would you need to know about how the families were chosen?
+  \item Essay plan: ``How well did working people live in England about 1795?'' Say what you would do with wages, budgets, heights and food, and in what order. % no-ledger: question
+\end{enumerate}
+\end{problem}

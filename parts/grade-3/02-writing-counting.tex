@@ -1,0 +1,291 @@
+% Book 1A, main region ME, main theme T.
+% Outline: clay tablets, hieroglyphs, numbers, the calendar
+\chapter{Writing and counting}\label{ch:g3:writing-counting}
+
+In 1928 and 1929 archaeologists were digging at Nuzi, in the north of today's Iraq. One day they sent a servant to the market to buy chickens. He came home, and by accident his chickens got in among the others in the yard. How many had he bought? Nobody could tell. The servant was not good at sums. But he brought out some pebbles. He had put one aside for each chicken. % ledger: g3:nuzi-chickens
+
+In the same place the diggers had found a hollow egg of clay. It was more than 3000~years old, and 48~little stones lay inside. On the shell was writing. It named 21~ewes that had already had a lamb, 6~female lambs, 8~rams and so on, together 48~sheep and goats. It bore the seal of the shepherd, Ziqarru. One stone for each animal! Perhaps the egg was made for a shepherd who could not read. The servant with the chickens had had the same idea. % ledger: g3:nuzi-egg
+
+\section{Counting sheep with clay}
+
+You can count without any numbers. Put down one pebble for each sheep that leaves in the morning. In the evening take one pebble away for each sheep that comes home. Is one pebble left over? Then a sheep is still out on the hill.
+
+From about \bc{8000} people in the villages of south-west Asia made small things of clay: balls, cones, discs and little rolls. Many of them were probably used for counting. About \bc{3500} somebody thought of closing them up in a ball of wet clay. A seal was rolled over the outside. Now nobody could take one out in secret. % ledger: anc:tokens
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\small, every node/.style={align=center}]
+  \fill[ocYellow!55!brown!55, draw=brown!70!black, thick] (0.5,0.35) circle (0.35); \fill[ocYellow!55!brown!55, draw=brown!70!black, thick] (1.45,0) -- (2.15,0) -- (1.8,0.85) -- cycle;
+  \fill[ocYellow!55!brown!55, draw=brown!70!black, thick] (2.95,0.32) ellipse (0.42 and 0.3); \draw[brown!70!black, thick] (2.53,0.32) -- (3.37,0.32) (2.95,0.02) -- (2.95,0.62);
+  \fill[ocYellow!55!brown!55, draw=brown!70!black, thick, rounded corners=3pt] (3.8,0.1) rectangle (4.7,0.38);
+  \node[below] at (2.6,-0.15) {counters of clay};
+  \draw[->, very thick, black!50] (5.2,0.4) -- (6.0,0.4);
+  \fill[brown!45, draw=brown!70!black, thick] (7.4,0.5) circle (0.95); \fill[white, draw=brown!70!black] (7.4,0.5) circle (0.68);
+  \foreach \x/\y in {7.15/0.75,7.6/0.8,7.25/0.3,7.7/0.35} \fill[ocYellow!55!brown!75, draw=brown!70!black] (\x,\y) circle (0.15);
+  \node[below] at (7.4,-0.5) {the ball, cut open};
+  \draw[->, very thick, black!50] (8.8,0.4) -- (9.6,0.4);
+  \fill[brown!45, draw=brown!70!black, thick] (11,0.5) circle (0.95);
+  \foreach \x in {10.55,10.85,11.15,11.45} \fill[brown!80!black] (\x,0.85) circle (0.11);
+  \draw[brown!80!black, thick] (10.15,0.4) -- (11.85,0.4) (10.3,0.0) -- (11.7,0.0); \draw[brown!80!black, thick, decorate, decoration={zigzag, segment length=7pt, amplitude=2.5pt}] (10.25,0.2) -- (11.75,0.2);
+  \node[below] at (11,-0.5) {the ball, closed, with four\\marks and a seal};
+\end{tikzpicture}
+\par\smallskip{\small Counters and the clay ball that kept them safe. On some balls the counters were pressed into the outside first. (Drawing.)}
+\end{omfigure}
+% ledger: anc:tokens
+
+But then somebody else had an idea. If the marks on the outside tell how many, why put anything inside? About \bc{3400} people made flat pieces of clay with nothing but marks for numbers. % ledger: anc:tokens
+
+\section{The first signs}
+
+``Five'' is not enough. Five what? About \bc{3300}, in the city of Uruk, clerks began to draw a sign beside the number: an ear of barley, a fish, a jar. Now the clay could say ``five jars'' without anybody there to explain it. That was the beginning of writing. % ledger: anc:archaic
+
+\begin{definition}[Clay tablet]\label{def:g3:writing-counting:tablet}
+A \emph{clay tablet}\index{clay tablet} is a flat piece of clay with writing on it. The writer presses the signs into the wet clay with a cut reed. Then it dries in the air or is baked.
+\end{definition}
+
+It is hard to draw a curve in wet clay. It is easy to press the edge of a reed into it. Each press leaves a short line with a thick end, a wedge. So the pictures turned into groups of wedges. This writing is called \emph{cuneiform}\index{cuneiform}, from the Latin word for a wedge. The writers of Mesopotamia used it for about 3000~years. % ledger: anc:archaic, anc:writing-dates
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\small, line width=0.9pt, every node/.style={align=center}]
+  \newcommand{\kw}[4]{\begin{scope}[shift={(#1,#2)}, rotate=#3] \fill (0,0.085) -- (0,-0.085) -- (0.17,0) -- cycle; \draw (0.1,0) -- (#4,0); \end{scope}}
+  \node at (4.6,3.3) {about 3200 BC}; \node at (7.9,3.3) {about 2400 BC}; \node at (11.2,3.3) {about 700 BC}; \draw[black!35] (0,2.95) -- (12.6,2.95);
+  \node[right] at (0,2.3) {bull}; \node[right] at (0,1.1) {foot, to go}; \node[right] at (0,-0.1) {sheep};
+  % bull
+  \draw (4.45,2.62) -- (4.95,2.5) -- (4.72,2.02) -- (4.45,2.0) -- (4.32,2.35) -- cycle; \draw (4.1,2.55) -- (4.42,2.45) (4.2,2.05) -- (4.5,2.22) (4.2,2.4) -- (4.27,2.62) (4.38,1.98) -- (4.28,2.2);
+  \kw{7.4}{2.42}{0}{0.5} \kw{7.4}{2.16}{0}{0.5} \draw (7.95,1.95) -- (7.95,2.65) -- (8.38,2.3) -- cycle;
+  \kw{10.7}{2.45}{0}{0.62} \kw{10.7}{2.12}{0}{0.62} \kw{11.32}{2.65}{-90}{0.62} \kw{11.75}{2.5}{205}{0.3} \kw{11.75}{2.12}{160}{0.3}
+  % foot
+  \draw (4.1,0.8) -- (4.75,0.8) -- (4.98,1.6) -- (4.62,1.08) -- (4.1,1.08) -- cycle;
+  \draw (7.45,0.76) -- (7.68,0.9) -- (8.2,0.86) -- (8.25,1.5) -- (8.03,1.16) -- (7.45,1.18) -- cycle; \kw{8.25}{1.55}{-92}{0.4}
+  \kw{10.75}{1.3}{0}{0.55} \kw{11.35}{1.45}{-60}{0.3} \kw{10.75}{0.92}{0}{0.25} \kw{11.1}{0.92}{0}{0.55} \kw{11.65}{1.5}{-90}{0.6}
+  % sheep
+  \draw (4.55,-0.1) circle (0.36) (4.19,-0.1) -- (4.91,-0.1) (4.55,0.26) -- (4.55,-0.46);
+  \draw (7.55,-0.45) rectangle (8.2,0.25); \kw{7.55}{0.25}{0}{0.6} \kw{7.65}{-0.1}{0}{0.5} \kw{7.88}{0.18}{-90}{0.6}
+  \kw{10.85}{0.28}{-90}{0.7} \kw{10.72}{-0.42}{0}{0.7} \kw{11.0}{0.2}{0}{0.4} \kw{11.0}{0.02}{0}{0.4} \kw{11.0}{-0.16}{0}{0.4} \kw{11.42}{0.28}{-90}{0.7} \kw{11.66}{0.28}{-90}{0.7}
+\end{tikzpicture}
+\par\smallskip{\small Three signs grow old. The sign for sheep is not a picture. It was agreed on from the start. (Drawn after a table of the signs.)}
+\end{omfigure}
+% ledger: g3:signs
+
+A picture works for a sheep. But how do you draw a name, or ``if''? People found a trick. Use the picture for its \emph{sound}. In English you could write ``belief'' with a bee and a leaf. In the language of Uruk a reed was called \emph{gi}. So the reed could stand for the sound \emph{gi} in any word. With this trick everything that can be said can be written. % ledger: anc:rebus
+
+\begin{ommap}{The places of this chapter. Coast and rivers are drawn as they are today.}{Natural Earth; places after the Cuneiform Digital Library Initiative and Woods (2010)}
+  \input{figdata/grade-3/02-writing-counting/out/places.tex}
+  \place{45.64}{31.32}{below left}{Uruk}
+  \place{45.23}{32.13}{above right}{Nippur}
+  \place{44.26}{35.30}{right}{Nuzi}
+  \place{31.92}{26.18}{left}{Abydos}
+  \place{30.42}{31.40}{above right}{Rosetta}
+  \region{33.0}{29.0}{EGYPT}
+  \region{41.6}{33.6}{MESOPOTAMIA}
+  \sea{31.2}{34.2}{Mediterranean Sea}
+  \sea{37.6}{24.3}{Red Sea}
+\end{ommap}
+% ledger: anc:writing-dates
+
+\section{A school for scribes}
+
+\begin{definition}[Scribe]\label{def:g3:writing-counting:scribe}
+A \emph{scribe}\index{scribe} was a person whose work was to write and to count for others.
+\end{definition}
+
+About \bc{1750} there was a school in the city of Nippur. It was a small house with a few rooms and a yard. A teacher probably taught four or five children there. In the floors, the benches and the bins lay about 1400 pieces of tablets. Most were exercises. When the class was done with them, the old tablets were wetted, kneaded and used again, like dough. % ledger: anc:housef
+
+Pupils were perhaps five or six years old when they began. The first exercise was one single wedge, again and again, until the whole tablet was full. Then came sounds, then long lists of words, then sums. One tablet from this school still shows the marks of a pupil's teeth. % ledger: anc:housef, g3:first-pupils
+
+%RECON
+\omrecon{images/book1/ai/g3-writing-counting-school.jpg}{0.7\linewidth}{the yard of a school for \omterm{def:g3:writing-counting:scribe}{scribes} in Nippur, about \bc{1750}. A bin for old tablets stands at the wall.}
+% ledger: anc:housef, g3:first-pupils
+
+The children copied a funny story about a schoolboy. In it he comes home and reads his tablet to his father, and the father is pleased. ``Wake me early,'' says the boy, ``I must not be late!'' In the morning his mother gives him bread for the way. But he comes late all the same, and he is afraid. He is beaten for a line that he left out. He is beaten for looking about in the street, and again for bad writing. Nobody knows how much of this was a joke. % ledger: g3:school-day, anc:schooldays
+
+Were there girls at school? The word for a pupil in these texts means both girls and boys. Some women were \omterm{def:g3:writing-counting:scribe}{scribes}, for example in temples. But the stories from school speak mostly of boys and men. % ledger: g3:first-pupils, anc:literacy-high
+
+\section{Egypt's pictures that are letters}
+
+In Egypt people began to write at about the same time. In the grave of a king at Abydos lay some 200~little tags of bone and ivory, from about \bc{3320}. Each has a hole for a string. On them are numbers, birds, plants and other animals. They probably told where the king's goods came from. % ledger: anc:abydos
+
+\begin{definition}[Hieroglyph]\label{def:g3:writing-counting:hieroglyph}
+A \emph{hieroglyph}\index{hieroglyph} is a picture sign of the writing of ancient Egypt. Some hieroglyphs stand for a whole word. Others stand for a sound, as a letter does.
+\end{definition}
+
+\omphoto{images/book1/g3-writing-counting-edfu.jpg}{0.6\linewidth}{\omterm{def:g3:writing-counting:hieroglyph}{Hieroglyphs} cut into the wall of the temple of Edfu in Egypt. A mouth is there several times. Can you find it? The short strokes are numbers.}{Ad Meskens; Wikimedia Commons, CC~BY-SA~3.0.}
+
+An owl, for example, stood for the sound \emph{m}, and a mouth for \emph{r}. \omterm{def:g3:writing-counting:hieroglyph}{Hieroglyphs} were cut into stone walls and painted in bright colours. For a letter or a list they took too long. So \omterm{def:g3:writing-counting:scribe}{scribes} had a quick form of them, written with a brush. They wrote on papyrus, a light sheet made from the stems of a water plant. Papyrus was good to write on, but it rots and burns. Clay does not. That is why so much more is left from Mesopotamia. % ledger: g3:egypt-letters, anc:papyrus-roll
+
+Egypt had schools too, and the teachers there were no gentler. What they said is known, because their pupils had to copy it.
+
+\begin{source}{A teacher speaks to a sleepy pupil}{Sayings from Egyptian school papyri, about 1200~BC; in Adolf Erman, \work{Life in Ancient Egypt}, translated by H.~M. Tirard (London, 1894)}
+% rights: public domain (author died 1937, translator died 1943)
+``The books are already in the hands of thy companions, take hold of thy clothes, and call for thy sandals.''
+
+``Let thy mouth read the book in thy hand, take advice from those who know more than thou dost.''
+
+``Spend no day in idleness, or thou wilt be flogged. For the ears of the young are placed on the back, and he hears when he is flogged.''
+\end{source}
+% ledger: g3:egypt-school
+
+``Thy'' is an old word for ``your'', and ``thou'' for ``you''. ``Flogged'' means beaten with a stick. School lasted half the day. When noon was called, the children ran out shouting for joy. Their mothers brought them bread and beer. % ledger: g3:egypt-school
+
+Other peoples invented writing without knowing of these two. In China questions to the gods were cut into bones about \bc{1200}. In Mexico the first signs were made some time between 1200 and \bc{600}. % ledger: anc:writing-dates
+
+\section{Sixty minutes}
+
+You count in tens, for you have ten fingers. The people of Mesopotamia counted in tens too, but only up to sixty. There a new step began. They had two signs for numbers: a standing wedge for one, and a corner for ten. % ledger: g3:wedge-numbers
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\small, line width=0.9pt, every node/.style={align=center}]
+  \newcommand{\vw}[2]{\begin{scope}[shift={(#1,#2)}, rotate=-90] \fill (0,0.1) -- (0,-0.1) -- (0.2,0) -- cycle; \draw (0.1,0) -- (0.5,0); \end{scope}}
+  \newcommand{\cw}[2]{\fill (#1,#2) -- ++(0.22,0.22) -- ++(-0.07,-0.22) -- ++(0.07,-0.22) -- cycle;}
+  \vw{0.5}{1.0} \node[below] at (0.5,0.35) {1};
+  \vw{1.5}{1.0} \vw{1.75}{1.0} \vw{2.0}{1.0} \node[below] at (1.75,0.35) {3};
+  \cw{3.1}{0.75} \node[below] at (3.2,0.35) {10};
+  \cw{4.2}{0.75} \cw{4.45}{0.75} \vw{4.95}{1.0} \vw{5.2}{1.0} \node[below] at (4.7,0.35) {22};
+  \draw[black!35] (6.0,-0.15) -- (6.0,1.3);
+  \fill[ocBlue!12] (6.5,0.3) rectangle (7.5,1.2); \fill[ocYellow!25] (7.9,0.3) rectangle (9.9,1.2);
+  \vw{7.0}{1.0} \cw{8.1}{0.75} \vw{8.65}{1.0} \vw{8.9}{1.0} \vw{9.15}{1.0} \vw{9.4}{1.0} \vw{9.65}{1.0}
+  \node[below] at (7.0,0.3) {one sixty}; \node[below] at (8.9,0.3) {fifteen}; \node[right] at (10.2,0.75) {$60 + 15 = 75$}; \node[right] at (10.2,0.05) {1 hour 15 minutes};
+\end{tikzpicture}
+\par\smallskip{\small Numbers with two signs. The same wedge means 1 on the right and 60 on the left. (Drawing.)}
+\end{omfigure}
+% ledger: g3:wedge-numbers
+
+Why sixty? Nobody knows for sure. But sixty is a good number for sharing. You can share 60~loaves fairly among 2, 3, 4, 5, 6, 10, 12, 15, 20 or 30~people, and no loaf has to be cut. Try the same with 100~loaves! % ledger: anc:archaic
+
+You use this old counting every day. An hour has 60~minutes, and a minute has 60~seconds. Greek star-watchers learnt it from Babylon, and the clocks of today learnt it from them. The 24~hours of a day come from Egypt. % ledger: anc:archaic, g3:hours
+
+\omphoto{images/book1/g3-writing-counting-yale.jpg}{0.33\linewidth}{A school tablet, more than 3500 years old. Somebody drew a square with two lines across it. Look at the upper left side: three corners side by side make 30.}{Photograph: A.~Urcia, Yale Peabody Museum, CC0.}
+% ledger: anc:sqrt2, g3:yale-date
+
+\section{Days and months}
+
+When must the seed go into the ground? When is the feast of the god? Such questions need a calendar. The sky gives three clocks. The Sun comes up: that is a day. The Moon is thin, then full, then thin again: that is a month of 29 or 30~days. And the seasons come round again: that is a year. % ledger: anc:lunar-year
+
+But the clocks do not fit together. Twelve moons make about 354~days. That is 11~days too few for a year. The cities of Mesopotamia kept to the Moon. When the months had slipped too far from the seasons, the king or his officials put in one month more. % ledger: anc:lunar-year
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\small, x=0.0345cm, every node/.style={align=center}]
+  \foreach \i in {0,...,11} { \fill[ocBlue!25, draw=ocBlue!80!black] (\i*29.5,2.4) rectangle ++(29.5,0.6); \fill[ocYellow!45, draw=ocYellow!60!black] (\i*30,1.0) rectangle ++(30,0.6); \node at (\i*30+15,1.3) {30}; }
+  \fill[ocRed!45, draw=ocRed!80!black] (360,1.0) rectangle (365,1.6);
+  \draw[black!60, dashed] (365,0.75) -- (365,3.25);
+  \node[right] at (0,3.3) {Mesopotamia: twelve moons, 354 days}; \node[right] at (0,1.9) {Egypt: twelve months of 30 days, and 5 days more};
+  \node[right] at (367,2.7) {11 days\\short}; \node[right] at (367,1.3) {365 days};
+\end{tikzpicture}
+\par\smallskip{\small Two ways to cut up a year. The dashed line is the 365th~day.}
+\end{omfigure}
+% ledger: anc:lunar-year, anc:egypt-year
+
+The clerks of Egypt left the Moon out of it. Each month had 30~days, and at the end came five days more. That was easy to count with. Only a quarter of a day was missing each year. It does not sound like much, but after four years it is a whole day, and after 120~years it is a month. Our own calendar mends this fault. Every fourth year, with few exceptions, February gets a 29th~day. % ledger: anc:egypt-year, g1:year
+
+\section{Who could read?}
+
+Very few people could. For the first cities, historians guess fewer than one in a hundred. A farmer or a shepherd who needed a letter went to a \omterm{def:g3:writing-counting:scribe}{scribe} and told him what to write. Another \omterm{def:g3:writing-counting:scribe}{scribe} read it out at the other end. % ledger: anc:literacy-low
+
+Some historians think that there were more readers than that. They point to letters from \bc{1770}. In one a king tells his general to read the tablet himself. A musician wrote his own letters, and a barber could read. For a simple letter you did not need to know every sign. % ledger: anc:literacy-high
+
+But why take the trouble? Because writing remembers. Seeds were lent in autumn: the tablet knew in spring who had to give them back. And writing travels. Sin-nada was far away, and his wife still heard from him.
+
+\begin{chronology}{Writing and counting}
+  \event{about 8000 BC}{Counters of clay.}
+  \event{about 3300 BC}{The first writing, in Uruk and in Egypt.}
+  \event{about 1750 BC}{Children learn to write in the school at Nippur.}
+  \event{394}{The last known \omterm{def:g3:writing-counting:hieroglyph}{hieroglyphs} are cut into a wall.}
+  \event{1822}{Champollion reads names in \omterm{def:g3:writing-counting:hieroglyph}{hieroglyphs}.}
+\end{chronology}
+% ledger: anc:tokens, anc:writing-dates, anc:housef, anc:champollion
+
+\section{How do we know?}
+
+Then other writing came into use in Egypt. The last people who could read \omterm{def:g3:writing-counting:hieroglyph}{hieroglyphs} died, and nobody had learnt it from them. For about 1400~years people stood in front of the temple walls and saw only birds and eyes and snakes. % ledger: anc:writing-dates
+
+In 1799 French soldiers in Egypt found a dark stone near the town of Rosetta. The same text was cut into it three times: in \omterm{def:g3:writing-counting:hieroglyph}{hieroglyphs}, in a quick Egyptian writing, and in Greek. And Greek could be read. % ledger: g3:rosetta-found, anc:rosetta-stone
+
+\omphoto{images/book3/anc-alexander-hellenistic-kingdoms-rosetta.jpg}{0.5\linewidth}{The Rosetta Stone, from \bc{196}. \omterm{def:g3:writing-counting:hieroglyph}{Hieroglyphs} are at the top.}{Photograph: Donald Macbeth, public domain.}
+% ledger: anc:rosetta, anc:rosetta-stone
+
+Many people tried their luck. Thomas Young, a doctor in London, had already found out what some of the signs meant. Jean-François Champollion from France went further. He was sixteen when he gave his first talk about the language of old Egypt. He knew that the rings held the names of kings and queens. A name sounds much the same in every language. The Greek text spoke of a king called Ptolemy. So the signs in the ring had to spell that name. The \emph{p} at the front is not spoken in English, but the Greeks said it. % ledger: g3:champollion-boy, anc:champollion, g3:young
+
+Was he right? He could test it. On another stone was the name of a queen, Cleopatra. In both names there is an \emph{l}, an \emph{o} and a \emph{p}. If the same signs stood in the right places in both rings, then he was not only guessing. They did. In the weekend problem you can do the test yourself. % ledger: anc:champollion
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:g3:writing-counting:order}
+Put in the right order: signs for things beside the numbers; loose counters of clay; counters closed in a ball; signs that stand for sounds.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g3:writing-counting:pebbles}
+In the morning a shepherd puts 23~pebbles in a bag, one for each sheep. In the evening 21~sheep come home. How many pebbles are left over? What does he know now? What do the pebbles \emph{not} tell him?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g3:writing-counting:egg}
+Go back to the clay egg from Nuzi. The writing names 21, 6, 8, 4, 6, 1 and 2~animals. Add them up. Does it fit the stones?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g3:writing-counting:wedges}
+Write in wedges: 4, 12, 31 and 43. Which number is one standing wedge on the left and two corners on the right?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g3:writing-counting:puzzle}
+Write a word or a name in pictures, using their sounds, as in bee and leaf. Give it to somebody to read. Which words were hard to write?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g3:writing-counting:clay}
+Clay, papyrus, or paper: which would you take for a letter to a friend, for a list that must last 1000~years, and for a long story? Give a reason each time.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g3:writing-counting:school}
+Compare the school at Nippur with your own. Name three things that are the same and three that are different.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g3:writing-counting:moon}
+Suppose that a city counts only moons and never puts in a month. Each year the feast of the harvest comes 11~days too early. How many days too early is it after three years? What is wrong with the feast after 16~years?
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Three things to read]\label{pb:g3:writing-counting:read}
+Now you are the \omterm{def:g3:writing-counting:scribe}{scribe}. You have a tablet, a list and two names.
+
+\textbf{Document A.} A \omterm{def:g3:writing-counting:tablet}{clay tablet} from Mesopotamia, from about 3100 to \bc{2900}. It is as big as a matchbox, but almost square.
+
+\omphoto{images/book3/anc-writing-number-measurement-barley-tablet.jpg}{0.5\linewidth}{A \omterm{def:g3:writing-counting:tablet}{clay tablet} with an account.}{Photograph: The Metropolitan Museum of Art, CC0.}
+% ledger: anc:barley-tablet
+
+\textbf{Document B.} Numbers in \omterm{def:g3:writing-counting:hieroglyph}{hieroglyphs}, and a list from a store. The list is made up for this problem, but the signs are real.
+
+\begin{center}
+\begin{tikzpicture}[font=\small, line width=1pt, every node/.style={align=center}]
+  \newcommand{\hone}[2]{\draw (#1,#2) -- ++(0,0.5);}
+  \newcommand{\hten}[2]{\draw (#1,#2) -- ++(0,0.3) arc (180:0:0.17) -- ++(0,-0.3);}
+  \newcommand{\hcoil}[2]{\draw plot[domain=0:720, samples=70, variable=\t] ({#1+0.24+(0.03+0.00025*\t)*cos(\t)},{#2+0.28+(0.03+0.00025*\t)*sin(\t)}) -- ++(0.03,-0.28);}
+  \newcommand{\hlot}[2]{\draw (#1+0.2,#2) -- ++(0,0.32) (#1+0.02,#2+0.55) .. controls (#1+0.05,#2+0.35) .. (#1+0.2,#2+0.32) .. controls (#1+0.35,#2+0.35) .. (#1+0.38,#2+0.55) -- (#1+0.28,#2+0.45) -- (#1+0.2,#2+0.6) -- (#1+0.12,#2+0.45) -- cycle (#1+0.05,#2) -- (#1+0.35,#2);}
+  \hone{0.5}{2.6} \node[below] at (0.5,2.5) {1}; \hten{2.0}{2.6} \node[below] at (2.17,2.5) {10}; \hcoil{3.6}{2.6} \node[below] at (3.84,2.5) {100}; \hlot{5.3}{2.6} \node[below] at (5.5,2.5) {1000};
+  \draw[black!35] (-0.2,1.75) -- (10,1.75);
+  \node[right] at (0,1.2) {jars of beer}; \hten{3.2}{0.95} \hten{3.65}{0.95} \hten{4.1}{0.95} \foreach \x in {4.75,4.95,5.15,5.35,5.55} { \hone{\x}{0.95} }
+  \node[right] at (0,0.3) {loaves of bread}; \hcoil{3.1}{0.05} \hcoil{3.75}{0.05} \hten{4.5}{0.05} \hten{4.95}{0.05} \hone{5.6}{0.05} \hone{5.8}{0.05} \hone{6.0}{0.05}
+  \node[right] at (0,-0.6) {baskets of grain}; \hlot{3.1}{-0.85} \hcoil{3.75}{-0.85} \hcoil{4.4}{-0.85} \hcoil{5.05}{-0.85} \hten{5.8}{-0.85}
+\end{tikzpicture}
+\end{center}
+% ledger: g3:egypt-signs
+
+\textbf{Document C.} Two names in rings, as Champollion had them in 1822. Here the signs are not drawn but named. Two small signs at the end of the second ring are left out. They only say that the name is a woman's.
+
+\begin{center}
+\begin{tikzpicture}[font=\footnotesize, every node/.style={align=center}]
+  \draw[thick, rounded corners=12pt, ocBlue!80!black] (-0.15,1.75) rectangle (10.95,2.75); \draw[thick, rounded corners=12pt, ocBlue!80!black] (-0.15,-0.35) rectangle (13.95,0.65);
+  \foreach \i/\w/\l in {0/square/P,1/half\\circle/T,2/flower/O,3/lion/L,4/long\\sign/M,5/two\\feathers/E,6/hook/S} { \node at (\i*1.55+0.75,2.25) {\w}; \node[font=\normalsize\bfseries] at (\i*1.55+0.75,1.4) {\l}; }
+  \foreach \i/\w in {0/quarter\\circle,1/lion,2/feather,3/flower,4/square,5/hawk,6/hand,7/mouth,8/hawk} { \node at (\i*1.52+0.75,0.15) {\w}; \node[font=\normalsize\bfseries] at (\i*1.52+0.75,-0.7) {?}; }
+\end{tikzpicture}
+\end{center}
+% ledger: g3:rings
+
+\begin{enumerate}
+  \item Document A: find the round holes. They are numbers. How many can you count in the top row?
+  \item Which plant is drawn beside the holes? What is this tablet about, then?
+  \item Look at the bottom left. Something was rolled over the clay before the signs were drawn. Which part of an animal do you see? Why did somebody do that?
+  \item Document B: how many jars, loaves and baskets are on the list?
+  \item Write 1240 in \omterm{def:g3:writing-counting:hieroglyph}{hieroglyphs}. How many signs do you need? How many figures do \emph{you} need?
+  \item Document C: write out the second name. Put in the letters that you know from the first name. Which places are still empty?
+  \item The sixth and the ninth sign are the same. Which letter must they be if the name is Cleopatra? In those days it began with K.
+  \item The seventh sign should be a T. But in the first name T was another sign. Does this prove Champollion wrong? What could he answer?
+\end{enumerate}
+\end{problem}

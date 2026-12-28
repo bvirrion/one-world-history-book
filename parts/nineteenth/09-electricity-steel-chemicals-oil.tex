@@ -1,0 +1,380 @@
+% Book 6B, main region W, main theme T.
+% Outline: Bessemer, Edison, dyes, fertiliser, the combustion engine
+\chapter{Electricity, steel, chemicals and oil}\label{ch:nin:electricity-steel-chemicals-oil}
+
+In 1856, in a shed in London, Henry Bessemer blew cold air through seven hundredweight (356~kg) of melted iron. For some minutes nothing much happened. Then the vessel began to throw out sparks, flame and molten slag, ``a veritable volcano in a state of active eruption''. Nobody could come near enough to shut off the blast. Ten minutes later the flame died, and what ran
+out was iron free of carbon, hotter than when the air went in, though no fuel had been burnt. % ledger: nin:bessemer-first
+In the next fifty years new industries grew out of facts as strange as this one: steel by the million tonnes, colours and medicines from tar, light and power through a wire, oil from the ground, bread from the air. This chapter explains how they worked, what they cost and who gained.
+
+\begin{recall}
+Wrought iron is almost pure and tough; cast iron, or pig iron, holds 3 to 4~per cent carbon and is hard and brittle; steel lies between them. \omterm{def:nin:britains-industrial-revolution:puddling}{Puddling} made wrought iron in small lots by hard labour (\cref{ch:nin:britains-industrial-revolution}). By 1870 Britain led in iron and coal, while Germany, the United States and others were catching up
+(\cref{ch:nin:industry-spreads}).
+\end{recall}
+
+\begin{chronology}{New industries, 1856--1913}
+\event{1856}{Bessemer's converter; Perkin's mauve}
+\event{1859}{Drake strikes oil in Pennsylvania}
+\event{1864}{The Martin brothers make open-hearth steel}
+\event{1876}{Otto's gas engine}
+\event{1878}{Thomas removes phosphorus from steel}
+\event{1882}{Edison's power station in Pearl Street, New York}
+\event{1886}{Benz patents a motor car; aluminium by electric current}
+\event{1896}{Niagara lights Buffalo}
+\event{1897}{Artificial indigo on sale; Diesel's engine tested}
+\event{1903}{The Wright brothers fly}
+\event{1913}{Ammonia from air at Oppau}
+\end{chronology}
+
+\begin{ommap}{Places of the new industries, 1856--1913.}{Natural Earth}
+  \input{figdata/nineteenth/09-electricity-steel-chemicals-oil/out/places.tex}
+  \place{-79.7}{41.6}{above left}{Oil Creek}
+  \place{-80}{40.4}{below left}{Pittsburgh}
+  \place{-79}{43.1}{above right}{Niagara}
+  \place{-74}{40.7}{below right}{New York}
+  \place{-1.5}{53.4}{left}{Sheffield}
+  \place{7}{51.5}{above right}{Ruhr}
+  \place{8.4}{49.5}{below right}{Ludwigshafen}
+  \place{49.9}{40.4}{below right}{Baku}
+  \place{85.5}{26}{above}{Bihar}
+  \place{-70}{-20.2}{right}{Tarapacá}
+\end{ommap}
+
+\section{Steel}\label{sec:nin:electricity-steel-chemicals-oil:steel}
+
+Steel was old. Sheffield made it by melting small lots in clay pots, with great skill and much coal, and sold it for \gbp{50} to \gbp{60} a ton. % ledger: nin:bessemer-cost
+It went into tools, springs and swords. Rails, ships and bridges were of iron, which was cheaper, and iron rails wore out fast. Bessemer, an inventor who lived from his patents, was looking for better metal for guns.
+
+\begin{definition}[Bessemer process]\label{def:nin:electricity-steel-chemicals-oil:bessemer}
+The \emph{Bessemer process}\index{Bessemer process} turns melted pig iron into steel by blowing air through it. The oxygen burns the carbon and the silicon in the iron, and this burning supplies all the heat.
+\end{definition}
+
+\begin{omfigure}
+\begin{tikzpicture}[x=1cm, y=1cm, font=\small]
+  % upright, blowing
+  \begin{scope}
+  \draw[thick, fill=black!30] (-1.25,0) -- (-1.35,1.7) .. controls (-1.35,2.6) and (-0.9,2.9) .. (-0.35,3.5) -- (0.55,3.75) .. controls (0.95,3.0) and (1.35,2.6) .. (1.35,1.7) -- (1.25,0) -- cycle;
+  \draw[fill=omProp!12] (-0.98,0.3) -- (-1.05,1.7) .. controls (-1.05,2.4) and (-0.6,2.75) .. (-0.12,3.42) -- (0.42,3.56) .. controls (0.7,2.85) and (1.05,2.4) .. (1.05,1.7) -- (0.98,0.3) -- cycle;
+  \fill[omThm!55] (-0.98,0.3) -- (-1.02,1.15) -- (1.02,1.15) -- (0.98,0.3) -- cycle;
+  \foreach \x in {-0.7,-0.35,0,0.35,0.7} {\draw[->, thick, omDef] (\x,-0.05) -- (\x,0.8);}
+  \draw[thick, fill=white] (-1,-0.5) rectangle (1,0);
+  \node at (0,-0.26) {air box};
+  \draw[thick, fill=black!50] (-1.33,1.55) rectangle (-1.75,1.8) (1.33,1.55) rectangle (1.75,1.8);
+  \draw[->, very thick, omThm] (0.2,3.7) -- (0.45,4.5);
+  \draw[->, very thick, omThm] (0.0,3.6) -- (-0.1,4.4);
+  \node[right, align=left] at (0.65,4.2) {burning gas,\\sparks, slag};
+  \node[left, align=right] at (-1.85,1.68) {pivot};
+  \node[left, align=right] at (-1.45,0.7) {melted iron};
+  \draw (-1.45,0.7) -- (-0.8,0.7);
+  \node[right, align=left] at (1.55,0.75) {thick lining\\of clay and sand};
+  \draw (1.55,0.75) -- (1.12,0.75);
+  \node[below] at (0,-0.7) {\textbf{blowing: 15 to 20 minutes}};
+  \end{scope}
+  % tilted, pouring
+  \begin{scope}[xshift=7.6cm, yshift=1.7cm]
+  \begin{scope}[rotate=-112, yshift=-1.68cm]
+  \draw[thick, fill=black!30] (-1.25,0) -- (-1.35,1.7) .. controls (-1.35,2.6) and (-0.9,2.9) .. (-0.35,3.5) -- (0.55,3.75) .. controls (0.95,3.0) and (1.35,2.6) .. (1.35,1.7) -- (1.25,0) -- cycle;
+  \draw[fill=omProp!12] (-0.98,0.3) -- (-1.05,1.7) .. controls (-1.05,2.4) and (-0.6,2.75) .. (-0.12,3.42) -- (0.42,3.56) .. controls (0.7,2.85) and (1.05,2.4) .. (1.05,1.7) -- (0.98,0.3) -- cycle;
+  \fill[omThm!55] (0.42,3.56) .. controls (0.7,2.85) and (1.05,2.4) .. (1.05,1.7) -- (1.0,0.75) -- (0.2,3.5) -- cycle;
+  \end{scope}
+  \draw[thick, fill=black!50] (0,0) circle[radius=0.2];
+  \draw[line width=2.4pt, omThm!70] (1.95,-1.05) .. controls (2.15,-1.2) .. (2.2,-1.75);
+  \draw[thick, fill=black!25] (1.6,-1.75) -- (1.75,-2.55) -- (2.75,-2.55) -- (2.9,-1.75);
+  \node[right] at (2.95,-2.15) {ladle};
+  \node[below] at (0.6,-2.6) {\textbf{pouring}};
+  \end{scope}
+\end{tikzpicture}
+\par\smallskip{\small The tilting converter that Bessemer built after his first fixed ones (diagram). When it lies on its side, the metal is below the air holes and the blast can be stopped safely.}
+\end{omfigure}
+
+Bessemer read a paper at Cheltenham in August 1856, \work{The Times} printed it, and ironmasters hurried to London. Within a month they had paid him \gbp{27000} for licences. % ledger: nin:bessemer-licences
+Then they tried it at home, and it failed everywhere. The metal cracked under the hammer. Ordinary British ore contains phosphorus, and the blast did not remove it. Bessemer had by chance used a pure iron. He bought pig iron from Sweden at \gbp{7} a ton and made from it steel worth \gbp{50} to \gbp{60}. % ledger: nin:bessemer-failure, nin:bessemer-cost
+When the steelmakers of Sheffield refused a licence even at \gbp{2} a ton, he and his partners built works in the middle of Sheffield and sold steel \gbp{10} to \gbp{15} below the others. % ledger: nin:bessemer-sheffield
+
+Others had claims. Robert Mushet found that a dose of iron rich in manganese, added at the end, cured the metal of the oxygen left by the blast; most works came to use it. William Kelly, an ironmaster of Eddyville in Kentucky, said that he had blown air through iron since 1851 at the latest, and the American patent office accepted his priority. His witnesses were
+nearly all his own employees, and none of them said how good the metal was. % ledger: nin:kelly
+
+A second method was slower and easier to control.
+
+\begin{definition}[Open-hearth furnace]\label{def:nin:electricity-steel-chemicals-oil:open-hearth}
+An \emph{open-hearth furnace}\index{open-hearth furnace} melts pig iron with scrap or ore on a wide shallow bed under a very hot gas flame. The waste gases first heat stacks of brick, and the bricks then heat the fresh gas and air.
+\end{definition}
+
+The Siemens brothers designed the furnace, and the Martins made steel in it at Sireuil in France in 1864. % ledger: nin:open-hearth
+The phosphorus remained. In 1878 Sidney Gilchrist Thomas, a clerk in a London police court who studied chemistry in the evening, found the answer with his cousin Percy Gilchrist, a works chemist. They lined the vessel with burnt dolomite, a rock of lime and magnesia, and added lime, so that the slag took up the phosphorus and held it. The slag, ground up, was sold as manure. % ledger: nin:thomas
+The invention was British, but it was worth most to Germany, which had taken the phosphoric ores of Lorraine in 1871.
+
+\begin{omchart}{Left: steel made in a year in three countries, 1880--1907, in millions of tonnes. Right: price of steel rails in Pennsylvania, in dollars for a long ton (\num{1016}~kg); the prices of 1868 and 1870 are in paper money worth less than gold.}{\emph{Encyclopaedia Britannica}, 11th edition}
+\medskip
+\begin{tikzpicture}
+\begin{axis}[omrecord, omtime, xmin=1878, xmax=1909, ymin=0, ymax=26, width=0.52\linewidth, height=0.42\linewidth, ylabel={million tonnes},
+  xtick={1880,1890,1900,1907}, xticklabel style={/pgf/number format/1000 sep={}}, legend pos=north west]
+\addplot[omThm, thick, mark=*] table[x=year, y=us] {figdata/nineteenth/09-electricity-steel-chemicals-oil/out/steel.csv};
+\addplot[omMeth, thick, dashed, mark=triangle*] table[x=year, y=de] {figdata/nineteenth/09-electricity-steel-chemicals-oil/out/steel.csv};
+\addplot[omDef, thick, mark=square*] table[x=year, y=gb] {figdata/nineteenth/09-electricity-steel-chemicals-oil/out/steel.csv};
+\legend{United States, Germany, Britain}
+\end{axis}
+\end{tikzpicture}\hfill
+\begin{tikzpicture}
+\begin{axis}[omrecord, omtime, xmin=1866, xmax=1908, ymin=0, ymax=175, width=0.47\linewidth, height=0.42\linewidth, ylabel={dollars},
+  xtick={1870,1880,1890,1900}, xticklabel style={/pgf/number format/1000 sep={}}]
+\addplot[omEvidence, thick, mark=*] table[x=year, y=usd] {figdata/nineteenth/09-electricity-steel-chemicals-oil/out/rails.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: nin:steel-output, nin:rail-price
+
+Between 1870 and 1898 the price of a steel rail in Pennsylvania fell by five sixths. World output rose from about 4~million tonnes in 1880 to 51~million in 1907. % ledger: nin:steel-output
+Cheap steel made longer bridges, bigger ships, tall buildings on frames, better boilers, tins for food, barbed wire and heavier guns. The men who had puddled iron lost a trade that had paid well.
+
+\section{Dyes and drugs}\label{sec:nin:electricity-steel-chemicals-oil:dyes}
+
+Gas works made light from coal and were left with a black, stinking tar. In the Easter holiday of 1856 William Perkin, aged eighteen and a student at the Royal College of Chemistry in London, was trying to make the medicine quinine from a substance found in tar. He got a dark powder that dyed silk purple. A firm of dyers at Perth wrote to him: ``If your discovery does not make the goods too
+expensive, it is decidedly the most valuable that has come out for a long time.'' % ledger: nin:perkin
+Nobody would lend him money. His father put in his savings, the family built a works, and in December 1857 mauve reached the silk dyers. Three years after the discovery a French chemist had found a red, magenta, and soon dyes of every colour came from tar.
+
+The next aim was harder: to make in a factory the very substance that a plant makes. The red of madder root had dyed cloth since antiquity. In 1868 Carl Graebe and Carl Liebermann, in Berlin, found out what its colouring matter, alizarin, was made of, and how to build it from tar. Perkin in England and Heinrich Caro at the Badische Anilin- und Soda-Fabrik (BASF) then found the same cheaper way at
+almost the same time. The madder fields of southern France and Holland were given up. % ledger: nin:alizarin
+
+Indigo, the blue of working clothes and uniforms, was the great prize: the world's harvest of it was worth about 80~million marks a year. % ledger: nin:indigo-road
+Adolf Baeyer began to study it in 1865, made some in 1880 and knew its structure by 1883, but his methods cost more than the plant. BASF and its rival Hoechst paid for the search, year after year, until a process that started from naphthalene, a cheap part of tar, went on the market in July 1897.
+
+\begin{example}[The end of a crop]\label{ex:nin:electricity-steel-chemicals-oil:indigo}
+In Bihar, British planters had farmers grow indigo, often under contracts that bound them, and extracted the dye in tanks beside the fields. In Bengal the farmers had refused the crop in 1859--1862, when it paid them less than grain, until the government took their side. After 1897 the planters formed a defence association, hired chemists and brought a richer plant from Java. The plant dye still cost about a third more. Within ten years exports fell to less than a fifth. One firm offered its last factory at
+a tenth of its value. Planters turned to sugar and tobacco, and in 1905 their association took the word ``indigo'' out of its name. % ledger: nin:indigo-fall, nin:indigo-revolt
+British cotton printers, who bought a purer and cheaper blue, gained; so did their customers.
+\end{example}
+
+Why did Germany lead, when the first dye was English and the English had more tar and more cloth to dye? Its universities trained many chemists (\cref{ch:nin:physics-chemistry-become-professions}). A patent law for the whole Empire came in 1877. It protected a way of making a substance, not the substance itself, so that a firm had to find and patent every other way as well. And managers were ready to wait. Between 1877 and
+1883 several large firms set up something new. % ledger: nin:dye-labs
+
+\begin{definition}[Industrial research laboratory]\label{def:nin:electricity-steel-chemicals-oil:laboratory}
+An \emph{industrial research laboratory}\index{laboratory!industrial research} is a department of a firm whose scientists are paid to find new products and processes, apart from those who test materials and supervise the works.
+\end{definition}
+
+Before 1914 German firms made more than four fifths of the world's artificial dyes. BASF, which had begun with 30~workers in 1865, employed \num{6700} people in 1900. % ledger: nin:dye-share, nin:basf-size
+The same skills gave medicines. The bark of the willow had long been used against pain and fever, but the acid made from it hurt the stomach. In 1897 Felix Hoffmann, at the dye firm Bayer, prepared a milder form pure enough to sell. It was named aspirin. Germany refused a patent, since others had made the substance before; the United States granted one. % ledger: nin:aspirin
+
+\omrecon{images/book6/ai/nin-electricity-steel-chemicals-oil-vats.jpg}{0.5\linewidth}{a hall of a dye works on the Rhine in the 1890s. Workers in wooden shoes watch the stirring gear of closed iron vats, and drain a finished dye through cloth filters. Many of the substances were poisonous, and masks were rare.}
+
+\section{Bread from the air}\label{sec:nin:electricity-steel-chemicals-oil:nitrogen}
+
+Plants need nitrogen. Air is four fifths nitrogen, but most plants cannot take it in: the two atoms of the gas hold each other too fast. From the 1840s European farmers bought guano, the droppings of sea birds, from islands off Peru, and then sodium nitrate, a salt that lies in beds up to 3.7~metres thick in the desert of Tarapacá and Antofagasta. By the 1890s Chile, which had taken this coast in a war (\cref{ch:nin:latin-americas-export-economies}),
+shipped more than a million tonnes a year. % ledger: nin:nitrate, nin:crookes-words
+In 1898 the president of the British Association, the chemist William Crookes, warned that the beds would be empty in a generation (see \cref{sec:nin:electricity-steel-chemicals-oil:sources}).
+
+Two ways were tried. One burned air in an electric arc; it worked in Norway, where water power was cheap. A second way joined nitrogen with hydrogen to make ammonia. Heat was needed to make the gases react, but heat also breaks ammonia up again. Fritz Haber, at Karlsruhe, saw that high pressure pushes the balance the right way, because four volumes of gas become two, and that a suitable
+metal, a catalyst, makes the reaction quick enough at about 600~degrees. % ledger: nin:haber-temp
+In 1908 he took the idea to BASF.
+
+\begin{definition}[Haber--Bosch process]\label{def:nin:electricity-steel-chemicals-oil:haber-bosch}
+The \emph{Haber--Bosch process}\index{Haber--Bosch process} makes ammonia from nitrogen and hydrogen at high pressure and high temperature over a catalyst. The ammonia is cooled out as a liquid, and the unused gas goes round again.
+\end{definition}
+
+A laboratory proof is not a factory. Carl Bosch, a chemist trained as a metal worker, had three problems. Pure hydrogen had to be made cheaply, from coal and steam. Haber's catalyst was osmium, and the world's whole stock of it was a few kilograms; after some \num{20000}~tests Bosch's colleagues had a mixture based on iron. Last came the vessel. The first steel tubes burst after 80~hours. Under the microscope Bosch
+saw why: hot hydrogen had crept into the steel and taken out its carbon, which gives steel its strength. His answer was two tubes. An inner one of soft iron, which has no carbon to lose, held the gas; an outer one of steel held the pressure; and small holes through the steel let the leaking hydrogen escape. % ledger: nin:bosch
+
+\begin{omfigure}
+\begin{tikzpicture}[x=1cm, y=1cm, font=\small]
+  \draw[thick, fill=black!35] (0,0) rectangle (3.2,4);
+  \draw[thick, fill=omDef!25] (0.55,0.45) rectangle (2.65,3.55);
+  \fill[omProp!15] (0.75,0.65) rectangle (2.45,3.35);
+  \foreach \x in {0.95,1.25,1.55,1.85,2.15} \foreach \y in {1.0,1.35,1.7,2.05,2.4,2.75} {\fill[omProp!80!black] (\x,\y) circle[radius=0.09];}
+  \foreach \y in {1,1.7,2.4,3.1} {\draw[white, line width=1.6pt] (0,\y) -- (0.55,\y) (2.65,\y) -- (3.2,\y);}
+  \draw[->, omEvidence, thick] (0.5,2.4) -- (-0.35,2.4);
+  \node[left, align=right] at (-0.35,2.4) {hydrogen that leaks\\escapes by small holes};
+  \draw (-0.5,0.7) -- (0.25,0.7); \node[left, align=right] at (-0.5,0.7) {steel jacket:\\carries the pressure};
+  \draw (-0.5,3.6) -- (0.65,3.42); \node[left, align=right] at (-0.5,3.6) {soft iron lining:\\keeps the gas in};
+  \draw[thick] (1.45,3.35) -- (1.45,4.6) -- (8.4,4.6) (1.75,3.35) -- (1.75,4.3) -- (8.1,4.3);
+  \draw[->, very thick, omDef] (5.6,4.45) -- (4.2,4.45);
+  \node[above] at (4.9,4.6) {nitrogen and hydrogen};
+  \draw[thick] (1.45,0.65) -- (1.45,-0.6) -- (6.2,-0.6) (1.75,0.65) -- (1.75,-0.3) -- (6.2,-0.3);
+  \draw[->, very thick, omThm] (3.4,-0.45) -- (4.8,-0.45);
+  \node[below] at (4.1,-0.6) {gas with a little ammonia};
+  \draw[thick, fill=omDef!15] (6.2,-1.0) rectangle (8.6,1.0);
+  \fill[omMeth!45] (6.2,-1.0) rectangle (8.6,-0.65);
+  \node[align=center] at (7.4,0.2) {cooler:\\ammonia\\turns liquid};
+  \draw[->, thick, omMeth] (7.4,-1.0) -- (7.4,-1.55); \node[right] at (7.45,-1.4) {ammonia out};
+  \draw[thick, fill=white] (8.25,2.6) circle[radius=0.6]; \node at (8.25,2.6) {pump};
+  \draw[thick] (8.1,1.0) -- (8.1,2.02) (8.4,1.0) -- (8.4,2.02) (8.1,3.18) -- (8.1,4.3) (8.4,3.18) -- (8.4,4.6);
+  \draw[->, very thick, omDef] (8.25,1.15) -- (8.25,1.85);
+  \node[left] at (7.95,1.5) {unused gas goes back};
+  \draw[->, thick, omDef] (9.9,3.75) -- (8.5,3.75); \node[right, align=left] at (9.9,3.75) {fresh\\gas};
+  \node[align=left, right] at (3.4,2.6) {hot catalyst,\\grains of iron};
+  \draw (3.4,2.6) -- (2.2,2.4);
+\end{tikzpicture}
+\par\smallskip{\small Making ammonia under high pressure (diagram, not to scale). The gas goes round the loop many times, since only a small part reacts at each pass.}
+\end{omfigure}
+
+The plant at Oppau, beside Ludwigshafen, started in 1913. % ledger: nin:basf-size
+Nitrogen makes explosives as well as bread, which mattered a year later. The volume on the twentieth century tells what the process did in two wars and in the fields of Asia.
+
+\section{Electricity}\label{sec:nin:electricity-steel-chemicals-oil:electricity}
+
+Faraday had shown in 1831 that a wire moving past a magnet carries a current. For forty years this gave only weak machines. Zénobe Gramme, a Belgian joiner in Paris, built from 1870 a dynamo that gave a strong and steady current, and it was soon found that the same machine, fed with current, turned by itself and could drive others. % ledger: nin:gramme
+
+Light sold first. Arc lamps, blinding and noisy, suited streets and stations. For rooms Joseph Swan in Newcastle and Thomas Edison near New York each made a thin thread of carbon glow in a glass bulb without air. % ledger: nin:swan
+Edison saw that a lamp alone was of no use. He designed the whole system, on the pattern of gas: a central station, copper mains under the street, switches, fuses, and a meter to charge by. The station at Pearl Street in lower Manhattan started on 4~September 1882 with one dynamo and about 400~lamps. By the end of December it had more than 240~customers and \num{5000}~lamps. For three months nobody
+was asked to pay. % ledger: nin:pearl-street
+
+\omphoto{images/book6/nin-electricity-steel-chemicals-oil-dynamo.jpg}{0.54\linewidth}{One of Edison's dynamos at Pearl Street, nicknamed ``Jumbo'' after an elephant. The armature turns inside the great iron block; its end, with a ring of copper bars, comes out on the right. Behind it are the long wound cylinders of the magnets. A lamp hangs above.}{Wikimedia Commons, public domain}
+
+Edison's current flowed in one direction, at a pressure safe for houses. At low pressure, though, much is lost in the wire, so every district needed its own station and thick copper.
+
+\begin{definition}[Alternating current]\label{def:nin:electricity-steel-chemicals-oil:ac}
+An \emph{alternating current}\index{alternating current} changes its direction many times a second. A transformer, two coils of wire on one iron core, can raise its voltage for the journey and lower it again for use.
+\end{definition}
+
+Raising the voltage a hundredfold lets the same power travel with a hundredth of the current, and the loss in the wire falls ten thousand times. In 1891 power went from a waterfall at Lauffen to Frankfurt, 175~km away, at \num{8500}~volts. % ledger: nin:frankfort
+Edison fought the new system and stressed its dangers. George Westinghouse backed it, with the motors of Nikola Tesla. The company that wished to use Niagara Falls asked a commission under William Thomson (Lord Kelvin), who had himself doubted \omterm{def:nin:electricity-steel-chemicals-oil:ac}{alternating current}, and chose it. Water fell through pipes to turbines of \num{5000}~horsepower each, at the bottom of a pit 54~metres deep, and in November 1896 the current reached Buffalo, 32~km off, at
+\num{11000}~volts. % ledger: nin:niagara
+
+
+\begin{example}[What cheap power moved]\label{ex:nin:electricity-steel-chemicals-oil:aluminium}
+Aluminium is common in clay, but no ordinary fire can free it, and it was long a dear curiosity. In 1886 Charles Hall in the United States and Paul Héroult in France, independently, found that a strong current does it in a bath of a melted mineral. Hall's company left Pittsburgh, where coal cost 68~cents a ton, for the cheaper power of Niagara. % ledger: nin:aluminium, nin:niagara
+\end{example}
+
+Electric tramways spread after Frank Sprague's line at Richmond, Virginia, in 1887; people could now live farther from work. % ledger: nin:richmond
+In workshops small motors replaced the shafts and belts by which one steam engine had driven every machine. That took decades, since a factory had to be laid out anew to profit from it. In 1913 most homes, even in rich countries, still had gas, oil lamps or candles.
+
+\section{Oil and engines}\label{sec:nin:electricity-steel-chemicals-oil:oil}
+
+People had burned and rubbed on oil that seeped from the ground for thousands of years. Around 1850 chemists learned to distil from coal and from this rock oil a clear liquid for lamps, kerosene. Whale oil was dear, so there was a market. A small company sent Edwin Drake to Oil Creek in Pennsylvania to drill for oil as others drilled for salt water. At the end of August 1859, at a depth of 21~metres, he found it. The well gave 25~barrels a day. % ledger: nin:drake
+
+\begin{omchart}{Crude oil raised in the United States, 1859--1906, in millions of barrels a year (one barrel is 159~litres). Each step of the scale is ten times the one below.}{\emph{Encyclopaedia Britannica}, 11th edition}
+\begin{tikzpicture}
+\begin{axis}[omrecord, omtimesten, ymode=log, xmin=1857, xmax=1908, ymin=0.001, ymax=400, width=0.84\linewidth, height=0.34\linewidth, ylabel={million barrels (log scale)},
+  xtick={1859,1869,1879,1889,1899,1906}, xticklabel style={/pgf/number format/1000 sep={}}]
+\addplot[omEvidence, thick, mark=*] table[x=year, y=mbarrels] {figdata/nineteenth/09-electricity-steel-chemicals-oil/out/oil.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: nin:oil-output
+
+Output rose from \num{2000}~barrels in 1859 to 4~million ten years later. Prices swung wildly, since anybody could drill and nobody could shut off a neighbour's well. How John D. Rockefeller brought order, and then control, into refining is told in \cref{ch:nin:united-states-becomes-largest}. Russia came second, with the wells of Baku on the Caspian Sea, which sometimes spouted oil for days; then Galicia, Romania and Sumatra. % ledger: nin:oil-output
+A kerosene lamp let people read, sew and work after dark from Ohio to China. The lightest part of the oil, petrol, was dangerous in lamps and was often thrown away.
+
+It had a use in a new kind of machine.
+
+\begin{definition}[Internal combustion engine]\label{def:nin:electricity-steel-chemicals-oil:engine}
+An \emph{internal combustion engine}\index{internal combustion engine} burns its fuel inside the cylinder, so that the hot gas itself pushes the piston. It needs no boiler.
+\end{definition}
+
+Nikolaus Otto of Cologne patented the working pattern in 1876: the piston draws in gas and air, presses them together, is driven back by the burning, and pushes out the smoke. His engines ran on town gas and stood in small workshops. Gottlieb Daimler, once technical manager of Otto's works, made a light and fast one for petrol and put it on a bicycle in 1885. In January 1886 Carl Benz of Mannheim patented
+a three-wheeled carriage. Rudolf Diesel pressed air so hard that it became hot enough to light the oil by itself; his engine, tested in February 1897, turned 26~per cent of the heat into work, against about 10 for a good steam engine. % ledger: nin:engines
+
+On 17~December 1903, on a windy beach in North Carolina, Orville and Wilbur Wright, makers of bicycles, flew four times with a petrol engine they had built themselves. The first flight covered 37~metres, the last 260. % ledger: nin:flight
+Cars were still toys for the rich in Europe. Henry Ford's cheap one, and the moving line that made it, belong to the next volume.
+
+\section{Who paid and who gained}\label{sec:nin:electricity-steel-chemicals-oil:gain}
+
+The new industries needed much money before the first sale: more than fifteen years of research for indigo, deep mines, long cables. Such sums came from large firms, their banks and their shareholders. With high fixed costs, a fall in prices could ruin all the makers at once. One answer was agreement.
+
+\begin{definition}[Cartel]\label{def:nin:electricity-steel-chemicals-oil:cartel}
+A \emph{cartel}\index{cartel} is a contract between independent firms of one trade to limit what each produces, to share out markets or to fix prices.
+\end{definition}
+
+An observer counted 345 in Germany in 1897, 82 of them in chemicals and 80 in iron. German courts enforced such contracts; American law from 1890 forbade them, and firms there merged instead. % ledger: nin:cartels
+The Berlin banker Jakob Riesser defended them: they had been formed after 1873 to end overproduction and ruinously low prices. After the crisis of 1900 there were so many complaints about \omterm{def:nin:electricity-steel-chemicals-oil:cartel}{cartel} prices that the ministry of the interior held an inquiry of three years; it changed little. % ledger: nin:cartel-debate
+
+Inventors did well when they also became manufacturers, as Bessemer and Siemens did, and badly when they did not: Drake, whose well began an industry, ended on a pension of \$1500 a year from the state of Pennsylvania. % ledger: nin:drake
+ Buyers gained most widely: a steel rail cost a sixth of its old price, light could be had by the hour, and blue cloth became cheaper. Losses fell on fewer people, but hard: the madder growers of France and Holland, the indigo planters and their labourers. The workers in the new plants met new dangers: electric shock, poisonous vapours, hot metal.
+
+\section{How do we know?}\label{sec:nin:electricity-steel-chemicals-oil:sources}
+
+\begin{source}{The chemist to the rescue}{William Crookes, address as president of the British Association, Bristol, September 1898, printed in \work{Science}, 28~October 1898}
+% rights: public domain (author died 1919)
+``England and all civilized nations stand in deadly peril of not having enough to eat. As mouths multiply, food resources dwindle \dots\ It is the chemist who must come to the rescue of the threatened communities. It is through the laboratory that starvation may ultimately be turned into plenty \dots\ Those present who may attend the meeting of the British Association thirty years hence will judge how far my forecasts are justified.'' % ledger: nin:crookes-words
+\end{source}
+
+Crookes was a famous chemist, not a farmer, and he spoke to a general audience of scientists. He said himself that his figures would seem ``of the alarmist order'', and that he had chosen the least alarming ones. He counted 516.5~million people who ate wheat. With all the good land still free, he reckoned, there would be enough for them and their children only until 1931. American prairie was used up. Fertiliser could raise the harvest from 12.7 to 20~bushels
+an acre, but Chile's nitrate would be gone in twenty to thirty years. So nitrogen had to be taken from the air; he hoped for the electricity of Niagara. % ledger: nin:crookes-words
+
+What is the text good for? It shows what an educated British audience feared in 1898, a country that bought three quarters of its wheat abroad. It shows how the problem of nitrogen was put before chemists, though Haber gave his own reasons. It also shows an assumption that the speaker did not test: he took wheat for the food of the ``civilized'', and feared that without it the ``Caucasian race'' would be ``squeezed out'' by eaters of rice
+and maize, who formed the larger part of mankind. As a forecast it went half wrong. Farmers overseas still found land. Around 1930 unsold wheat piled up in North America and prices fell. % ledger: nin:wheat-1930
+But his remedy came true within fifteen years, and later harvests have depended on it. A forecast of danger that leads people to act can be useful even when its date is wrong; for the same reason it is hard to say whether it was right.
+
+\begin{beforeafter}
+\textbf{Before:} heat came from coal, light from flames, colours from plants, and an inventor could work in a shed. \textbf{After:} power travelled by wire, and new substances came out of laboratories paid by firms. Physicists and chemists became a profession (\cref{ch:nin:physics-chemistry-become-professions}), armies bought the results (\cref{ch:nin:weapons-navies-arms-industry}), and oil fields became places that states cared about.
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:nin:electricity-steel-chemicals-oil:pairs}
+Match each person with an invention and a date from the chapter, and say in one sentence what problem it solved: Thomas; Perkin; Bosch; Edison; Drake; Otto.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:nin:electricity-steel-chemicals-oil:converter}
+Use the diagram of the converter. (a) Where does the heat come from, since no fuel is burnt? (b) Why must the vessel be turned on its side before the blast is stopped? (c) Why did British ironmasters fail with a process that had worked in London?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:nin:electricity-steel-chemicals-oil:map}
+On the map find Tarapacá, Bihar, Niagara, Baku and Ludwigshafen. Say what each sold to the world, and which of them another place on the map made poorer.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:nin:electricity-steel-chemicals-oil:steel}
+Steel output, in thousands of long tons, in 1880 and 1907: United States \num{1247} and \num{23363}; Germany 728 and \num{11873}; Britain \num{1375} and \num{6523}; the world \num{4205} and \num{50375}. (a) Compute each country's share of the world in both years. (b) By what factor did each grow? (c) ``British steel declined.'' In which sense is this true, and in which is it false? % ledger: nin:steel-output
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:nin:electricity-steel-chemicals-oil:voltage}
+A power of \num{10000}~watts is sent through a line of resistance 1~ohm. The current is the power divided by the voltage; the loss is the resistance multiplied by the square of the current. (a) Compute the current and the loss at 200~volts and at \num{2000}~volts. (b) What do the results mean for the place of power stations? (c) Why did Edison's system need so many of them?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:nin:electricity-steel-chemicals-oil:atkinson}
+Edward Atkinson, a cotton manufacturer and statistician of Boston, answered Crookes in December 1898: if London promised farmers a dollar a bushel, ``there are now fully one hundred thousand square miles of land \dots\ practically unoccupied in any branch of agriculture, which would be devoted to wheat''. He was also ``surprised that Sir William Crookes should attribute so little importance'' to the bacteria on the roots of beans and clover, which fix nitrogen.
+(a) On which two points does he disagree with Crookes? (b) What does he say about price that Crookes leaves out? (c) Who was nearer the truth about 1931, and who about the longer future? % ledger: nin:atkinson-words
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:nin:electricity-steel-chemicals-oil:indigo}
+Draw up a balance of the arrival of artificial indigo: who gained, who lost, in which country, how much and for how long? Which facts would you need that the chapter does not give? End with three sentences that a German, a British and an Indian newspaper could each print without error.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:nin:electricity-steel-chemicals-oil:science}
+``The first industrial revolution was made by craftsmen, the second by scientists.'' Discuss with at least two examples for and two against, from this chapter and \cref{ch:nin:britains-industrial-revolution}.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[From an idea to a business]\label{pb:nin:electricity-steel-chemicals-oil:documents}
+\textbf{Document 1.} Henry Bessemer, \work{An Autobiography}, written in the 1890s, on the licence he sold to the Dowlais Iron Works for \gbp{10000} in August 1856: ``the purchase of a licence to work the new process was simply a mercantile speculation in which the purchaser, who paid \gbp{10000} down, stood to save, during twelve years, \gbp{120000}, less \gbp{125} paid in farthings. The inventor, on the other hand, had the advantage of ready cash to cover the
+risks he himself had run in expending two years of labour, in bearing the costs of constructing apparatus, taking out patents, and making expensive experiments.'' (The licence was for \num{20000}~tons a year.) And two pages earlier: ``This sale of licenses for the whole term of the patents made the licensees firm supporters of the patents''. % ledger: nin:bessemer-licences, nin:bessemer-supporters
+
+\textbf{Document 2.} The same book, on the trials that followed: ``The ordinary pig iron used for bar-iron making was found to contain so much phosphorus as to render it wholly unfit for making iron by my process. This startling fact came on me suddenly, like a bolt from the blue \dots\ Day by day fresh reports of failures arrived; the cry was taken up in the press \dots'' % ledger: nin:bessemer-failure
+
+\textbf{Document 3.} William Perkin, speech in 1906, fifty years after his discovery: ``the difficulty in starting this new industry was that no one was willing to come forward with the requisite capital, because they were not ready to risk it on such a new and untried product as this dye. My father, however, although he had been disappointed at my becoming a chemist instead of an architect, nevertheless had so much confidence in my judgment that he very nobly risked most of
+the capital he had accumulated by a life of great industry.'' % ledger: nin:perkin
+
+\textbf{Document 4.} Carl Duisberg, a director of Bayer, speech in London at the same celebration, 1906: ``Although the Englishman is in general practical, he is wanting in that particular quality which we Germans are remarkable for --- i.e., not perseverance, but patience and the power of waiting for success. For all that the Englishman does he expects soon to be compensated in hard cash. In no field of technical work must one toil with such patience \dots\ as in the Coal-Tar
+Colour industry.'' On indigo he said that it took ``more than 15 years of continual labour'', and ``enormous sums of money''. % ledger: nin:duisberg-words
+
+\textbf{Document 5.} Natural and artificial indigo brought into Britain, in pounds sterling. % ledger: nin:indigo-britain
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+ & natural & artificial\\
+\midrule
+1899 & \num{986090} & ---\\
+1908 & \num{136882} & \num{134052}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{enumerate}
+\item What did the Dowlais company buy for its \gbp{10000}? There are 960~farthings in a pound. How much would one farthing a ton come to on \num{20000}~tons a year during twelve years? Compare with the \gbp{125} in the text.
+\item The normal royalty was ten shillings a ton (half a pound). Show how Bessemer reached \gbp{120000}.
+\item Why did he sell one cheap licence in each district, when a high price for all might have brought more?
+\item Did Dowlais make a good bargain? Use Document~2.
+\item Bessemer wrote as an old and rich man. Name one thing in Documents~1 and 2 that serves his good name, and one that does not.
+\item Which risk did Perkin's father take that Dowlais did not?
+\item Why would a bank refuse a loan in 1856 for mauve? Give the lender's reasons.
+\end{enumerate}
+Now use Documents~4 and 5.
+\begin{enumerate}[resume]
+\item Sum up Duisberg's explanation of the German lead. Is it about individuals, institutions or national character?
+\item Which other causes, given in the chapter, does he leave out in this passage?
+\item Test his claim about Englishmen with the story of Perkin's own family.
+\item To whom was he speaking, and on which occasion? How might this shape his words?
+\item By what factor did the value of natural indigo fall from 1899 to 1908? Total imports of indigo fell too. Does this mean that Britain dyed less blue cloth? Give another explanation.
+\item Compare how the money was found for steel, mauve and indigo.
+\item Plan an essay in three parts: ``What did it take to turn a discovery into an industry between 1856 and 1913?'' For each part give a title, two facts and one doubt.
+\end{enumerate}
+\end{problem}

@@ -1,0 +1,358 @@
+% Book 8B, main region AF, main theme E.
+% Outline: crops, mines, aid, debt and state farms; health gains
+\chapter{Africa's economies, 1960--1991}\label{ch:cwd:africas-economies-1960-1991}\chaptermark{Africa's economies}
+
+In 1960 an average Zambian produced nearly three times as much as an average Botswanan. In 1991 the average Botswanan produced more than four times as much as the average Zambian. The two countries are neighbours, both lived from a mine, and both had been under British rule. Between them lies the question of this chapter: why some African economies grew, most grew and then shrank, and many were poorer in 1991 than in 1973.
+% ledger: cwd:eco-gdp, cwd:eco-region
+
+\begin{recall}
+A \emph{cash crop} is grown for sale, often for export; Books 6 and 7 told how cocoa, cotton and groundnuts spread under colonial rule. The new states and their rulers were described in \cref{ch:cwd:independent-african-states}: armies, single parties, patronage, the wars of Nigeria and Ethiopia. The oil shocks of 1973 and 1979 belong to \cref{ch:cwd:oil-gulf}, debts in Latin America to \cref{ch:cwd:latin-americas-economies}. This chapter looks at the lands south of the Sahara.
+\end{recall}
+
+\begin{ommap}{Six economies compared in this chapter, about 1980, with the main exports of these and some other countries; approximate borders.}{exports from the country studies and reports cited in the chapter; borders from Cliopatria; Natural Earth}
+  \input{figdata/cold-war/22-africas-economies-1960-1991/out/africa1980.tex}
+  \region{-9.5}{3.0}{cocoa, coffee}
+  \region{0.2}{1.2}{cocoa, gold}
+  \region{8.0}{9.5}{oil}
+  \region{-12.0}{14.8}{groundnuts}
+  \region{23.0}{-2.0}{ZAIRE}
+  \place{27.4}{-11.6}{right}{copper}
+  \region{25.2}{-15.4}{ZAMBIA}
+  \region{37.8}{0.9}{KENYA}
+  \region{44.5}{-1.8}{coffee, tea}
+  \region{35.5}{-6.5}{sisal, coffee}
+  \place{25.4}{-21.3}{right}{Orapa: diamonds}
+  \place{0.05}{6.3}{right}{Akosombo}
+\end{ommap}
+% ledger: cwd:eco-ghcocoa, cwd:eco-ivory, cwd:eco-nigeria, cwd:eco-zambia, cwd:eco-zaire, cwd:eco-botswana, cwd:eco-ujamaa, cwd:eco-volta, cwd:eco-exports
+
+\begin{chronology}{African economies, 1960--1991}
+\event{1965}{Ghana's cocoa harvest reaches \num{566000} tons, the largest in the world}
+\event{1967}{the lake behind the Volta dam is full; diamonds are found at Orapa}
+\event{1969}{Zambia takes 51 per cent of its copper mines}
+\event{1973}{Tanzania makes the move to villages compulsory; end of the first Sahel drought in 1973--1974}
+\event{1974}{Zaire nationalises all businesses; oil has multiplied in price}
+\event{1975}{the price of copper has collapsed; Zambia's budget deficit is about 23 per cent of its production}
+\event{1980}{April: the Lagos Plan of Action}
+\event{1981}{the World Bank's report on Africa, called the Berg report}
+\event{1983}{April: Ghana's recovery programme begins; Nigeria expels foreign workers, about a million of them Ghanaians}
+\event{1986}{Nigeria adopts \omterm{def:cwd:africas-economies-1960-1991:adjustment}{structural adjustment}}
+\event{1988}{C\^ote d'Ivoire is the first cocoa producer in the world}
+\end{chronology}
+% ledger: cwd:eco-ghcocoa, cwd:eco-volta, cwd:eco-botswana, cwd:eco-zambia, cwd:eco-ujamaa, cwd:eco-shocks, cwd:eco-zaire, cwd:eco-lagos, cwd:eco-berg, cwd:eco-adjust, cwd:eco-nigeria, cwd:eco-ivory
+
+\section{A good start}
+
+\textbf{What there was in 1960.} There was one doctor for \num{50000} people. In 1958 fewer than \num{10000} Africans from south of the Sahara were studying at a university. In Kenya in 1964 foreigners still held 48 per cent of the posts that needed training, in Zambia 62 per cent. A child born in 1960 could expect to live about forty years.
+% ledger: cwd:eco-1960, cwd:eco-people
+
+There was also a base to build on. Ghana in 1957 was the first cocoa producer in the world. It had large reserves of money and hardly any inflation, and its income per person was about that of Mexico or South Korea.
+% ledger: cwd:eco-ghana57
+
+\textbf{Growth.} From 1960 to 1973 production per person rose in 41 of the 46 countries for which there are figures. The economist Thandika Mkandawire has pointed out that ten of the countries whose economies grew by 6 per cent a year or more between 1967 and 1980 were African. Kenya and C\^ote d'Ivoire did slightly better than Indonesia and Malaysia.
+% ledger: cwd:eco-region, cwd:eco-mkand
+
+\begin{omchart}{Production per person in six African countries, 1960--1991, in dollars of 2011.}{Maddison Project Database 2023}% after1991-ok: price base
+\begin{tikzpicture}
+\begin{axis}[omtime, height=0.46\linewidth, width=0.84\linewidth, xmin=1960, xmax=1997.5, ymin=0, ymax=6000, ylabel={dollars a year}, xtick={1960,1970,1980,1990}]
+\addplot[omMeth, very thick] table[x=year,y=BWA]{figdata/cold-war/22-africas-economies-1960-1991/out/gdp.csv};
+\addplot[omDef, thick] table[x=year,y=CIV]{figdata/cold-war/22-africas-economies-1960-1991/out/gdp.csv};
+\addplot[omProp, thick] table[x=year,y=GHA]{figdata/cold-war/22-africas-economies-1960-1991/out/gdp.csv};
+\addplot[omExo, thick, dashed] table[x=year,y=KEN]{figdata/cold-war/22-africas-economies-1960-1991/out/gdp.csv};
+\addplot[omThm, thick, densely dotted] table[x=year,y=ZMB]{figdata/cold-war/22-africas-economies-1960-1991/out/gdp.csv};
+\addplot[black!65, thick] table[x=year,y=COD]{figdata/cold-war/22-africas-economies-1960-1991/out/gdp.csv};
+\node[anchor=west, font=\footnotesize, text=omMeth] at (axis cs:1991.3,5550) {Botswana};
+\node[anchor=west, font=\footnotesize, text=omDef] at (axis cs:1991.3,2420) {C\^ote d'Ivoire};
+\node[anchor=west, font=\footnotesize, text=omExo] at (axis cs:1991.3,2040) {Kenya};
+\node[anchor=west, font=\footnotesize, text=omProp] at (axis cs:1991.3,1660) {Ghana};
+\node[anchor=west, font=\footnotesize, text=omThm] at (axis cs:1991.3,1220) {Zambia};
+\node[anchor=west, font=\footnotesize, text=black!65] at (axis cs:1991.3,700) {Zaire};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: cwd:eco-gdp
+
+\textbf{Schools.} Between 1960 and the late 1970s the share of children of the right age in primary school rose from 36 to 63 per cent, in secondary school from 3 to 13. No other part of the world, the World Bank wrote, had created schooling on so broad a scale in so short a time.
+% ledger: cwd:eco-1960
+
+\textbf{A dam and an idea.} Kwame Nkrumah wanted Ghana to live from more than cocoa. The state borrowed, with the cocoa to come as security, and built factories for goods that had been imported. The great work was the dam at Akosombo on the Volta. It cost less than planned and was finished early. The lake drowned 740 villages; some \num{80000} people had to leave, and 52 new towns were built for them. In the middle of the 1960s the price of cocoa fell steeply, while the state's debt had grown almost ten times in six years. When the officers overthrew Nkrumah in 1966 the treasury was nearly empty.
+% ledger: cwd:eco-volta, cwd:eco-ghana57
+
+\omphoto{book8/cwd-eco-akosombo.jpg}{0.45\linewidth}{The dam at Akosombo, Ghana, photographed in 2006.}{Phildawson, Wikimedia Commons; public domain}% after1991-ok: date of the photograph
+% ledger: cwd:eco-photos
+
+\section{Who paid the farmer?}
+
+Much of what African states sold abroad came from small farms. So the price paid at the village scale touched more families than any other price the government fixed.
+% ledger: cwd:eco-berg, cwd:eco-overval
+
+\begin{definition}[Marketing board]\label{def:cwd:africas-economies-1960-1991:board}
+A \emph{marketing board}\index{marketing board} is a public body that alone may buy a crop from the farmers and sell it abroad. It fixes the price for the farmer in advance.
+\end{definition}
+
+\textbf{A colonial invention.} Britain set up such boards in West Africa between 1947 and 1949, after wartime controls. They were to protect farmers from sudden falls of the price. Already in 1954 the economist Peter Bauer wrote that neither economics nor history supported this reason; he traced the boards to the interests of a merchants' association, wartime controls and the wishes of officials. The new states kept them. A board that buys low and sells high is a tax collector, and it needs no tax office.
+% ledger: cwd:eco-boards
+
+\textbf{Ghana.} Between 1963 and 1979 consumer prices in Ghana rose 22 times. The price of cocoa in the neighbouring countries rose 36 times. Ghana's farmers received 6 times more. They turned to other crops, above all food, and perhaps 15 per cent of the harvest was smuggled over the border. The harvest fell from \num{566000} tons in 1965 to \num{249000} in 1979, and Ghana's share of the world's cocoa from a third to a sixth.
+% ledger: cwd:eco-ghcocoa
+
+\textbf{C\^ote d'Ivoire.} Under F\'elix Houphou\"et-Boigny the state also fixed the farmer's price and took a profit. It invested much of this in roads, schooling and new crops. The cocoa grew on small family farms, mostly with hired workers from other African countries. The area under cocoa more than doubled between 1973 and 1983. In 1988 the country was the first producer in the world. It had also borrowed heavily. When coffee and cocoa prices fell after 1977, and again in 1987, the growth stopped. Production per person was \num{3253} dollars in 1980 and \num{2036} in 1991.
+% ledger: cwd:eco-ivory, cwd:eco-boards, cwd:eco-gdp
+
+\omrecon{images/book8/ai/cwd-africas-economies-1960-1991-cocoa-buying.jpg}{0.55\linewidth}{A cocoa buying post in southern Ghana in the 1960s: the clerk reads the scale, the farmer watches}
+
+\begin{definition}[Overvalued currency]\label{def:cwd:africas-economies-1960-1991:overvalued}
+A currency is \emph{overvalued}\index{overvalued currency} when the official rate gives fewer units of it for a dollar than people would pay freely. Imports become cheap for those who get dollars at the official rate, exporters receive too little, and a black market appears.
+\end{definition}
+
+\textbf{The price of money.} In the 1970s the money of 18 out of 19 African countries studied became dearer in this sense, because prices rose faster at home than abroad. The farmer lost, for each dollar's worth of cocoa was changed into fewer cedis than it was worth. The townsman with an import licence gained. Some economists advised Ghana to devalue, but devaluing was dangerous: Ghana's elected government did it at the end of 1971, and was overthrown within weeks.
+% ledger: cwd:eco-overval, cwd:afr-ghana
+
+\textbf{Kenya.} Colonial rules had long limited what African farmers could grow for sale, coffee above all. From the middle of the 1950s Britain lifted the limits on coffee and gave farmers titles to their land; after independence much land was redistributed to small farmers. From 1955 to 1972 farm production grew by 4 per cent a year, and small farms did most of it. New maize seed spread among them faster than it had spread among American farmers in the 1930s. Tea had been a plantation crop; by the middle of the 1970s small farmers grew a third of it. A survey of 1974 found that the smaller the farm, the more it produced on each hectare.
+% ledger: cwd:eco-kenya
+
+\textbf{Tanzania's villages.} Julius Nyerere wanted scattered farmers to live together, work some land in common and be within reach of a school, a clinic and clean water. He called it \emph{ujamaa}, familyhood. Few came by themselves. From 1973 the move was compulsory; in places officials burnt houses or tore off the roofs. By 1976 about eleven million people had been moved. Only about 5 per cent of the harvest came from common fields in 1979. Drought struck in the same years, so the effect of the move alone is hard to measure. In 1980 Tanzania sold 28 per cent less of its main export crops than in 1966.
+% ledger: cwd:eco-ujamaa
+
+\section{Food, rain and towns}
+
+\textbf{Food.} In the 1960s food production south of the Sahara grew by 2 per cent a year and the population by 2.5. In the 1970s it was 1.5 against 2.7. So there was a little less home-grown food for each person every year. The gap was filled from abroad: imports of wheat, rice and maize grew by 9 per cent a year. An \omterm{def:cwd:africas-economies-1960-1991:overvalued}{overvalued currency} made them cheap, which pleased the towns and took buyers from the farmers.
+% ledger: cwd:eco-food, cwd:eco-overval
+
+\textbf{Rain.} The 1950s and early 1960s had been unusually wet. From the late 1960s the rain failed year after year in the Sahel, the dry belt south of the desert, until 1973--1974, and harvests, herds and lives were lost; dry years returned from 1977. Several governments answered with large irrigated state farms, in Chad, Mali, Senegal and Sudan among others. These cost much and, by the World Bank's account, raised output less than small farms would have done. The Ethiopian famine of 1983--1985, in which drought and war came together, was told in \cref{ch:cwd:independent-african-states}.
+% ledger: cwd:eco-shocks, cwd:eco-food, cwd:afr-eth-fam84
+
+\textbf{Towns.} In 1960 three cities south of the Sahara had more than half a million inhabitants, in 1980 there were 28. Towns grew by 6 per cent a year, faster than on any other continent. People came for wages, schools and clinics. Cheap food for them was a matter of peace in the street: when Zambia's government removed subsidies on maize in December 1986, riots broke out in the copper towns. In 1987 it broke with the Monetary Fund and brought back price controls.
+% ledger: cwd:eco-towns, cwd:eco-riots
+
+\begin{method}[Comparing two growth rates]\label{met:cwd:africas-economies-1960-1991:rates}
+Food grows by 1.5 per cent a year, people by 2.7. Food per person then changes by about $1.5-2.7=-1.2$ per cent a year. After ten years it is $0.988^{10}\approx 0.89$ of what it was: 11 per cent less. Differences that look small in one year are large in ten. The same step turns the growth of a whole economy into growth per person.
+\end{method}
+% ledger: cwd:eco-food
+
+\section{Mines and oil}
+
+\begin{definition}[Terms of trade]\label{def:cwd:africas-economies-1960-1991:terms}
+The \emph{terms of trade}\index{terms of trade} of a country are the ratio of the prices of its exports to the prices of its imports. When they fall by a tenth, the country must sell more to buy the same goods.
+\end{definition}
+
+\textbf{Copper.} In 1960 the future Zambia exported more copper than any other country in the world. Copper brought more than half of the government's revenue. In 1969 the state took 51 per cent of the mines, and in 1974 their management; the companies were paid with borrowed money. The plan of the 1960s expected \num{800000} tonnes of copper a year by 1970. Output instead reached its peak in 1969 and was almost a third lower by 1979. In the middle of the 1970s the world price collapsed. Production in the whole economy fell by 25 per cent between 1974 and 1977. Kenneth Kaunda's government took this for a passing trouble, and so did the World Bank, which expected in 1975 that copper prices would recover within the decade. The government spent and borrowed as before, and paid subsidies to people in the towns. By 1978 the state employed three quarters of all wage earners. Several agreements with the International Monetary Fund broke down. In 1990 Zambia's foreign debt was more than twice its yearly income.
+% ledger: cwd:eco-zambia, cwd:eco-zmfall, cwd:eco-debt
+
+In Zaire Mobutu had taken over the copper company two years after his coup. In 1973--1974 foreign-owned firms, down to the shops and restaurants of Lebanese, Pakistanis and Indians, were taken from their owners. The new owners were not prepared to run them, and Mobutu had to ask foreign investors back. Production per person in 1991 was well below that of 1960.
+% ledger: cwd:eco-zaire, cwd:eco-zaire-theft, cwd:eco-gdp
+
+\textbf{Oil.} The price rises of 1973 and 1979 were a disaster for countries that bought oil and a flood of money for the few that sold it. Nigeria's economy grew by 12 per cent a year from 1970 to 1974. Government spending rose from 9 per cent of the national product in 1962 to 44 per cent in 1979. Farming shrank from two thirds of the product to less than a third. When oil fell in the 1980s, income per person fell by nearly 5 per cent a year, and more than two million foreign workers, many from Ghana, were ordered out in 1983 and 1985. Ghana's own elected government had done the same to its foreign traders and workers after 1969.
+% ledger: cwd:eco-nigeria, cwd:eco-ghana-aliens
+
+\textbf{Diamonds.} Botswana in 1966 had five kilometres of paved road, a handful of graduates and a drought that killed a third of the cattle; Britain paid half of the budget. Diamonds were found at Orapa a year later, and the mine opened in 1971. The government, led by Seretse Khama and later Quett Masire, became half-owner of the mines beside the company De Beers. It let spending grow slowly, put money aside for bad years, and did not let its currency become too dear. Production per person rose tenfold in thirty years. In 1990 its debt was 15 per cent of the yearly income, while C\^ote d'Ivoire's was 187.
+% ledger: cwd:eco-botswana, cwd:eco-gdp, cwd:eco-debt
+
+\omphoto{book8/cwd-eco-orapa.jpg}{0.38\linewidth}{Diamond mines around Orapa in Botswana, in false colours, seen by an instrument on a satellite. The four angular patches with dark centres are mines and their waste heaps; the first opened in 1971.}{NASA, ASTER; Wikimedia Commons; public domain}
+% ledger: cwd:eco-photos
+
+\section{Debt and adjustment}
+
+\begin{omchart}{Foreign debt, per cent of the yearly national income, 1970--1991.}{World Bank, World Development Indicators}
+\begin{tikzpicture}
+\begin{axis}[omtime, height=0.42\linewidth, width=0.84\linewidth, xmin=1970, xmax=1995.5, ymin=0, ymax=430, ylabel={per cent}, xtick={1970,1975,1980,1985,1990}]
+\addplot[omThm, thick, densely dotted] table[x=year,y=ZMB]{figdata/cold-war/22-africas-economies-1960-1991/out/debt.csv};
+\addplot[omDef, thick] table[x=year,y=CIV]{figdata/cold-war/22-africas-economies-1960-1991/out/debt.csv};
+\addplot[black!65, thick] table[x=year,y=COD]{figdata/cold-war/22-africas-economies-1960-1991/out/debt.csv};
+\addplot[omProp, thick] table[x=year,y=GHA]{figdata/cold-war/22-africas-economies-1960-1991/out/debt.csv};
+\addplot[omMeth, very thick] table[x=year,y=BWA]{figdata/cold-war/22-africas-economies-1960-1991/out/debt.csv};
+\node[anchor=west, font=\footnotesize, text=omThm] at (axis cs:1991.2,232) {Zambia};
+\node[anchor=west, font=\footnotesize, text=omDef] at (axis cs:1991.2,199) {C\^ote d'Ivoire};
+\node[anchor=west, font=\footnotesize, text=black!65] at (axis cs:1991.2,141) {Zaire};
+\node[anchor=west, font=\footnotesize, text=omProp] at (axis cs:1991.2,68) {Ghana};
+\node[anchor=west, font=\footnotesize, text=omMeth] at (axis cs:1991.2,15) {Botswana};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: cwd:eco-debt
+
+\begin{definition}[Debt service]\label{def:cwd:africas-economies-1960-1991:service}
+\emph{Debt service}\index{debt service} is what a borrower pays in a year: the interest and the part of the loan that falls due. For a country it is compared with the exports, which bring in the foreign money to pay it.
+\end{definition}
+
+In the 1970s loans and aid to Africa grew fast. Then oil became dear a second time and the prices of raw materials fell. In 1990 \omterm{def:cwd:africas-economies-1960-1991:service}{debt service} took 35 per cent of the exports of C\^ote d'Ivoire and Kenya and 39 per cent of Ghana's. More than nine tenths of what Ghana's state owed was then owed to governments and public bodies, and these set conditions.
+% ledger: cwd:eco-debt, cwd:eco-shocks, cwd:eco-adjust
+
+\begin{definition}[Structural adjustment]\label{def:cwd:africas-economies-1960-1991:adjustment}
+\emph{Structural adjustment}\index{structural adjustment} is a programme of reforms that a government accepts in return for new loans from the International Monetary Fund and the World Bank: a lower exchange rate, higher prices for farmers, fewer controls and subsidies, a smaller deficit, the sale of state firms.
+\end{definition}
+
+\textbf{Ghana turns round.} By 1981 the lowest legal wage bought about a fifth of what it had in 1975. In 1983 came the third year of the worst drought of the century, and about a million Ghanaians expelled from Nigeria. In April of that year the government of Jerry Rawlings, a soldier whose movement had begun as a socialist one, accepted a programme with the Fund and the Bank. The cedi was devalued again and again, the price paid for cocoa was raised, subsidies were cut and state employees dismissed. The economy grew by about 5 per cent a year from 1984 to 1989; inflation, 123 per cent at its height, averaged almost 30 per cent in the next six years.
+% ledger: cwd:eco-adjust, cwd:eco-green
+
+\textbf{What did it?} The figures look like proof that the programme worked. The economist Reginald Green, who studied the case in 1987, agreed that the old exchange rate and the low cocoa price had done great harm. But he and others added three things. Better rains returned in 1984 and would have brought some recovery under any policy. Large aid flowed in, and nobody can separate its effect from that of the reforms. And the cost was not shared evenly: people lost jobs, fees for schools and clinics rose, and in 1988 a special programme had to be set up for those who suffered. The foreign debt grew to more than 4 thousand million dollars by 1991.
+% ledger: cwd:eco-adjust, cwd:eco-green
+
+\section{Longer lives}
+
+\textbf{More people, living longer.} In spite of all this Africans lived longer. Life expectancy south of the Sahara rose from 41 years in 1960 to 50 in 1991, while the population grew from 228 to 535 million. In Botswana 168 of \num{1000} children had died before the age of five in 1960; in 1990 it was 52. In Ghana the number fell from 209 to 128, right through the worst years of its economy.
+% ledger: cwd:eco-people, cwd:eco-child
+
+\begin{omchart}{Deaths before the age of five, per \num{1000} children born, 1960--1991.}{World Bank, World Development Indicators}
+\begin{tikzpicture}
+\begin{axis}[omtime, height=0.38\linewidth, width=0.84\linewidth, xmin=1960, xmax=1997.5, ymin=0, ymax=340, ylabel={deaths per 1,000}, xtick={1960,1970,1980,1990}]
+\addplot[omDef, thick] table[x=year,y=CIV]{figdata/cold-war/22-africas-economies-1960-1991/out/child.csv};
+\addplot[omThm, thick, densely dotted] table[x=year,y=ZMB]{figdata/cold-war/22-africas-economies-1960-1991/out/child.csv};
+\addplot[omProp, thick] table[x=year,y=GHA]{figdata/cold-war/22-africas-economies-1960-1991/out/child.csv};
+\addplot[omMeth, very thick] table[x=year,y=BWA]{figdata/cold-war/22-africas-economies-1960-1991/out/child.csv};
+\node[anchor=west, font=\footnotesize, text=omThm] at (axis cs:1991.3,187) {Zambia};
+\node[anchor=west, font=\footnotesize, text=omDef] at (axis cs:1991.3,155) {C\^ote d'Ivoire};
+\node[anchor=west, font=\footnotesize, text=omProp] at (axis cs:1991.3,122) {Ghana};
+\node[anchor=west, font=\footnotesize, text=omMeth] at (axis cs:1991.3,53) {Botswana};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: cwd:eco-child
+
+\textbf{And then not everywhere.} In Zambia the deaths of small children had fallen until 1980 and rose again afterwards. The number of pupils in primary school for each 100 children of the right age reached 76 in the region in 1985 and was down to 71 in 1990. A new disease, AIDS, was spreading: by 1990 about 9 per cent of adults in Zambia and nearly 8 per cent in Botswana carried the virus. Life expectancy in Zambia fell from 56 years in 1975 to 47 in 1991. Vaccination and other health campaigns are treated in \cref{ch:cwd:medicine-1945}.
+% ledger: cwd:eco-child, cwd:eco-people
+
+\begin{beforeafter}
+\textbf{Two neighbours.} 1960: a Zambian produced \num{1530} dollars a year, a Botswanan 564. 1991: \num{1280} and \num{5616}. In both countries deaths of small children fell until 1980; then they went on falling in one, and rose in the other.
+\end{beforeafter}
+% ledger: cwd:eco-gdp, cwd:eco-child
+
+\section{How do we know?}
+
+\begin{measure}[Production per person where most is not sold]
+To compute it, a statistical office adds up all that is produced and divides by the population. In a country of small farmers much food is eaten by the family that grew it, part of the export crop crosses the border unseen, and even the number of people may be disputed, as in Nigeria after the census of 1973. The office must then estimate.
+% ledger: cwd:eco-numbers, cwd:eco-ghcocoa, cwd:afr-nig-after
+
+The economic historian Morten Jerven visited such offices and found that the accounts of most countries needed serious revision. For this chapter it follows that large differences, such as Botswana's ten times, can be trusted; a difference of a few per cent between two countries or years cannot.
+% ledger: cwd:eco-numbers, cwd:eco-gdp
+\end{measure}
+
+\begin{source}{The price at the scale: a report of 1981}{World Bank, \emph{Accelerated Development in Sub-Saharan Africa}, on Ghana, 1963--1979. The economist Elliot Berg led the work.}
+% rights: two sentences of a report under copyright
+``The main reason for this disastrous decline is the heavy `tax' imposed on farmers by Government through the Cocoa Marketing Board's price policies. [\dots] In contrast, Ghana's farmers received only 6 times more for their cocoa.''
+\end{source}
+% ledger: cwd:eco-ghcocoa, cwd:eco-berg
+
+\textbf{Reading it closely.} \emph{Who speaks?} A bank that lends to governments and wants its loans repaid. Its report was written by a group of its own staff, led by Berg. \emph{Is the number good?} The report sets three series side by side for the same years: consumer prices (22 times), cocoa over the border (36 times), cocoa at home (6 times). The comparison with the neighbours is the strong point, because they sold in the same world market. \emph{What does ``tax'' in quotation marks mean?} No law called it a tax; the farmer paid it without being told. \emph{What does it leave out?} These sentences do not say what the government did with the money, or what else it could have taxed. \emph{Do others agree?} Green, who doubted that the programme of 1983 explained the recovery, also put the \omterm{def:cwd:africas-economies-1960-1991:overvalued}{overvalued} cedi and the taxation of cocoa first among the causes of Ghana's fall.
+% ledger: cwd:eco-ghcocoa, cwd:eco-berg, cwd:eco-green
+
+\begin{debate}[Why did growth stop after 1973?]
+\textbf{Policies.} The Berg report put them first: controls on trade and money, a crowd of state firms, too little paid to farmers. Evidence: Ghana and C\^ote d'Ivoire grew the same crop on the same coast, and one harvest halved while the other passed it; two thirds of the countries sold a smaller volume in the 1970s, whatever the price. Objection: the Ivorian state fixed prices and took a profit too, and its long growth ended when world prices fell.
+% ledger: cwd:eco-berg, cwd:eco-ghcocoa, cwd:eco-shocks, cwd:eco-ivory
+
+\textbf{World prices.} The heads of state who met in Lagos in 1980 saw their countries as victims of a system made by others. Evidence: the mining countries' \omterm{def:cwd:africas-economies-1960-1991:terms}{terms of trade} fell by 7 per cent a year in the 1970s; dear oil took nearly a quarter of the earnings from exports. Objection: outside the mining countries the \omterm{def:cwd:africas-economies-1960-1991:terms}{terms of trade} rose on average from 1970 to 1979; Botswana too lived from one mineral.
+% ledger: cwd:eco-lagos, cwd:eco-shocks, cwd:eco-botswana
+
+\textbf{War and rulers.} Of the fourteen countries poorer in 1991 than in 1960, several had been at war within their borders, such as Angola, Mozambique and Uganda; and \cref{ch:cwd:independent-african-states} told how often soldiers overthrew governments and how rulers paid for loyalty. American diplomats estimate that Mobutu alone took between 4 and 15 thousand million dollars from his country. Objection: Zambia is among the fourteen too, and Kenneth Kaunda governed it from independence in 1964 to 1991.
+% ledger: cwd:eco-zaire-theft
+% ledger: cwd:eco-region, cwd:angola, cwd:eaf-moz, cwd:afr-uga, cwd:afr-coups, cwd:eco-kaunda
+
+\textbf{Institutions and inheritance.} Daron Acemoglu, Simon Johnson and James Robinson explain Botswana by secure property, by older assemblies that limited the chiefs, and by a colonial power that hardly touched them. The Lagos Plan, and in part the Berg report, point to what colonial rule had left: few trained people, foreign firms, dependence on one or two exports. Objection: such things change slowly, while growth stopped suddenly. And the economist Guy Mhone called Botswana itself an enclave: diamonds and beef for export, while about half of the rural households had no cattle.
+% ledger: cwd:eco-bw-debate, cwd:eco-1960, cwd:eco-lagos
+
+\textbf{Climate and numbers of people.} Rain failed in the Sahel around 1970, and in Ghana and Ethiopia, among others, in the early 1980s; the population more than doubled in thirty years. Objection: Kenya's population tripled and Botswana's grew by 160 per cent, and both grew richer per person.
+% ledger: cwd:eco-shocks, cwd:eco-people, cwd:afr-eth-fam84, cwd:eco-green, cwd:eco-gdp, cwd:eco-pop2
+
+\textbf{Open.} Most economists use several of these causes. They still disagree about the weights, and above all about whether adjustment shortened the crisis or lengthened it.
+% ledger: cwd:eco-berg, cwd:eco-mkand
+\end{debate}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:cwd:africas-economies-1960-1991:order}
+Put in order and give the year: Ghana's agreement with the Fund and the Bank; Zambia's purchase of the copper mines; the Lagos Plan; the opening of the Orapa mine; Tanzania's order to move to villages; C\^ote d'Ivoire first in cocoa.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:cwd:africas-economies-1960-1991:chart}
+Read the chart of production per person. (a) Which country was the richest of the six in 1960, which in 1991? (b) In which country is the peak about 1980? (c) Which two countries were richer in 1991 than in 1973?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:cwd:africas-economies-1960-1991:terms}
+Explain with one example each: \omterm{def:cwd:africas-economies-1960-1991:board}{marketing board}; \omterm{def:cwd:africas-economies-1960-1991:overvalued}{overvalued currency}; \omterm{def:cwd:africas-economies-1960-1991:terms}{terms of trade}; \omterm{def:cwd:africas-economies-1960-1991:service}{debt service}; \omterm{def:cwd:africas-economies-1960-1991:adjustment}{structural adjustment}.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:cwd:africas-economies-1960-1991:farmer}
+Between 1963 and 1979 the price paid to a cocoa farmer in Ghana was multiplied by 6, consumer prices by 22, the price over the border by 36. (a) By what factor did the buying power of a sack of cocoa change? (b) Suppose the two prices of cocoa were equal in 1963. How much more did a smuggler receive in 1979? (c) Who gained from the low price, and who lost?
+\end{exercise}
+% ledger: cwd:eco-ghcocoa
+
+\begin{exercise}[$\star\star$]\label{exo:cwd:africas-economies-1960-1991:growth}
+(a) Work out by what factor production per person changed from 1960 to 1991 in Botswana, Kenya, Zambia and Zaire. (b) What yearly rate of growth does Botswana's factor mean? (c) The population of the region grew from 228 to 535 million. By how much did total production have to grow for nobody to become poorer?
+\end{exercise}
+% ledger: cwd:eco-gdp, cwd:eco-people
+
+\begin{exercise}[$\star\star$]\label{exo:cwd:africas-economies-1960-1991:mines}
+Compare Zambia and Botswana in a table: product, the state's part in the mine, use of the money, debt in 1990, result. Name one difference that the governments did not choose.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:cwd:africas-economies-1960-1991:ghana}
+``\omterm{def:cwd:africas-economies-1960-1991:adjustment}{Structural adjustment} saved Ghana.'' Collect the evidence for and against in the chapter. What comparison would you need to make to decide?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:cwd:africas-economies-1960-1991:lives}
+In Ghana incomes fell and children lived longer. Give two possible explanations. Then explain with Zambia why the two lines can also move together.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Two diagnoses, 1980 and 1981]\label{pb:cwd:africas-economies-1960-1991:lagos}
+Within two years two large reports explained Africa's crisis. African heads of state signed one, the World Bank printed the other. Older voices and figures help to judge them.
+
+\begin{source}{Document A. In the House of Commons, 11 December 1956}{A member speaks in the debate on independence for the Gold Coast, soon Ghana.}
+% rights: Parliament's record, Open Parliament Licence
+``The country has a fragile economy, mainly dependent upon its cocoa crop. The trend in world prices of cocoa were unfavourable to the Gold Coast in 1955 [\dots]. This fact is bound to prove one of the most worrying features of the situation.''
+\end{source}
+% ledger: cwd:eco-commons56
+
+\begin{source}{Document B. Neo-Colonialism, 1965}{Kwame Nkrumah, president of Ghana.}
+% rights: two sentences of a book
+``The essence of neo-colonialism is that the State which is subject to it is, in theory, independent and has all the outward trappings of international sovereignty. In reality its economic system and thus its political policy is directed from outside.''
+\end{source}
+% ledger: cwd:eco-nkrumah
+
+\begin{source}{Document C. The Lagos Plan of Action, April 1980}{Heads of State and Government of the Organization of African Unity.}
+% rights: short extracts of an official document
+``The effect of unfulfilled promises of global development strategies has been more sharply felt in Africa than in the other continents of the world. [\dots] Africa was directly exploited during the colonial period and for the past two decades; this exploitation has been carried out through neo-colonialist external forces which seek to influence the economic policies and directions of African States. [\dots] We resolved to adopt a far-reaching regional approach based primarily on collective self-reliance.''
+\end{source}
+% ledger: cwd:eco-lagos
+
+\begin{source}{Document D. The Berg report, 1981}{World Bank. The ``internal structural problems'' it names are few trained people, the disorder of the first years, climate and a growing population.}
+% rights: one sentence of a report under copyright
+``The internal `structural' problems and the external factors impeding African economic growth have been exacerbated by domestic policy inadequacies, of which three are critical.'' (They are: trade and exchange-rate policy; too little attention to what administrations can do; a bias against agriculture.)
+\end{source}
+% ledger: cwd:eco-berg
+
+\begin{source}{Document E. Prices and volumes, 1970--1979}{Changes per cent a year; from the Berg report, after the United Nations Conference on Trade and Development.}
+% rights: figures
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+African countries that mainly export & \omterm{def:cwd:africas-economies-1960-1991:terms}{Terms of trade} & Volume of exports \\
+\midrule
+oil & $+14.7$ & $-2.0$ \\
+minerals & $-7.1$ & $-0.7$ \\
+other raw products & $+2.9$ & $-2.1$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{source}
+% ledger: cwd:eco-shocks
+
+\begin{enumerate}
+\item Who speaks in each document, and to whom?
+\item What danger does document A see for the new state? Which events of the 1960s showed that it was right?
+\item Put Nkrumah's definition into your own words. How could one test whether a state is ``directed from outside''?
+\item In document C, who is responsible for the crisis? Underline the words that show it.
+\item What remedy does document C propose? Name one obstacle to it that the chapter shows.
+\item According to document D, how many kinds of cause are there? Which one does it want to change, and why that one?
+\item In document E, which group of countries can blame world prices? Which group cannot?
+\item All three groups sold a smaller volume each year. Give one explanation that fits document C and one that fits document D.
+\item Give an example from the chapter for each of the three critical policies of document D.
+\item The heads of state who signed document C ruled the countries that document D criticises. How may this have shaped each text? Ask the same question about the authors of document D.
+\item Document D asked for aid to be doubled in real terms. Does this surprise you after its diagnosis? Explain the logic.
+\item Which facts about Botswana support document D? Which fact would a defender of document C name?
+\item Name one point on which documents A, C and D agree.
+\item What happened after 1981: which of the two plans was carried out, and why that one? Think of debt.
+\item Write the plan of an essay: ``Why were many African countries poorer in 1991 than in 1973?'' Use at least three documents and three countries, and give each explanation its best evidence and its strongest objection.
+\end{enumerate}
+\end{problem}

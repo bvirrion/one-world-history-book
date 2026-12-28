@@ -1,0 +1,194 @@
+% Book 1A, main region W, main theme E.
+% Outline: bread, rice, maize; salt and ice; the market
+\chapter{Food from field to table}\label{ch:g1:food-field-table}
+
+Take one grain of wheat. It is smaller than your little fingernail. You can eat it. Then it is gone, and you are still hungry. Or you can put it into the earth, and wait.
+
+Rain falls on it. A green point comes up. In summer a tall stalk stands there, and at its top are many grains. That is how a farmer thinks: do not eat everything today. Keep some for the earth.
+
+This chapter follows food from the field to the table, a long time ago and in many lands.
+
+\section{One seed, many seeds}
+
+How many grains come from one? In England, about 750~years ago, somebody wrote down what a farmer could hope for. From one grain of wheat came five. That was a \omterm{def:g1:food-field-table:harvest}{harvest} as it should be. In a bad year it was less. % ledger: med:husbandry-yields
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\small, >=Stealth,
+  pics/grain/.style args={#1}{code={\fill[#1] (0,0) ellipse[x radius=0.17, y radius=0.3]; \draw[black!50] (0,-0.26) -- (0,0.26);}}]
+  \pic at (0,0) {grain=omProp!70}; \node[below, align=center] at (0,-0.5) {one grain\\in the earth};
+  \draw[->, very thick, omMeth] (0.7,0) -- (3.0,0) node[midway, above, align=center] {spring\\and summer};
+  \foreach \i in {0,...,4} \pic at (3.8+\i*0.65,0) {grain=omProp!70};
+  \node[below, align=center] at (5.1,-0.5) {five grains\\in the harvest};
+  \draw[->, thick, omDef] (7.0,0.2) -- (8.7,0.95); \draw[->, thick, omDef] (7.0,-0.2) -- (8.7,-0.95);
+  \foreach \i in {0,...,3} \pic at (9.3+\i*0.65,1.05) {grain=omProp!70}; \node[right] at (11.7,1.05) {to eat and to sell};
+  \pic at (9.3,-1.05) {grain=omMeth!80}; \node[right] at (9.8,-1.05) {back into the earth next year};
+\end{tikzpicture}
+\par\smallskip{\small Five for one. One grain out of five was not for the kitchen. It was the seed for next year.}
+\end{omfigure}
+% ledger: med:husbandry-yields
+
+\begin{definition}[Harvest]\label{def:g1:food-field-table:harvest}
+The \emph{harvest}\index{harvest} is the work of bringing in what has grown, and also the food that is brought in.
+\end{definition}
+
+First the ground must be opened. A farmer walked behind a plough, and an ox or a horse pulled it. Then the seed was thrown out by hand, left and right, while walking. Birds came to steal it, and children ran and shouted to chase them away. Then came months of waiting.
+
+At \omterm{def:g1:food-field-table:harvest}{harvest} time everybody worked, from the first light to the last. The stalks were cut with a sickle, a small curved knife. Then the grains had to come out of the ears. That was done with sticks. It is called threshing.
+
+\omphoto{images/book1/g1-food-field-table-thresh.jpg}{0.6\linewidth}{Two men thresh a bundle of corn, painted in England about 1330. Each has two sticks joined together, so that the front one swings.}{British Library, Add. MS 42130 (Luttrell Psalter); Wikimedia Commons, CC0.}
+% ledger: g1:luttrell-thresh
+
+\section{Different lands, different plants}
+
+Wheat makes bread. But not every land has wheat. People in different parts of the world found different wild plants and began to sow them, thousands of years ago.
+
+\begin{ommap}{Five food plants and the lands where people grew them very early. The coloured areas are approximate.}{Natural Earth; Larson and others (2014), Fuller and others (2014)}
+  \input{figdata/grade-1/04-food-field-table/out/plants.tex}
+  \node[font=\small\bfseries, fill=white, fill opacity=0.85, text opacity=1, inner sep=1.5pt] at (24,46) {wheat};
+  \node[font=\small\bfseries, fill=white, fill opacity=0.85, text opacity=1, inner sep=1.5pt] at (112,48) {millet};
+  \node[font=\small\bfseries, fill=white, fill opacity=0.85, text opacity=1, inner sep=1.5pt] at (116,20) {rice};
+  \node[font=\small\bfseries, fill=white, fill opacity=0.85, text opacity=1, inner sep=1.5pt] at (-112,10) {maize};
+  \node[font=\small\bfseries, fill=white, fill opacity=0.85, text opacity=1, inner sep=1.5pt] at (-97,-13) {potato};
+\end{ommap}
+% ledger: anc:centres, anc:dhra, anc:millet, anc:rice, anc:mexico, anc:andes, anc:potato
+
+Rice is a grass that likes wet feet. In China, farmers built low walls of earth around their fields, to keep the water in. They planted the small green rice plants one by one, bent over, up to their ankles in mud. % ledger: anc:rice, g1:rice-field
+
+Maize grew in Mexico. Potatoes grew high up in the mountains of South America. For thousands of years nobody in Europe, Africa or Asia had ever seen a potato, a tomato or an ear of maize. After Columbus ships carried them over the sea. The first book in Europe that speaks of the tomato is from 1544.
+So the cooks of old Rome had no tomatoes at all. % ledger: anc:mexico, anc:potato, emo:tomato
+
+\omphoto{images/book5/emo-columbian-exchange-maize.jpg}{0.62\linewidth}{Maize in a book about plants by a German scholar, printed in Basel in 1542. He had heard that it came from Asia, and called it Turkish corn. In truth it came from America.}{Wellcome Collection; Wikimedia Commons, CC BY 4.0.}
+% ledger: emo:maize, emo:pri-fuchs
+
+\section{Keeping food for winter}
+
+The \omterm{def:g1:food-field-table:harvest}{harvest} comes in a few weeks. But people want to eat all year. So the food must be kept. Damp makes it rot, and mice eat it.
+
+\begin{definition}[Granary]\label{def:g1:food-field-table:granary}
+A \emph{granary}\index{granary} is a building in which grain is kept dry and safe.
+\end{definition}
+
+People built granaries even before they were farmers. Near the Dead Sea there are some that are more than \num{11000}~years old. Their floors stand on stones, so that air goes under them and mice stay out. They held wild barley. % ledger: anc:dhra
+
+\omphoto{images/book3/anc-old-middle-kingdom-egypt-granary.jpg}{0.52\linewidth}{A toy-sized \omterm{def:g1:food-field-table:granary}{granary} of painted wood from Egypt, about \num{4000}~years old. Men carry sacks to the bins. Next door sit the writers, who count. It lay in a rich man's grave, and there is still real grain in it.}{The Metropolitan Museum of Art, CC0.}
+% ledger: anc:meketre
+
+What about meat, fish and vegetables? They spoil in a few days when it is warm. People found several ways to stop that.
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\small]
+  \foreach \i/\n/\t/\c in {0/Dry it/{fruit, fish, peas,\\meat in thin strips}/ocYellow!45, 1/Salt it/{fish and meat\\in barrels}/ocBlue!15, 2/Smoke it/{ham and fish\\over a slow fire}/black!12, 3/Cool it/{in a cellar,\\with ice from a lake}/ocBlue!35} {
+    \draw[fill=\c, rounded corners=4pt, draw=black!45] (\i*3.7,0) rectangle ++(3.5,1.9);
+    \node[font=\normalsize\bfseries] at (\i*3.7+1.75,1.5) {\n};
+    \node[align=center] at (\i*3.7+1.75,0.65) {\t};}
+\end{tikzpicture}
+\par\smallskip{\small Four old ways to keep food. All four are still used.}
+\end{omfigure}
+
+In 1600 about 800~Dutch ships went out to catch herring, a small silver fish. The men cut the fish open and packed them in barrels with salt while they were still at sea. Such a fish could be eaten far away, months later. % ledger: emo:nl-herring
+
+High in the mountains of South America people had another trick. They let potatoes freeze in the cold night and dry in the sun. In the end the potatoes were small, hard and light, and they kept until the next \omterm{def:g1:food-field-table:harvest}{harvest}. % ledger: med:in-chuno, g1:chuno-how
+
+A cold cupboard in the kitchen is new. Before there were electric ones, a man came with a cart and brought blocks of ice. In 1934 American shops sold more than a million electric refrigerators in one year. % ledger: war:appliances-1935
+
+\omphoto{images/book1/g1-food-field-table-ice.jpg}{0.6\linewidth}{Barrels and ice in the harbour of Philadelphia in the United States, about 1935. Find the shed where ice was sold.}{Library Company of Philadelphia; Wikimedia Commons, no known copyright restrictions.}
+% ledger: g1:ice-photo
+
+\section{Grinding and baking}
+
+You cannot make bread from whole grains. They must be crushed.
+
+\begin{definition}[Flour]\label{def:g1:food-field-table:flour}
+\emph{Flour}\index{flour} is grain that has been ground to a powder.
+\end{definition}
+
+For thousands of years people knelt on the floor and rubbed the grain between two stones. It took hours every day, and it made the back and the knees ache. Then somebody put a wheel into a river. The water turned the wheel, and the wheel turned the millstone. In 1086 there were more than
+\num{6000} mills in England. % ledger: med:domesday-mills
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\small, >=Stealth, box/.style={draw=black!50, rounded corners=3pt, minimum height=1.0cm, minimum width=1.95cm, align=center}]
+  \foreach \i/\t/\c in {0/{field:\\sow, reap}/omMeth!30, 1/{barn:\\thresh}/ocYellow!50, 2/{granary:\\keep}/omProp!25, 3/{mill:\\grind}/ocBlue!25, 4/{trough:\\knead}/omProp!15, 5/{oven:\\bake}/ocRed!25} \node[box, fill=\c] (b\i) at (\i*2.6,0) {\t};
+  \foreach \a/\b in {0/1,1/2,2/3,3/4,4/5} \draw[->, very thick, omDef] (b\a) -- (b\b);
+\end{tikzpicture}
+\par\smallskip{\small The way of a loaf of bread. When one step fails, there is no bread.}
+\end{omfigure}
+
+Bread is older than farming. In Jordan people baked thin flat bread from wild grain and left the crumbs in the fireplace. The crumbs are more than \num{14000}~years old. % ledger: anc:bread
+
+\section{At the market}
+
+Few families make everything they need. One has too many eggs, another has too many pots. So they meet at a market. Some swap. Most pay with coins, with salt, or with something else that everybody wants.
+
+In the great cities of old China there were markets at night, with lamps and cooks. In the city of Kaifeng, nine hundred years ago, the night market closed very late. A few hours later, before the Sun was up, the stalls opened again. % ledger: med:kaifeng-night
+
+\omphoto{images/book1/g1-food-field-table-rice.jpg}{0.36\linewidth}{A man sells rice in a market in Delhi in India. He weighs it on a balance. This is an old painting.}{Wellcome Collection; Wikimedia Commons, CC BY 4.0.}
+% ledger: g1:rice-seller
+
+\section{When the harvest failed}
+
+Too much rain, no rain, a plant disease, a war: any of these could spoil the \omterm{def:g1:food-field-table:harvest}{harvest}. If there was nothing in the \omterm{def:g1:food-field-table:granary}{granary}, people were hungry. Many books tell of such years, in every part of the world.
+
+In Ireland about three million people lived mostly on potatoes. In 1845 a new disease came, and the potatoes turned black and rotted in the ground. It came back the next year, and again later. Within six years about one million people died, most of them from illnesses that strike people who are weak
+from hunger. About a million more left the country on ships. The government and many private people sent food, but it was too little and it often came too late. In the summer of 1847 soup kitchens fed three million people a day. In September they were closed. % ledger: nin:irish-potato, nin:irish-crop, nin:irish-dead, nin:irish-soup, nin:irish-grain, nin:irish-causes
+
+Later, ships and trains could bring grain quickly from places where the \omterm{def:g1:food-field-table:harvest}{harvest} had been good.
+
+\begin{chronology}{Food, a long time ago and not so long ago}
+  \event{\num{14000} years ago}{People in Jordan have been baking flat bread from wild grain.}
+  \event{\num{11000} years ago}{There are granaries near the Dead Sea.}
+  \event{2200 years ago}{Cato writes down how to bake bread.}
+  \event{1544}{A book in Europe speaks of the tomato.}
+  \event{1845}{The potatoes rot in Ireland.}
+  \event{1934}{American shops sell more than a million refrigerators.}
+\end{chronology}
+% ledger: anc:bread, anc:dhra, g1:cato-bread, emo:tomato, nin:irish-crop, war:appliances-1935
+
+\section{How do we know?}
+
+Cato was a Roman who owned farms. About \num{2200}~years ago he wrote a book to tell other owners what to do. He tells how to plant olives, how to look after oxen, and how to buy a mill. In the middle he tells how to make bread. % ledger: g1:cato-bread
+
+\begin{source}{Bread in a Roman farmhouse}{Cato, \work{On Farming}, chapter 74, written about 2200 years ago, \omourtranslation}
+% rights: public domain (ancient text); translated for this book from the Latin
+``Make kneaded bread like this. Wash your hands and the bowl well. Put \omterm{def:g1:food-field-table:flour}{flour} into the bowl, add water little by little, and knead it thoroughly. When you have kneaded it well, shape it and bake it under a clay cover.''
+\end{source}
+% ledger: g1:cato-bread
+
+\omrecon{images/book1/ai/g1-food-field-table-bread.jpg}{0.74\linewidth}{baking bread on a Roman farm, about \num{2200}~years ago. The dough lies on the hot hearth, and a clay cover goes over it, with glowing coals on top.}
+
+Look at what Cato says, and at what he does not say. He says: wash your hands. That has not changed. He does not say how much \omterm{def:g1:food-field-table:flour}{flour}, or how long the bread must bake. He does not name salt either. Perhaps everybody knew. Perhaps he forgot. Someone who wants to bake Cato's bread today has to try, with a grown-up.
+
+There is one more thing. Cato writes ``wash your hands''. Whose hands? On his farm the work was done by slaves. They were people who belonged to him by law, and could be sold. He does not tell us their names. % ledger: g1:cato-bread, anc:cato-old
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:g1:food-field-table:order}
+Put the way of bread in order: bake, sow, grind, knead, reap, thresh.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g1:food-field-table:map}
+Look at the map. Which plant grew first in Mexico? Which two plants grew in China? Which one comes from the mountains of South America?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g1:food-field-table:granary}
+Why did the floor of a \omterm{def:g1:food-field-table:granary}{granary} stand on stones? Give two reasons.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g1:food-field-table:keep}
+Name four ways to keep food that does not come fresh from the field. Find one food in your kitchen for two of them.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g1:food-field-table:tomato}
+Could a cook in old Rome make tomato soup? Why, or why not?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g1:food-field-table:cato}
+Read what Cato writes. What must you do first? What two things go into the bread? What does he not tell you?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g1:food-field-table:five}
+A farmer sows 10~sacks of wheat. For each sack he brings in 5. How many sacks does he bring in? He keeps 10~sacks for the next year. How many are left to eat and to sell?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g1:food-field-table:half}
+The next year is bad. The farmer sows 10~sacks again, but for each sack he brings in only 2. How many sacks does he have? How many are left when he has kept 10 for sowing? What can he do now?
+\end{exercise}

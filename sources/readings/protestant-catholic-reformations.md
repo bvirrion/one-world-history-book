@@ -1,0 +1,14 @@
+# Readings: The Protestant and Catholic Reformations (Book 5, chapter 11; contested), 2026-12-24
+
+| work | what was read | its claim | its evidence | what the chapter does |
+|---|---|---|---|---|
+| E. Duffy, *The Stripping of the Altars* (1992) and *Fires of Faith* (2009), Catholic, conservative | reviews: Times Higher Education (node/81825 and node/81715, texts read), America (2009), The Spectator (2009) | parish religion in England was alive and shared by rich and poor, and was taken down from above; Mary's church was active, and her burnings were a policy of its time | churchwardens' accounts, wills, prayer books, visitation records | section 1 says that the old religion was in full use; St Mary at Hill is followed year by year; both English persecutions stand in one chart |
+| B. Gregory, *The Unintended Reformation* (2012), Catholic, conservative | review in Times Higher Education, January 2012 (node/80351, text read) | the break of the sixteenth century led, without anyone wanting it, to rival truth claims and to states that kept churches at a distance | a genealogy over five centuries | only the point that nobody in 1550 wanted choice in religion, which the sources show; nothing on the present |
+| S. Becker, S. Pfaff and J. Rubin (2016), economists | text read | printing, neighbours' choice, distance from Wittenberg, student networks and local shrines go with a city's choice; Weber's thesis finds schooling rather than a work ethic, or no effect on city growth | several hundred cities, Prussian counties of 1871 | the debate box and the paragraph on Weber |
+| P. Blickle, *The Revolution of 1525* (Eng. trans. 1981), social history | summaries in Central European History 21 (1988) and in a review of 1998 (first pages read) | villagers and townsmen wanted a Reformation run by the community | the Twelve Articles and town articles | the Twelve Articles are read as asking for both a pastor and an end to serfdom; the summary's own critic says that religion weighed little in the Rothenburg villages |
+| T. Freeman (2005), J. H. Pollen (1909) | tables read and counted | names of those burned under Mary I; names of Catholics executed under Elizabeth I | Foxe and trial records; Catholic records | the chart, with what each list leaves out |
+| D. Fink (2016) | text read | totals of executions for heresy in Europe | not given there (the figures are close to those of W. Monter, 1996, which we could not open) | printed as one historian's count |
+
+D. MacCulloch and L. Roper: no text or review could be opened. B. Gregory's earlier book on martyrs: named in the review only.
+
+Swap test: "executed" is used for both sides, "burned" only where burning was the penalty; the same three questions (who decided, who got the property, what happened to those who refused) are put to Saxony, England, Sweden, Denmark, Geneva, Spain and Rome.

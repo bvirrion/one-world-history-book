@@ -1,0 +1,382 @@
+% Book 9C, chapter 22. Ledger: sources/ledger/book9C.md; texts and counts: figdata/craft/22-sampling-statistics-text-data/
+\chapter{Sampling, statistics and text as data}\label{ch:crf:sampling-statistics-text-data}
+
+In the autumn of 1912 visitors went from door to door in the English town of Reading, asking who lived in the house, in how many rooms, and what they earned. They called at 840 houses. There were about \num{18000}. Yet Arthur Bowley, who had planned the inquiry, wrote about ``the town'', and gave his readers a rule for how far he might be wrong. Thirteen years earlier Seebohm Rowntree had sent people to every working-class household in York. Bowley had asked at one house in twenty-one, and claimed that it was enough. % ledger: crf:bow-method
+
+Historians do this all the time, often without saying so. They read thirty letters and write about ``the soldiers''. They search a digital newspaper for a word and write about ``public opinion''. This chapter shows how a part can speak for the whole, what a number can say about two things that move together, and how words are counted. All sums can be done by hand.
+
+\begin{recall}
+A \omterm{def:crf:scientific-dating:error}{standard error} says how far a measurement usually strays by chance (\cref{ch:crf:scientific-dating}). A \omterm{def:crf:prices-wages-living-standards:truncated}{truncated sample} has lost all cases beyond a limit (\cref{ch:crf:prices-wages-living-standards}), and \omterm{def:crf:machines-instruments-laboratory-notebooks:survival}{survival bias} comes from what time has destroyed (\cref{ch:crf:machines-instruments-laboratory-notebooks}).
+\end{recall} % no-ledger: recall
+
+\begin{chronology}{The cases of this chapter}
+  \event{1787--1788}{Eighty-five essays on the American constitution, all signed ``Publius''}
+  \event{1897}{Two historians quarrel over who wrote twelve of them}
+  \event{1899}{York: every working-class household is visited}
+  \event{1912}{Reading: one house in twenty-one}
+  \event{1950}{W.~S.~Robinson warns against reading people out of districts}
+  \event{1963}{Frederick Mosteller and David Wallace count small words in \emph{The Federalist}}
+  \event{1983}{Jürgen Falter and others: unemployment and votes in German districts}
+\end{chronology} % ledger: crf:fed-quarrel, crf:fed-ford, crf:bow-method, crf:robinson, crf:fed-mw, crf:fal-district
+
+\section{A sample and its error}\label{sec:crf:sampling-statistics-text-data:error}
+
+\begin{definition}[Random sample]\label{def:crf:sampling-statistics-text-data:random}
+A \emph{random sample}\index{random sample} is a part of a group chosen in such a way that every member had the same known chance of being drawn, whatever its nature. The person who draws has no say.
+\end{definition}
+
+To see what chance does, take a group that we know in full. An old Korean register lists the 462 people of four villages. Twenty-five were slaves: 5.4 in 100. Suppose that the register had burnt and that only fifty names, picked blindly, were left. How many slaves would stand among them? On average $50\times0.054=2.7$. But no paper contains 2.7 slaves. % ledger: med:silla-register-total
+
+\begin{omchart}{Fifty names are drawn from a register of 462 people, 25 of them slaves. How many slaves will be among the fifty? The bars show how often each number comes up in 100 such draws.}{our calculation from the register of four villages in Korea, between 695 and 815}
+\begin{tikzpicture}
+\begin{axis}[omrecord, ybar, bar width=15pt, xmin=-0.7, xmax=8.7, ymin=0, ymax=30, width=0.78\linewidth, height=0.33\linewidth, xlabel={slaves among the fifty names}, ylabel={in 100 draws}, xtick={0,1,2,3,4,5,6,7,8}, xmajorgrids=false, nodes near coords, every node near coord/.append style={font=\scriptsize, /pgf/number format/.cd, fixed, precision=1}, restrict x to domain=0:8]
+\addplot[fill=omDef!35, draw=omDef!80!black] table[x=k, y=p] {figdata/craft/22-sampling-statistics-text-data/out/draws.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: med:silla-register-total, crf:st-calc
+
+In one draw out of nineteen there is no slave at all. The reader of those fifty names might write that the villages had no slavery. In four draws out of a hundred there are six or more, and the reader would report a share above 12~per cent. Nobody made a mistake. It is the luck of the draw, and it can be measured.
+
+\begin{measure}[The standard error of a share]
+In a \omterm{def:crf:sampling-statistics-text-data:random}{random sample} of $n$ cases a share $p$ is found. Its \omterm{def:crf:scientific-dating:error}{standard error} is
+\[
+\sqrt{\frac{p\,(1-p)}{n}}\,.
+\]
+About two samples in three fall within one \omterm{def:crf:scientific-dating:error}{standard error} of the truth, and 95 in 100 within two.
+
+\emph{Fifty names}, $p=0.054$: $\sqrt{0.054\times0.946/50}=0.032$, or 3.2~points. So 5.4 may appear as anything from 0 to 12.
+
+\emph{Two hundred names}: 1.6~points. With four times the names the error is halved, no more. % ledger: crf:st-calc
+
+\emph{Bowley's town.} One fifth of 800 houses have four rooms: $\sqrt{0.2\times0.8/800}=0.014$. The town will have between 17 and 23 in 100. % ledger: crf:bow-error
+\end{measure}
+
+Look at what the formula does not contain: the size of the whole. Eight hundred houses tell as much about a city of a million as about Reading, if they are drawn at random. What counts is the number of cases drawn, and it counts slowly, by its square root. (Only when a sample takes in a large part of the whole, more than a tenth or so, does the error become smaller than the formula says.) % no-ledger: rule of statistics
+
+\begin{example}[The dead of the American Civil War]\label{ex:crf:sampling-statistics-text-data:war}
+Book~6 gave three totals. The old one, \num{618000}, comes from army papers. In 2011 J.~David Hacker compared the censuses before and after the war and found about \num{750000}. He had a sample of one person in a hundred. In 2024 a team did his sum again with all the returns and found \num{698000}. Is the difference more than chance? % ledger: nin:cw-war-dead, crf:cw-sample
+
+Hacker looked for missing men in a group of about seven million, some \num{70000} in his sample. A plain count of $n$ cases in a \omterm{def:crf:sampling-statistics-text-data:random}{random sample} has a \omterm{def:crf:scientific-dating:error}{standard error} of about $\sqrt n$: $\sqrt{\num{70000}}\approx265$. Each person stands for a hundred, so the error of one count is about \num{26500} people. The method needs at least four such counts, men and women, before and after. Independent errors add up as squares, and four equal ones give twice the single error: $\num{26500}\times\sqrt4=\num{53000}$. (The peaceful decades used for comparison come from samples too, so the true error is larger still.)
+
+Among the men of this group the sample had shown about \num{539000} deaths too many, the full count \num{496000}. The gap is \num{43000}, less than one \omterm{def:crf:scientific-dating:error}{standard error}. So the correction of 2024 says nothing against Hacker's method. It is what a sample of one in a hundred must expect. % ledger: crf:cw-sample, crf:st-calc
+
+One uncertainty did not go away. The count of 2024 still runs from \num{647000} to \num{749000}, according to which peaceful decade serves as a baseline. No larger sample can cure this. % ledger: crf:cw-sample
+\end{example}
+
+\section{Which sample?}\label{sec:crf:sampling-statistics-text-data:which}
+
+\begin{definition}[Bias of a sample]\label{def:crf:sampling-statistics-text-data:bias}
+A sample is \emph{biased}\index{bias (of a sample)} if some members of the group had a smaller chance of getting into it than others, and these members differ in the thing that is being measured. Bias does not shrink when the sample grows.
+\end{definition}
+
+Bowley knew the danger. He ticked every twentieth house in the town directory, ``without reference to anything except the accidental order''. This is not quite a draw from a bag. Bowley thought that it made his error smaller, because every quarter of the town was sure to be in. When a house was hard to deal with, his visitors were told to find out all the same, and not to go next door instead. And he checked. For some things the town had full lists, and he divided them by his ratio to see what he \emph{ought} to have found. % ledger: crf:bow-method, crf:bow-spread
+
+\begin{center}\small
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Town & Counted & In the sample & Expected & Difference & In \omterm{def:crf:scientific-dating:error}{standard errors}\\
+\midrule
+Northampton & school children & 570 & 576 & $-6$ & $-0.3$\\
+Reading & school children & 623 & 632 & $-9$ & $-0.4$\\
+Warrington & school children & 735 & 699 & $+36$ & $+1.3$\\
+Stanley & school children & 214 & 248 & $-34$ & $-2.5$\\
+Northampton & old-age pensioners & 49 & 86 & $-37$ & $-4.9$\\
+Warrington & old-age pensioners & 25 & 41 & $-16$ & $-1.5$\\
+Reading & old-age pensioners & 43 & 78 & $-35$ & $-5.8$\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: crf:bow-check, crf:st-calc
+
+The first three lines are chance at work. The fourth is doubtful: a gap of more than two and a half \omterm{def:crf:scientific-dating:error}{standard errors} comes up about once in eighty draws. The last three are something else. They all lie on the same side, and chance does not lose two pensioners in five in three towns out of three. Either the old lived in places the visitors did not enter, or families did not mention the pension. More houses would have changed nothing. % ledger: crf:bow-check, crf:bow-quote
+
+Most samples in history were drawn by nobody. Fire, damp and tidy clerks drew them. For such a sample no \omterm{def:crf:scientific-dating:error}{standard error} can be given, however large it is. The formula assumes that chance chose. One can only ask who is missing.
+
+\begin{method}[Questions to a sample]\label{met:crf:sampling-statistics-text-data:questions}
+\begin{enumerate}[nosep]
+  \item What is the whole group? Write it down before you count.
+  \item Who chose the cases: a rule, a visitor, a donor, an editor, mice?
+  \item Who could not get in? Those who could not write, those who died, those who had nothing to hide.
+  \item If the choice was random, work out the \omterm{def:crf:scientific-dating:error}{standard error} and print it.
+  \item If it was not, find one thing that you know for the whole group, and compare, as Bowley did with the school children.
+\end{enumerate}
+\end{method}
+
+\section{Two things that move together}\label{sec:crf:sampling-statistics-text-data:together}
+
+\begin{definition}[Correlation]\label{def:crf:sampling-statistics-text-data:correlation}
+The \emph{correlation}\index{correlation} $r$ of two series says how closely they follow a common straight line. It is $+1$ if both always rise together in step, $-1$ if one falls whenever the other rises, and near 0 if knowing one tells nothing about the other.
+\end{definition}
+
+In five elections between 1928 and 1933 the National Socialists rose from 2.6 to 43.9~per cent of the votes in Germany. In the same years unemployment rose from less than 4 to about 17~per cent. % ledger: war:de-votes, crf:st-unemp
+
+\begin{omchart}{Unemployment and the vote for the National Socialists in five elections to the Reichstag.}{votes: official results; yearly rate of unemployment: Jord\`a--Schularick--Taylor Macrohistory Database}
+\begin{tikzpicture}
+\begin{axis}[omrecord, xmin=0, xmax=21, ymin=0, ymax=50, width=0.74\linewidth, height=0.38\linewidth, xlabel={unemployed, per cent (average of the year)}, ylabel={per cent of votes}]
+\addplot[only marks, mark=*, mark size=2.4pt, omThm, nodes near coords, point meta=explicit symbolic, every node near coord/.append style={font=\scriptsize, black, anchor=west, xshift=2pt}] table[x=unemp, y=nsdap, meta=label] {figdata/craft/22-sampling-statistics-text-data/out/elections.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: war:de-votes, crf:st-unemp
+
+\begin{example}[A correlation by hand]\label{ex:crf:sampling-statistics-text-data:votes}
+The averages are 12.5~per cent unemployed and 27.0~per cent of the votes. Write down how far each election lies from both averages, multiply, and square.
+
+\begin{center}\small
+\begin{tabular}{lrrrrr}
+\toprule
+Election & unemployed & votes & product & square & square\\
+\midrule
+1928 & $-8.7$ & $-24.4$ & 212.6 & 75.7 & 597.3\\
+1930 & $-3.0$ & $-8.7$ & 26.2 & 9.0 & 76.4\\
+July 1932 & $+4.7$ & $+10.3$ & 48.2 & 22.1 & 105.3\\
+Nov.\ 1932 & $+4.7$ & $+6.1$ & 28.5 & 22.1 & 36.7\\
+1933 & $+2.3$ & $+16.9$ & 38.8 & 5.3 & 284.3\\
+\midrule
+Sum & & & 354.3 & 134.2 & \num{1100.0}\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: war:de-votes, crf:st-unemp, crf:st-calc
+
+\[
+r=\frac{354.3}{\sqrt{134.2\times\num{1100.0}}}=0.92 .
+\]
+With another measure of unemployment the authors of a study of 1983 found 0.98. % ledger: crf:fal-time, crf:st-calc
+\end{example}
+
+So the unemployed voted for Hitler? The study of 1983 went on to look at the hundreds of districts of Germany, one election at a time. The \omterm{def:crf:sampling-statistics-text-data:correlation}{correlation} between unemployment and the party's share was close to zero in 1930 ($-0.06$), $-0.25$ in July 1932, $-0.24$ in November and $-0.45$ in March 1933. It was never positive. Where more people were out of work the National Socialists did a little \emph{worse}, and the Communists much better (between $+0.76$ and $+0.79$ each time). % ledger: crf:fal-district
+
+The authors then compared like with like: districts with the same share of Catholics, with as many workers and as large towns. The link stayed negative, but unemployment now explained little that the rest had not explained. Religion mattered far more: Catholic districts gave the party fewer votes. % ledger: crf:fal-control
+
+There is no contradiction. The first number compares years, the second compares places. Between 1928 and 1933 many things grew worse at once: jobs, prices, banks, street fighting, trust in governments. Anything that rose in those years will show a high \omterm{def:crf:sampling-statistics-text-data:correlation}{correlation} with the vote. The comparison of places on the same Sunday removes what was common to all. Yet it does not tell how the \emph{unemployed} voted either. % ledger: crf:fal-time
+
+\begin{definition}[Ecological fallacy]\label{def:crf:sampling-statistics-text-data:fallacy}
+The \emph{ecological fallacy}\index{ecological fallacy} is the mistake of concluding from groups to their members: from the fact that districts with many $A$ have many $B$, that the $A$ are the $B$.
+\end{definition}
+
+\begin{example}[Two towns (invented)]\label{ex:crf:sampling-statistics-text-data:towns}
+In Easton 10 of 100 voters are out of work, and 30 vote for the Blues. In Weston 40 are out of work, and 45 vote Blue. More unemployment, more Blue votes. Now look inside. In Easton none of the jobless votes Blue, and 30 of the 90 with work do. In Weston none of the jobless votes Blue either; 45 of the 60 with work do, because they fear to be next. The towns say one thing and the voters the opposite, and both are true.
+\end{example} % no-ledger: invented
+
+From district figures one can only estimate how persons behaved, at the price of assumptions. Falter's group did so. In July 1932 the National Socialists had the votes of 31 in 100 of all people entitled to vote. Among the unemployed, by these estimates, it was 16: 13 among workers without work, 28 among salaried employees without work. By March 1933 the two groups had moved apart: 10 in 100 of the workers without work, 43 of the salaried employees without work, against 39 of all. The crisis drove voters to the party, it seems, but for the most part not those who had lost their jobs, since most of these were workers. Farmers, shopkeepers and employees may have feared what they saw. That last step is an \omterm{def:crf:facts-sources-inference:inference}{inference}, and no \omterm{def:crf:sampling-statistics-text-data:correlation}{correlation} can make it for us. % ledger: crf:fal-people, crf:fal-people33, war:de-voters
+
+\section{Words as numbers}\label{sec:crf:sampling-statistics-text-data:words}
+
+\subsection{What the machine has read}
+
+A page on a screen is a photograph. To make it searchable a program guesses the letters.
+
+\begin{definition}[Recognition error]\label{def:crf:sampling-statistics-text-data:ocr}
+\emph{Optical character recognition}\index{optical character recognition} turns the picture of a page into letters. A \emph{recognition error}\index{recognition error} is a letter or word that the program has read differently from what is printed.
+\end{definition}
+
+In \cref{ch:crf:slave-trade-databases} we used the memoirs of Captain Sulivan, in a digital text that anyone can search. The program found ``Red Sea'' twelve times. Four times it read ``Eed Sea''. Whoever searches for the Red Sea in this book misses one mention in four, and gets no warning. ``Zanzibar'' stands there 278 times, and no search misses it. So a comparison of the two words would be false before it begins. % ledger: crf:ocr-red
+
+For an English book of 1805 we corrected about 45 words in 1250, among them ``hberty'' for \emph{liberty} and ``t\textasciicircum Tanny'' for \emph{tyranny}. That is a rate of 3 or 4 in 100. Old print, thin paper and foreign names raise it. If the rate falls over the years because the print gets better, a word will seem to become more common while nothing has changed. % ledger: crf:ocr-haiti
+
+\subsection{Ten declarations}
+
+\begin{definition}[Relative frequency]\label{def:crf:sampling-statistics-text-data:frequency}
+The \emph{relative frequency}\index{relative frequency} of a word is its number of occurrences divided by the number of words of the text, usually given for every 1000 words.
+\end{definition}
+
+Ten times between 1776 and 1948 a body of people told the world that they were, or would be, independent. We put the ten texts, in English, into one small collection and let a program count two families of words: \emph{right, rights}, and \emph{free, freedom, liberty, liberties}.
+
+\begin{omchart}{Two families of words in ten declarations, for every 1000 words. Blue: \emph{right, rights}. Orange: \emph{free, freedom, liberty, liberties}.}{our count; texts of 309 to 1482 words, several of them translations}
+\begin{tikzpicture}
+\begin{axis}[omrecord, xbar=2pt, bar width=3.8pt, xmin=0, xmax=16, ymin=0.4, ymax=10.6, width=0.7\linewidth, height=0.45\linewidth, xlabel={per 1000 words}, ymajorgrids=false, ytick={1,2,3,4,5,6,7,8,9,10}, yticklabels={Israel 1948, Vietnam 1945, India 1930, Korea 1919, Ireland 1919, Liberia 1847, Texas 1836, New Zealand 1835, Haiti 1804, United States 1776}, y tick label style={font=\footnotesize}, nodes near coords, every node near coord/.append style={font=\tiny, /pgf/number format/.cd, fixed, precision=1}]
+\addplot[fill=omProp!55, draw=omProp!80!black] table[x=free, y=row] {figdata/craft/22-sampling-statistics-text-data/out/rates.csv};
+\addplot[fill=omDef!55, draw=omDef!80!black] table[x=right, y=row] {figdata/craft/22-sampling-statistics-text-data/out/rates.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: crf:decl-count
+
+Eight of the ten speak of rights at nearly the same rate, 6 to 9 in 1000 words. Two do not use the word. In Haiti Jean-Jacques Dessalines spoke to an army that had just beaten France. He did not argue. He speaks of \emph{liberty} more often than any of the others, 18 times, and asks for an oath. The chiefs of northern New Zealand declared their ``sovereign power and authority'' in four short articles. Perhaps a right is claimed before readers who might recognise it: other governments, or the public of the empire that is to be left. % ledger: crf:decl-count
+
+Before this becomes a finding, three checks.
+
+\emph{Small numbers.} Ireland's text has 401 words and three rights. One more and the rate would jump from 7.5 to 10. A count of 3 has a \omterm{def:crf:scientific-dating:error}{standard error} of about $\sqrt3$. The rows cannot be put in an order of merit. % ledger: crf:decl-count
+
+\emph{Meanings.} The Korean text ends ``with right on our side''. That is no claim to a right. A count must be read line by line in its context, at least for a part. % ledger: crf:decl-korea
+
+\emph{Translation.} Those of Haiti, Korea, Vietnam and Israel were written in other languages. There the word in the table is the translator's.
+
+A program can also look for borrowed sentences. We asked for every run of five words that a text shares with that of 1776. Vietnam has 30~words in such runs, and says itself that it quotes. Liberia has 12, Texas 16. India has none. But read it: the people ``have a further right to alter it or to abolish it''. In 1776 it was ``the right of the people to alter or to abolish it''. The borrowing is plain to any reader and invisible to a search for five equal words. And in the Korean text of 1919 one run turns up, ``liberty and the pursuit of happiness''. Did its authors think of Philadelphia, or did the translator? Only the Korean page can answer. % ledger: crf:decl-shared, crf:decl-viet
+
+\begin{method}[Counting words]\label{met:crf:sampling-statistics-text-data:counting}
+\begin{enumerate}[nosep]
+  \item Say which texts, which edition, which translation, and why these.
+  \item Test the machine's reading on some pages, for the very words you want.
+  \item Fix the list of forms before you count (\emph{free}, and \emph{freely}?).
+  \item Print the count, the length of the text and the rate, all three.
+  \item Read a sample of the hits in their sentences. How many mean what you need?
+  \item Look for what the search cannot find: the same thought in other words, and silence.
+\end{enumerate}
+\end{method}
+
+
+\section{How do we know?}\label{sec:crf:sampling-statistics-text-data:know}
+
+\begin{source}{Where are the pensioners?}{A.~L.~Bowley, in Bowley and Burnett-Hurst, \emph{Livelihood and Poverty}, London, 1915, pp.~182--183}
+% rights: published in 1915, public domain in the United States
+Where we could obtain a complete enumeration from any official statistics, we compared it with the forecast from the sample. In two cases we were able to correct the official statistics as given to us; for, finding that they differed from the sample we made further enquiries, and found that the official statistics had been erroneously stated. [\dots] The deficit in the number of Old-Age Pensioners is difficult to explain. Some of the absent ones may be found in shops, institutions, or better-class houses. It should be noted that there were practically no cases where people apparently over 70 were finally entered as below the poverty line, when an unrecorded Old-Age Pension would have brought them above it.
+\end{source} % ledger: crf:bow-quote, crf:bow-over70
+
+\emph{The order of trust is turned round.} One would expect the full list to correct the sample. Twice it went the other way. A list of thousands copied by a tired clerk may be worse than a few hundred cases looked into with care. The sample gave a reason to go back to the office and ask.
+
+\emph{He prints his failure.} The pensioners are ``difficult to explain''. Bowley could have left the line out; nobody would have noticed. He keeps it, with its number, and offers three places where the old may have been. He also tells the reader how much the gap matters. He looked for old people in families counted as poor whom a forgotten pension would have lifted above the line, and found practically none. The missing pensioners spoil the count of the old, not the count of the poor. % ledger: crf:bow-quote, crf:bow-check, crf:bow-over70
+
+\emph{What he adds up.} In Reading 20 in 100 working-class households were certainly below his line, and up to 25 possibly. To this doubt of judgement he adds the error of the sample, and concludes that between 19 and 26 in 100 were poor. Two kinds of doubt, each named, then one range. % ledger: crf:bow-error
+
+\begin{evidence}[Three doubts, three remedies]
+\textbf{Chance} is cured by more cases, and its size can be computed. \textbf{Bias} is cured by another way of choosing, or by a check against something known. \textbf{Meaning} (does this word, this house, this vote stand for what I say?) is cured by reading. Most disputes about numbers in history are of the second and third kind, and most \omterm{def:crf:scientific-dating:error}{standard errors} printed in footnotes measure the first.
+\end{evidence} % no-ledger: summary
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:crf:sampling-statistics-text-data:share}
+A parish register has 9000 burials. You draw 400 at random and find that 100 are of children under one year.
+\begin{enumerate}[nosep]
+  \item Give the share and its \omterm{def:crf:scientific-dating:error}{standard error}.
+  \item Between which limits does the true share lie, 95 times in 100?
+  \item You want to halve the error. How many burials must you read?
+  \item A colleague reads the first 400 burials instead, all from 1741 to 1743. Why can the formula not be used?
+\end{enumerate} % no-ledger: invented
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:crf:sampling-statistics-text-data:missing}
+Who is missing? For each collection name the group that could not get in, and say whether it makes the past look better, worse or only different. (a)~Letters of soldiers, kept by their families. (b)~Heights of army recruits. (c)~Household accounts from the \omterm{def:crf:archives-libraries:archive}{archives} of a bank. (d)~Families asked in refugee camps after the flood of the Yangzi in 1931. (e)~Newspapers of 1900 that a national library has put online. % ledger: war:flood-1931
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:crf:sampling-statistics-text-data:people}
+\emph{People} or \emph{peoples} stands 12~times in the 401 words of the Irish declaration of 1919, 14~times in the 1060 words of the Israeli one of 1948, and 10~times in the 1322 words of the American one of 1776. % ledger: crf:decl-count
+\begin{enumerate}[nosep]
+  \item Compute the three relative frequencies.
+  \item Give each count its \omterm{def:crf:scientific-dating:error}{standard error}, $\sqrt n$, and turn it into a rate. Which difference is larger than chance?
+  \item Does the word mean the same in ``one people'' and in ``several people were hurt''? How would you check?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:sampling-statistics-text-data:napoleon}
+From the registers of Napoleon's armies Jacques Houdaille took one name in 500 and concluded that \num{439000} French soldiers died in battle or in hospital. Another \num{706000} were of unknown fate; of these, \num{300000} to \num{350000} came home. % ledger: nin:houdaille
+\begin{enumerate}[nosep]
+  \item How many dead men had he found in his sample?
+  \item Work out the \omterm{def:crf:scientific-dating:error}{standard error} of the total.
+  \item Between which limits does the number of all dead lie, with the missing who did not return?
+  \item Which of the two doubts is larger? What would help to reduce it: a sample of one in 100, or another source?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:sampling-statistics-text-data:letters}
+In a sample of letters and diaries of 429 southern soldiers of the American Civil War, 20~per cent wrote in favour of slavery, and none against it. % ledger: nin:cw-soldiers
+\begin{enumerate}[nosep]
+  \item Compute the \omterm{def:crf:scientific-dating:error}{standard error} of the 20~per cent, as if the sample were random.
+  \item If 1~per cent of all southern soldiers had written against slavery, how likely would it be to find none among 429? ($0.99^{429}=0.013$.) What may be concluded?
+  \item Nevertheless the sample is not random. Name three filters between the soldiers and these letters.
+  \item What does it mean that 80~per cent did not mention the subject? Give two readings.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:sampling-statistics-text-data:brazil}
+Population of Brazil, in millions, and output per head in Sweden, in thousands of dollars: % ledger: crf:st-madd
+
+\begin{center}\small
+\begin{tabular}{lrrrrr}
+\toprule
+ & 1870 & 1880 & 1890 & 1900 & 1910\\
+\midrule
+Brazil & 9.8 & 11.8 & 14.2 & 18.0 & 22.2\\
+Sweden & 2.14 & 2.36 & 2.61 & 3.32 & 4.05\\
+\bottomrule
+\end{tabular}
+\end{center}
+\begin{enumerate}[nosep]
+  \item Compute $r$ as in \cref{ex:crf:sampling-statistics-text-data:votes}.
+  \item Did Brazilians make Swedes rich? What do the two series have in common?
+  \item Which other comparison would you make to test a real link between two countries?
+  \item Why is $r=0.99$ from five points weaker evidence than $r=-0.45$ from hundreds of districts?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:crf:sampling-statistics-text-data:ocr}
+Invented figures. A digital library has \num{2000} newspaper pages from 1830 and \num{40000} from 1890. The word \emph{cholera} is found 60 times in the first group and 1500 times in the second. The machine reads a long word correctly in 65 of 100 cases on pages of 1830 and in 95 of 100 on pages of 1890. A page of 1890 has twice as many words. % no-ledger: invented
+\begin{enumerate}[nosep]
+  \item How many times more often is the word found in 1890?
+  \item Correct for the errors, for the number of pages and for their size. How has the \omterm{def:crf:sampling-statistics-text-data:frequency}{relative frequency} changed?
+  \item How would you find out the 65 and the 95 yourself?
+  \item A letter is read correctly in 98 of 100 cases. What is the chance that a word of ten letters is found?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:crf:sampling-statistics-text-data:invent}
+In a province with 50 districts the \omterm{def:crf:sampling-statistics-text-data:correlation}{correlation} between the share of Protestants and the share of children at school is $+0.6$. A book concludes: ``Protestant parents sent their children to school more often than Catholic parents.''
+\begin{enumerate}[nosep]
+  \item Name the fault, and invent two districts in which the opposite is true and the \omterm{def:crf:sampling-statistics-text-data:correlation}{correlation} still positive. Give numbers.
+  \item Name three things that could make both shares high in the same districts.
+  \item Which source would settle the matter? What would you count in it, and how many cases would you need for a \omterm{def:crf:scientific-dating:error}{standard error} of 2~points?
+\end{enumerate} % no-ledger: invented
+\end{exercise}
+
+
+\section*{Weekend problem}
+
+\begin{problem}[Who was Publius?]\label{pb:crf:sampling-statistics-text-data:publius}
+In 1787 and 1788 eighty-five essays signed ``Publius'' appeared in New York in favour of the new constitution. Alexander Hamilton, James Madison and John Jay had written them. After Hamilton's death in 1804 it came out that he and Madison both laid claim to the same twelve: numbers 49 to 58, 62 and 63. % ledger: crf:fed-quarrel
+
+\textbf{Document 1. The external evidence.} Hamilton's list was printed in 1807. Madison did not contradict it in public until 1817; an edition of 1818 follows him. Hamilton had prepared the essays for the book of 1788. % ledger: crf:fed-quarrel, crf:fed-ford
+
+\omphoto{images/book9/crf-sampling-statistics-text-data-federalist.jpg}{0.24\linewidth}{Title page of \emph{The Federalist}, New York, 1788. It names no author: the essays are ``written in favour of the new constitution''. A hand has added ``For Mrs Church from her Sister Elizabeth Hamilton''.}{Wikimedia Commons, public domain}
+% ledger: crf:fed-title
+
+\medskip
+\textbf{Document 2. Two historians, 1897.} Edward Bourne set passages of the twelve beside Madison's other writings, and found the same ideas. The earlier conclusions, he wrote, had been reached ``largely in accordance with the predilections of the respective admirers of the two claimants''. Paul Leicester Ford replied that ``any attempt to settle the question of the disputed numbers from mere similarity of thought is necessarily unsafe'': both men had read the same books and sat in the same debates. He added that in every essay Hamilton had made ``from ten to twenty verbal corrections'' for the book, and he stood by Hamilton. % ledger: crf:fed-bourne, crf:fed-ford
+
+\medskip
+\textbf{Document 3. A count of small words.} From a digital text of \emph{The Federalist}. (Jay's five essays, and three on which two men worked, are left out.) % ledger: crf:fed-count
+
+\begin{center}\small
+\begin{tabular}{lrrrrr}
+\toprule
+ & essays & words & \emph{upon} & \emph{while} & \emph{whilst}\\
+\midrule
+Hamilton & 51 & \num{113185} & 374 & 36 & 1\\
+Madison & 14 & \num{38849} & 7 & 0 & 12\\
+Disputed & 12 & \num{24133} & 3 & 0 & 9\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{omchart}{\textbf{Document 4. Essay by essay.} \emph{Upon}, for every 1000 words, in each essay of \emph{The Federalist}.}{our count}
+\begin{tikzpicture}
+\begin{axis}[omrecord, xmin=0, xmax=87, ymin=-0.4, ymax=8.4, width=0.88\linewidth, height=0.34\linewidth, xlabel={number of the essay}, ylabel={per 1000 words}, legend style={at={(0.5,1.03)}, anchor=south, legend columns=3, font=\footnotesize, draw=none}]
+\addplot[only marks, mark=*, mark size=1.6pt, omProp] table[x=paper, y=rate] {figdata/craft/22-sampling-statistics-text-data/out/upon-hamilton.csv};
+\addplot[only marks, mark=square*, mark size=1.7pt, omDef] table[x=paper, y=rate] {figdata/craft/22-sampling-statistics-text-data/out/upon-madison.csv};
+\addplot[only marks, mark=triangle*, mark size=2.4pt, omThm] table[x=paper, y=rate] {figdata/craft/22-sampling-statistics-text-data/out/upon-disputed.csv};
+\legend{Hamilton, Madison, disputed}
+\end{axis}
+\end{tikzpicture}
+\end{omchart} % ledger: crf:fed-count, crf:fed-paper
+
+\textbf{Document 5. Later studies.} Mosteller and Wallace (1963, 1964) used many small words and gave all twelve to Madison, with a doubt about number~55. A study of 2013 with other methods found 55 closer to Hamilton, 51, 53 and 62 closer to Madison, and drew no conclusion for the rest. % ledger: crf:fed-mw
+
+\begin{enumerate}[nosep]
+  \item Who had an interest in the lists of Document~1? Why does Madison's silence for ten years prove little?
+  \item Why is Ford right to distrust ``similarity of thought'' in this case? Would the argument hold for two authors who had never met?
+  \item Why do small words such as \emph{upon} make better witnesses than words such as \emph{senate} or \emph{army}?
+  \item Compute the \omterm{def:crf:sampling-statistics-text-data:frequency}{relative frequency} of \emph{upon} for the three rows.
+  \item If the twelve were Hamilton's, how many times would \emph{upon} be expected in them? How many would be expected from Madison?
+  \item The expected number has a \omterm{def:crf:scientific-dating:error}{standard error} of about its square root. How many \omterm{def:crf:scientific-dating:error}{standard errors} is the count of 3 away from each of the two?
+  \item Describe Document~4. What is the lowest value of a Hamilton essay, and the highest of a Madison essay? Which disputed essays come nearest to Hamilton?
+  \item Essay~55 has 2044 words and not one \emph{upon}. How many would Hamilton's average give? Is zero impossible for him? ($e^{-6.7}=0.001$.)
+  \item \emph{While} and \emph{whilst} mean the same. What do they add? How many \emph{whilst} would you expect from Madison in the twelve?
+  \item Hamilton corrected the text for the book. Could he have changed the numbers of this table? In which direction, and would it weaken the result?
+  \item The digital text was not checked against the print of 1788. Which test would you make first?
+  \item ``Hamilton wrote \emph{upon} because he was from New York.'' Why does the argument not need any such explanation?
+  \item Suppose that Madison wrote the twelve but had Hamilton's notes before him. What would the count show, and what would it not show?
+  \item How do you explain that the study of 2013 is less certain than that of 1963, with better machines? What should a careful edition print above essay~55?
+  \item Essay plan: ``Counting settles what reading cannot.'' Discuss with the Federalist, the ten declarations and the German districts, in three parts. % no-ledger: question
+\end{enumerate}
+\end{problem}

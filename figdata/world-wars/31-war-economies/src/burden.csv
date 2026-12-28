@@ -1,0 +1,6 @@
+country,y1939,y1940,y1941,y1942,y1943,y1944,ledger
+usa,1,2,11,31,42,42,war:we-burden-usa
+uk,15,44,53,52,55,53,war:we-burden-uk
+ussr,,17,28,61,61,53,war:we-burden-su
+germany,23,40,52,64,70,,war:we-burden-de
+japan,22,22,27,33,43,76,war:we-burden-jp

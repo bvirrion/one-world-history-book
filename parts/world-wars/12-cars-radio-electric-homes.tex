@@ -1,0 +1,356 @@
+% Book 7B, main region W, main theme T.
+\chapter{Cars, radio and electric homes}\label{ch:war:cars-radio-electric-homes}
+
+Until 1913 the frame of a Ford car stood still while men walked round it and built it up. The best average the factory reached was 12 hours and 28 minutes of labour for each. Then someone tied a rope to the frame and dragged it slowly past heaps of parts, with six fitters walking beside it: 5 hours and 50 minutes. Early in 1914, with a raised line and the work cut into smaller steps, it took 1 hour and 33 minutes. The figures are Henry Ford's own. The car, the
+wireless set and the electric iron existed before 1914. Between the wars they became things that tens of millions of people owned. % ledger: war:ford-line
+
+\begin{recall}
+Around 1900 cars, electric light, films and aeroplanes were already made, for few buyers. Wages, prices and credit in this period: \cref{ch:war:inflation-recovery-1920s,ch:war:great-depression}. The \emph{gross domestic product} (GDP) per person measures what a country produces for each inhabitant.
+\end{recall}
+
+\begin{chronology}{New goods, 1908--1939}
+  \event{1908--1909}{Ford builds the Model T, and soon nothing else.}
+  \event{April 1913}{First moving line at Highland Park, Detroit.}
+  \event{1920--1922}{First regular radio stations in the United States.}
+  \event{1926}{Britain votes to link its power stations.}
+  \event{January 1927}{The BBC becomes a public corporation.}
+  \event{May 1927}{Lindbergh flies alone from New York to Paris.}
+  \event{October 1927}{\work{The Jazz Singer}: films begin to talk.}
+  \event{1933}{Tennessee Valley Authority. Germany's ``people's receiver''.}
+  \event{1934--1935}{London to Brisbane by air, once a week.}
+\end{chronology}
+% ledger: war:ford-line, war:radio-first, war:grid-board, war:bbc-1926, war:lindbergh, war:jazzsinger, war:tva-current, war:volksempfaenger, war:air-routes
+
+\section{The moving line}
+
+\begin{definition}[Moving assembly line]\label{def:war:cars-radio-electric-homes:line}
+On a \emph{moving assembly line}\index{assembly line} the product is carried past the workers at a set speed. Each worker stays in one place and repeats one operation, with the parts brought to hand.
+\end{definition}
+
+\begin{definition}[Mass production]\label{def:war:cars-radio-electric-homes:mass}
+\emph{Mass production}\index{mass production} is the making of one standard article in very large numbers, with special machines and interchangeable parts, so that each article costs little.
+\end{definition}
+
+None of the elements was new. Rifles and sewing machines had been made of interchangeable parts, and Ford said that the idea of the line came from the overhead hooks of the Chicago meat packers, which carried carcasses past the butchers. The first trial was on a small part, a magneto. One man had made one in 20 minutes; 29 men in a row, each doing one step, needed 13 minutes and 10 seconds of labour, and after a few changes 5 minutes. The motor was then divided into 84 operations. % ledger: war:ford-line
+
+\omphoto{images/book7/war-cars-radio-electric-homes-ford-line.jpg}{0.66\linewidth}{The first moving line at Highland Park, Michigan, 1913: men put magnetos and flywheels together on a rail at the height of their waists. The small parts lie in bins under their hands.}{US National Archives; Wikimedia Commons, public domain.}
+% ledger: war:photos-9-13
+
+\subsection*{Five dollars a day}
+
+Men left as fast as they were hired. To keep \num{14000} workers, the factory had to take on about \num{53000} in a year. In January 1914 Ford announced a day of eight hours instead of nine and a minimum of five dollars, when his wages already stood some 15 per cent above the market. In 1915 he needed only \num{6508} new men. The offer had conditions. About fifty investigators visited homes to see whether a worker saved, supported his family and lived soberly. At first 60 per cent qualified, after a year 87. % ledger: war:ford-wage, war:ford-turnover
+
+\begin{definition}[Labour turnover]\label{def:war:cars-radio-electric-homes:turnover}
+\emph{Labour turnover}\index{labour turnover} is the number of workers who must be hired in a year to replace those who leave, compared with the number employed.
+\end{definition}
+
+Ford gave two reasons for the wage: justice, and cost. The five-dollar day, he wrote, was ``one of the finest cost-cutting moves we ever made''. He also said that the work was dull and that it ``is terrifying to me''; most men, he believed, did not mind. A line sets the pace for everyone on it, and stops when a few stop. Later, that gave unions in car factories great strength. % ledger: war:ford-wage
+
+\subsection*{Cars on credit}
+
+Ford announced in 1909, by his own later account, that a customer could have a car in any colour ``so long as it is black''. Then rivals, General Motors first, offered several makes at several prices, new models and closed bodies, and above all time to pay. Ford disliked debt; his dealers ran savings plans, and buyers went elsewhere. On 26 May 1927 the fifteen-millionth Model T left Highland Park, and production stopped. % ledger: war:modelt-end, war:gm-credit
+
+\begin{omchart}{Ford's touring car: price at the start of each business year (left) and cars made (right). The years are those in which the business year ended; 1918 and 1919 were years of war work.}{H.~Ford, \work{My Life and Work} (1922)}
+\begin{tikzpicture}
+\begin{axis}[omtime, width=0.5\linewidth, height=0.38\linewidth, xmin=1909.4, xmax=1921.6, ymin=0, ymax=1000, xtick={1910,1913,1916,1919}, ytick={0,250,500,750,1000}, title={dollars}]
+\addplot[omThm, very thick, mark=*, mark size=1.3pt] table[x=year, y=price] {figdata/world-wars/12-cars-radio-electric-homes/out/modelt.csv};
+\end{axis}
+\end{tikzpicture}\hfill
+\begin{tikzpicture}
+\begin{axis}[omtime, ybar, bar width=7pt, width=0.5\linewidth, height=0.38\linewidth, xmin=1909.4, xmax=1921.6, ymin=0, ymax=1350, xtick={1910,1913,1916,1919}, ytick={0,250,500,750,1000,1250}, title={thousand cars}, area style, axis on top=false]
+\addplot[fill=omDef!35, draw=omDef] table[x=year, y=thousand] {figdata/world-wars/12-cars-radio-electric-homes/out/modelt.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: war:modelt-table
+
+\begin{definition}[Consumer credit]\label{def:war:cars-radio-electric-homes:credit}
+\emph{Consumer credit}\index{consumer credit} is money lent to households to buy goods. In \emph{instalment buying}\index{instalment buying} the buyer pays a part at once and the rest by the month, and the lender can take the goods back if a payment is missed.
+\end{definition}
+
+By the late 1920s Americans bought some 65 to 70 per cent of their cars in this way, and about 80 per cent of their household appliances. Instalment debt rose from 800 million dollars at the end of 1919 to \num{3524} million at the end of 1929. A family could use a car while it paid for it. It could also lose both the car and the money already paid. When incomes fell after 1929 most families kept paying, and cut everything else (\cref{ch:war:great-depression}).
+% ledger: war:credit-us, war:credit-share
+
+The United States had \num{194000} cars in 1908 and 23.1 million in 1929. In 1935, after the slump, it still had 22.6 million; France, Britain and Germany together had about 4 million. Roads followed, paid for by petrol taxes; so did garages, suburbs, school buses and holidays by car. Farmers sold their horses. In 1913 traffic killed \num{4200} Americans, in 1937 \num{39643}. % ledger: war:cars-us-long, war:cars-1935, war:road-deaths
+
+\begin{measure}[Did the roads become safer?]
+Count the dead in the United States, and 1937 was far worse than 1925: \num{39643} against \num{21900}. Divide by the population: 30.8 per \num{100000} people against 19.1, still worse. Divide by the distance driven: 14.7 for every hundred million miles against 17.9, so each journey had become less dangerous. The three figures come from the same table. A person asking ``how many families lost someone?'' needs the first or second, and a person asking ``is this journey risky?'' needs the third.
+\end{measure}
+% ledger: war:road-deaths
+
+\section{Broadcasting}
+
+Wireless telegraphy had been a link between two points, above all ships and shore. Amateurs and the makers of equipment found another use for it. On 2~November 1920, election day, the station KDKA of the Westinghouse company at Pittsburgh began a regular service by reading out the results of the vote for president. In 1921 there were still fewer than \num{50000} sets to hear it. A year later the American government thought that more than \num{600000} were in use. % ledger: war:kdka, war:radio-first
+
+\begin{definition}[Broadcasting]\label{def:war:cars-radio-electric-homes:broadcasting}
+\emph{Broadcasting}\index{broadcasting} is the sending of the same sound (later also pictures) from one station to all who own a receiver.
+\end{definition}
+
+A broadcaster cannot send a bill, because it does not know who listens. And stations on the same wavelength drown each other. So every country had to answer two questions: who pays, and who may speak?
+
+\begin{omchart}{American households with a radio set, 1922--1940, in millions.}{US Bureau of the Census, \work{Historical Statistics of the United States} (1975), series R 104}
+\begin{tikzpicture}
+\begin{axis}[omtime, ybar, bar width=9pt, xmin=1921.3, xmax=1940.7, ymin=0, ymax=30, xtick={1922,1925,1928,1931,1934,1937,1940}, ytick={0,5,10,15,20,25,30}, height=0.34\linewidth, ylabel={million homes}, area style, axis on top=false]
+\addplot[fill=omMeth!35, draw=omMeth] table[x=year, y=million] {figdata/world-wars/12-cars-radio-electric-homes/out/radio.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: war:radio-homes
+
+\textbf{The United States} left radio to private stations, which soon lived by advertising. There were 556 of them by 1923, and they jammed one another. The Radio Act of 1927 gave wavelengths for a limited time to those who served the ``public interest, convenience, or necessity''. Paid matter had to be announced as paid. The licensing body was refused any ``power of censorship''. \textbf{Britain} chose one voice. A company formed by the makers of sets began in 1922; on 1 January 1927 it became a public corporation, the BBC. It had a monopoly, lived on a
+licence of ten shillings a year, and could not carry advertisements. The government could forbid it to broadcast a subject, and at first barred political, religious and industrial controversy. % ledger: war:radio-stations, war:radio-act, war:bbc-1926
+
+\omphoto{images/book7/war-cars-radio-electric-homes-farm-radio.jpg}{0.56\linewidth}{An American farm family listens to its radio, a piece of furniture as large as a chest of drawers. The print is dated 5~August 1930. The Department of Agriculture, which made the picture, had an interest in showing a modern farm.}{US Department of Agriculture, Extension Service; Wikimedia Commons, public domain.}
+% ledger: war:photos-9-13
+
+\textbf{In Germany} radio passed in 1933 into the hands of the propaganda ministry. It had manufacturers build a cheap ``people's receiver'' for 76 marks, half the price of similar sets. In 1934 three quarters of the sets sold were of this kind, and registered listeners rose from 4 million in 1931 to 7.2 million in 1935. Dictators were not alone in using the microphone. Roosevelt explained the reopening of the banks to families at home in March 1933, and at Christmas 1932 King George~V spoke to the whole empire. What differed was whether another voice could answer. In the United States a rival could buy time and reply. In Britain he could not reply on the air, but he could in the newspapers and in Parliament. In Germany he could reply nowhere.
+% ledger: war:volksempfaenger, war:listeners-number, war:xmas-1932
+
+\section{Cinema}
+
+The cinema was the cheapest new pleasure. In the United States 40 million tickets were sold each week in 1922, and 90 million in 1930. A silent film crossed frontiers easily, since only the captions had to be changed. Hollywood, with the largest home market, could pay for the largest films and sell them abroad for little: nearly four fifths of the films that India imported were American. % ledger: war:cinema-us, war:cinema-india
+
+In October 1927 \work{The Jazz Singer} opened in two theatres. Most of it was silent, but Al Jolson sang and spoke. By the end of 1929 the silent film was dead in the United States. Sound put orchestras out of work and gave a new chance to films in other languages. Even before it, foreign films had not swept all before them. In Japan, local films rose from about 5 to 72 per cent of those shown in seven or eight years. In 1927 India had only 309 cinemas, a third of them for Europeans and Indians with a Western education;
+but its studios, most of them in and near Bombay, made 108 feature films in 1926--1927, when Britain made 48. Stories of the gods filled the halls. ``Generally,'' reported an official committee, ``an Indian film draws much larger audiences than a Western film.'' % ledger: war:jazzsinger, war:cinema-india
+
+\section{Current in the house}
+
+\begin{definition}[Electric grid]\label{def:war:cars-radio-electric-homes:grid}
+An \emph{electric grid}\index{electric grid} is a network of high-voltage lines that links many power stations and many users, so that each place can be supplied by whichever stations are running most cheaply.
+\end{definition}
+
+Electricity cannot easily be stored. A small town station needs machines large enough for the busiest hour and lets them stand idle at night. A large station that serves mills by day and homes in the evening works all the time, and needs less coal for each unit. In 1926 Britain had hundreds of separate suppliers, and used 118 units a head in a year against 230 in Belgium and 500 in the United States. Parliament set up a Central Electricity Board to choose the best stations and link them. Their owners, companies and towns alike,
+kept them; Labour members had asked for public ownership of the whole. Ten years later the network was complete. The average price had halved, a member told the House, and there were four times as many customers. % ledger: war:grid-1926, war:grid-board
+
+\begin{omchart}{Dwellings with electric current in the United States, 1920--1941, per cent.}{US Bureau of the Census, \work{Historical Statistics of the United States} (1975), series S 109 and S 110}
+\begin{tikzpicture}
+\begin{axis}[omtime, xmin=1920, xmax=1941.2, ymin=0, ymax=90, xtick={1920,1925,1930,1935,1940}, ytick={0,20,40,60,80}, height=0.36\linewidth, width=0.76\linewidth, legend pos=outer north east, legend cell align=left]
+\addplot[omDef, very thick] table[x=year, y=all] {figdata/world-wars/12-cars-radio-electric-homes/out/electric.csv};
+\addplot[omMeth, very thick, dashed] table[x=year, y=farms] {figdata/world-wars/12-cars-radio-electric-homes/out/electric.csv};
+\legend{all dwellings, farms}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: war:electric-homes
+
+In American towns, by 1930, 85 homes in a hundred had current. On farms ten had. A line of several miles for one customer did not pay. From 1933 a federal agency, the Tennessee Valley Authority, built dams against floods and sold their power cheaply. Private power companies went to court: a public body that competed with them, they said, was destroying their business, and Congress had no right to create it. The Supreme Court dismissed their suit in 1939: being competed with gave them no right to sue. A second agency, from 1935, lent money for lines into the country. The power companies took little of it; farmers formed cooperatives, borrowed and put up their own poles. By 1941, 35 farms in a hundred were connected. A boy called Carl remembered the evening: his father pulled the
+chain of the bulb in the kitchen and ``just stood there, holding onto the pullchain'', as if the light would go out when he let go. % ledger: war:electric-homes, war:electric-urban, war:tva-current, war:tva-court, war:rea
+
+A survey of one cooperative shows what people wanted. Within a year 84 members in a hundred had an iron and a wireless set, 63 a washing machine, 20 a refrigerator, and 16 an electric water pump. In American shops the sale of refrigerators rose from \num{798000} in 1932, in the depth of the slump, to 1.3 million in 1934. % ledger: war:rea, war:appliances-1935
+
+\omrecon{images/book7/ai/war-cars-radio-electric-homes-current-day.jpg}{0.62\linewidth}{A farm kitchen in the Tennessee valley on the day the current is connected, about 1937. The oil lamp and the stove iron are still on the shelf.}
+
+\begin{beforeafter}
+\textbf{Before.} A farm wife without current heated wedges of iron of six pounds each on a wood stove, summer and winter, carried water from a well, washed by hand, and cleaned the glass of oil lamps. \textbf{After.} A pump, an iron, a lamp and a washing machine took over much of the lifting. Whether they shortened her week is another question. % ledger: war:rea
+\end{beforeafter}
+
+\begin{debate}[Did the new machines free women from housework?]
+\textbf{Yes, by degrees.} Jeremy Greenwood, Ananth Seshadri and Mehmet Yorukoglu argued in 2005 that electricity and appliances made it possible to run a home in less time, and that this helps to explain why more and more married women took paid work later in the century.
+
+\textbf{Less than one expects.} Valerie Ramey gathered the diaries in which families wrote down how they spent their hours. Women of working age did only about six hours a week less in 1965 than in 1900. Historians give several reasons: clothes were washed more often, homes were kept cleaner, and fewer of them had servants.
+
+The two accounts measure different things. A machine may shorten each task and still leave the week long, if more is done; it may also allow a mother to go out to work without shortening the week of those who stay at home.
+\end{debate}
+% ledger: war:engines, war:housework
+
+\section{In the air}
+
+Passengers alone did not pay for the first airlines. Governments did, above all through the post. In the United States the Post Office gave contracts to private firms, and by about 1929 the government had marked out \num{25000} miles of airways, more than half of them lit at night. Charles Lindbergh, an airmail pilot of 25, flew alone from New York to Paris in May 1927, in 33 hours and 30 minutes, and made the
+newspapers' readers believe in flying. % ledger: war:air-us, war:lindbergh
+
+\begin{ommap}{Air services from Europe to India and Australia at the end of 1935. Thick blue line: the British service; dotted: by train from Paris to Brindisi; thin blue: Indian feeder line. Red dashes: the Dutch line to Batavia. Dash and dot: the French line as far as Karachi. Lines are drawn straight between the places named in the source. Shaded: lands ruled by Britain (blue), the Netherlands (green) and France; approximate borders.}{Government of India, \work{Civil Aviation in India 1935--36}; Cliopatria; Natural Earth}
+  \input{figdata/world-wars/12-cars-radio-electric-homes/out/routes.tex}
+  \place{-0.12}{51.36}{above}{Croydon}
+  \place{4.90}{52.37}{right}{Amsterdam}
+  \place{17.94}{40.63}{left}{Brindisi}
+  \place{29.90}{31.20}{below left}{Alexandria}
+  \place{55.40}{25.35}{below left}{Sharjah}
+  \place{67.01}{24.86}{above right}{Karachi}
+  \place{80.27}{13.08}{right}{Madras}
+  \place{88.36}{22.57}{above}{Calcutta}
+  \place{96.16}{16.80}{right}{Rangoon}
+  \place{103.85}{1.29}{above right}{Singapore}
+  \place{106.85}{-6.21}{below}{Batavia}
+  \place{153.03}{-27.47}{left}{Brisbane}
+\end{ommap}
+% ledger: war:air-routes, war:air-klm
+
+The long lines followed the empires. From 1935 two British aircraft a week left Croydon for Karachi; one of them, by the end of the year both, went on to Singapore. A traveller who left London on Saturday was in Karachi on Thursday, and in Brisbane a week later. The Dutch KLM flew American Douglas machines at 200 miles an hour, and did the way from Amsterdam to Karachi in three and a half days. The fare was for the few. In all of 1935 Imperial Airways carried 455 passengers to India and 528 back, enough to fill one steamer. Letters were the real freight: 4 million left Britain by air in 1933, and
+10.5 million in 1935. In the Himalaya a small company flew pilgrims in one hour over a valley that took up to ten days on foot. % ledger: war:air-routes, war:air-india, war:air-klm, war:air-hardwar
+
+\section{Who had what}
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & Cars & Listeners & People for & GDP per person\\
+ & \multicolumn{2}{c}{per \num{1000} people, 1935} & one cinema, 1927 & 1935, constant dollars\\
+\midrule
+United States & 177 & 178 & \num{5900} & \num{9700}\\
+Britain & 32 & 161 & \num{12700} & \num{9200}\\
+Australia & 70 & 114 & \num{4900} & \num{8500}\\
+Sweden & 17 & 134 & -- & \num{7200}\\
+Germany & 13 & 108 & \num{16100} & \num{6600}\\
+France & 41 & 63 & \num{13300} & \num{6500}\\
+Japan & 0.8 & 24 & \num{79500} & \num{3800}\\
+India & -- & -- & \num{803000} & \num{1100}\\
+\bottomrule
+\end{tabular}
+
+\smallskip
+{\footnotesize League of Nations, \work{World Economic Survey 1935--36}; \work{Report of the Indian Cinematograph Committee} (1928); Maddison Project Database. ``Listeners'' are registered sets; a dash means that the source gives no figure. For Japan the sources divide listeners and cinemas by the people of the whole empire, Korea and Taiwan included.}
+\end{center}
+% ledger: war:cars-per-1000, war:listeners-1935, war:cinema-people, war:cinema-japan, war:gdppc-1935
+
+Income explains the broad order, but not all of it. Britain was almost as rich as the United States and had five times fewer cars for its people: distances were shorter, and a private car paid a yearly tax by its horsepower. It had nearly as many wireless sets, because a set was cheap and everyone could receive a station. A car needed roads and garages; a radio needed only a transmitter; a cinema needed only a town. The goods that cost least, and that many could share, travelled fastest. % ledger: war:cars-per-1000, war:listeners-1935, war:horsepower-tax
+
+\section{How do we know?}
+
+Much of this history is told by sellers. Ford's book of 1922, written with the journalist Samuel Crowther, is an advertisement for Ford as well as a source. Its figures of cars built can be compared with those of the census. Its stopwatch figures cannot; we know them from the company alone. States counted what they taxed or licensed: cars, wireless sets, postal bags. They did not count what was shared or hidden. % ledger: war:modelt-table, war:ford-line, war:cars-1935
+
+\begin{evidence}[Sets, listeners and licences]
+For 1935 the League of Nations gives the United States 22.6 million listeners, and the American census office 21.5 million homes with a set. No licence was needed there, so both are estimates. In Britain and Germany the figures are licences paid for. They leave out those who listened without paying, and say nothing of neighbours in the same room. The League warned that the leap in France in 1934 and 1935 came ``largely'' from better registration. And its 24 listeners per thousand in Japan were
+reached by dividing by the people of the whole empire, Korea and Taiwan included; for Japan alone the rate would be about 34.
+\end{evidence}
+% ledger: war:listeners-1935, war:listeners-number, war:radio-homes
+
+\begin{source}{One man, one movement}{Henry Ford, with Samuel Crowther, \work{My Life and Work} (New York, 1922), chapters 5 and 7.}
+% rights: published 1922, both authors died 1947, public domain
+``The man who places a part does not fasten it \dots{} The man who puts in a bolt does not put on the nut; the man who puts on the nut does not tighten it.'' \dots{} ``Repetitive labour---the doing of one thing over and over again and always in the same way---is a terrifying prospect to a certain kind of mind. It is terrifying to me. \dots{} The average worker, I am sorry to say, wants a job in which he does not have to put forth much physical exertion---above all, he wants a job in which he does not have to think.''
+\end{source}
+% ledger: war:ford-wage
+
+Ford wrote as the winner of his trade, for readers who bought his cars. He is frank about the dullness of the work and sure that others like it. His own figures of men leaving, from 1913, speak against him: they show what the average worker did when he could. % ledger: war:ford-turnover
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:war:cars-radio-electric-homes:line}
+Use the opening of the chapter and the section on the line.
+\begin{enumerate}
+\item By what factor did the labour for one frame fall between the best result without a line and early 1914?
+\item Which two changes, besides the movement itself, made the line faster?
+\item Why did the maker of a standard car gain more from this than the maker of luxury cars?
+\end{enumerate}
+\end{exercise}
+% ledger: war:ford-line
+
+\begin{exercise}[$\star$]\label{exo:war:cars-radio-electric-homes:map}
+Use the map and the text on air travel.
+\begin{enumerate}
+\item Name four landing places of the British line that lay in lands ruled or protected by Britain.
+\item How long did a letter take from London to Brisbane?
+\item Why did states pay for lines that carried so few passengers?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:war:cars-radio-electric-homes:pays}
+Copy and complete for the United States, Britain and Germany after 1933: who pays for radio, who decides what is broadcast, and what a listener can do who dislikes a programme.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:war:cars-radio-electric-homes:price}
+Ford's touring car cost 950 dollars in the business year 1909--1910 and 360 in 1916--1917. American consumer prices were 35 per cent higher in 1917 than in 1910.
+\begin{enumerate}
+\item What was the price of 1917 in dollars of 1910? By how much had the car really become cheaper?
+\item Output rose from \num{18664} to \num{785432} cars. Did total receipts rise or fall?
+\item At five dollars a day, how many days of work did the car of 1917 cost? A worker who earned 2.50 dollars a day in 1910: how many?
+\end{enumerate}
+\end{exercise}
+% ledger: war:modelt-table, war:us-prices-1917
+
+\begin{exercise}[$\star\star$]\label{exo:war:cars-radio-electric-homes:farms}
+Study the chart of homes with electric current.
+\begin{enumerate}
+\item Describe the curve for all dwellings from 1920 to 1929, from 1929 to 1934, and after.
+\item Why does the curve for farms rise so little before 1935?
+\item ``Farms were connected thanks to the federal government.'' What in the chart supports the statement? What would you want to know before accepting it?
+\end{enumerate}
+\end{exercise}
+% ledger: war:electric-homes
+
+\begin{exercise}[$\star\star$]\label{exo:war:cars-radio-electric-homes:cinema}
+Why could Hollywood sell its films cheaply all over the world in the 1920s, and why did Indian and Japanese films nevertheless gain ground? What did sound change?
+\end{exercise}
+% ledger: war:cinema-india
+
+\begin{exercise}[$\star\star\star$]\label{exo:war:cars-radio-electric-homes:table}
+Use the table ``Who had what''.
+\begin{enumerate}
+\item Compare France and Germany: which goods does each have more of? Suggest two reasons that are not income.
+\item Work out the number of listeners for each car in the United States, Britain, Germany and Japan. What does the order tell you?
+\item The League divided Japan's listeners by the population of the whole empire. How does this change your comparison?
+\end{enumerate}
+\end{exercise}
+% ledger: war:listeners-1935, war:cars-per-1000
+
+\begin{exercise}[$\star\star\star$]\label{exo:war:cars-radio-electric-homes:housework}
+A museum shows a washing machine of 1935 with the label ``The machine that freed women''. Write a better label of 80 to 100 words, using both sides of the debate in this chapter, and explain two of your choices.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Who pays, who decides?]\label{pb:war:cars-radio-electric-homes:pays}
+A factory, two ways of running radio, a report on cinemas and a table of passengers.
+
+\begin{source}{Document 1. Wages as a cost-cutting move}{Henry Ford, with Samuel Crowther, \work{My Life and Work} (New York, 1922), chapters 8 and 10.}
+% rights: published 1922, both authors died 1947, public domain
+``Workmen are paid for work. Having these facts in hand we announced and put into operation in January, 1914, a kind of profit-sharing plan in which the minimum wage for any class of work and under certain conditions was five dollars a day. \dots{} It was expected that in order to receive the bonus married men should live with and take proper care of their families. We had to break up the evil custom among many of the foreign workers of taking in boarders \dots{} Single men who lived wholesomely shared. \dots{} The payment of five dollars a day for an eight-hour day was one of the finest cost-cutting moves we ever made.''
+\end{source}
+% ledger: war:ford-wage
+
+\begin{enumerate}
+\item How can a higher wage cut costs? Use the figures of hiring in the chapter.
+\item What does the company demand in return, besides work? Who might welcome this, and who might resent it?
+\item Ford also called the wage ``an act of social justice''. Can both explanations be true?
+\end{enumerate}
+
+\begin{source}{Document 2. Hoover on radio}{Herbert Hoover, secretary of commerce, to the first national radio conference, Washington, 1922; from his \work{Memoirs}, vol.~2.}
+% rights: speech of an officer of the United States government, 1922, public domain
+``It becomes of primary public interest to say who is to do the \omterm{def:war:cars-radio-electric-homes:broadcasting}{broadcasting}, under what circumstances, and with what type of material. It is inconceivable that we should allow so great a possibility for service to be drowned in advertising chatter. \dots{} One of the problems \dots{} is who is to support the sending stations. In certain countries, the government has prohibited the use of receiving instruments except upon payment of a fee, out of which are supported government-sending stations. I believe that such a plan would most seriously limit the development of the art and its social possibilities.''
+\end{source}
+% ledger: war:hoover-1922
+
+\begin{source}{Document 3. The postmaster-general on the BBC}{Sir William Mitchell-Thomson, House of Commons, 15 November 1926.}
+% rights: parliamentary debate; author died 1938
+``Two restrictions, and two restrictions only, that really matter, are imposed \dots{} Clause~3 prohibits the Corporation \dots{} from making use of the service for the purpose of \omterm{def:war:cars-radio-electric-homes:broadcasting}{broadcasting} advertisements. I do not know that it was really necessary to put that in, but with the awful warning before us of what has happened in some other countries I thought it was just as well that it should appear in the licence. The other provision \dots{} It is an overriding discretion, resting with the Postmaster-General, to prohibit altogether matter either particular or general.''
+\end{source}
+% ledger: war:bbc-1926
+
+\begin{enumerate}[resume]
+\item On what do Hoover and Mitchell-Thomson agree?
+\item Which two ways of paying for radio does Hoover reject, or fear? Which one did his country end up with? What does this show about the power of a minister in 1922?
+\item What is the ``awful warning''? What did British listeners have to give up, and pay, to avoid it?
+\item Compare the ``overriding discretion'' with the Radio Act of 1927. In which country was a government better able to silence a station? Does that mean that it did so?
+\item What would be needed to turn the British system into the German one of 1933? What stood in the way?
+\end{enumerate}
+
+\begin{source}{Document 4. Films for India}{\work{Report of the Indian Cinematograph Committee 1927--1928} (Calcutta, 1928), paragraphs 35, 36 and 42.}
+% rights: government report of 1928, public domain in India
+``The explanation of the small number of cinemas in this country is to be found partly in the poverty of the people and the fact that the great majority of the population reside in small villages where a cinema would not be a paying concern; and partly also in the fact that the cinema-habit is not yet widely developed. \dots{} In those cinemas frequented by Europeans and educated Indians Western music is provided by means of a piano or a small orchestra; while in those patronised exclusively by Indians the music is Indian, and costs less. \dots{} Indian films of a religious or mythological character \dots{} have a special appeal.''
+\end{source}
+% ledger: war:cinema-india
+
+\begin{enumerate}[resume]
+\item Which reasons does the committee give for the small number of cinemas? Which of them would also hold for cars, and for radio?
+\item What does the passage on music tell you about the public of the two kinds of cinema?
+\item Before sound, what in a film show could be local even when the film was foreign?
+\end{enumerate}
+
+\textbf{Document 5.} Passengers of Imperial Airways to and from India (Government of India, 1936).
+\begin{center}\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & 1930 & 1931 & 1932 & 1933 & 1934 & 1935\\
+\midrule
+To India & 78 & 80 & 150 & 216 & 280 & 455\\
+From India & 70 & 74 & 142 & 211 & 326 & 528\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: war:air-india
+
+\begin{enumerate}[resume]
+\item By what factor did the traffic grow between 1930 and 1935? In 1935 there were 104 flights each way. How many passengers to India were there on an average flight?
+\item What does this number say about who paid for the line?
+\item \emph{Essay.} ``Between the wars the new goods were made by private firms, but it was states that decided what they did to people's lives.'' Using the five documents and the chapter, write a detailed plan of an answer in three parts, with an introduction and a conclusion. Take cars, radio, electricity and aircraft in turn, in at least three countries.
+\end{enumerate}
+\end{problem}

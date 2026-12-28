@@ -1,0 +1,336 @@
+\chapter{Medicine after 1945}\label{ch:cwd:medicine-1945}
+
+In 1947 a set of sealed envelopes lay in an office in London. Each bore the name of a hospital and a number. When a new patient had been accepted, a young man or woman with tuberculosis in both lungs, somebody opened the next envelope and took out a card. If the card said S, the patient received four injections a day of a new drug, streptomycin. If it said C, the patient received what everyone had received before: a bed, and rest. No doctor chose. The order of the cards came from a table of random numbers. The patients with a C were not told that others were given the drug. After six months 4 of the 55 patients with an S had died, and 14 of the 52 with a C. This chapter tells how people learned to find out whether a treatment works, and what became of the diseases to which they applied that knowledge. % ledger: cwd:me-trial, cwd:me-trial-result
+
+\begin{recall}
+Edward Jenner showed in 1796 that cowpox protects against smallpox (Book 6). In the late nineteenth century microbes were found to cause diseases. Penicillin, noticed by Alexander Fleming in 1928, was made in quantity during the Second World War (Book 7). An \emph{antibiotic} is a substance, first obtained from moulds and other microbes, that kills bacteria or stops their growth; it does nothing against viruses.
+\end{recall}
+
+\begin{chronology}{Drugs, vaccines, grafts, 1944--1990}
+  \event{Oct.\ 1948}{A British trial of streptomycin, with patients allotted by chance, is published.}
+  \event{Dec.\ 1954}{In Boston a kidney is moved from one twin to the other.}
+  \event{April 1955}{Jonas Salk's polio vaccine is declared effective; two weeks later one maker's vaccine is stopped.}
+  \event{1960}{The first contraceptive pill is approved in the United States.}
+  \event{Nov.\ 1961}{A German doctor warns that the sleeping pill thalidomide harms unborn children.}
+  \event{1967}{The World Health Organization starts its intensified campaign against smallpox. In December a heart is transplanted in Cape Town.}
+  \event{Oct.\ 1977}{The last natural case of smallpox, in Somalia.}
+  \event{8 May 1980}{The World Health Assembly declares the world free of smallpox.}
+  \event{June 1981}{First report of the disease later called \omterm{def:cwd:medicine-1945:retrovirus}{AIDS}; its virus is found in Paris in 1983.}
+  \event{1990}{About three quarters of the world's infants are vaccinated against diphtheria, whooping cough and tetanus.}
+\end{chronology}
+% ledger: cwd:me-trial, cwd:me-kidney, cwd:me-salk, cwd:me-cutter, cwd:me-pill, cwd:me-thalidomide, cwd:me-programme, cwd:me-heart, cwd:me-last, cwd:me-wha, cwd:me-aids-1981, cwd:me-hiv, cwd:me-vaccines
+
+\section{Proof by chance}
+
+\subsection*{The envelopes}
+
+Streptomycin came from a microbe of the soil. Albert Schatz and Elizabeth Bugie found it in the laboratory of Selman Waksman in New Jersey, and the three published it in 1944. In the test tube it stopped the bacillus of tuberculosis, which penicillin did not. But tuberculosis of the lungs is a treacherous disease to study. Some patients get better by themselves, so that a doctor who gives a drug to a few people, and sees them recover, has learned nothing. A treatment with salts of gold had been praised for fifteen years on such grounds. % ledger: cwd:me-strepto, cwd:me-supply
+
+Britain could buy only a little streptomycin. Part of it went to two forms of the disease that always killed. For the rest, the statistician Austin Bradford Hill argued that the shortage made a fair test possible: most patients would go without in any case. Chance, and not the doctor, would decide who received it. Three specialists then read all the X-ray films without knowing to which group a film belonged. % ledger: cwd:me-supply, cwd:me-trial, cwd:me-trial-result
+
+The patients were not asked. In 1964 the World Medical Association, meeting in Helsinki, declared that research on a human being ``cannot be undertaken without his free consent after he has been informed''. It took longer to become a rule. In Alabama the United States Public Health Service had watched hundreds of poor black men with syphilis since 1932. They were not told that they were being studied, and when a cure was found it was kept from them. The study was stopped only after forty years; federal rules on consent followed, and in 1997 a president apologised. % after1991-ok: apology % ledger: cwd:me-helsinki, cwd:me-tuskegee
+
+\begin{definition}[Randomised controlled trial]\label{def:cwd:medicine-1945:rct}
+A \emph{randomised controlled trial}\index{randomised controlled trial} compares a treatment with another, or with none, in groups of people formed by chance. Because chance knows nothing of age, wealth or the state of the disease, the groups are alike on average, and a large difference at the end can be put down to the treatment. In a \emph{double-blind}\index{double-blind trial} trial neither the patient nor the doctor who judges the result knows who received what. The dummy treatment is called a \emph{placebo}\index{placebo}.
+\end{definition}
+
+\subsection*{The bacilli answer}
+
+The report of October 1948 had a second half, less often quoted. The patients on streptomycin improved for about three months. Then many of them grew worse. The bacteriologists had kept growing the bacilli from their sputum, and they saw why: in 35 of the 41 patients tested, the bacilli no longer minded the drug. The change came on average on the fifty-third day. Three years after the trial 32 of the 55 patients with an S were dead, against 35 of the 52 in the other group. % ledger: cwd:me-resistance, cwd:me-later
+
+\begin{omchart}{Bacilli in the sputum of 51 patients treated with streptomycin, as a score added up over the patients: the higher the score, the fewer bacilli. Treatment lasted four months.}{Medical Research Council, 1948}
+\begin{tikzpicture}
+\begin{axis}[width=0.66\linewidth, height=0.32\linewidth, xlabel={months after admission}, ylabel={score}, xmin=-0.2, xmax=6.3, ymin=50, ymax=140, xtick={0,1,2,3,4,5,6}, ytick={60,80,100,120}, axis lines=left]
+\addplot[omDef, thick, mark=*, mark size=1.6pt] table[x=month, y=score] {figdata/cold-war/33-medicine-1945/out/score.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: cwd:me-resistance
+
+\begin{definition}[Antibiotic resistance]\label{def:cwd:medicine-1945:resistance}
+\emph{Antibiotic resistance}\index{antibiotic resistance} is the ability of a strain of bacteria to live in a dose of a drug that used to kill it. Among many millions of bacteria a few differ by chance. The drug kills the others, and the few multiply. The drug does not create resistance; it selects it.
+\end{definition}
+
+The remedy followed from the diagnosis. A bacillus that resists one drug by chance will rarely resist two. Given together, streptomycin and a second drug held resistance back; with a third, isoniazid, the hospitals of Edinburgh reported in the 1950s that they cured all their patients who took the treatment to the end. Sanatoria, where patients had lain for years in the open air, lost their purpose. % ledger: cwd:me-strepto
+
+\subsection*{What cannot be decided by lot}
+
+Some questions cannot be put to such a test: nobody can be told by a card to smoke for thirty years. By the 1940s cancer of the lung had become a major cause of death among British men. In 1950 Bradford Hill and the doctor Richard Doll compared patients who had it with other patients, asked both what they had smoked, and called smoking ``a cause, and an important cause'' of the disease; American studies found the same. To look forward as well as back, Doll and Hill then wrote to the
+doctors of Britain, and in 1951 more than \num{34000} men described their habits. The two men waited to see who died, and of what. By 1954 the deaths bore them out. Forty years later the same list suggested that about half of those who went on smoking cigarettes would be killed by them. The cigarette firms paid for a long campaign to present the question as open. In the United States about 42 per cent of adults smoked in 1965, the year after a report by the government's chief doctor, and the
+share has fallen since. % after1991-ok: result of the study % ledger: cwd:me-smoking, cwd:me-smoking-us
+
+\section{Polio}
+
+\subsection*{Two million children}
+
+Polio is caused by a virus that lives in the bowel. Most people who catch it notice little. In a few it reaches the nerves and leaves a leg, both legs, or the muscles of breathing without movement. In the United States almost \num{60000} people fell ill in 1952, most of them children. In 1949 John Enders, Thomas Weller and Frederick Robbins in Boston had managed to grow the virus in a glass dish, on tissue without nerves. That made a vaccine possible. Jonas Salk, in Pittsburgh, killed the virus with formaldehyde and injected it. % ledger: cwd:me-polio-disease, cwd:me-enders, cwd:me-salk
+
+\omphoto{images/book8/cwd-medicine-1945-respirator.jpg}{0.44\linewidth}{A boy with polio in an ``iron lung''. The machine lowers and raises the pressure around his chest and so breathes for him. He sees the room, and the photographer, in the mirror.}{National Museum of Health and Medicine, CC BY 2.0.}
+
+The test was paid for by a private charity, the National Foundation for Infantile Paralysis. In 1954 almost two million American children took part. It was in fact two trials. In some districts children of the second year at school were offered the vaccine, and those of the first and third years were simply watched. In others, half of the children whose parents agreed received the vaccine and half an injection of a harmless liquid that looked the same, and nobody on the spot knew which. % ledger: cwd:me-salk, cwd:me-polio-table
+
+\begin{center}\begin{minipage}{\linewidth}\centering\small
+\textbf{The field trial of 1954: cases with paralysis}\\[3pt]
+\begin{tabular}{llrrr}
+\toprule
+Design & Group & Children & Cases & Per \num{100000} \\
+\midrule
+Chance decides & Vaccine & \num{200745} & 33 & 16 \\
+ & \omterm{def:cwd:medicine-1945:rct}{Placebo} & \num{201229} & 115 & 57 \\
+ & Did not take part & \num{338778} & 121 & 36 \\
+\addlinespace
+School year decides & Second year, vaccine & \num{221998} & 38 & 17 \\
+ & First and third years, nothing & \num{725173} & 330 & 46 \\
+\bottomrule
+\end{tabular}\\*[2pt]
+{\footnotesize\itshape Source: Francis and others, 1955, after Siegrist; rates computed. Children with an incomplete course are left out.}
+\end{minipage}\end{center}
+% ledger: cwd:me-polio-table, cwd:me-polio-rates
+
+The table shows why chance matters. Children who did not take part had \emph{less} polio than those who received the \omterm{def:cwd:medicine-1945:rct}{placebo}. The families who agreed to the trial were on average richer and better educated. The usual explanation is that their children, raised in cleaner homes, had met the virus less often when very small, when it does little harm. To compare volunteers with others is therefore to compare two kinds of children. In the first trial the vaccine prevented about 71 per cent of the cases with paralysis, in the second it seems to prevent 62. % ledger: cwd:me-polio-table, cwd:me-polio-rates
+
+\subsection*{A bad batch}
+
+The result was announced on 12 April 1955, and the vaccine was licensed the same day. Fifteen days later a telegram went out from Cutter Laboratories in California: no further injections of its vaccine were to be made. In some of its batches the virus was alive. More than \num{200000} children had been injected. Ten people died; one count gives 164 children left severely paralysed, another 200 paralysed in some degree. For the trial two firms had worked from detailed instructions; for the sale five firms had received a much shorter text, and others besides Cutter had found it hard to kill the virus every time. The government then set up a stricter control of vaccines. Vaccination went on, and by 1961 the United States counted 161 cases in a year. % ledger: cwd:me-cutter, cwd:me-salk
+
+\subsection*{Across the Iron Curtain}
+
+Albert Sabin, in Cincinnati, preferred a live virus so weakened that it no longer harmed the nerves. It could be swallowed on a lump of sugar, and he expected it to protect for longer. But America already had a vaccine and saw no need to try another. Sabin, who had been born in the Russian Empire, turned to the Soviet Union. With Mikhail Chumakov of Moscow, and in the middle of the Cold War, he had his strains tried on \num{20000} Soviet children in 1958 and on ten million in 1959. In 1961 the United States approved the vaccine its rival had tested. It was easy to give, and in many countries it replaced the injection. Very rarely, the weakened virus recovers its strength and causes paralysis. Salk's vaccine cannot do this. The two men argued about it for the rest of their lives. % ledger: cwd:me-sabin
+
+\section{The end of smallpox}
+
+\subsection*{A plan few believed in}
+
+Smallpox in its severe form killed about three in ten of those who caught it, and more of the babies; survivors were scarred, and some were blind. Europe and North America had rid themselves of it, but it kept coming back by ship and aeroplane: 537 imported cases in the Soviet Union in seven years. In 1958 Viktor Zhdanov, the Soviet deputy minister of health, proposed to the World Health Organization that the disease be ended everywhere. A similar idea had been turned down three years before as unrealistic. This time it was accepted, with hardly any money. In 1966, by the narrowest of margins, the member states voted 2.4 million dollars for the first year of a real campaign. An American, Donald Henderson, was put in charge of it; the Soviet Union and the United States gave most of the vaccine. % ledger: cwd:me-cfr, cwd:me-zhdanov, cwd:me-programme
+
+\begin{ommap}{Countries in which smallpox was endemic in January 1967, according to the World Health Organization; borders of 1967, approximate.}{Fenner and others, 1988; Cliopatria; Natural Earth}
+  \input{figdata/cold-war/33-medicine-1945/out/endemic1967.tex}
+  \region{-52}{-9}{BRAZIL}
+  \region{78}{20}{INDIA}
+  \region{-1}{-5}{NIGERIA}
+  \draw[gray!80, thin] (1,-2.5) -- (8,9);
+  \region{66}{9}{ETHIOPIA}
+  \draw[gray!80, thin] (53.5,9) -- (41,8.5);
+  \region{111}{-15}{INDONESIA}
+  \place{85.1}{25.6}{above right}{Bihar}
+  \place{44.8}{1.7}{right}{Merka}
+\end{ommap}
+% ledger: cwd:me-smallpox-1967
+
+The governments reported \num{131776} cases for 1967. Officials believed that perhaps one case in a hundred was reported; the true number is put at 10 to 15 million, with one and a half to two million deaths. % ledger: cwd:me-smallpox-1967
+
+Several things made smallpox easier to defeat than other diseases. No animal carries it. It shows on the face, so that a child can point out who has it. It passes slowly, and mostly to people in the same house. One vaccination protects for years. And the tools had been improved. Freeze-dried vaccine kept in the heat without a refrigerator. In 1961 Benjamin Rubin, of the American firm Wyeth, had a sewing needle ground down so that two points were left, with a drop held between them. The needle used a quarter of the vaccine, could be cleaned in a flame and used again, and could be mastered by a villager in minutes. The firm asked for no fee. % ledger: cwd:me-features, cwd:me-needle, cwd:me-foege
+
+\begin{definition}[Eradication, ring vaccination]\label{def:cwd:medicine-1945:eradication}
+\emph{Eradication}\index{eradication (of a disease)} is the ending of an infection everywhere in the world, so that protection against it can stop. \emph{Ring vaccination}\index{ring vaccination}, or surveillance and containment, means finding every case quickly and vaccinating all the people around it, instead of vaccinating the whole population.
+\end{definition}
+
+\subsection*{Fires and water}
+
+The first plan was to vaccinate everybody. In December 1966, in the east of Nigeria, a missionary reported cases over his radio, and there was not enough vaccine. William Foege's team vaccinated only the families and villages around the sick. The outbreak stopped in four weeks, two others in three. By June 1967 the disease had gone from a region of twelve million people, of whom \num{750000} had been vaccinated. The region had just declared its independence, and a few weeks later it was at war (\cref{ch:cwd:independent-african-states}). The lesson was that one could follow the disease instead of the population. % ledger: cwd:me-foege, cwd:me-biafra
+
+India was the hardest case. From the autumn of 1973 health workers went from house to house, more than a hundred thousand of them, to look for the sick. The number of cases went up, first because they were found, then because the disease spread. In May 1974 India reported \num{48833} cases, most of them in the state of Bihar. The state's minister wanted to go back to vaccinating everybody. An Indian doctor is said to have answered him that when a hut burns, the villagers pour water on that hut, and not on all the houses. The search went on. A reward was offered for each case reported; guards stood day and night at the doors of infected houses. Some families resisted, and some were vaccinated by force. The last Indian fell ill on 24 May 1975. % ledger: cwd:me-india, cwd:me-india-force
+
+\omphoto{images/book8/cwd-medicine-1945-poster.jpg}{0.32\linewidth}{A poster of the campaign against smallpox and measles in West and Central Africa, in French and two African languages. It is signed by a ministry of health and by the American aid agency. The boy is vaccinated with a jet injector, without a needle.}{Centers for Disease Control, public domain.}
+
+\begin{omchart}{Smallpox in India: cases reported each month, 1973--1975, in thousands.}{Fenner and others, 1988}
+\begin{tikzpicture}
+\begin{axis}[ybar, bar width=5.2pt, width=0.88\linewidth, height=0.38\linewidth, xmin=1973, xmax=1976, ymin=0, ymax=54, xtick={1973.5,1974.5,1975.5}, xticklabels={1973,1974,1975}, extra x ticks={1974,1975}, extra x tick labels={}, extra x tick style={grid=major, grid style={gray!40}}, tick style={draw=none}, ylabel={thousand cases}, axis lines=left]
+\addplot[fill=omThm!70, draw=none] table[x=year, y=thousands] {figdata/cold-war/33-medicine-1945/out/smallpox.csv};
+\node[font=\footnotesize, anchor=west] at (axis cs:1974.42,49) {May 1974};
+\node[font=\footnotesize, anchor=south] at (axis cs:1975.45,2) {last case, May 1975};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: cwd:me-india
+
+Bangladesh had its last case in October 1975. In Somalia the government at first hid the disease, then called for help, and over \num{3000} cases were found in 1977. The last was Ali Maow Maalin, a hospital cook in the port of Merka, who fell ill in October 1977 and recovered. He was not the last human being to have smallpox. In 1978 Janet Parker, a photographer at the medical school of Birmingham in England, died of a virus that had escaped from a laboratory in her building. The head of the laboratory killed himself. Within a year the number of laboratories known to keep the virus fell from thirteen to seven. % ledger: cwd:me-last, cwd:me-birmingham
+
+The campaign had cost about 300 million dollars over some twelve years, two thirds of it paid by the countries that had the disease. In the single year 1968 the United States, which had no smallpox, had spent 150 million to keep it out, and nine Americans had died of the vaccination itself. % ledger: cwd:me-cost
+
+\section{Pills, organs and the law}
+
+\subsection*{A sleeping pill}
+
+In October 1957 the West German firm Chemie Gr\"unenthal began to sell a sleeping pill, thalidomide. It seemed impossible to take too much of it. It was sold in forty-six countries, and doctors gave it to pregnant women against sickness. In November 1961 Widukind Lenz, a German children's doctor, told the firm what he had found by asking the mothers of children born with short or missing arms and legs: many had taken the pill. William McBride in Australia had come to the same suspicion. The drug was withdrawn within months. More than \num{10000} children had been born with such injuries. % ledger: cwd:me-thalidomide
+
+The United States had not approved it. Frances Kelsey, a doctor at the Food and Drug Administration, had asked the firm for proof that it was safe in pregnancy, and the proof had not come. Even so, about \num{20000} Americans had received it ``on trial'' from their doctors. In October 1962 Congress passed a law. A firm now had to show that a drug was not only safe but did what it claimed, and to follow and report its trials. The envelopes of 1947 had become a condition of sale. Such proof takes years and costs money. How much of it should be asked for, while sick people wait, has been argued about ever since. % ledger: cwd:me-thalidomide
+
+\subsection*{The pill}
+
+One drug came just before the new law. Enovid, a pair of hormones that stop the ovary from releasing an egg, was approved in the United States in 1957 for disorders of menstruation, and in 1960 to prevent pregnancy. For the first time a drug was made for healthy people to take every day for years. The officials knew that it worked; they feared cancer. The chief danger, which no one had foreseen, was blood clots, and it took almost ten years to prove the link. What the pill changed in families and in the number of births belongs to \cref{ch:cwd:growth-population,ch:cwd:family-work-mass-culture}. % ledger: cwd:me-pill
+
+\subsection*{Spare parts}
+
+In December 1954 the Boston surgeon Joseph Murray moved a kidney from Ronald Herrick to his dying twin brother Richard. It worked, because they were identical twins. Between other people the body recognises the organ as foreign and destroys it. Azathioprine, a drug made in 1957 by George Hitchings and Gertrude Elion, weakened this defence enough for kidneys from relatives and from the dead. % ledger: cwd:me-kidney
+
+On 3 December 1967 Christiaan Barnard, with a team of thirty at Groote Schuur Hospital in Cape Town, put the heart of Denise Darvall, aged 25, who had been hit by a car, into the chest of Louis Washkansky, a grocer of 53. The heart beat. Washkansky died after eighteen days, of pneumonia: the drugs that protected the heart had left him without defences. The operation raised a new question. When is a person dead whose heart can still be made to beat? The surgeon's brother, who assisted him, said that they had waited until the heart had stopped by itself; in other places, he added, a brain without activity was enough. % ledger: cwd:me-heart
+
+What made grafts ordinary was a fungus. Employees of the Swiss firm Sandoz took plastic bags on their holidays and brought home soil for the laboratory. In samples from Norway and Wisconsin a fungus was found in 1970 that made a substance of little use against other fungi. In 1976 Jean-Fran\c{c}ois Borel showed that it held back just the cells that attack a graft. Roy Calne tried it on patients in Cambridge in 1978, and in 1983 ciclosporin was approved in the United States. By 1990 surgeons transplanted tens of thousands of kidneys a year, and about four in five were still working after a year or more. % ledger: cwd:me-ciclosporin, cwd:me-grafts
+
+\section{A new disease, and old ones}
+
+\subsection*{AIDS}
+
+On 5 June 1981 an American bulletin reported five young homosexual men in Los Angeles, healthy until then, with a rare pneumonia of people whose defences have failed. By the end of the year 337 such cases were known in the United States, and 130 of these patients were dead. Soon the same collapse was found in people who injected drugs, in patients who had received blood, in women and in newborn children. Something was passing through blood and through sex. % ledger: cwd:me-aids-1981, cwd:me-aids-1991
+
+In 1983 Fran\c{c}oise Barr\'e-Sinoussi and Luc Montagnier, at the Institut Pasteur in Paris, found a new virus in a patient's lymph node. In 1984 Robert Gallo's laboratory near Washington found it in a great number of patients, and Jay Levy in San Francisco found it too. It was later named \omterm{def:cwd:medicine-1945:retrovirus}{HIV}. A blood test followed, which made transfusions safe again where it could be paid for. In 1987 the first drug, AZT, was on sale; it slowed the disease, and the virus became resistant to it. Later study found the virus in a blood sample taken in 1959 and traced it to chimpanzees of western central Africa. % ledger: cwd:me-hiv
+
+\begin{definition}[Retrovirus]\label{def:cwd:medicine-1945:retrovirus}
+A \emph{retrovirus}\index{retrovirus} is a virus that carries its genes as RNA and copies them into DNA, which it inserts among the genes of the cell it infects. HIV\index{HIV}, the virus that causes AIDS\index{AIDS}, is a retrovirus. It destroys the white cells that direct the body's defences, usually over many years, during which the infected person feels well and can pass it on.
+\end{definition}
+
+By April 1991, \num{345533} cases had been reported by 162 countries. The World Health Organization thought that nine to ten million adults carried the virus. Africa south of the Sahara was struck hardest, and there it passed mostly between men and women and from mothers to children. In Uganda and Zambia about one adult in ten was infected. There was no cure. % ledger: cwd:me-aids-1991
+
+\subsection*{Salt, sugar and a needle}
+
+Some of the most useful treatments were the simplest. Cholera and other diarrhoeas kill by drying out the body, and water alone is poorly absorbed. In 1968 David Nalin and Richard Cash, at a laboratory in Dacca run by Pakistan and the United States, showed that patients who drink water with the right amounts of salt and sugar need far less fluid from a drip. In June 1971 cholera broke out among the refugees from East Pakistan (\cref{ch:cwd:india-pakistan-bangladesh-1991}). Drips ran short in the camp of Bangaon, and Dilip Mahalanabis had the mixture given in cups, by the patients' own relatives. In ten weeks they treated about four thousand people. No doctor was needed at the bedside. % ledger: cwd:me-ort
+
+Vaccines against measles, whooping cough and tetanus had long existed, but few children in poor countries received them. In 1980 one infant in six in the world had had the three injections against diphtheria, whooping cough and tetanus. In the 1980s the United Nations children's fund, the World Health Organization and many governments made it their common aim, and in 1990 the share was about three in four: 5 per cent had become 56 in Africa south of the Sahara, and 6 had become 70 in India. In Egypt, for example, 170 of every thousand children died before the age of five in 1980, and 82 in 1991. % ledger: cwd:me-vaccines, cwd:me-epi, cwd:me-under5
+
+\begin{omchart}{Life expectancy at birth, in years, 1960--1991. The step in the Korean line in 1967 is in the source.}{World Bank, World Development Indicators}
+\begin{tikzpicture}
+\begin{axis}[omtime, width=0.78\linewidth, height=0.42\linewidth, xmin=1960, xmax=1991, ymin=35, ymax=80, clip=false, xtick={1960,1970,1980,1990}, ytick={40,50,60,70,80}, ylabel={years}]
+\addplot[black!60, thick, dash dot] table[x=year, y=usa] {figdata/cold-war/33-medicine-1945/out/life.csv} node[right, font=\scriptsize] {United States};
+\addplot[omThm, thick] table[x=year, y=korea] {figdata/cold-war/33-medicine-1945/out/life.csv} node[right, font=\scriptsize] {South Korea};
+\addplot[omDef, thick] table[x=year, y=india] {figdata/cold-war/33-medicine-1945/out/life.csv} node[right, font=\scriptsize] {India};
+\addplot[omProp, thick, densely dotted] table[x=year, y=nigeria] {figdata/cold-war/33-medicine-1945/out/life.csv} node[right, font=\scriptsize] {Nigeria};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: cwd:me-life
+
+For the world as a whole, life expectancy rose from 51 years in 1960 to 65 in 1991. In most countries the poor world drew nearer to the rich one: India gained 13 years, South Korea between 13 and 18, for its series has a break, and the United States six. There were two exceptions. In the Soviet Union the gains stopped: in Russia men lived 64 years on average in 1965 and 61 in 1980, while women stayed at 73. In some parts of Africa, too, the line turned down. In Zambia, struck by \omterm{def:cwd:medicine-1945:retrovirus}{AIDS} and by a long economic decline (\cref{ch:cwd:africas-economies-1960-1991}), it fell from 56 years in 1975 to 47 in 1991. % ledger: cwd:me-life, cwd:me-life-russia
+
+\section{How do we know?}
+
+\begin{source}{The death certificate of a disease}{Resolution WHA33.3 of the Thirty-third World Health Assembly, Geneva, 8 May 1980}
+% the original prints the three clauses in capital letters
+% rights: official resolution of an intergovernmental body; from the photographed page in Fenner and others, plate 24.14
+``The Thirty-third World Health Assembly, on this the 8th day of May 1980; having considered the developments and results of the global programme on smallpox eradication initiated by WHO in 1958 and intensified since 1967;
+
+1. Declares solemnly that the world and all its peoples have won freedom from smallpox, which was a most devastating disease sweeping in epidemic form through many countries since earliest time, leaving death, blindness and disfigurement in its wake and which only a decade ago was rampant in Africa, Asia and South America;
+
+2. Expresses its deep gratitude to all nations and individuals who contributed to the success of this noble and historic endeavour;
+
+3. Calls this unprecedented achievement in the history of public health to the attention of all nations, which by their collective action have freed mankind of this ancient scourge and, in so doing, have demonstrated how nations working together in a common cause may further human progress.''
+\end{source}
+% ledger: cwd:me-wha
+
+\textbf{Who speaks?} An assembly of governments, and a unanimous one. \textbf{What the text does.} It turns the absence of something into a fact, and that is hard: nobody can see that there is no smallpox. Behind the sentence stood commissions of experts, who had asked for two years without a case in each country, for searches in the field and for a reward to anyone who could show one. \textbf{What it leaves out.} It thanks ``all nations'' and names none. It does not mention the governments that hid cases, the houses entered by force, or the laboratories that still held the virus. The last clause makes a wider claim: that cooperation works. Smallpox is evidence for it. It is one case, and an unusually favourable one. % ledger: cwd:me-wha, cwd:me-certify, cwd:me-last, cwd:me-india-force, cwd:me-birmingham, cwd:me-features
+
+\begin{method}[Reading a medical claim]\label{met:cwd:medicine-1945:claim}
+\begin{enumerate}
+  \item Find the comparison. Ten patients recovered: out of how many, and how many would have recovered without the drug?
+  \item Ask who decided which patient was treated. If it was the doctor or the patient, the groups may have differed from the start.
+  \item Turn counts into rates (cases per \num{100000}), then compare the rates. The \emph{effectiveness}\index{effectiveness (of a vaccine)} of a vaccine is $1 - \dfrac{\text{rate among the vaccinated}}{\text{rate among the others}}$.
+  \item Ask how long the patients were followed. The streptomycin trial tells one story at six months and another at three years.
+\end{enumerate}
+\end{method}
+
+\textbf{How are cases counted?} The number of reported cases depends on the disease and on the search for it. When India began to look from house to house in October 1973, the reported cases jumped from \num{1525} to \num{12908} in a month. That was better counting. A true history of smallpox would need the cases nobody wrote down, and estimates of these differ by millions. For \omterm{def:cwd:medicine-1945:retrovirus}{AIDS} the gap was as wide: for each case reported by 1991, the World Health Organization supposed several more. % ledger: cwd:me-india, cwd:me-smallpox-1967, cwd:me-aids-1991
+
+\textbf{Was it medicine?} People lived longer after 1945, but they also ate better, earned more and went to school for longer. In every country the richer and the better educated live longer. A review by the economists David Cutler, Angus Deaton and Adriana Lleras-Muney found no agreement on the causes. The authors themselves put the application of science first: income, they argue, matters mostly because it helps to pay for it and spread it. The chart agrees with them in part. India gained 13 years while it was still poor. Korea, which grew rich, gained as many at least, perhaps more. Russia, which was richer than India and had many doctors, gained none for its men. % ledger: cwd:me-causes, cwd:me-life
+
+\begin{beforeafter}
+\textbf{Before.} Until the 1930s doctors could name most infections and cure hardly any; what lengthened lives was clean water, food and vaccination (Books 6 and 7). \textbf{After.} Later, several drugs given together, the lesson of tuberculosis, turned \omterm{def:cwd:medicine-1945:retrovirus}{AIDS} into a disease that people live with. Smallpox was still, in 1991, the only human disease to have been eradicated. Vaccines and drugs made with altered genes begin in \cref{ch:cwd:dna-new-biology}.
+\end{beforeafter}
+% ledger: cwd:me-hiv
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:cwd:medicine-1945:matching}
+Match each person with a treatment or a discovery, and give the country in which the work was done: Schatz, Bradford Hill, Salk, Lenz, Barnard, Barr\'e-Sinoussi. For which of the six was the work not itself a remedy?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:cwd:medicine-1945:features}
+Give three features of smallpox that made eradication possible, and say for each whether it is also true of \omterm{def:cwd:medicine-1945:retrovirus}{AIDS} and of tuberculosis.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:cwd:medicine-1945:map}
+Use the map. On which continents was smallpox endemic in 1967? Which large country of Asia, to the north of India, was already free of it? Why did the rich countries nevertheless pay for the campaign?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:cwd:medicine-1945:streptomycin}
+From the figures of the chapter compute the share of deaths in each group of the streptomycin trial after six months and after about three years. Write one sentence a journalist might have printed in 1948, and one that would have been fair in 1951.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:cwd:medicine-1945:cost}
+The American share of the international aid to the smallpox programme is said to have been recovered every 26 days. Explain how a country can ``recover'' money spent abroad on a disease it does not have. Which figures of the chapter would you use to check the claim?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:cwd:medicine-1945:who-paid}
+For each of the following say who paid for or did the work---a state, a charity, a private firm, an international body: the streptomycin trial, the polio trial, the forked needle, ciclosporin, the smallpox campaign, oral rehydration. What does the list suggest?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:cwd:medicine-1945:consent}
+The patients with a C in 1947 were not told that they were in a trial. Give the best argument you can for this decision at the time, using the facts of the chapter, and then the best argument against it.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:cwd:medicine-1945:delay}
+A law that delays drugs protects some patients and harms others. Using thalidomide and one other drug of the chapter, explain who gains and who loses by a delay, and why the losers of a delay are harder to see than the victims of a bad drug.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Two ways of testing, two ways of vaccinating]\label{pb:cwd:medicine-1945:testing}
+Four documents on trials and campaigns, 1948--1975. The table of the polio trial in the chapter serves as a fifth.
+
+\begin{source}{Document 1. Chance decides}{Medical Research Council, report on the streptomycin trial, 30 October 1948}
+% rights: two sentences quoted from a text that may be in copyright (British Medical Journal)
+``Determination of whether a patient would be treated by streptomycin and bed-rest (S case) or by bed-rest alone (C case) was made by reference to a statistical series based on random sampling numbers [\dots]. C patients did not know throughout their stay in hospital that they were control patients in a special study [\dots].''
+\end{source}
+
+\begin{source}{Document 2. A doctor remembers}{John Crofton, who treated patients of the trial at the Brompton Hospital in London, writing more than fifty years later}
+% rights: one sentence quoted from a modern text in copyright
+``I also saw the initial improvement in patients in the streptomycin group, and often their subsequent deterioration when their bacilli became drug resistant.''
+\end{source}
+
+\begin{source}{Document 3. A village in Bihar}{Report of a supervisor of the smallpox campaign, May 1975, on a family whose baby had smallpox. ``Her'': the baby's mother}
+% rights: two sentences quoted from Fenner and others, World Health Organization, 1988, in copyright
+``After enumeration, vaccination was possible only when we climbed over the compound walls and forcibly inoculated each family member. [\dots] We are nonetheless isolating her and keeping her under close observation for the next 14 days.''
+\end{source}
+
+\begin{center}\begin{minipage}{\linewidth}\centering\small
+\textbf{Document 4. India: smallpox cases reported, and deaths by age}\\[3pt]
+\begin{tabular}{lrrr@{\hspace{2.5em}}lr}
+\toprule
+ & 1973 & 1974 & 1975 & Age of the sick & Deaths per 100 cases \\
+\midrule
+January & \num{6365} & \num{9353} & \num{1010} & under 1 year & 43.5 \\
+March & \num{9122} & \num{19554} & 84 & 1 to 4 years & 24.5 \\
+May & \num{10418} & \num{48833} & 47 & 5 to 9 years & 13.3 \\
+September & \num{1525} & \num{4674} & 0 & & \\
+October & \num{12908} & \num{3806} & 0 & & \\
+\bottomrule
+\end{tabular}\\*[2pt]
+{\footnotesize\itshape Source: Fenner and others, 1988. House-to-house searches began in October 1973. Deaths by age: 1974--1975.}
+\end{minipage}\end{center}
+% ledger: cwd:me-trial, cwd:me-resistance, cwd:me-india-force, cwd:me-india, cwd:me-cfr
+
+\textbf{Part A. Reading.}
+\begin{enumerate}[resume, beginpenalty=10000]
+  \item According to Document 1, who or what decides on the treatment of a patient? Who does \emph{not} decide?
+  \item What were the C patients not told? What reason can the authors have had?
+  \item What does the doctor of Document 2 see that the figures at six months do not show?
+  \item What did the team of Document 3 do to the family, and what is it still doing to the mother?
+  \item In Document 4, in which part of the year does smallpox spread most? In which month would you have begun a search?
+\end{enumerate}
+
+\textbf{Part B. Computing and comparing.}\nopagebreak
+\begin{enumerate}[resume, beginpenalty=10000]
+  \item From the table of the polio trial, compute the rates per \num{100000} in the vaccine and the \omterm{def:cwd:medicine-1945:rct}{placebo} groups, and the \omterm{met:cwd:medicine-1945:claim}{effectiveness} of the vaccine. Check the figures given in the chapter.
+  \item A newspaper compares the vaccinated children of the first design with those who did not take part. What \omterm{met:cwd:medicine-1945:claim}{effectiveness} would it find, and why is it wrong?
+  \item By chance alone, two groups never have exactly the same number of cases. A useful rule says that a count of $n$ rare events may vary by about $2\sqrt{n}$ either way. Can the difference between 33 and 115 be due to chance?
+  \item Between September and October 1973 reported cases in India rose more than eightfold. Give two possible reasons. Which one does the note below Document 4 support?
+  \item Two villages have 100 cases each. In one, half of the sick are under one year old and half are between 5 and 9; in the other all are between 5 and 9. Compute the expected deaths. What does this show about comparing deaths between places?
+\end{enumerate}
+
+\textbf{Part C. Judging and writing.}\nopagebreak
+\begin{enumerate}[resume, beginpenalty=10000]
+  \item Compare Documents 1 and 3. In both, people are treated in some way without their agreement. Are the cases alike? Say what each owner of a decision could have answered.
+  \item Three weeks after the report of Document 3 India had its last case. Does this prove that force was needed? What evidence would you look for?
+  \item The first plan against smallpox was to vaccinate everyone; the second was to follow the cases. Could one have tested the two plans by chance, as in Document 1? What would have been the difficulty?
+  \item Prepare the plan of an essay, in two or three parts with their main facts: ``Was the end of smallpox a victory of science, of organisation or of cooperation between states?''
+\end{enumerate}
+\end{problem}

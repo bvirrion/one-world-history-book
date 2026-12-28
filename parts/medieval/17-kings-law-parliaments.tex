@@ -1,0 +1,285 @@
+% Book 4B, chapter 17. Ledger: sources/ledger/book4B.md
+\chapter{Kings, law and parliaments}\label{ch:med:kings-law-parliaments}
+
+In June 1215 King John of England met his armed barons in a meadow by the Thames called Runnymede. The charter that came out of the meeting is dated 15~June. It has sixty-three clauses in modern editions. One removes fish-traps from the rivers. One fixes the width of cloth. One lets a widow stay unmarried if she wishes. One promises that no free man will be imprisoned ``except by the lawful judgment of his peers or by the law of the land''. Ten weeks later the pope declared the whole charter void. % ledger: med:mc-scene, med:mc-clauses, med:mc-text, med:mc-annul
+
+This chapter is about how kings of the twelfth and thirteenth centuries judged, taxed and asked for consent, above all in England, France and the kingdoms of Spain. It follows three things that began as tools of the king: his court, his accounts, and the great meeting of his subjects.
+
+\begin{recall}
+A lord owed his \omterm{def:med:lords-vassals-peasants:vassal}{vassal} protection, and the \omterm{def:med:lords-vassals-peasants:vassal}{vassal} owed service, counsel and some money (\cref{ch:med:lords-vassals-peasants}). Popes and emperors had fought over who appoints bishops (\cref{ch:med:church-medieval-europe}). By 1200 towns were rich, and many had elected officers of their own (\cref{ch:med:towns-trade-banking}).
+\end{recall}
+
+\section{The king's court in England}
+
+\textbf{Twelve men on oath.} In 1166 Henry~II, king of England and lord of half of France, gave his judges a new instruction, the Assize of Clarendon. In every district twelve lawful men, and four from each village, had to swear to tell the truth: was any man among them said to be a robber, a murderer or a thief, or known to shelter one? Those they named were seized and put to the ordeal of water. Jails were to be built in every county that had none. A man of very bad name who passed the ordeal still had eight days to leave the country. % ledger: med:clarendon1166, med:henry2
+
+\begin{definition}[Jury]\label{def:med:kings-law-parliaments:jury}
+A \emph{jury}\index{jury} was a group of neighbours, often twelve, who swore to give a true answer to a question put by a judge. The first juries said what they already knew. Later ones heard evidence and gave a verdict.
+\end{definition}
+
+The twelve accused; God was to judge. In 1215 the Fourth Lateran Council forbade priests to bless the water or the hot iron, and the ordeal lost its meaning. English judges had to find something else. By 1221 some accused men were putting themselves ``on the country'', and a second question went to twelve neighbours: is he guilty? % ledger: med:lat4-ordeal, med:jury-trial
+
+\textbf{A letter that opened the court.} A man thrown off his land could now go to the king instead of his lord.
+
+\begin{definition}[Writ, common law]\label{def:med:kings-law-parliaments:writ}
+A \emph{writ}\index{writ} was a short sealed order from the king, for instance to a sheriff. The \emph{common law}\index{common law} was the law that the king's judges applied in all England, as distinct from the custom of one county or the rules of one lord's court.
+\end{definition}
+
+He bought a \omterm{def:med:kings-law-parliaments:writ}{writ}. The sheriff called neighbours, and they were asked one thing: had he held the land, and had it been taken from him without judgment? Whoever wanted to fight about older rights could choose the grand assize, in which four knights picked twelve others to say who had the better claim. Until then such a quarrel could end in a duel. The new way was quicker, and it paid the king: every \omterm{def:med:kings-law-parliaments:writ}{writ} cost money, and every fine went to him. Cases moved from the lords' courts to his. % ledger: med:writs, med:compurgation
+
+\textbf{The limit.} Henry tried to bring clerics who had committed crimes under his own judges as well. The archbishop of Canterbury, Thomas Becket, refused. In December 1170 knights killed Becket in his cathedral, and in 1172 the king had to give way. % ledger: med:henry2, med:becket-knights
+
+\section{Counting on a chequered cloth}
+
+\begin{definition}[Exchequer]\label{def:med:kings-law-parliaments:exchequer}
+The \emph{Exchequer}\index{Exchequer} was the office of the English king where the sheriffs brought their money and had their accounts checked twice a year. It takes its name from a cloth with stripes, like a chessboard.
+\end{definition}
+
+A treasurer of Henry~II wrote a book about it, as a talk between a master and his pupil. The table was some three metres long and half as wide, with a raised edge so that nothing could roll off. A black cloth lay on it, ruled in columns. Counters were laid in the columns, the sum owed above, the sum paid below. As in chess, says the master, there is a battle, here between the treasurer and the sheriff, while the others sit by ``to see and to judge''. A sheriff who could not read could see the sum and follow it with his eyes. % ledger: med:exchequer-table, med:exchequer-board
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\footnotesize, x=1cm, y=1cm]
+  \fill[black!78] (0,0) rectangle (10,3.6);
+  \foreach \x in {0,2,4,6,8,10} \draw[black!25, line width=1pt] (\x,0) -- (\x,3.6);
+  \foreach \x/\t in {1/{hundreds}, 3/{twenties}, 5/{pounds}, 7/{shillings}, 9/{pence}} \node[above] at (\x,3.6) {\t};
+  \foreach \y/\t in {3/{owed}, 1.8/{paid}, 0.6/{still owed}} \node[left] at (0,\y) {\t};
+  \foreach \y in {1.2,2.4} \draw[black!25, densely dashed] (0,\y) -- (10,\y);
+  % owed 146 pounds 13s 4d
+  \foreach \x/\y in {1/3, 2.7/3, 3.3/3, 4.55/3.2, 5/3.2, 5.45/3.2, 4.55/2.8, 5/2.8, 5.45/2.8, 6.85/2.8, 7.25/2.8, 7.65/2.8, 8.55/3.2, 8.95/3.2, 8.55/2.8, 8.95/2.8}
+    \fill[omProp!75!white] (\x,\y) circle (0.15);
+  \fill[white] (6.45,3.0) circle (0.17);
+  % paid 63 pounds 5s 10d
+  \foreach \x/\y in {2.5/1.8, 3/1.8, 3.5/1.8, 4.55/1.8, 5/1.8, 5.45/1.8, 6.5/2.0, 7/2.0, 7.5/2.0, 6.7/1.6, 7.3/1.6, 8.3/2.0, 8.65/2.0, 9/2.0, 9.35/2.0, 9.7/2.0, 8.3/1.6, 8.65/1.6, 9/1.6, 9.35/1.6, 9.7/1.6}
+    \fill[omProp!75!white] (\x,\y) circle (0.15);
+  % rest 83 pounds 7s 6d
+  \foreach \x/\y in {2.7/0.8, 3.3/0.8, 2.7/0.4, 3.3/0.4, 4.55/0.6, 5/0.6, 5.45/0.6, 6.4/0.8, 6.8/0.8, 7.2/0.8, 7.6/0.8, 6.6/0.4, 7/0.4, 7.4/0.4, 8.55/0.8, 9/0.8, 9.45/0.8, 8.55/0.4, 9/0.4, 9.45/0.4}
+    \fill[omProp!75!white] (\x,\y) circle (0.15);
+\end{tikzpicture}\par\smallskip
+{\small A sheriff's account on the cloth, with invented sums. Owed: 146~pounds 13~shillings 4~pence. Paid: 63~pounds 5~shillings 10~pence. Still owed: 83~pounds 7~shillings 6~pence. The white counter is a silver coin that stands for ten shillings. A pound is 20~shillings, a shilling 12~pence.} % ledger: med:exchequer-board
+\end{omfigure}
+
+For each payment the sheriff got a receipt of wood, a \emph{tally}. Its length was the span from the tip of the forefinger to the tip of the outstretched thumb. A notch as thick as the palm meant a thousand pounds, one as thick as the thumb a hundred, one like a swelling grain of barley a single pound. For a penny a cut was made and no wood removed. % ledger: med:tally
+
+\omphoto{images/book4/med-kings-law-parliaments-tallies.jpg}{0.52\linewidth}{A medieval wooden tally, seen from both sides. The notches along the edge gave a number that anyone could feel with a finger; the ink gave the names.}{Winchester City Council Museums, Wikimedia Commons, CC BY-SA 2.0.} % ledger: med:tally
+
+\section{A charter torn from a king}
+
+\textbf{War costs money.} In 1204 John lost Normandy to the king of France, and then most of his other lands north of the Loire. He wanted them back. In 1207 he took a thirteenth of the value of movable goods from the whole kingdom, nearly \num{60000}~pounds. % ledger: med:normandy1204, med:thirteenth1207
+Lords paid in other ways too. An heir paid the king a \emph{relief} before he could enter his father's lands. A hundred pounds was thought reasonable for a barony. In 1214 John charged William FitzAlan \num{10000}~marks, more than sixty times as much. In the same year Geoffrey de Mandeville promised \num{20000}~marks for leave to marry the countess of Gloucester, could not pay, and lost his lands. A mark was two thirds of a pound. % ledger: med:john-money, med:mark
+
+The army that all this paid for was to attack France from two sides. In July 1214 John's allies were beaten at Bouvines, in Flanders. He came home without money or glory. The next spring many barons renounced their oath to him, and London opened its gates to them. % ledger: med:normandy1204, med:mc-revolt
+
+\begin{omchart}{What Magna Carta was about: its 63 clauses sorted by subject for this book, each clause counted once. A clause that touches two subjects has been put under the main one; another reader would move a few.}{Magna Carta, 1215 (Avalon Project translation)}
+\begin{tikzpicture}
+\begin{axis}[omrecord, width=0.66\linewidth, height=6.2cm, xbar, bar width=8pt, xmin=0, xmax=21, ymin=0.4, ymax=8.6,
+  ytick={1,2,3,4,5,6,7,8}, yticklabels={debts, royal forests, {church, guarantee, all free men}, {towns, trade and travel}, the king's officers, {hostages, mercenaries, past wrongs}, courts and judges, the king as feudal lord},
+  xlabel={number of clauses}, nodes near coords, every node near coord/.append style={font=\footnotesize}]
+\addplot[fill=omDef!55, draw=omDef!80!black] table[col sep=comma, x=clauses, y=y] {figdata/medieval/17-kings-law-parliaments/out/clauses.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+\textbf{What the charter says.} The largest group of clauses limits what the king may take as a lord: a fixed relief, no forced marriage for widows, no new tax without ``common counsel''. The next largest concerns courts. Judges are to visit each county four times a year; ordinary cases are to be heard in one fixed place, so that nobody has to chase the king across the country. Officers may take no corn, cart or timber without payment or leave. Merchants may come and go. Fines must fit the offence, and may not cost a free man his living, a merchant his goods, or a \omterm{def:med:lords-vassals-peasants:serf}{villein} his crops. Three clauses concern debts, and two of these protect the heirs of men who had borrowed from Jews. % ledger: med:mc-text, med:mc-by-subject, med:mc-jews
+Two promises have no limit in time or money: ``To no one will we sell, to no one will we refuse or delay, right or justice.'' Yet most clauses speak of the ``free man'', and at that time a large part of the country people were not free. % ledger: med:mc-text, med:unfree-half
+
+\omphoto{images/book4/med-kings-law-parliaments-magna-carta.jpg}{0.62\linewidth}{One of the four surviving copies of the charter of June 1215: about \num{3550}~words of shortened Latin on a single sheet, line after line without a break. The numbers of the clauses were added by later editors.}{British Library, Cotton MS Augustus II~106. Wikimedia Commons, CC0.} % ledger: med:mc-copies, med:mc-words
+
+\textbf{War, and a second life.} The last clause but two gave twenty-five barons the right to seize the king's castles if he broke his word. No king could live with that. John asked the pope for help. Innocent~III, his overlord since 1213, annulled the charter as extorted by force. The barons called in the French king's son. Then, in October 1216, John died. His heir was nine. The boy's guardians reissued the charter in 1216 and 1217 to win men over, and left out the twenty-five barons and the clause on taxes. % ledger: med:mc-text, med:mc-annul, med:mc-revolt, med:mc-reissue, med:john-vassal
+In 1225 the young Henry~III issued it again, this time in exchange for a tax of a fifteenth. Those who would not pay were not to share the liberties. This version became law. Three of its chapters are still in force in England, on the liberties of the Church, the liberties of London and judgment by law. % ledger: med:mc-reissue, med:fifteenth1225, med:mc1297
+
+\section{Assemblies of a whole kingdom}
+
+Kings had always asked their great men for counsel. In the twelfth and thirteenth centuries they began to call others too: townsmen and, in England, knights elected in the counties. These could not come in their thousands. They came as agents of those who had sent them, with power to say yes.
+
+\begin{definition}[Estate, parliament]\label{def:med:kings-law-parliaments:estate}
+An \emph{estate}\index{estate} was a group with its own place in society and its own rights; the clergy, the nobles and the townsmen were usually named. A \emph{parliament}\index{parliament} (in Spain \emph{cortes} or \emph{corts}, in France \emph{Estates}) was a meeting of a kingdom's estates called by the ruler, for judgment, counsel and taxes.
+\end{definition}
+
+\begin{timebars}{1150}{1350}{50}{Kings, law and assemblies. Each bar begins with the first meeting at which townsmen are known, or thought, to have sat as representatives.}
+\timebar[omProp]{1164}{1350}{Aragon}
+\timebar[omThm]{1188}{1350}{Le\'on}
+\timebar[omMeth]{1228}{1350}{Catalonia}
+\timebar[omDef]{1265}{1350}{England}
+\timebar[omExo]{1302}{1350}{France}
+\timemark{1166}{Clarendon}
+\timemark{1215}{Magna Carta}
+\timemark{1307}{\omterm{def:med:crusades:order}{Templars}}
+\end{timebars}
+
+\textbf{Spain first.} In November 1164 the king of Aragon held an assembly at Zaragoza, and fifty-eight citizens are named among those present. In 1188 the new king of Le\'on, Alfonso~IX, swore before his bishops, magnates and ``the citizens chosen from each city'' that he would punish nobody on an accusation without a hearing, and that he would make neither war nor peace without counsel. The text is known only from copies of the sixteenth century. For two hundred years this meeting has been called the first \omterm{def:med:kings-law-parliaments:estate}{parliament} of Europe. Other historians answer that townsmen may have been there, but that the change was too slow to be tied to one day. % ledger: med:aragon-107, med:leon1188, med:leon-doubt
+In the lands of the Crown of Aragon, which included Catalonia, 107~assemblies are known between 1100 and 1327. The early ones dealt mostly with peace between lords and with the succession; the later ones with war and its cost. After King Peter took Sicily in 1282 he needed money at once. In 1283 Aragonese and Catalans made him promise a meeting every year, and the Catalans collected the tax themselves. % ledger: med:aragon-107, med:moller-peaks, med:aragon-1283
+
+\textbf{England.} The word \emph{\omterm{def:med:kings-law-parliaments:estate}{parliament}}, ``talking'', came into use for the king's great councils in the 1230s. Between 1238 and 1258 Henry~III asked them at least ten times for a tax, and each time they refused. In 1258 the barons took the government out of his hands, and war followed. In May 1264 one of them, Simon de Montfort, captured the king at Lewes. For January 1265 he summoned, in the king's name, two knights from every county and two men from York, Lincoln and other towns. No tax was on the agenda. He needed friends. In the same war barons' men plundered the Jewish quarters of London, Canterbury, Lincoln and other towns and burned or carried off the records of debts; Montfort, once in power, cancelled what was owed to Jews and then ordered that they be protected. He was killed in battle that August. % ledger: med:henry3-tax, med:oxford1258, med:montfort1265, med:jewries1263, med:evesham
+Edward~I, Henry's son, kept the method. In 1295, at war with France, he called bishops, abbots, earls, barons, knights from the counties and men from the towns. From then on elected members came regularly. Of 211~English assemblies between 1216 and 1330, that of 1265 was the first with elected townsmen. % ledger: med:summons1295, med:england-211
+
+A petition was the other side of a tax. Subjects who had been called to grant money brought requests, and asked for an answer before they went home. One fourteenth-century tract on how to hold a \omterm{def:med:kings-law-parliaments:estate}{parliament} says that the king may not dismiss it while any petition is unanswered. It says so because kings did. % ledger: med:modus
+
+\section{The crown of France}
+
+\textbf{Conquest and accounts.} When Philip~II became king in 1180 the king of England held more of France than he did. By 1205 Normandy, Maine, Anjou and Touraine were Philip's. He ruled them through men he paid: \emph{baillis}, often of modest birth, who watched over the older local officers, heard complaints and brought the money to Paris. The number of the smaller districts rose from 38 to~94, and his income nearly doubled. % ledger: med:baillis, med:philip2-revenue, med:normandy1204
+
+\begin{ommap}{Two kings in France, about 1180 and in 1260. Orange: lands of the king of England. Blue: lands under the king of France's own officers. Yellow: lands of his other vassals: dukes, counts and, in 1260, his own brothers, one of whom also held Provence, outside the kingdom. Borders are approximate.}{Natural Earth; Cliopatria}
+  \input{figdata/medieval/17-kings-law-parliaments/out/kings1180.tex}
+  \place{2.35}{48.86}{below right}{Paris}
+  \place{-0.1}{51.5}{above}{London}
+  \place{1.1}{49.44}{above}{Rouen}
+  \place{-0.58}{44.84}{left}{Bordeaux}
+  \place{1.44}{43.6}{above}{Toulouse}
+  \node[font=\footnotesize\bfseries, anchor=north west] at (-9.4,56.4) {1180};
+\end{tikzpicture}\hfill\begin{tikzpicture}[font=\footnotesize]
+  \input{figdata/medieval/17-kings-law-parliaments/out/kings1260.tex}
+  \place{2.35}{48.86}{below right}{Paris}
+  \place{-0.1}{51.5}{above}{London}
+  \place{1.1}{49.44}{above}{Rouen}
+  \place{-0.58}{44.84}{left}{Bordeaux}
+  \place{1.44}{43.6}{above}{Toulouse}
+  \node[font=\footnotesize\bfseries, anchor=north west] at (-9.4,56.4) {1260};
+\end{ommap}
+
+\textbf{A king who paid back.} Officers who bring in money may also steal. In 1247, before he left on \omterm{def:med:crusades:crusade}{crusade}, Louis~IX sent \omterm{def:med:church-medieval-europe:friar}{friars} through the kingdom to hear those who had been wronged by the king's men or by the king himself, and to give back what had been taken against the law. The \omterm{def:med:church-medieval-europe:friar}{friars} could not punish the officers. The purpose, a letter of 1268 says, was the salvation of the king's soul. In 1254, back from Egypt, he issued rules for the officers as well. % ledger: med:enquetes
+\omterm{def:med:lords-vassals-peasants:vassal}{Vassals} and even foreign barons brought him their quarrels. In 1264 the barons of England asked him to judge between them and Henry~III. He found for the king. The same piety had a harder side: about 1240, at a \omterm{def:med:church-medieval-europe:friar}{friar}'s urging, he had the copies of the Talmud in Paris seized and burned. The Church made him a saint in 1297. % ledger: med:louis9, med:talmud1240
+
+\textbf{The Parlement.} In France the word took another meaning. The \emph{Parlement} of Paris was the king's court of justice, not an assembly of the kingdom. From the time of Louis~IX a man condemned by a bailli could appeal to it. Its judges came to be professional councillors, named each year, and in the fourteenth century the same names return year after year. % ledger: med:parlement
+So in both kingdoms the king's justice grew at the lords' expense. In England the great court and the great assembly were one body. In France they were two. % ledger: med:parlement, med:bouc-thesis
+
+\section{Philip the Fair, the pope and the Templars}
+
+\textbf{May a king tax priests?} From 1294 Philip~IV of France was at war with Edward~I. Both taxed their clergy. In February 1296 Pope Boniface~VIII forbade it in the bull \emph{Clericis laicos}: anyone who took such a tax without the pope's leave, and any cleric who paid it, was excommunicated. Philip answered by forbidding the export of coin, and the pope's income from France stopped. In 1297 Boniface gave way. % ledger: med:philip4, med:clericis
+
+\textbf{Two swords.} In 1301 Philip had a bishop arrested, and the quarrel began again. In April 1302 he called lords, clergy and the agents of the chief towns to Paris, the first \omterm{def:med:kings-law-parliaments:estate}{Estates} General. His chancellor told them that the pope claimed France as his \omterm{def:med:lords-vassals-peasants:fief}{fief}. The nobles and the townsmen wrote angry letters to Rome, the clergy a worried one. In November came the pope's answer, \emph{Unam sanctam}. There are two swords, it says, the spiritual and the temporal. The second is wielded ``by the hand of kings and knights, but at the will and sufferance of the priest''. % ledger: med:estates1302, med:unam-text, med:philip4
+In September 1303 Philip's agent and the pope's Roman enemies broke into Boniface's palace at Anagni and held him prisoner for some days. He died a month later. From 1309 the popes lived at Avignon, on the border of France. % ledger: med:unam, med:philip4
+
+\textbf{Money again.} War went on in Flanders, where the townsmen's infantry destroyed a French army of knights at Courtrai in 1302. Philip lowered the value of his coins, and there were small risings. He expelled the Jews in 1306 and took their property (\cref{ch:med:towns-trade-banking}). % ledger: med:philip4, med:jews-1306
+
+In the night of 13~October 1307 his officers arrested the \omterm{def:med:crusades:order}{Templars} all over France. They were accused of denying Christ, spitting on the cross and worshipping an idol. In Paris 138 were questioned, after torture or in fear of it, and 123 confessed to the spitting. Thirty-six died. In England, where torture was perhaps not used, four of eighty confessed to denying Christ. In May 1310 fifty-four who had taken back their confessions were burnt in Paris in one day. In 1312 the pope dissolved the order and gave its lands to the \omterm{def:med:crusades:order}{Hospitallers}, without a verdict of guilt. The last grand master, Jacques de Molay, declared the order innocent in 1314 and was burnt. % ledger: med:templars-end, med:templars-charges, med:templars-england
+The king of Aragon wrote that he was surprised. Edward~II of England begged other kings not to believe the charges; he arrested the English \omterm{def:med:crusades:order}{Templars} after the pope had ordered it. Dante and the Florentine Villani held the order innocent. Historians have long been divided about the charges. As Philip's motives they name lack of money, and the wish to break a rich body that obeyed someone else. % ledger: med:templars-abroad, med:templars-motive, med:templars-opinion
+
+\section{How do we know?}
+
+Kings who tax leave accounts. The English \omterm{def:med:kings-law-parliaments:exchequer}{Exchequer} wrote a great roll every year, with a second copy, and the king's clerks copied the letters they sent. These rolls show what was ordered and owed, not always what was done. For Magna Carta there is something better: the same promise in versions a lifetime apart. % ledger: med:rolls
+
+\begin{source}{One promise, three times}{Magna Carta, 1215, clauses 39 and 40 (trans. Avalon Project, Yale Law School); statutes of 1297 and 1354, in the old English version of the \emph{Statutes of the Realm}.}
+% rights: public domain (statutes; UK government publication); short quotation with reference (Avalon)
+\textbf{1215.} ``No freemen shall be taken or imprisoned or disseised or exiled or in any way destroyed, nor will we go upon him nor send upon him, except by the lawful judgment of his peers or by the law of the land. To no one will we sell, to no one will we refuse or delay, right or justice.''
+
+\textbf{1297.} ``No Freeman shall be taken or imprisoned [\dots]. We will sell to no man, we will not deny or defer to any man either Justice or Right.''
+
+\textbf{1354.} ``No Man of what \omterm{def:med:kings-law-parliaments:estate}{Estate} or Condition that he be, shall be put out of Land or Tenement, nor taken, nor imprisoned, nor disinherited, nor put to Death, without being brought in Answer by due Process of the Law.''
+\end{source} % ledger: med:mc-text, med:mc1297, med:statute1354
+
+\textbf{Reading the source.} \emph{Disseised} means put out of one's land. In 1215 the promise is made by a king with an army facing him, to ``free men''. Two things protect them: the judgment of equals, \emph{or} the law of the land. The small word leaves a door open, for the text does not say what the law of the land is. In 1297 the wording is almost the same, but the document has changed. It is now a statute, confirmed by a king at the height of his power who needed a tax. % ledger: med:mc1297, med:mc-reissue
+
+The text of 1354 comes from \omterm{def:med:kings-law-parliaments:estate}{Parliament}. ``No free man'' has become ``no man of what \omterm{def:med:kings-law-parliaments:estate}{estate} or condition that he be''. On paper the \omterm{def:med:lords-vassals-peasants:serf}{serf} is now included. ``The law of the land'' has become ``due process of the law'': a charge, a court, an answer. The first text did not say this. Lawyers and members of \omterm{def:med:kings-law-parliaments:estate}{Parliament} read it that way over a hundred and forty years. % ledger: med:statute1354, med:mc-text
+
+What the three texts cannot show is how often the promise was kept. For that one must turn to the rolls of the courts.
+
+\begin{method}[Reading a law]\label{met:med:kings-law-parliaments:law}
+\begin{enumerate}
+\item Date it. Who gives it to whom, and in what situation: victory, defeat, need?
+\item Take one clause. Whom does it protect? Look for limits such as ``free'' or ``baron''.
+\item Against whom? The king, his officers, a lord, a neighbour?
+\item Turn it round. If a law forbids a thing, somebody did it, or was thought to.
+\item Look for the penalty and the judge. A rule without either depends on goodwill.
+\item Compare later versions, and look for evidence of its use in court.
+\end{enumerate}
+\end{method}
+
+\begin{debate}[What was Magna Carta?]
+\textbf{The root of English liberty.} For William Stubbs, in the nineteenth century, ``the whole of the constitutional history of England is a commentary on this charter''. % ledger: med:mc-barons
+\textbf{A peace between a king and his barons.} The \emph{Encyclop\ae dia Britannica} of 1911 answered that the clause on taxes gave the people no control of taxation. The charter named feudal payments, and only barons were to be consulted. % ledger: med:mc-barons
+\textbf{A step towards liberty that nobody had planned.} John Millar argued in 1787 that the barons wanted to protect themselves; but they could not decently refuse their own men what they asked of the king. Sheldon Richman follows him: the charter ``may be said to have gotten the ball rolling, even if that was not part of anyone's intention''. % ledger: med:millar
+\textbf{A text made by its reissues.} For John Maddicott what counted came afterwards. Henry~III was a child, then short of money, then distrusted. When he asked for a tax, his subjects asked for the charter again, and they did so in \omterm{def:med:kings-law-parliaments:estate}{parliament}. % ledger: med:madd-thesis
+\end{debate}
+
+\begin{evidence}[Why did some assemblies last?]
+Such assemblies met all over western Europe. The English one still meets, with one long gap, 1629 to 1640. The French \omterm{def:med:kings-law-parliaments:estate}{Estates} did not meet once between 1484 and 1560. % ledger: med:bouc-thesis, med:estates-later
+One explanation is money. Kings at war traded rights for taxes with the wealthy. This fits Aragon in 1283 and England under Henry~III. % ledger: med:levi-thesis, med:aragon-1283, med:madd-thesis
+In 2021 the political scientist Deborah Boucoyannis turned it round. Subjects did not press to attend; meetings were a burden. They came regularly where a \emph{strong} king could oblige lords and counties to seek justice in one court, as in England. In France and Castile the towns sent agents, but the countryside was missing, and the assemblies faded. % ledger: med:bouc-thesis
+\end{evidence}
+
+\begin{beforeafter}
+\textbf{Before:} Charlemagne and his travelling court (\cref{ch:med:successor-kingdoms-charlemagne}); the pope against the emperor (\cref{ch:med:church-medieval-europe}). \textbf{After:} the Hundred Years' War, new taxes and stronger or weaker assemblies (\cref{ch:med:world-plague}). \textbf{Elsewhere:} in 1222 Hungary's nobles obtained a Golden Bull from their king, with a right to resist him; Mongol princes chose their khan in an assembly (\cref{ch:med:mongol-empire}). % ledger: med:hungary1222
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:med:kings-law-parliaments:words}
+Match each word with its meaning: bailli, \omterm{def:med:kings-law-parliaments:writ}{common law}, \omterm{def:med:kings-law-parliaments:exchequer}{Exchequer}, \omterm{def:med:kings-law-parliaments:jury}{jury}, relief, tally, \omterm{def:med:kings-law-parliaments:writ}{writ}. Meanings: an heir's payment for his father's land; neighbours who answer a judge on oath; a sealed order of the king; the office that checked sheriffs' accounts; a notched stick as a receipt; the law of the king's judges; a paid officer of the king of France.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:med:kings-law-parliaments:maps}
+Use the two maps. (a) Which lands on the continent did the king of England hold in 1180, from north to south? (b) Which of them did he still hold in 1260? (c) Name two parts of the kingdom of France that were still ruled by other lords in 1260.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:med:kings-law-parliaments:clauses}
+Use the chart of clauses. (a) What share of the 63~clauses do the two largest groups make together? (b) Under which subject would you put these: the clause on fish-traps, the clause on the relief of a baron, the clause that justice will not be sold? (c) Name a clause of this chapter that could go under two subjects.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:med:kings-law-parliaments:board}
+On the \omterm{def:med:kings-law-parliaments:exchequer}{Exchequer} cloth a sheriff owes 212~pounds 6~shillings 8~pence and has paid 95~pounds 15~shillings 3~pence. (a) Draw the counters for both sums in columns of hundreds, twenties, pounds, shillings and pence. (b) What does he still owe? (c) Why did the cloth suit people who could not read, and why is the sum hard to do with Roman numerals alone?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:med:kings-law-parliaments:money}
+A mark is two thirds of a pound. (a) Turn FitzAlan's \num{10000}~marks and Mandeville's \num{20000}~marks into pounds. How many times the usual hundred pounds was FitzAlan's relief? (b) The tax of a thirteenth brought in about \num{60000}~pounds. What was the total value of the goods that were assessed? (c) FitzAlan's relief was what fraction of that tax? (d) Which two clauses of Magna Carta answer these two kinds of payment? % ledger: med:john-money, med:thirteenth1207, med:mark
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:med:kings-law-parliaments:jury}
+A village in 1170 and the same village in 1230. In both years a man is said to have stolen a horse. (a) Who accuses him, and who decides, in each year? (b) What happened in 1215 to change this? (c) A juror of 1230 is a neighbour of the accused. Give one advantage and one danger.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:med:kings-law-parliaments:bracton}
+A judge's book of the thirteenth century, known as \emph{Bracton}, says: ``The king must not be under man but under God and under the law, because law makes the king.'' On the same page it says of the king's wrongs: ``No one may presume to question his acts.'' In about twenty lines, explain what remedy a subject had by this book, what remedy the barons of 1215 had written into their charter, and why the guardians of Henry~III left it out. % ledger: med:bracton, med:mc-text
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:med:kings-law-parliaments:temple}
+``The \omterm{def:med:crusades:order}{Templars} were destroyed because they were rich.'' Write a paragraph for this statement, one that gives other reasons, and one that says what kind of document would help to decide, and why the confessions of 1307 do not.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[What touches all]\label{pb:med:kings-law-parliaments:assemblies}
+Four texts, from Spain and England, say who should be asked, and about what.
+
+\begin{source}{Document A: an oath in Le\'on, 1188}{Decrees of Alfonso~IX, king of Le\'on and Galicia, articles I, III and IV; \omourtranslation{} from the Spanish version of J.~M. Fern\'andez Cat\'on, 1993.}
+% rights: twelfth-century text; short quotation from a modern translation, with reference
+``Holding my court at Le\'on, with the archbishop and the bishops and the magnates of my kingdom, and with the citizens chosen from each of the cities, I established and confirmed on oath that I would respect for all those of my kingdom, clerics and laymen, the good customs that they have from my predecessors. [\dots] I also swore that because of an accusation made to me against someone [\dots] I shall never do him harm in his person or his goods until I have summoned him by letter to answer in my court [\dots]. I also promised that I will make neither war nor peace nor treaty except with the counsel of the bishops, nobles and good men, by whose counsel I must be guided.''
+\end{source} % ledger: med:leon1188
+
+\begin{source}{Document B: Magna Carta, 1215}{Clauses 12 and 14 (trans. Avalon Project, Yale Law School).}
+% rights: thirteenth-century text; short quotation with reference
+``No scutage [nor] aid shall be imposed on our kingdom, unless by common counsel of our kingdom, except for ransoming our person, for making our eldest son a knight, and for once marrying our eldest daughter [\dots]. And for obtaining the common counsel of the kingdom [\dots] we will cause to be summoned the archbishops, bishops, abbots, earls, and greater barons, severally by our letters; and we will [\dots] cause to be summoned generally, through our sheriffs and bailiffs, [all] others who hold of us in chief, for a fixed date, namely, after the expiry of at least forty days, and at a fixed place; and in all letters of such summons we will specify the reason of the summons.''
+\end{source} % ledger: med:mc-text
+
+\begin{enumerate}
+\item In Document~A, who is present? Who is not?
+\item List the three promises of the king of Le\'on. Which of them resembles a clause of Magna Carta?
+\item The Latin text of 1188 is known only from late copies. Which words of Document~A would you want to check first, and why? % ledger: med:leon-doubt
+\item A \emph{scutage} was money paid instead of serving in the army; an \emph{aid} was a lord's request for help. Which three aids may the king still take without asking?
+\item ``Common counsel of our kingdom'': who gives it, by Document~B? Would a merchant of London or a free farmer be asked?
+\item What do the forty days, the fixed place and the reason in the letter protect people from?
+\item This clause disappeared from the reissues, and yet Henry~III did ask before he taxed. Explain. % ledger: med:mc-reissue, med:henry3-tax
+\end{enumerate}
+
+\begin{source}{Document C: Edward~I summons a parliament, autumn 1295}{Letters to the archbishop of Canterbury and to the sheriff of Northamptonshire; trans. E.~P. Cheyney, 1897.}
+% rights: public domain (Cheyney d. 1947)
+\textbf{To the archbishop.} ``As a most just law [\dots] exhorts and decrees that what affects all, by all should be approved, so also, very evidently should common danger be met by means provided in common. [\dots] The king of France [\dots] now proposes to destroy the English language altogether from the earth, if his power should correspond to the detestable proposition [\dots].''
+
+\textbf{To the sheriff.} ``We strictly require you to cause two knights from the aforesaid county, two citizens from each city in the same county, and two burgesses from each borough, of those who are especially discreet and capable of laboring, to be elected without delay [\dots]. The said knights are to have full and sufficient power for themselves and for the community of the aforesaid county [\dots] for doing what shall then be ordained according to the common counsel [\dots]; so that the aforesaid business shall not remain unfinished in any way for defect of this power.''
+\end{source} % ledger: med:summons1295
+
+\begin{source}{Document D: a tract on Parliament, fourteenth century}{\emph{Modus tenendi parliamentum}, ``The manner of holding \omterm{def:med:kings-law-parliaments:estate}{parliament}''; trans. E.~F. Henderson, 1892.}
+% rights: public domain (Henderson d. 1928)
+``The two knights who come to \omterm{def:med:kings-law-parliaments:estate}{parliament} for the shire, have a greater voice in \omterm{def:med:kings-law-parliaments:estate}{parliament}, in granting and refusing, than a greater earl of England [\dots]. The king can hold \omterm{def:med:kings-law-parliaments:estate}{parliament} with the commonality of his kingdom, without the bishops earls and barons, provided they have been summoned [\dots]. For each of them is in \omterm{def:med:kings-law-parliaments:estate}{parliament} for his own person alone, and not for any one else. [\dots] \omterm{def:med:kings-law-parliaments:estate}{Parliament} ought not to be dismissed so long as any petition remains undiscussed [\dots]. And, if the king permits the contrary, he is perjured.''
+\end{source} % ledger: med:modus
+
+\begin{enumerate}[resume]
+\item Which reason does Edward give the archbishop? Which threat does he add, and is it likely to be true?
+\item What are the knights and townsmen of Document~C to do at Westminster: discuss, or agree? Quote the words.
+\item Why does the king insist on ``full and sufficient power''? What could a county say afterwards if its knights did not have it?
+\item By Document~D, why do two knights count for more than an earl?
+\item The tract claims to describe a custom older than the Norman Conquest. Compare it with Documents B and~C. Is it a description, or a wish? % ledger: med:modus-date
+\item Classify the four documents: who speaks in each, and whose power does each want to increase?
+\item Use the two explanations in ``Why did some assemblies last?'' Which sentence of Documents A to~D supports each?
+\item Write an essay plan (three parts, with an introduction and a conclusion): ``From counsel to consent: who had to be asked, about what, and why, in the kingdoms of the West from 1164 to 1302?'' Use the four documents, the timeline and the example of France.
+\end{enumerate}
+\end{problem}

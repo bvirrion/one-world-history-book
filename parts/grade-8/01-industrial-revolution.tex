@@ -1,0 +1,343 @@
+% Book 1C, main region EU, main theme E.
+% Outline: cotton, coal, iron, factories; work, wages and towns
+\chapter{The Industrial Revolution}\label{ch:g8:industrial-revolution}
+
+In 1786 a pound of the finest cotton yarn, that is, spun thread, cost 38~shillings in England. A weaver at a hand loom had to work about six weeks to earn as much. In 1832 the same pound cost 2~shillings and 11~pence. A man in a cotton \omterm{def:g8:industrial-revolution:factory}{mill} earned that in one day.
+% ledger: nin:yarn-price, nin:weavers-wages, nin:wages-1833
+Nobody had ordered this, and no king had planned it. In fifty years an old household task had moved into buildings full of machines. This chapter follows a cotton shirt from the field to the shop. Who made the machines? Who worked at them, and how did they live? And who lost their living?
+
+\begin{recall}
+Before the machines, most cloth was made at home. A merchant brought wool or yarn to families in the villages, and paid them for each piece (\cref{ch:g7:farms-shops-money-machines}). India sold its cotton cloth on every coast. In America, \omterm{def:g3:mesopotamia:slave}{slaves} from Africa grew sugar, tobacco and cotton.
+English money: 12~pence made one shilling, and 20~shillings made one pound (\textsterling).
+\end{recall}
+
+\begin{chronology}{Cotton, coal and laws}
+  \event{\ca 1764}{Hargreaves builds the first spinning jenny.}
+  \event{1769}{Arkwright patents his water frame, Watt his better \omterm{def:g8:industrial-revolution:steam-engine}{steam engine}.}
+  \event{1771}{Arkwright's \omterm{def:g8:industrial-revolution:factory}{mill} at Cromford.}
+  \event{1790}{Slater spins cotton by machine in the United States.}
+  \event{1811--1813}{The \omterm{def:g8:industrial-revolution:luddites}{Luddites} break machines.}
+  \event{1833}{\omterm{def:g8:industrial-revolution:factory}{Factory} Act: inspectors may enter the \omterm{def:g8:industrial-revolution:factory}{mills}.}
+  \event{1842}{Women and girls may no longer work underground.}
+  \event{1847}{Ten-hour day for women and the young in textile \omterm{def:g8:industrial-revolution:factory}{mills}.}
+  \event{1872}{Japan opens a model silk \omterm{def:g8:industrial-revolution:factory}{mill} at Tomioka.}
+\end{chronology}
+% ledger: nin:jenny, nin:arkwright, nin:watt-condenser, nin:slater, nin:luddites, nin:law-1833, nin:law-1842, nin:law-1844, nin:tomioka
+
+\section{Spinning at home}
+
+Pick a boll of cotton, the white tuft that holds the seeds. Its hairs are short and weak. To make a thread you must draw them out and twist them at the same time. At a spinning wheel a woman made one thread at a time. It was slow work. Several spinners were needed to feed one weaver.
+Around 1750 more than a million women and children in Britain spun, most of them wool. In poor families their pay was often more than a third of all the family had.
+% ledger: nin:hand-spinners
+
+\omrecon{images/book1/ai/g8-industrial-revolution-cottage.jpg}{0.68\linewidth}{a family spins and weaves cotton at home in Lancashire, about 1760.}
+
+James Hargreaves was a weaver near Blackburn. About 1764 he found a way to spin eight threads at once. His machine, the \emph{spinning jenny}, was made of wood. One person worked it by hand, and it fitted into a cottage. When the neighbours heard of it, a crowd broke into his house and destroyed it. They were afraid for their work. Hargreaves moved away and built more. Soon there were jennies for 120 threads.
+% ledger: nin:jenny
+
+\omphoto{images/book6/nin-britains-industrial-revolution-spinning-jenny.jpg}{0.5\linewidth}{A spinning jenny in a woodcut of 1836. The right hand turns the big wheel, and the wheel turns all the spindles, which twist the threads. The left hand pulls back the long bar that holds the cotton.}{Penny Magazine, 1836; Wikimedia Commons, public domain.}
+
+\section{Machines and mills}
+
+Richard Arkwright was a barber who bought hair for wigs. He could not build machines himself, so he hired a clockmaker. In 1769 he took a \emph{patent}, a paper that gave him the sole right to use a new machine for fourteen years. His \emph{water frame} pulled the cotton thin between pairs of rollers. Each pair turned faster than the one before. It made a strong thread, but it was too heavy for a hand to turn. It needed a horse, or better, a river.
+% ledger: nin:arkwright, nin:patent-fee
+
+So Arkwright built a tall house beside a stream at Cromford, in 1771. One water wheel drove all the machines in it, and the people had to come to the machines. In 1782 he wrote that he employed more than five thousand persons.
+
+\begin{definition}[Factory]\label{def:g8:industrial-revolution:factory}
+A \emph{factory}\index{factory} is a building in which many people work for \omterm{def:g8:industrial-revolution:real-wage}{wages}, at fixed hours, at machines driven by one source of power. A factory for spinning or weaving was called a \emph{mill}\index{mill}.
+\end{definition}
+% ledger: nin:arkwright
+
+Others said that Arkwright had taken their ideas. In 1785 a court cancelled his patent, and now anyone could build the machines. He died rich all the same. Samuel Crompton joined the two machines into a third, the \emph{mule}, and made the finest thread of all. He took no patent. Parliament later gave him 5000~pounds.
+% ledger: nin:arkwright, nin:mule, nin:mule-grant
+
+\begin{omchart}{Price of a pound of fine cotton yarn (No.~100) in England, 1786 to 1832. There are no prices for 1808 to 1828.}{E.~Baines, 1835}
+\begin{tikzpicture}\begin{axis}[omrecord, omtime, xmin=1784, xmax=1834, ymin=0, ymax=42, width=0.78\linewidth, height=0.36\linewidth, ylabel={shillings}, xtick={1785,1795,1805,1815,1825}]
+  \addplot[only marks, mark=*, mark size=1.7pt, omDef] table[x=year, y=shillings] {figdata/grade-8/01-industrial-revolution/out/yarn.csv};
+\end{axis}\end{tikzpicture}
+\end{omchart}
+% ledger: nin:yarn-price
+
+Cheap yarn made people buy more cloth, and the \omterm{def:g8:industrial-revolution:factory}{mills} asked for more cotton. In 1764 Britain imported less than 4~million pounds of raw cotton. In 1833 it was 304~million.
+None of it grew in Britain. Four fifths came from the United States, and there \omterm{def:g3:mesopotamia:slave}{slaves} planted and picked most of it. A new machine of 1793, the cotton gin, tore the seeds from the cotton. After that cotton fields spread over the American south. In 1790 there were nearly \num{700000} \omterm{def:g3:mesopotamia:slave}{slaves} in the United States, and in 1860 nearly four million. From 1800 to 1860 the price of a \omterm{def:g3:mesopotamia:slave}{slave} rose almost fourfold. \Cref{ch:g8:end-slave-trades} tells how that ended.
+% ledger: nin:raw-cotton, nin:cotton-origin, nin:us-gin, nin:us-slaves-series, nin:us-slave-prices, nin:us-cotton
+
+\begin{omfigure}
+\begin{tikzpicture}[every node/.style={font=\small}, b/.style={draw=omDef, fill=omDef!8, rounded corners=2pt, align=center, minimum height=1.25cm, text width=2.15cm}]
+  \node[b] (a) at (0,0) {cotton field\\{\footnotesize Mississippi}};
+  \node[b] (s) at (2.95,0) {sailing ship\\{\footnotesize to Liverpool}};
+  \node[b] (m) at (5.9,0) {spinning mill\\{\footnotesize Manchester}};
+  \node[b] (w) at (8.85,0) {weaver\\{\footnotesize hand or power}};
+  \node[b] (k) at (11.8,0) {shop\\{\footnotesize Leeds or India}};
+  \foreach \x/\y in {a/s, s/m, m/w, w/k} \draw[->, thick, omThm] (\x) -- (\y);
+  \node[below] at (0,-0.7) {slaves};
+  \node[below] at (2.95,-0.7) {sailors};
+  \node[below] at (5.9,-0.7) {wage workers};
+  \node[below] at (8.85,-0.7) {weavers};
+  \node[below] at (11.8,-0.7) {sewer and seller};
+\end{tikzpicture}
+\par\smallskip{\small The way of a cotton shirt about 1830, and whose hands it passed through.}
+\end{omfigure}
+% ledger: nin:cotton-origin, nin:power-looms, nin:cloth
+
+\section{Coal, iron and steam}
+
+Wood grows slowly, and it takes land that could grow bread. Coal needs hardly any land. Britain had much of it, and used it early. Already in the 1750s, before the first cotton \omterm{def:g8:industrial-revolution:factory}{mill}, more than half of the energy used in England and Wales came from coal. Most of it heated rooms and pans.
+% ledger: nin:energy-share, nin:coal-acre
+
+In Britain iron had been melted with charcoal, which is made of wood. In 1709 a works at Coalbrookdale melted it with \emph{coke} instead, that is, coal that has been baked. In 1784 Henry Cort found a way to turn this hard, brittle iron into iron that bends, also with coal. In 1788 Britain made \num{68300}~tons of raw iron in a year. In 1830 it made \num{653000}.
+% ledger: nin:cort, nin:iron-output, emo:cra-darby
+
+\omphoto{images/book5/emo-why-growth-began-north-coalbrookdale.jpg}{0.54\linewidth}{Coalbrookdale at night, painted by Philip James de Loutherbourg in 1801. The furnaces burned day and night. The painter shows what struck a visitor, not how iron was made.}{Via Wikimedia Commons, public domain.}
+
+Deep mines filled with water. Since 1712 a \emph{\omterm{def:g8:industrial-revolution:steam-engine}{steam engine}} had pumped it out. Steam pushed air out of a big cylinder. Then cold water turned the steam back into drops, and the weight of the air pressed the piston down. But each time the hot cylinder was cooled and had to be heated again. James Watt, who made instruments for the university of Glasgow, mended a model of such an engine and saw where the heat went. He let the steam cool in a second vessel. His engine, patented in 1769, did the same work with about a third of the coal.
+% ledger: emo:cra-newcomen, nin:watt-model, nin:watt-condenser
+
+\begin{definition}[Steam engine]\label{def:g8:industrial-revolution:steam-engine}
+A \emph{steam engine}\index{steam engine} is a machine that burns fuel to boil water and uses the steam to move a piston. It turns heat into movement.
+\end{definition}
+
+Now a \omterm{def:g8:industrial-revolution:factory}{mill} no longer needed a river. It could stand in a town, near coal and near people. The change took time. In all the years before 1800 only about 2500 \omterm{def:g8:industrial-revolution:steam-engine}{steam engines} were built in Britain. By 1835 the cotton \omterm{def:g8:industrial-revolution:factory}{mills} of Lancashire had more than seven times as much power from steam as from water.
+% ledger: nin:engines-1800, nin:lancashire-mills
+
+\begin{ommap}{Great Britain about 1830. Hatched: coalfields (approximate). The places are named in this chapter.}{Natural Earth; coalfields after printed maps of 1891 and 1898}
+  \input{figdata/grade-8/01-industrial-revolution/out/britain.tex}
+  \place{-4.25}{55.86}{left}{Glasgow}
+  \place{-1.55}{53.8}{right}{Leeds}
+  \place{-2.48}{53.75}{above left}{Blackburn}
+  \place{-2.99}{53.41}{left}{Liverpool}
+  \place{-2.24}{53.48}{below right}{Manchester}
+  \place{-1.56}{53.11}{right}{Cromford}
+  \place{-1.15}{52.95}{below right}{Nottingham}
+  \place{-2.49}{52.64}{left}{Coalbrookdale}
+  \place{-0.12}{51.51}{right}{London}
+\end{ommap}
+% ledger: nin:coalfields
+
+\section{Why in Britain first?}
+
+France had as many learned men, and until about 1800 the Dutch were richer. Why then did it begin in Britain? Historians give different answers.
+% ledger: nin:gdp-britain
+
+Robert Allen looks at prices. In Britain \omterm{def:g8:industrial-revolution:real-wage}{wages} were high and coal was cheap, so a machine that saved work paid for itself. Jane Humphries and Benjamin Schneider answer that spinning, the first work to be saved, was done by badly paid women. Allen replies that the old lists do not say how many hours these women spun.
+Morgan Kelly, Joel Mokyr and Cormac \'O~Gr\'ada looked at the counties of England. Industry grew most where many men were trained in metal and machine work.
+Mokyr adds ideas: people shared what they knew and believed that knowledge would make work better. Deirdre McCloskey thinks of respect: in Britain a merchant or an inventor was honoured and left free to try. But learned clubs met in Paris and Berlin too.
+What of slavery? Some British families grew rich from ships and sugar islands. By one calculation their wealth raised the income of the whole country by about 3.5~per cent. David Eltis and Stanley Engerman find that sugar and the \omterm{def:g3:mesopotamia:slave}{slave} trade were small beside the rest of British industry.
+% ledger: nin:why-allen, nin:why-humsch, nin:why-kmo, nin:why-ideas, nin:slavery-income, nin:slavery-eltis
+
+\begin{definition}[Industrial Revolution]\label{def:g8:industrial-revolution:ir}
+The \emph{Industrial Revolution}\index{Industrial Revolution} is the change, begun in Britain in the second half of the eighteenth century, from work by hand to work by machines, driven first by water and then by coal and steam.
+\end{definition}
+
+It was a slow revolution. For sixty years after 1770, what each worker made grew by less than half a per cent a year. Even in 1851 only one worker in seven in Britain worked in textiles, metals or machines. But this time the growth did not stop.
+% ledger: nin:tfp
+
+\section{A day in the mill}
+
+On a farm the sun and the weather set the hours of work. In a \omterm{def:g8:industrial-revolution:factory}{mill} the engine set them. When it turned, everybody worked. In most \omterm{def:g8:industrial-revolution:factory}{mills} of 1833 the day had twelve hours, without the meals. In busy months it could last from five in the morning to nine at night. In a cotton \omterm{def:g8:industrial-revolution:factory}{mill} a man earned about 35~pence a day, a woman 16 or 17, a child 10. For the time these were good \omterm{def:g8:industrial-revolution:real-wage}{wages}: they bought about half as much again as those of French \omterm{def:g8:industrial-revolution:factory}{mill} workers.
+% ledger: nin:commission-1833, nin:sadler-crabtree, nin:wages-1833
+
+Children had always worked, on the farm and at the spinning wheel. In the \omterm{def:g8:industrial-revolution:factory}{mill} they worked by the hundred, among strangers, at the speed of an engine. The small ones tied the threads that broke. The first of them were often orphans, sent from far away by the officers who had to feed the poor. Later most were sent by their own parents. ``Necessity compels a man that has children to let them work,'' the weaver Joshua Drake told Parliament in 1832.
+% ledger: nin:reed, nin:sadler-drake, g8:ure
+
+Below the ground it was darker still. Sarah Gooder was eight. In a coal mine she opened and shut a door for the wagons, from four in the morning until five in the afternoon. ``I have to trap without a light and I'm scared,'' she said in 1842. Betty Harris, 37, pulled coal with a chain round her waist.
+% ledger: nin:mines-gooder, nin:mines-harris
+
+\omphoto{images/book6/nin-standards-living-factory-work-trapper.jpg}{0.38\linewidth}{A child sits in the dark beside the door in a coal mine. A tub of coal comes from the other side. Engraving from the reports on children in mines, 1842.}{Wikimedia Commons, public domain.}
+
+Such words were printed, and people in all parties read them. A Tory, Michael Sadler, had asked for the first inquiry. The \omterm{def:g8:industrial-revolution:factory}{mill} owners said that he had heard one side only, and got a second one.
+Parliament had to decide: may the law tell an owner how long his machines run? John Bright, who owned a \omterm{def:g8:industrial-revolution:factory}{mill}, said no. A shorter day meant less cloth, so less profit and lower \omterm{def:g8:industrial-revolution:real-wage}{wages}. Foreign \omterm{def:g8:industrial-revolution:factory}{mills} would win. Masters and men should agree by themselves. Thomas Macaulay said yes. Nobody was poorer because of Sunday, when all England rested. A man who rests works better.
+% ledger: nin:sadler-man, nin:sadler-bentley, nin:bright, nin:macaulay-1846
+
+\begin{omfigure}\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+year & for whom & the main rule\\
+\midrule
+1802 & poor children sent to cotton and wool \omterm{def:g8:industrial-revolution:factory}{mills} & 12~hours a day, no work at night\\
+1819 & children in cotton \omterm{def:g8:industrial-revolution:factory}{mills} & none under~9; 12~hours up to~16\\
+1833 & the young in most textile \omterm{def:g8:industrial-revolution:factory}{mills} & none under~9; 9~hours for children, 12 up to~18\\
+1842 & mines & no women or girls below ground, no boys under~10\\
+1847 & women and the young in textile \omterm{def:g8:industrial-revolution:factory}{mills} & 10~hours a day\\
+\bottomrule
+\end{tabular}
+\par\smallskip{\small Some British laws on work. From 1833 inspectors visited the \omterm{def:g8:industrial-revolution:factory}{mills} to see whether they were kept.}
+\end{omfigure}
+% ledger: nin:law-1802, nin:law-1819, nin:law-1833, nin:law-1842, nin:law-1844
+
+Was it the law that took the children out of the \omterm{def:g8:industrial-revolution:factory}{mills}? Their share was falling before 1833. At first no grown-up knew \omterm{def:g8:industrial-revolution:factory}{mill} work. Then the \omterm{def:g8:industrial-revolution:factory}{mill} children grew up. Some historians say that better pay for fathers and better machines did most. Others answer that children still worked in many places in 1850, and that no poor family could stop alone.
+% ledger: nin:galbi, nin:galbi-why, nin:child-views, nin:humphries
+
+\section{Were people better off?}
+
+In 1773 Manchester had \num{36000} people. In 1801 it had \num{75000}, and in 1851 more than \num{300000}. People came because the pay was higher. In Manchester it was nearly double that of a farming county. But where many people lived close together, fevers spread. In the towns from about 1830 more small children died than before. The next chapters come back to this.
+% ledger: g8:manchester-pop, nin:towns-health, nin:wages-nardinelli, nin:chadwick-ages, nin:heights
+
+\omrecon{images/book1/ai/g8-industrial-revolution-street.jpg}{0.68\linewidth}{a street near the \omterm{def:g8:industrial-revolution:factory}{mills} in Manchester before six in the morning, about 1835.}
+
+\begin{definition}[Real wage]\label{def:g8:industrial-revolution:real-wage}
+A \emph{wage}\index{wage} is the money paid for work. A \emph{real wage}\index{wage!real} tells what this money can buy: it compares the pay with the price of bread, rent, fuel and clothes.
+\end{definition}
+
+\begin{omchart}{Real wages in Britain, 1770s to 1860s, by two historians. The 1770s are set at 100. Clark: builders in England. Allen: British workers.}{G.~Clark, 2005; R.~C. Allen, 2009}
+\begin{tikzpicture}\begin{axis}[omrecord, omtime, xmin=1770, xmax=1870, ymin=85, ymax=170, width=0.78\linewidth, height=0.38\linewidth, ylabel={1770s = 100}, xtick={1775,1795,1815,1835,1855}, xticklabels={1770s,1790s,1810s,1830s,1850s}, legend pos=north west]
+  \addplot[omThm, thick, mark=*, mark size=1.4pt] table[x=mid, y=clark_i] {figdata/grade-8/01-industrial-revolution/out/wages.csv};
+  \addplot[omDef, thick, densely dashed, mark=square*, mark size=1.3pt, mark options={solid}] table[x=mid, y=allen_i] {figdata/grade-8/01-industrial-revolution/out/wages.csv};
+  \legend{Clark, Allen}
+\end{axis}\end{tikzpicture}
+\end{omchart}
+% ledger: nin:wages-clark, nin:wages-allen
+
+By the 1860s a British worker could buy about half as much again as his great-grandfather in the 1770s. One historian says 47~per cent more, another 75. About the first fifty years they disagree.
+
+\begin{debate}[Did the first mill workers live better or worse?]
+\textbf{Better.} \omterm{def:g8:industrial-revolution:real-wage}{Wages} rose for almost everybody in the end. Clark Nardinelli points out that people left their villages for the \omterm{def:g8:industrial-revolution:factory}{mill} towns by choice. Britain's population grew by half from 1801 to 1831. In earlier times, says Nicholas Crafts, so many more mouths would have made people poorer. Instead they became a little richer.\par
+\textbf{Not at first.} For Charles Feinstein an average family gained less than 15~per cent in seventy years, while hours grew longer. Joel Mokyr notes that people did not drink more tea or eat more sugar. And grown men became a little shorter: a child that is hungry, ill or tired grows less.\par
+All agree that after about 1840 things became better.
+\end{debate}
+% ledger: nin:wages-clark-words, nin:wages-feinstein, nin:wages-nardinelli, nin:population-pressure, nin:population-gb, nin:tea-sugar, nin:heights, nin:wages-crafts
+
+\section{Winners and losers}
+
+Everybody who bought a shirt gained. So did \omterm{def:g8:industrial-revolution:factory}{mill} owners, engineers, shopkeepers and clerks. Others lost.
+First the women at the spinning wheels lost their work. Then came the weavers. As long as weaving was still done by hand, cheap yarn made them busy. In 1805 a cotton weaver earned 276~pence a week. But more and more men learned the trade, and then the power loom came. In 1830 a weaver earned 75~pence a week, and by 1850 most of the hand looms were gone.
+% ledger: nin:hand-spinners, nin:new-tasks, nin:weavers-wages, nin:power-looms
+
+\begin{definition}[Luddites]\label{def:g8:industrial-revolution:luddites}
+The \emph{Luddites}\index{Luddites} were groups of English textile workers who broke machines from 1811 to 1813. They signed their threats with the name of a leader, Ned Ludd, whom nobody ever found.
+\end{definition}
+
+They came at night with black faces. Around Nottingham they broke the frames of masters who paid too little. In Yorkshire they broke machines that cut the cloth smooth, work that skilled men had done with big shears. In April 1812 a crowd attacked the \omterm{def:g8:industrial-revolution:factory}{mill} of William Cartwright at Rawfolds. He had soldiers inside, and two attackers died. Two weeks later men shot another \omterm{def:g8:industrial-revolution:factory}{mill} owner on the road. The government sent a thousand soldiers to the district. At York seventeen men were hanged in January 1813. The machines stayed.
+% ledger: nin:luddites, nin:linthwaite, nin:rawfolds, nin:york-1813
+
+There were losers far away too. In India many women spun at home for a living. In 1830 a pound of plain yarn cost three times as much to spin there as in an English \omterm{def:g8:industrial-revolution:factory}{mill}. The hand spinners lost their work. The weavers lasted longer. They bought the cheap yarn from the \omterm{def:g8:industrial-revolution:factory}{mills} and wove saris that no machine could make. In 1871 more than half of the cotton cloth used in India was still made there. By then merchants of Bombay had built steam \omterm{def:g8:industrial-revolution:factory}{mills} of their own.
+% ledger: nin:yarn-india, nin:handloom, nin:cloth, nin:mills
+
+\section{It spreads}
+
+Britain wanted to keep its secret. Until 1824 skilled workers were not allowed to leave the country, and until 1843 many machines could not be sold abroad. Samuel Slater had learned his trade with a partner of Arkwright. In 1789 he sailed to America without a single drawing. He had it all in his head. A year later a \omterm{def:g8:industrial-revolution:factory}{mill} was turning in Rhode Island.
+% ledger: nin:machine-export, nin:slater
+
+In Belgium an English mechanic, William Cockerill, built machines at Verviers and Liège. Then came France, the German states and the United States. The Japanese government did it in the open. It bought 300~French machines, set them up in a new silk \omterm{def:g8:industrial-revolution:factory}{mill} at Tomioka, and hired a Frenchman to lead it. At first no girl dared to come. People had seen the foreigners drink red wine and thought that it was blood. So the manager sent his own daughter Yū, who was fourteen. Hundreds of women followed. Then they taught others at home.
+% ledger: nin:cockerill, nin:tomioka
+
+\begin{omfigure}\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+years & Britain & Germany & France & Belgium\\
+\midrule
+1840--1844 & 34.2 & 4.4 & 3.5 & 4.1\\
+1860--1864 & 86 & 21 & 10 & 10\\
+1880--1884 & 159 & 66 & 20 & 18\\
+1900--1904 & 230 & 157 & 33 & 23\\
+\bottomrule
+\end{tabular}
+\par\smallskip{\small Coal dug in a year, in millions of tonnes. For Germany soft brown coal is counted too, which gives less heat.}
+\end{omfigure}
+% ledger: nin:coal-output
+
+\section{How do we know?}
+
+Parliament's inquiries asked hundreds of workers and wrote down every answer. Matthew Crabtree was twenty-two. He spoke about the wool \omterm{def:g8:industrial-revolution:factory}{mill} where he had begun to work at the age of eight.
+
+\begin{source}{A child in the mill}{Matthew Crabtree before a committee of Parliament, London, 1832}
+% rights: public domain (Parliamentary Papers, 1831-32)
+``During those long hours of labour could you be punctual; how did you awake?'' --- ``I seldom did awake spontaneously; I was most generally awoke or lifted out of bed, sometimes asleep, by my parents.'' --- ``Were you always in time?'' --- ``No.'' --- ``What was the consequence if you had been too late?'' --- ``I was most commonly beaten.'' --- ``Severely?'' --- ``Very severely, I thought.'' [\dots] ``What did you do?'' --- ``All that we did when we got home was to get the little bit of supper that was provided for us and go to bed immediately.''
+\end{source}
+% ledger: nin:sadler-crabtree, g8:crabtree
+
+\begin{source}{A visitor in the mill}{Andrew Ure, \work{The Philosophy of Manufactures}, London, 1835}
+% rights: public domain (author died in 1857)
+``I have visited many factories, both in Manchester and in the surrounding districts, during a period of several months, entering the spinning rooms, unexpectedly, and often alone, at different times of the day, and I never saw a single instance of corporal chastisement inflicted on a child, nor indeed did I ever see children in ill-humour. They seemed to be always cheerful and alert, taking pleasure in the light play of their muscles.''
+\end{source}
+% ledger: nin:ure, g8:ure
+
+\emph{Spontaneously} means by oneself. \emph{Corporal chastisement} is beating. Can both men be right? Look at who speaks. Crabtree remembers his own childhood, but he is asked by a committee that wants a new law. Its questions are sometimes leading: they put the answer into his mouth. It chose its witnesses too. Even Friedrich Engels, an enemy of the \omterm{def:g8:industrial-revolution:factory}{mill} owners, called its report ``emphatically partisan''. Ure admired the \omterm{def:g8:industrial-revolution:factory}{mills} and wrote for their owners. He came unexpectedly, he says. But would an overseer beat a child while a gentleman stood in the door? Also, the two speak of different places and years. A historian does not simply choose one of them. The report of the second inquiry, the lists of \omterm{def:g8:industrial-revolution:real-wage}{wages} and the measured heights of children help to test both.
+% ledger: nin:sadler-note, nin:engels-sadler, nin:ure, nin:cowell
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:g8:industrial-revolution:order}
+Put in order of time: the \omterm{def:g8:industrial-revolution:factory}{Factory} Act with inspectors; the first spinning jenny; the silk \omterm{def:g8:industrial-revolution:factory}{mill} at Tomioka; the \omterm{def:g8:industrial-revolution:factory}{mill} at Cromford; the hangings at York; Slater's \omterm{def:g8:industrial-revolution:factory}{mill} in America.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g8:industrial-revolution:shirt}
+Look at the drawing of the way of a cotton shirt. (a)~Name the five steps. (b)~At which step did people work without \omterm{def:g8:industrial-revolution:real-wage}{wages}? (c)~On the map, find the port and the \omterm{def:g8:industrial-revolution:factory}{mill} town of the drawing. What lies under the ground near them?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g8:industrial-revolution:power}
+Why did Arkwright build his \omterm{def:g8:industrial-revolution:factory}{mill} at Cromford beside a stream? Why could later \omterm{def:g8:industrial-revolution:factory}{mills} stand in the middle of a town?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g8:industrial-revolution:laws}
+Use the table of laws. (a)~How old did a child have to be in 1833 to work in a textile \omterm{def:g8:industrial-revolution:factory}{mill}? (b)~How many hours a day could a girl of fifteen work there in 1840, and how many in 1849? (c)~What could Sarah Gooder no longer do after 1842?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g8:industrial-revolution:yarn}
+Use the chart of the price of yarn. (a)~About how much did a pound cost in 1790, in 1800 and in 1829? (b)~In which ten years did the price fall most? (c)~38~shillings are 456~pence, and 2~shillings and 11~pence are 35~pence. How many times cheaper was the yarn in 1832 than in 1786?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g8:industrial-revolution:family}
+A family works in a cotton \omterm{def:g8:industrial-revolution:factory}{mill} in 1833: a father, a mother and two children. They work six days a week. (a)~How many pence do they earn in a week? Take 16~pence for the mother. (b)~How many shillings is that, about? (c)~What share comes from the two children? (d)~The younger child is eight. The law of 1819 already forbade its work, but nobody checked. Now an inspector comes, and the child must stay at home. What does the family lose, and what may it gain?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g8:industrial-revolution:coal}
+Use the table of coal. (a)~How many times more coal did Britain dig in 1900--1904 than in 1840--1844? And Germany? (b)~Which country was catching up with Britain? (c)~What does the table not tell about the lives of the miners?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g8:industrial-revolution:tenhours}
+Write down Bright's three reasons against a law on hours, and Macaulay's answer. What would you need to count in the \omterm{def:g8:industrial-revolution:factory}{mills}, before and after 1847, to find out who was right?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:g8:industrial-revolution:winners}
+Who won and who lost? Write one or two lines on each: a weaver in Lancashire in 1805 and the same man in 1830; a spinner in an Indian village; a clerk's wife in London who buys cloth; a \omterm{def:g3:mesopotamia:slave}{slave} in Mississippi; a Japanese girl at Tomioka. Say for each what fact in the chapter you use.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:g8:industrial-revolution:better}
+``The first \omterm{def:g8:industrial-revolution:factory}{mill} workers were better off than their grandparents.'' Collect three facts for this sentence and three against it. Then explain in six to eight lines why two honest historians can disagree.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Do machines steal work? Leeds, 1786 and 1791]\label{pb:g8:industrial-revolution:leeds}
+Leeds in Yorkshire lived by wool. Before wool can be spun, its hairs must be combed roughly. This was called \emph{scribbling}. Men did it by hand, until machines came.
+
+\medskip\textbf{Document~1. The workers, 1786.} ``The Scribbling-Machines have thrown thousands of your petitioners out of employ, whereby they are brought into great distress, and are not able to procure a maintenance for their families [\dots]. Each machine will do as much work in twelve hours, as ten men can in that time do by hand [\dots]. We allow four men to be employed at each machine twelve hours [\dots]. Some say, Begin and learn some other business. Suppose we do; who will maintain our families, whilst we undertake the arduous task; and [\dots] by the time we have served our second apprenticeship, another machine may arise, which may take away that business also.''
+
+{\small Petition of ``thousands, who labour in the cloth manufactory''. \emph{Petitioners}: those who ask. \emph{Maintenance}: food and lodging. \emph{Arduous}: hard. \emph{Apprenticeship}: the years of learning a trade.}
+% rights: public domain (1786)
+% ledger: g8:leeds-1786
+
+\medskip\textbf{Document~2. The merchants, 1791.} ``In the Manufacture of Woollens, the Scribbling \omterm{def:g8:industrial-revolution:factory}{Mill}, the Spinning Frame, and the Fly Shuttle, have reduced manual Labour nearly One third, and each of them at its first Introduction carried an Alarm to the Work People, yet each has contributed to advance the \omterm{def:g8:industrial-revolution:real-wage}{Wages} and to increase the Trade [\dots]. If [\dots] the Introduction of Machinery should for a Time occasion a Scarcity of Work in the Cloth Dressing Trade, we have unanimously agreed to give a Preference to such Workmen as are now settled Inhabitants of this Parish, and who give no Opposition to the present Scheme.''
+
+{\small Statement signed by 61 cloth merchants of Leeds. \emph{Fly shuttle}: a tool that makes weaving faster. \emph{Advance}: raise. \emph{Occasion}: cause. \emph{Unanimously}: all together.}
+% rights: public domain (1791)
+% ledger: g8:leeds-1791
+
+\medskip\textbf{Document~3. Cotton weavers at hand looms in Britain, counted by historians.}
+\begin{center}\small
+\begin{tabular}{@{}lrlr@{}}
+\toprule
+year & weavers & year & pay in a week\\
+\midrule
+1780 & \num{37000} & 1770 & 75~pence\\
+1820 & \num{240000} & 1805 & 276~pence\\
+1850 & \num{43000} & 1830 & 75~pence\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: nin:weavers-wages
+
+\begin{enumerate}
+  \item Who wrote document~1, and what do they complain of? Who wrote document~2, and what do they defend?
+  \item Do the sum of document~1. A machine does the work of ten men, and four men work at it. How many men does each machine put out of work?
+  \item ``Learn some other business.'' Which two difficulties do the workers see?
+  \item Both documents say that machines save work. Quote the words of the merchants that show it.
+  \item What two good things have followed from the machines, according to the merchants?
+  \item The merchants promise something. To whom, and on what condition? What do you think of this condition as a worker? And as a merchant?
+  \item Look at document~3. In which years do the weavers seem to prove the merchants right? In which years the workers?
+  \item Each group had an interest in what it said. Does this mean that its words are worthless? Use one example.
+  \item Write an answer in eight to ten lines: do machines steal work? Use all three documents, and one fact from the chapter.
+\end{enumerate}
+\end{problem}

@@ -1,0 +1,282 @@
+% Book 9B, chapter 14. Ledger: sources/ledger/book9B.md
+\chapter{Machines, instruments and laboratory notebooks}\label{ch:crf:machines-instruments-laboratory-notebooks}
+
+In August 1777 James Watt went round the mines of Cornwall and looked at the engines of a rival. ``I have seen five of Bonze's engines,'' he wrote to his partner Boulton, ``but was far from seeing the wonders promised.'' Then come numbers: the width of the cylinders, the strokes in a minute, the length of a stroke, the load on the piston, and 130~bushels of coal in 24~hours. % ledger: crf:watt-bonze
+
+The engines are gone, but Watt's letter lets us work out what they could do. This chapter is about sources of this kind: machines, the drawings and patents that describe them, instruments, and the notebooks of people who measured. They look more solid than a chronicle. A gear has the number of teeth it has. Yet somebody chose which machine to keep, what to write into the patent, and which measurement to print.
+
+\begin{recall}
+A \omterm{def:crf:facts-sources-inference:primary}{primary source} is one that comes from the time itself, and it answers best the questions it was not made for (\cref{ch:crf:facts-sources-inference}). Newcomen's engine of 1712 was a pump moved by the weight of the air; Watt's separate condenser of 1765 saved most of its coal (Books~5 and~6). A patent gives an inventor the sole right for some years (Book~5).
+\end{recall}
+
+\begin{chronology}{Machines and papers of this chapter}
+  \event{2nd or 1st century BC}{The gearwork later found off Antikythera is made.}
+  \event{1090}{Su Song describes his clock tower in a book with a full technical text.}
+  \event{1474}{Venice has the first regular system of patents.}
+  \event{1777}{Watt counts the strokes of the engines of Cornwall.}
+  \event{1831}{Faraday winds two coils on an iron ring.}
+  \event{1845}{Joule warms water with a paddle wheel.}
+  \event{1913}{Millikan prints his results for 58~drops of oil.}
+  \event{2005}{X-rays show the inside of the Antikythera mechanism.}
+\end{chronology} % ledger: anc:antikythera-cycles, crf:freeth, crf:su-song-text, emo:cra-venice, crf:watt-bonze, nin:faraday, nin:joule-letter, crf:millikan-58
+
+\section{Reading a machine}\label{sec:crf:machines-instruments-laboratory-notebooks:reading}
+
+\omphoto{images/book3/anc-greek-science-mathematics-antikythera.jpg}{0.42\linewidth}{The largest piece of the Antikythera mechanism. What is measured, what is counted and what is guessed must be kept apart. National Archaeological Museum, Athens.}{Marsyas, Wikimedia Commons, CC BY-SA 3.0} % ledger: anc:antikythera
+
+In 1901 a lump of bronze came out of the sea near Antikythera. In 1959 the historian of science Derek de Solla Price wrote that no wheel in it was complete enough for its teeth to be counted. In 1974 he published a long study of it, now with flat X-ray pictures. In 2005 a new kind of X-ray made slices through the lump. They showed thirty wheels in 82~fragments, and writing nobody had read for two thousand years. The object had not changed. The instrument that looked at it had. % ledger: anc:antikythera, crf:price-teeth, crf:price-1974, crf:freeth
+
+\begin{definition}[Gear ratio]\label{def:crf:machines-instruments-laboratory-notebooks:ratio}
+If a wheel with $a$ teeth drives a wheel with $b$ teeth, the second turns $a/b$ times while the first turns once. This is the \emph{gear ratio}\index{gear ratio}. The ratios of a chain of pairs are multiplied.
+\end{definition}
+
+A ratio is a number that somebody intended. So a counted wheel says what the machine was \emph{for}, even without a word of text.
+
+\begin{example}[From teeth to planets]\label{ex:crf:machines-instruments-laboratory-notebooks:teeth}
+\emph{Counting what is missing.} On a broken wheel 20~teeth fill an angle of 90~degrees. The whole wheel had $20\times 360/90=80$. If the angle is uncertain by one degree, the result is uncertain by about one tooth: 79, 80 or 81. In fragment~D of the mechanism all but three teeth survive. There the count, 63, is safe.
+
+\emph{Choosing between numbers.} The planet Venus returns to the same place beside the sun 5~times in 8~years. That is a rough rule; Babylonian texts have a much better one, 720~times in 1151~years. Could a Greek mechanic build it? No: 1151 is a prime number, and he would need a wheel with 1151~teeth. On the mechanism X-rays revealed the number 462 in the lines on Venus. That fits the rule 289~times in 462~years. Now $289=17\times 17$ and $462=2\times 3\times 7\times 11$, so small wheels are enough.
+
+\emph{How good is it?} Years for one return: $8/5=1.6$; $1151/720=1.59861$; $462/289=1.59862$. After 40~years the rough rule is wrong by about 8~degrees on the dial, the fine one by much less than one. % ledger: crf:freeth
+\end{example}
+
+\textbf{Three kinds of statement.} The team that published these numbers in 2021 also showed a complete front for the machine, with rings for the sun and the planets. For Venus and Mercury they call their gears strongly indicated by the evidence. For the true sun, Mars, Jupiter and Saturn, they write, no gearing survives, and what they show is a choice within a narrow space. A good reconstruction says this for each part. A good reader looks for it: what is there, what must have been there, and what could have been there? % ledger: crf:freeth
+
+\begin{method}[Questions to a machine]\label{met:crf:machines-instruments-laboratory-notebooks:machine}
+\begin{enumerate}[nosep]
+  \item What is original? Which parts were repaired, replaced or added by a museum?
+  \item What can be counted or measured, and with what error?
+  \item Which numbers are intended (a ratio), and which are accidents (a scratch)?
+  \item Where is it worn? Wear shows use, and its absence may show a machine for display.
+  \item Who kept it, and what happened to the others?
+\end{enumerate}
+\end{method}
+
+\section{What could it do?}\label{sec:crf:machines-instruments-laboratory-notebooks:duty}
+
+\omphoto{images/book5/emo-crafts-mines-newcomen-plate.jpg}{0.4\linewidth}{Newcomen's engine, in a plate of 1734. The drawing shows how it worked, and leaves out how much coal lay beside it.}{J.~T.~Desaguliers, \work{A Course of Experimental Philosophy}, London 1734; Wikimedia Commons, public domain} % ledger: emo:cra-newcomen
+
+\begin{definition}[Duty]\label{def:crf:machines-instruments-laboratory-notebooks:duty}
+The \emph{duty}\index{duty of an engine} of a steam engine is the work it does with a fixed amount of coal: the weight lifted times the height, in foot-pounds, for each bushel or hundredweight.
+\end{definition}
+
+\begin{measure}[Bonze's engines, from Watt's letter]
+Watt gives cylinders of 60, 63 and 70~inches; loads of 6, 6\textonehalf\ and 7~pounds on each square inch; six or seven strokes a minute, each under six feet; 130~bushels in 24~hours. Take the middle one.
+
+\emph{Area of the piston}: $\tfrac{\pi}{4}\times 63^2=3117$ square inches. \emph{Load}: $3117\times 6.5=\num{20260}$~pounds. \emph{Work in a minute}: 6.5~strokes of 6~feet make 39~feet; $\num{20260}\times 39=\num{790000}$ foot-pounds. \emph{In a day}: times 1440, about 1140~million. \emph{\omterm{def:crf:machines-instruments-laboratory-notebooks:duty}{Duty}}: divided by 130, 8.8~million foot-pounds for each bushel.
+
+\emph{How sure?} With the lowest values, and strokes of 5\textonehalf~feet, one gets 6.2~million; with the highest 12.5. So: ``about nine million, and probably between six and thirteen''. The coal is the weak point: ``about'' 130~bushels, heard and not weighed, and reported for two of the five engines only. % ledger: crf:watt-bonze
+\end{measure}
+
+The arithmetic is the smaller part. Look at the words: ``they are \emph{said} to use'' so much coal. And look at the writer, who had come to sell his own engine. In a later letter he reports of it, at Chacewater, 14~strokes a minute of 9~feet with 128~bushels a day. If load and cylinder were alike, this is $126/39=3.2$ times the work for the same coal. It agrees with what was said of Watt's engines, one third of the coal. But the agreement is no independent proof, since both numbers come from the same side. % ledger: crf:watt-bonze, crf:watt-chacewater, nin:watt-condenser
+
+What was needed was a judge. From the early nineteenth century the \omterm{def:crf:machines-instruments-laboratory-notebooks:duty}{duty} of the Cornish pumping engines was published month by month. The average rose from 18~million foot-pounds for a hundredweight of coal in 1813 to 68~million in 1844. High-pressure steam and many small improvements stand behind this (Book~6); and for thirty years every owner could read how his engine compared with his neighbour's. % ledger: nin:duty
+
+\section{An instrument and its error}\label{sec:crf:machines-instruments-laboratory-notebooks:instrument}
+
+\omphoto{images/book5/emo-ships-maps-navigation-astrolabe.jpg}{0.34\linewidth}{A mariner's astrolabe dated 1645, found in a wreck off Santiago in the Cape Verde Islands. The size of the ring sets a limit to what the pilot could read.}{Neochichiri11, Wikimedia Commons, CC0}
+
+Old measurements stand in the sources as bare numbers. The instrument, if it is kept, tells us how much each number is worth.
+
+\textbf{From the size.} A seaman's astrolabe was 13 to 15~centimetres across. One degree on such a ring is $\pi\times 140/360=1.2$~millimetres. Nobody reads a tenth of a degree from that. On land, with a steady hand, about half a degree was possible. A degree of latitude is 111~kilometres; so half a degree is 56~kilometres. A captain's report that gives a latitude to the minute from such a ring has written more than he could know. % ledger: emo:astrolabe-size, crf:astrolabe-ring
+
+\textbf{From a check.} The \work{Jin History} tells us that a great bronze sphere for watching the sky was carried in 1127 from Kaifeng to what is now Beijing, and that its sighting tube had to be moved by four degrees before the pole star came into view. This can be tested, for the height of the pole above the horizon is the latitude. On a modern map Kaifeng lies at 34.8~degrees north and Beijing at 39.9. The difference is 5.1~degrees, and the Chinese degree is a trifle smaller than ours. The report is right in kind and about one degree short. Was the number rounded, was the sphere set up a little crooked, or was the star itself not exactly at the pole? The report does not say. But whoever wrote it had it from somebody who had looked. % ledger: med:su-song-1127, crf:kaifeng-beijing
+
+\textbf{From the use.} An instrument may be good and its error still grow. John Harrison wanted a sea clock that went wrong by no more than three seconds a day. After six weeks that is a little over two minutes, or 58~kilometres at the equator (Book~5). A log book kept with such a clock is most reliable just after leaving port. % ledger: emo:harrison-regulator, emo:clock-error
+
+\section{Which machines are left?}\label{sec:crf:machines-instruments-laboratory-notebooks:survival}
+
+\begin{definition}[Survival bias]\label{def:crf:machines-instruments-laboratory-notebooks:survival}
+\emph{Survival bias}\index{survival bias} is the error of taking the things that have come down to us for a fair sample of the things there were.
+\end{definition}
+
+\begin{example}[A museum of clocks]\label{ex:crf:machines-instruments-laboratory-notebooks:museum}
+Practice numbers. In a town 1000~clocks are made in a century: 900~cheap ones and 100~fine ones. Of the cheap ones one in a hundred survives, of the fine ones thirty. The museum has $9+30=39$~clocks, and 77~per cent of them are fine. In the town it was 10~per cent. A visitor who says ``They built better in those days'' has seen the filter and not the town.
+
+If the two chances of survival are known, one can go back: $9/0.01=900$ and $30/0.30=100$. If they are not known, no amount of counting in the museum helps.
+\end{example}
+
+Things survive because they are beautiful, or heavy, or useless. Brass is melted and reused. A pump that works is worn out; the one that failed stands in the shed as new. For steam engines in eighteenth-century Britain historians went to papers instead. They found traces of 2191~engines and think that 2400 to 2500 were built. Boulton and Watt built 451 to 478 of these, about one in five. Yet it is their firm whose \omterm{def:crf:archives-libraries:archive}{archive} and engines everybody knows. % ledger: nin:engines-1800
+
+\section{Drawings, patents and secrets}\label{sec:crf:machines-instruments-laboratory-notebooks:patents}
+
+\begin{definition}[Specification]\label{def:crf:machines-instruments-laboratory-notebooks:specification}
+The \emph{specification}\index{specification} of a patent is the description of the invention that the inventor must lodge in return for the right.
+\end{definition}
+
+A \omterm{def:crf:machines-instruments-laboratory-notebooks:specification}{specification} is written by someone who must tell enough to be protected and would like to tell no more. A witness said at the trial of Richard Arkwright's patent in 1785 that its \omterm{def:crf:machines-instruments-laboratory-notebooks:specification}{specification} was ``as obscure as the nature of the case could possibly admit''. Watt, too, thought at that time that nobody could ``write a \omterm{def:crf:machines-instruments-laboratory-notebooks:specification}{specification} of a fire-engine that cannot be evaded''. So the document is a move in a contest. It proves that somebody claimed something on a certain day. It does not prove that the thing worked, or that he had thought of it first. % ledger: nin:arkwright-spec, crf:watt-patents
+
+\textbf{Counting patents} is tempting, for the numbers are there. But in England a patent cost at least a hundred pounds before the journey to London. Newcomen has no patent of his own, for an older one covered every way of raising water by fire. The silk guild of Lyon shared its techniques without patents, and beat London, where patents and secrecy were usual. A long list of patents may show many inventions, or good courts, or low fees, or much distrust. % ledger: nin:patent-fee, emo:cra-newcomen, emo:cra-lyon
+
+\textbf{A drawing is not a machine.} A picture of the silk-throwing machines of Italy had been in print since 1607. The English still could not build one. John Lombe spent two years in Italy to learn how it was done, and his brother took out a patent in 1718. What was missing in the book was what the workmen never thought of saying. % ledger: emo:cra-lombe
+
+\textbf{And sometimes the paper is all there is.} Su Song's clock tower at Kaifeng was about thirty feet high. A wheel, filled scoop by scoop with water, turned a sphere for watching the sky, a globe and rows of figures that rang the hours. In 1127 the Jin army carried it off. In the north only the bronze sphere was set up again. The rest decayed. But Su Song had written a technical book in 1090, so full that historians in the 1950s could work out from it how the wheel was held and released. It gives the wheel 36~scoops. Another copy says~48. Did a scribe slip, or was the design changed? A text about a machine has a history of copies like any other text. % ledger: med:su-song, med:su-song-1127, med:su-song-wheel, crf:su-song-text
+
+\section{The notebook and the paper}\label{sec:crf:machines-instruments-laboratory-notebooks:notebook}
+
+\begin{definition}[Laboratory notebook]\label{def:crf:machines-instruments-laboratory-notebooks:notebook}
+A \emph{laboratory notebook}\index{laboratory notebook} is the running record of what was tried, day by day, in the order in which it was done, with the failures.
+\end{definition}
+
+A scientific paper is an argument. It puts the clearest experiment first and leaves out the blind alleys. There is nothing wrong with this, and the best authors say so. Michael Faraday opens his most famous paper with the remark that he will describe his results ``not as they were obtained, but in such a manner as to give the most concise view of the whole''. The historian who wants to know what the author \emph{thought}, and when, must therefore have the notebook too. The set of documents at the end of this chapter puts Faraday's side by side with the paper. % ledger: crf:faraday-paper
+
+\begin{method}[Notebook against paper]\label{met:crf:machines-instruments-laboratory-notebooks:compare}
+\begin{enumerate}[nosep]
+  \item Put the experiments in the order of the notebook. Compare the order of the paper.
+  \item List what stands in only one of the two. Failures? Repetitions? Helpers?
+  \item Compare the strength of the words: ``perhaps'' in the one, ``it is evident'' in the other.
+  \item Look for changes of ink, later additions, pages cut out. A notebook can be tidied as well.
+\end{enumerate}
+\end{method}
+
+\begin{definition}[Replication]\label{def:crf:machines-instruments-laboratory-notebooks:replication}
+\emph{Replication}\index{replication} is doing an experiment again. Scientists replicate to test the result. Historians build the old apparatus anew to find out what the text does not say.
+\end{definition}
+
+In 1845 James Joule let weights turn a paddle wheel in a can of water. Four pounds sank twelve yards, sixteen times over, and the water grew at most half a degree Fahrenheit warmer. The historian Otto Sibum used a replica of such an apparatus. What struck him was that the experimenter needed extraordinary skill with the thermometer: he had to know the warmth of the room and that of the water to a tiny fraction of a degree. Where does somebody learn this who never went to a university? Sibum looked at Joule's daily life and found the brewery of his father, in which he worked for almost twenty years. In Manchester at that time, he found, the best judges of a thermometer were the brewers. The replica did not prove that Joule was right. It gave a new question, and the question led to an \omterm{def:crf:archives-libraries:archive}{archive}. % ledger: nin:joule-letter, crf:sibum
+
+\section{How do we know?}\label{sec:crf:machines-instruments-laboratory-notebooks:know}
+
+\begin{source}{All of the drops}{Robert A. Millikan, ``On the Elementary Electrical Charge and the Avogadro Constant'', \work{Physical Review}, 1913, pp.~133 and~138}
+% rights: public domain (Millikan d. 1953; published in the United States in 1913)
+``Table XX. contains a complete summary of the results obtained on all of the 58 different drops upon which complete series of observations like the above were made during a period of 60 consecutive days. [\dots] it was found desirable to keep the [time of fall] for the most part between the limits 10~sec.\ and 40~sec., in order to avoid chronograph errors on the one hand and Brownian movement irregularities on the other''.
+
+[\dots] ``It is to be remarked, too, that this is not a selected group of drops but represents all of the drops experimented upon during 60 consecutive days, during which time the apparatus was taken down several times and set up anew.''
+\end{source} % ledger: crf:millikan-58
+
+Millikan watched tiny drops of oil float between two charged plates. From their speed he calculated the charge of the electron, the smallest portion of electricity there is. Read the three sentences again.
+
+\textbf{They do not say the same.} The first speaks of 58~drops ``upon which complete series of observations \dots\ were made''. There may have been others, with incomplete series. The next, on the same page, gives a rule of choice: neither the fastest drops nor the slowest. The last, five pages on, speaks of ``all of the drops experimented upon'', and adds that nothing was selected. In print this sentence is in italics. Why does he insist? He had an opponent, Felix Ehrenhaft of Vienna, who believed that he had found charges smaller than Millikan's. A reader in 1913 knew against whom the sentence was written. For his final value Millikan used only the first 23~drops of his table, those he thought the most exact, and this too he says.
+
+\textbf{The notebooks} have been preserved, and hold about 140~experiments for this paper. According to the historian Gerald Holton, some 59~per cent were left out. Check it: 41~per cent of 140 is 57, and the paper has~58. On one page Millikan noted ``Error high will not use''. % ledger: crf:millikan-holton
+
+\begin{debate}[What did Millikan do with his data?]
+\textbf{He was led by what he expected.} Gerald Holton (1978) sees both men with similar measurements before them. Millikan was convinced beforehand that there is one smallest charge, and judged each drop in this light, often while the numbers were still coming in. Ehrenhaft took each result as it came, and ended with charges of all sizes. Such a conviction, on this view, is what lets a researcher hold on when some of the data do not fit.
+
+\textbf{Most of his reasons were technical, a few were not.} Allan Franklin (1997) went through the notebooks once more. ``Many drops he excluded because he was not sure that the apparatus was working properly'', but a few, it seems, only because they made the error larger. One drop gave a charge 40~per cent too low. Franklin suspects that it was left out so as not to give Ehrenhaft ammunition; later analysis showed that its data were indeed unreliable.
+
+\textbf{It lay in the method.} David Goodstein (2001) defends him with the physics. A drop too small is jostled by the air, a drop too large falls too fast to be timed. The experimenter must choose, and Millikan chose the drops that could be measured well. It is the reason that Millikan prints himself.
+
+\textbf{What all accept:} drops were left out, and the smallest charge is real. In dispute is why he left them out, and whether the last sentence misleads or is explained by the two before it.
+\end{debate} % ledger: crf:millikan-holton, crf:millikan-franklin, crf:millikan-goodstein
+
+\begin{omchart}{What choosing does. 140~invented measurements of a thing whose true value is 100. Someone who expects 102 keeps the 58~values nearest to it (red). Their mean is 101.8 and looks 1.7~times as certain as before, although it is now wrong}{Our own calculation with random numbers}
+\begin{tikzpicture}
+\begin{axis}[omrecord, width=0.84\linewidth, height=0.36\linewidth, xmin=0, xmax=141, ymin=90, ymax=110, xlabel={number of the measurement}, ylabel={value}]
+  \addplot[only marks, mark=o, mark size=1.3pt, black!55] table[x=n, y=value, col sep=comma] {figdata/craft/14-machines-instruments-laboratory-notebooks/out/left_out.csv};
+  \addplot[only marks, mark=*, mark size=1.3pt, omThm] table[x=n, y=value, col sep=comma] {figdata/craft/14-machines-instruments-laboratory-notebooks/out/kept.csv};
+  \draw[black, thick, densely dashed] (axis cs:0,100) -- (axis cs:141,100);
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+The chart shows why the matter is more than a point of honour. Leaving out by \emph{result} makes a series look exact and pulls it towards what was expected. Leaving out by a \emph{rule fixed beforehand}, such as Millikan's ten and forty seconds, does not. In print one sees the rule, and not whether it was kept or what else was left out. For that one needs the notebook. % ledger: crf:millikan-58
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:crf:machines-instruments-laboratory-notebooks:gears}
+(a)~A wheel with 48~teeth drives one with 12, and on the same axle as this sits one with 60~that drives one with~20. How often does the last turn while the first turns once? (b)~On a broken wheel 45~teeth fill 270~degrees. How many had it? (c)~The angle is uncertain by two degrees. Which numbers are possible? (d)~Why would a maker of calendars like a wheel with 235~teeth, and a maker of a rule with 1151 not? (Nineteen years have 235~new moons.)
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:crf:machines-instruments-laboratory-notebooks:which}
+Which of these would you ask, and why: the machine itself, a drawing, the patent, the owner's account book, a letter by a rival? (a)~How much coal did it burn in a year? (b)~Who claimed to have invented it, and when? (c)~Was it repaired often? (d)~How did the inventor explain its working? (e)~What was its weak point? Name for each choice one danger.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:crf:machines-instruments-laboratory-notebooks:kept}
+Explain with \omterm{def:crf:machines-instruments-laboratory-notebooks:survival}{survival bias}, and say what one should look for instead: (a)~``Old houses were built of stone.'' (b)~``Girls in the eighteenth century wore silk; look at the museum.'' (c)~``Medieval scientists wrote only in Latin.'' (d)~``This make of radio never breaks: here is one of 1930 that still plays.''
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:machines-instruments-laboratory-notebooks:engine}
+Practice numbers. An engine has a cylinder of 50~inches, a load of 8~pounds on the square inch, and makes ten strokes of 7~feet a minute. It burns 100~bushels in 24~hours. (a)~Compute its \omterm{def:crf:machines-instruments-laboratory-notebooks:duty}{duty}. (b)~The owner's book gives 120~bushels. What is the \omterm{def:crf:machines-instruments-laboratory-notebooks:duty}{duty} now? (c)~Put both beside Bonze's engine with its range. What can you say? (d)~Suppose that a bushel of coal weighs three quarters of a hundredweight. Turn 8.8~million foot-pounds a bushel into foot-pounds a hundredweight and compare with Cornwall in 1813 and 1844.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:machines-instruments-laboratory-notebooks:museum}
+Practice numbers. A collection holds 24~ploughs with iron shares and 6~of wood alone. Someone writes: ``Four farmers in five had iron ploughs.'' (a)~Suppose that iron ploughs survive with a chance of 4~per cent and wooden ones with half a per cent. How many of each were there? Correct the sentence. (b)~Suppose that iron was often melted down, so that the chances are 1 and 0.5~per cent. What now? (c)~What does this teach about the collection? (d)~Name a written source that could decide.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:machines-instruments-laboratory-notebooks:select}
+Practice numbers. Seven measurements: 8.9, 9.7, 9.9, 10.0, 10.1, 10.3, 11.1. Their mean is 10.0, their standard deviation 0.66. (a)~Compute the \omterm{def:crf:scientific-dating:error}{standard error} of the mean (standard deviation divided by the square root of the number). (b)~Someone leaves out the first and the last ``because they are clearly bad''. The standard deviation falls to 0.22. Compute the new \omterm{def:crf:scientific-dating:error}{standard error}. (c)~The mean has not moved. Is the omission then harmless? (d)~Write the sentence that should stand in the paper. (e)~Holton counts 140~experiments, of which 59~per cent were left out. Show that this fits the 58~drops.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:crf:machines-instruments-laboratory-notebooks:patents}
+``Country~A had three times as many patents for each \num{100000}~people as country~B. It was three times as inventive.'' (a)~Give four other explanations, each with a case from this chapter. (b)~Which two further sources would you ask? (c)~Make the best case \emph{for} the use of patent counts, with a comparison in which they would be fair. (d)~Rewrite the sentence.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:crf:machines-instruments-laboratory-notebooks:replica}
+A museum wants to rebuild Su Song's clock tower from his book, and hopes to find out ``how exact it was''. (a)~What does the book of 1090 give, and what will the builders have to decide themselves? (b)~The replica runs, and loses ten minutes a day. What follows about 1092? (c)~It does not run at all. What follows? (d)~Which results of the work would be of value in both cases? (e)~Compare with Sibum's paddle wheel. % ledger: crf:su-song-text, med:su-song, crf:sibum
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Ten days of Michael Faraday]\label{pb:crf:machines-instruments-laboratory-notebooks:faraday}
+An electric current makes a magnet move: that was known since 1820. Can a magnet make a current? Faraday had tried in 1824, 1825 and 1828, with ``no result''. In 1831 he found the answer, on which every dynamo rests. His notebook, his letters and his paper have all been kept. % ledger: nin:faraday, crf:faraday-notebook
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\footnotesize]
+  \draw[line width=6pt, black!45] (0,0) circle[radius=1.15];
+  \foreach \a in {110,122,...,250} \draw[omThm, line width=1.3pt] (\a:0.95) -- (\a:1.35);
+  \foreach \a in {-60,-48,...,60} \draw[omDef, line width=1.3pt] (\a:0.95) -- (\a:1.35);
+  \node[omThm] at (-0.55,0) {A};
+  \node[omDef] at (0.55,0) {B};
+  \draw[omThm, thick] (110:1.35) -- (-2.2,1.27) -- (-3.2,1.27) -- (-3.2,0.45);
+  \draw[omThm, thick] (250:1.35) -- (-2.2,-1.27) -- (-3.2,-1.27) -- (-3.2,-0.45);
+  \draw[fill=black!8] (-3.75,-0.45) rectangle (-2.65,0.45);
+  \node at (-3.2,0) {battery};
+  \draw[omDef, thick] (60:1.35) -- (2.6,1.17) -- (4.3,1.17) -- (4.3,-1.17) -- (2.6,-1.17) -- (-60:1.35);
+  \draw[fill=white] (3.85,-0.35) rectangle (4.75,0.35);
+  \draw[->, thick] (4.3,-0.25) -- (4.3,0.27);
+  \node[right, align=left] at (4.85,0) {magnetic needle,\\three feet away};
+  \node[below] at (0,-1.35) {iron ring, six inches wide};
+\end{tikzpicture}
+\par\smallskip{\small The ring of 29~August 1831, simplified. Coils A and B do not touch each other.}
+\end{omfigure}
+
+\begin{source}{Document A: the first day}{Faraday, \omterm{def:crf:machines-instruments-laboratory-notebooks:notebook}{laboratory notebook}, 29~August 1831, in Henry Bence Jones, \work{The Life and Letters of Faraday}, 1870}
+% rights: public domain (Faraday d. 1867, Bence Jones d. 1873)
+``[\dots] then connected the ends of one of the pieces on A side with battery: immediately a sensible effect on needle. It oscillated and settled at last in original position. On breaking connection of A side with battery, again a disturbance of the needle.''
+\end{source} % ledger: crf:faraday-notebook
+
+\textbf{Document B.} Letter to his friend Phillips, 23~September: ``I am busy just now again on electro-magnetism, and think I have got hold of a good thing, but can't say. It may be a weed instead of a fish that, after all my labour, I may at last pull up.'' % ledger: crf:faraday-letters
+
+\textbf{Document C.} From the notebook. \emph{24~September}, two wires wound side by side without iron, ten pairs of plates: ``No induction sensible.'' \emph{1~October}, the same with a hundred pairs of plates: ``a sudden jerk was perceived when the battery communication was made and broken, but it was so slight as to be scarcely visible. [\dots] Hence there is an inducing effect without the presence of iron, but it is either very weak or else so sudden as not to have time to move the needle, rather suspect it is the latter.'' \emph{17~October}: a magnet is thrust into a coil, and the needle moves. \emph{28~October}: a copper disc turning between the poles of a great magnet gives a current. % ledger: crf:faraday-notebook
+
+\begin{source}{Document D: the paper}{Faraday, ``Experimental Researches in Electricity'', first series, read on 24~November 1831, \S\S\,5 and~10}
+% rights: public domain (Faraday d. 1867)
+``These results I purpose describing, not as they were obtained, but in such a manner as to give the most concise view of the whole. [\dots] Two hundred and three feet of copper wire in one length were coiled round a large block of wood; other two hundred and three feet of similar wire were interposed as a spiral between the turns of the first coil [\dots]. When the contact was made, there was a sudden and very slight effect at the galvanometer''.
+\end{source} % ledger: crf:faraday-paper
+
+\begin{center}\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+\textbf{Experiment} & \textbf{Notebook} & \textbf{Paper, paragraph}\\
+\midrule
+iron ring with two coils & 29 August & 27--28\\
+two wires, no iron, small battery: nothing & 24 September & 7\\
+two wires, no iron, great battery: slight effect & 1 October & 10\\
+\bottomrule
+\end{tabular}
+\par\smallskip{\small Document E. The same experiments in two orders.} % ledger: crf:faraday-notebook, crf:faraday-paper
+\end{center}
+
+\textbf{Document F.} Letter to Phillips from Brighton: ``To-morrow is St.\ Andrew's day [30~November]. [\dots] When an electric current is passed through one of two parallel wires, it causes at first a current in the same direction through the other, but this induced current does not last a moment [\dots]. But when the current is stopped, then a return current occurs in the wire under induction [\dots] in the opposite direction to that first formed''. % ledger: crf:faraday-letters
+
+\textbf{Document G.} The printed paper, \S\,19, on two such wires: ``As the wires approximated, the induced current was in the \emph{contrary} direction to the inducing current. As the wires receded, the induced current was in the \emph{same} direction as the inducing current.'' \S\,30 says that switching on, too, gives a current in the opposite direction. % ledger: crf:faraday-paper
+
+\begin{enumerate}
+  \item What exactly did Faraday see on 29~August? What did he not see that he may have hoped for?
+  \item Which words of Document~A are observation, and which description of the apparatus?
+  \item What does Document~B tell you that neither notebook nor paper does?
+  \item Why did the wires without iron give nothing on 24~September and something on 1~October? Compare the batteries.
+  \item On 1~October he gives two possible explanations for the weak effect. Why is this sentence worth more to a historian than the result?
+  \item Date Document~F from its own words. Bence Jones' printed book heads it, in one scanned copy, ``November 20''. What do you conclude about scans?
+  \item Use Document~E. Which experiment came first in time, and which comes first in the paper?
+  \item Why did he turn the order round? Give a reason that has to do with the argument.
+  \item A school book writes: ``Faraday first tried two wires, and then had the idea of adding an iron ring.'' From which document does the mistake come? Correct the sentence.
+  \item Compare F and G. What has changed between the letter and the print?
+  \item Give two possible explanations for the change. Which further source could decide between them?
+  \item The experiments without result of 1825 and 1828 were not published. Who might have gained if they had been?
+  \item Would you say that the paper gives a false picture? Use the first sentence of Document~D.
+  \item Compare Faraday with Millikan. What does each tell the reader about the way from notebook to print?
+  \item Essay plan: ``A scientific paper is a \omterm{def:crf:facts-sources-inference:primary}{primary source} for what was claimed, and a \omterm{def:crf:facts-sources-inference:primary}{secondary source} for what was done.'' Use this set, the debate on Millikan, and the patents.
+\end{enumerate}
+\end{problem}

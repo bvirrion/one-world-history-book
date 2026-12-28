@@ -1,0 +1,409 @@
+% Book 6B, main region EU, main theme E.
+% Outline: coal, cotton, iron, inventors, patents, wages
+\chapter{Britain's Industrial Revolution}\label{ch:nin:britains-industrial-revolution}
+
+In 1786 a pound of fine cotton yarn, the thread that spinners called No.~100, sold in England for 38~shillings. In 1807 it sold for 6~shillings
+and 9~pence, and in 1832 for 2~shillings and 11~pence. % ledger: nin:yarn-price
+In less than fifty years the price had fallen to a thirteenth. Nobody had ordered this, and no plan existed. Mill owners, inventors and mill hands, more than half of them women and children, had moved an old household task into buildings full of machines. This chapter follows cotton, iron and coal
+from the 1760s to the 1830s, asks who gained and who lost, and ends with the question historians still argue about: why in Britain, and why then?
+
+\begin{recall}
+Before 1760 most cloth was made under the putting-out system: a merchant lent wool or yarn to families who span and wove at home. A patent gave an inventor
+the sole right to an invention for fourteen years. Newcomen's atmospheric engine pumped water out of mines from 1712. Enclosure had brought many open fields under
+single owners. The volume on the early modern world treats all four, and the high wages of north-western Europe.
+\end{recall}
+
+\begin{chronology}{Cotton, iron and engines, 1764--1833}
+\event{\ca 1764}{Hargreaves builds the first jenny}
+\event{1769}{Patents of Arkwright's \omterm{def:nin:britains-industrial-revolution:jenny}{water frame} and of Watt's separate condenser}
+\event{1771}{Arkwright's mill at Cromford}
+\event{1779}{Crompton's mule; rioters break large jennies in Lancashire}
+\event{1783--1784}{Cort's patents for grooved rollers and \omterm{def:nin:britains-industrial-revolution:puddling}{puddling}}
+\event{1785}{Arkwright's patent cancelled; first Watt engine in a cotton mill; Cartwright's loom}
+\event{1811--1813}{The \omterm{def:nin:britains-industrial-revolution:luddites}{Luddites} break frames and cropping machines}
+\event{1833}{About \num{100000} power looms at work}
+\end{chronology}
+
+\begin{ommap}{Great Britain about 1830: coalfields (hatched, approximate) and places named in this chapter.}{Natural Earth; coalfields simplified after printed maps of 1891 and 1898}
+  % ledger: nin:coalfields
+  \input{figdata/nineteenth/06-britains-industrial-revolution/out/britain.tex}
+  \place{-4.25}{55.86}{left}{Glasgow}
+  \place{-1.61}{54.97}{right}{Newcastle}
+  \place{-1.55}{53.8}{above}{Leeds}
+  \place{-1.78}{53.65}{below right}{Huddersfield}
+  \place{-2.48}{53.75}{above left}{Blackburn}
+  \place{-2.99}{53.41}{left}{Liverpool}
+  \place{-2.24}{53.48}{below}{Manchester}
+  \place{-1.56}{53.11}{right}{Cromford}
+  \place{-1.15}{52.95}{right}{Nottingham}
+  \place{-2.49}{52.64}{left}{Coalbrookdale}
+  \place{-1.9}{52.48}{right}{Birmingham}
+  \place{-3.38}{51.75}{above left}{Merthyr Tydfil}
+  \place{-0.12}{51.51}{right}{London}
+\end{ommap}
+
+\section{Britain before the mills}\label{sec:nin:britains-industrial-revolution:before}
+
+The country in which the machines appeared was already unusual. Its output per person about 1750 was half as high again as that of France, though lower than that of the Dutch
+Republic. % ledger: nin:gdp-britain
+Many of its people had left the land. In the baptism registers of All Saints, Newcastle, fathers of the years 1713--1716 followed
+139 different occupations. The commonest was waterman, because the town shipped coal to London. In the Bedfordshire village of Shillington 86~per cent of fathers still worked in
+farming, but in Darlington almost a quarter of the men already made textiles. % ledger: nin:newcastle-1713
+
+It also burned coal at home. The historian E.~A. Wrigley called what came before an organic economy. Food, wood, wool, leather, horses and the strength
+of men all came from plants that grew that year, so every industry competed for land. % ledger: nin:energy-head
+
+\begin{definition}[Organic and mineral energy]\label{def:nin:britains-industrial-revolution:mineral-energy}
+\emph{Organic energy}\index{energy!organic} comes from plants of the present or the recent past: food for people, fodder for animals, firewood. The area of land limits it.
+\emph{Mineral energy}\index{energy!mineral} comes from a stock in the ground, first of all coal. It takes little land, but every tonne burned is gone.
+\end{definition}
+
+\begin{omchart}{GDP per person, 1700--1850, in international dollars of 2011. Britain's lead over France widened slowly; it passed the Netherlands only after 1800. For China there is one estimate every ten years.}{Maddison Project Database 2023}
+\begin{tikzpicture}
+\begin{axis}[omrecord, omtime, xmin=1700, xmax=1850, ymin=0, ymax=5000, width=0.88\linewidth, height=0.42\linewidth, ylabel={dollars of 2011},
+  xtick={1700,1725,1750,1775,1800,1825,1850}, legend pos=north west, legend columns=2]
+\addplot[omDef, thick] table[x=year, y=gdppc] {figdata/nineteenth/06-britains-industrial-revolution/out/gdp_gbr.csv};
+\addplot[omMeth, thick, densely dashed] table[x=year, y=gdppc] {figdata/nineteenth/06-britains-industrial-revolution/out/gdp_nld.csv};
+\addplot[omThm, thick, dotted] table[x=year, y=gdppc] {figdata/nineteenth/06-britains-industrial-revolution/out/gdp_fra.csv};
+\addplot[omEvidence, thick, dash dot] table[x=year, y=gdppc] {figdata/nineteenth/06-britains-industrial-revolution/out/gdp_chn.csv};
+\legend{Britain, Netherlands, France, China}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+Wrigley added up both kinds. About 1561 coal gave a tenth of the energy used in England and Wales; in the 1750s, before the first cotton mill, it
+gave 61~per cent. % ledger: nin:energy-share
+Most of it heated rooms and pans. The land it saved was large: to replace by firewood the 22~million tons that British homes burned in a year of the 1860s would have
+taken 25~million acres (10~million hectares), nearly all the farmland of England. % ledger: nin:coal-acre
+
+\begin{omchart}{Energy used per person and per year in England and Wales, in thousands of megajoules, average of the ten years that begin with the date shown.}{E. A. Wrigley, table 3}
+\begin{tikzpicture}
+\begin{axis}[omrecord, ybar stacked, bar width=17pt, ymin=0, ymax=100, xmin=1535, xmax=1876, width=0.88\linewidth, height=0.42\linewidth, ylabel={thousand MJ},
+  xtick={1561,1600,1650,1700,1750,1800,1850}, xticklabel style={/pgf/number format/1000 sep={}}, legend pos=north west, legend cell align=left]
+\addplot[fill=omProp!55, draw=omProp] table[x=decade, y=muscle] {figdata/nineteenth/06-britains-industrial-revolution/out/energy.csv};
+\addplot[fill=omMeth!45, draw=omMeth] table[x=decade, y=wood] {figdata/nineteenth/06-britains-industrial-revolution/out/energy.csv};
+\addplot[fill=omDef!30, draw=omDef] table[x=decade, y=windwater] {figdata/nineteenth/06-britains-industrial-revolution/out/energy.csv};
+\addplot[fill=black!65, draw=black] table[x=decade, y=coal] {figdata/nineteenth/06-britains-industrial-revolution/out/energy.csv};
+\legend{people and animals, firewood, wind and water, coal}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+\section{Cotton: from the cottage to the mill}\label{sec:nin:britains-industrial-revolution:cotton}
+
+A spinner at a wheel made one thread at a time. She drew out a loose rope of cotton, the roving, with one hand while the spindle, turned by her second hand, twisted it. James
+Hargreaves, a weaver near Blackburn, found about 1764 a way to do this for eight threads at once. % ledger: nin:jenny
+
+\begin{definition}[Spinning jenny and water frame]\label{def:nin:britains-industrial-revolution:jenny}
+The \emph{spinning jenny}\index{spinning jenny} was a hand machine that stretched several rovings together in a sliding wooden clasp and twisted them on a row of
+spindles. The \emph{water frame}\index{water frame} stretched the roving between pairs of rollers, each pair turning faster than the one before, while a spindle twisted it without a
+pause. It needed the power of a horse or a water wheel.
+\end{definition}
+
+\omphoto{images/book6/nin-britains-industrial-revolution-spinning-jenny.jpg}{0.62\linewidth}{A \omterm{def:nin:britains-industrial-revolution:jenny}{spinning jenny}, woodcut of 1836. The right hand turns the wheel that drives the spindles. The left hand draws back the bar
+that holds the rovings, and so stretches all the threads at once.}{Penny Magazine, 1836; Wikimedia Commons, public domain.}
+
+The jenny was cheap, needed no engine and stood in a cottage. Its yarn was soft, good for the weft, the cross threads of a cloth. When neighbours heard of it, a crowd broke into Hargreaves's house and destroyed it.
+He moved to Nottingham in 1768 and took a patent in 1770 for a machine of sixteen threads. Later jennies had from twenty to 120 spindles. Rioters who went from house to house round
+Blackburn in 1779 spared the small jennies, which a family could own, and broke those of more than twenty spindles. % ledger: nin:jenny
+
+\begin{omfigure}
+\begin{tikzpicture}[x=1cm, y=1cm, font=\small]
+  % roving
+  \draw[line width=5pt, omMeth!45] (0,1.6) -- (2,1.6);
+  \draw[line width=3.4pt, omMeth!55] (2,1.6) -- (4,1.6);
+  \draw[line width=1.8pt, omMeth!75] (4,1.6) -- (6,1.6);
+  \draw[line width=0.9pt, omMeth] (6,1.6) -- (8.6,1.6) -- (8.6,0.75);
+  \foreach \x in {2,4,6} {
+    \draw[fill=white, draw=omDef, thick] (\x,2) circle[radius=0.33cm];
+    \draw[fill=omDef!15, draw=omDef, thick] (\x,1.2) circle[radius=0.33cm];
+  }
+  \node[above] at (2,2.4) {speed 1};
+  \node[above] at (4,2.4) {speed 2};
+  \node[above] at (6,2.4) {speed 6};
+  \node[above] at (0.4,1.75) {roving};
+  % spindle and flyer
+  \draw[thick] (8.6,0.75) -- (8.6,-0.75);
+  \draw[fill=omProp!30, draw=omProp] (8.35,-0.55) rectangle (8.85,0.15);
+  \draw[thick, omThm] (8.1,-0.45) -- (8.1,0.55) -- (9.1,0.55) -- (9.1,-0.45);
+  \node[right] at (9.25,0.3) {turning arms add the twist};
+  \node[right] at (9.25,-0.35) {bobbin takes up the thread};
+  \node[align=center] at (4,0.45) {each pair turns faster: the cotton is drawn thinner};
+\end{tikzpicture}
+\par\smallskip{\small How the \omterm{def:nin:britains-industrial-revolution:jenny}{water frame} worked. The speeds are an example. If the last rollers turn six times as fast as the first, a centimetre of roving leaves as six centimetres of thread.}
+\end{omfigure}
+% ledger: nin:arkwright
+
+Richard Arkwright, born in Preston, was a barber who bought and sold hair for wigs. He hired a clockmaker, found partners with money, and in 1769 patented spinning by rollers. Two others had claims to the
+principle, one of them with a patent thirty-one years older. Arkwright's part was to make it work and to build round it. His first mill, at Nottingham, was turned by
+horses. The second, at Cromford in Derbyshire, was turned from 1771 by a stream. In 1775 he patented a whole series of machines that cleaned, combed and prepared the cotton, so that one wheel
+could drive every step from the bale to the yarn. In 1782 he wrote that the business employed ``upwards of five thousand persons, and a capital of not less than \textsterling \num{200000}''. % ledger: nin:arkwright
+
+\begin{definition}[Factory]\label{def:nin:britains-industrial-revolution:factory}
+A \emph{factory}\index{factory} was a building in which many wage earners worked fixed hours, under an overseer, at machines driven by one source of power. In textiles it was called a mill.
+\end{definition}
+
+\omphoto{images/book6/nin-britains-industrial-revolution-water-frame.jpg}{0.44\linewidth}{A museum replica of an Arkwright \omterm{def:nin:britains-industrial-revolution:jenny}{water frame}. The bobbins of roving stand at the top; the rollers below them draw out the cotton;
+flyers at the bottom twist it.}{Morio, Wikimedia Commons, CC BY-SA 3.0.}
+
+Baines, the first historian of the trade, gave the reasons for bringing spinners under one roof. One wheel could drive many machines. An overseer could watch the work, less cotton was wasted or stolen, and a mechanic was at hand when
+something broke. % ledger: nin:arkwright
+The price was time: a mill did not wait for the harvest or for a sick child.
+Alexander Hamilton, planning American industry in 1791, had read that ``four-sevenths, nearly, are women and children, of whom the greatest proportion are children and many of them of a tender age''. He counted this among
+the advantages of mills. % ledger: nin:hamilton-children
+What it did to wages, health and the law of \omterm{def:nin:britains-industrial-revolution:factory}{factory} work is the subject of \cref{ch:nin:standards-living-factory-work}.
+
+\omrecon{images/book6/ai/nin-britains-industrial-revolution-mill.jpg}{0.55\linewidth}{the spinning floor of a water-powered mill in Derbyshire in the 1780s. Women and older children join broken threads and change
+bobbins; a shaft under the ceiling brings the power of the wheel.}
+
+In 1779 Samuel Crompton, a weaver of Bolton, combined the rollers of the frame with the moving carriage of the jenny. His mule made yarn both fine and strong. He could at first ask 42~shillings for spinning
+one pound of No.~80. % ledger: nin:mule
+Power came next. The first engine that Boulton and Watt built for a cotton mill went to Papplewick, near Nottingham, in 1785. % ledger: nin:papplewick
+Watt himself had doubted the trade. ``Please not to seek for orders for cotton-mill engines'', he wrote to his partner: so many mills were rising on northern streams that ``the trade must soon be overdone''. % ledger: nin:watt-mills
+Weaving followed slowly. Edmund Cartwright, a clergyman, patented a power loom in 1785, but it had to be stopped often and thread broke.
+In 1813 Britain had perhaps \num{2400} power looms. In 1833 it had about \num{100000}, and still some \num{250000} hand looms for cotton. % ledger: nin:power-looms
+
+\begin{omchart}{Price of a pound of fine cotton yarn (No. 100) in England, in shillings, 1786--1832. From 1798 the yarn was spun from long Sea Island cotton. There are no prices between 1807 and 1829.}{E. Baines (1835)}
+\begin{tikzpicture}
+\begin{axis}[omrecord, xmin=1784, xmax=1834, ymin=0, ymax=42, width=0.86\linewidth, height=0.36\linewidth, ylabel={shillings a pound},
+  xtick={1785,1790,1795,1800,1805,1810,1815,1820,1825,1830}, xticklabel style={/pgf/number format/1000 sep={}}]
+\addplot[only marks, mark=*, mark size=1.8pt, omDef] table[x=year, y=shillings] {figdata/nineteenth/06-britains-industrial-revolution/out/yarn.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+Cheaper yarn meant more yarn. Britain imported 3.9~million pounds of raw cotton in 1764, 56~million in 1800 and 304~million (\num{138000}~tonnes) in 1833. % ledger: nin:raw-cotton
+None of it grew in Britain. The first supplies came from the Levant and the West Indies. Of the cotton spun in 1833 four fifths came from the United States, where most of it was
+planted and picked by slaves (\cref{ch:nin:united-states-1789-1861}). % ledger: nin:cotton-origin
+Cloth left through the same ports. In 1833 cotton goods worth \gbp{18486400} were exported, almost three times the value of woollens, for centuries England's chief export. % ledger: nin:cotton-exports
+Some went to India, whose hand-made cottons had been the model. A pound of No.~40 yarn cost 3~shillings and 7~pence to make in India in 1830 and 1~shilling and 2\textonehalf~pence in England. % ledger: nin:yarn-india
+
+\section{Iron, coal and engines}\label{sec:nin:britains-industrial-revolution:iron}
+
+Iron held the machines together. Smelting with coke instead of charcoal, begun at Coalbrookdale in 1709, gave cast iron: hard, brittle, good for pots, pillars and wheels. A blacksmith needed
+wrought iron, which bends. To make it, the carbon in the cast iron had to be burned off, and that had taken charcoal and a hammer. Henry Cort, who made ironwork for the navy near Portsmouth, patented a way to do it
+with coal in 1784. % ledger: nin:cort
+
+\begin{definition}[Puddling]\label{def:nin:britains-industrial-revolution:puddling}
+\emph{Puddling}\index{puddling} turned cast iron into wrought iron. A worker, the puddler, stirred melted cast iron with a long bar in a furnace in which the flame, not the fuel, touched
+the metal. The carbon burned away, the iron thickened into lumps, and rollers squeezed these into bars.
+\end{definition}
+
+\begin{omfigure}
+\begin{tikzpicture}[x=1cm, y=1cm, font=\small]
+  % walls
+  \draw[thick, fill=omThm!12] (0,0) -- (0,2.6) -- (2.2,3.0) -- (6.0,2.2) -- (7.4,2.0) -- (7.4,4.0) -- (8.4,4.0) -- (8.4,0) -- cycle;
+  % fire chamber
+  \draw[fill=white, thick] (0.4,0.3) -- (0.4,2.3) -- (2.2,2.65) -- (5.9,1.88) -- (7.75,1.6) -- (7.75,4.0) -- (8.05,4.0) -- (8.05,1.0) -- (6.3,1.0) -- (5.9,0.7) -- (3.0,0.7) -- (2.6,1.35) -- (2.2,1.35) -- (2.2,0.3) -- cycle;
+  \draw[thick] (0.4,0.95) -- (2.2,0.95);
+  \fill[black!70] (0.4,0.95) rectangle (2.2,1.3);
+  \draw[fill=omMeth!60, draw=omMeth, thick] (2.92,0.85) -- (3.0,0.7) -- (5.9,0.7) -- (6.08,0.85) -- cycle;
+  \draw[->, thick, omMeth] (1.3,1.45) .. controls (1.9,2.5) and (2.6,2.4) .. (4.2,1.6);
+  \draw[->, thick, omMeth] (4.4,1.55) .. controls (5.2,1.35) and (6.4,1.3) .. (7.2,1.3);
+  \draw[->, thick, omMeth] (7.9,1.9) -- (7.9,3.6);
+  \draw[line width=1.2pt] (3.9,-0.75) -- (4.5,0.95);
+  \node[left] at (-0.1,1.12) {coal on a grate};
+  \node[right] at (4.1,-0.6) {iron bar worked through a door};
+  \node[above] at (4.2,3.0) {low roof turns the flame down};
+  \draw[thin] (4.2,3.05) -- (4.2,2.6);
+  \node[right] at (8.5,3.4) {chimney};
+  \node[right] at (8.5,0.8) {melted iron in a};
+  \node[right] at (8.5,0.4) {shallow basin};
+  \draw[thin] (8.45,0.65) -- (5.6,0.78);
+\end{tikzpicture}
+\par\smallskip{\small A \omterm{def:nin:britains-industrial-revolution:puddling}{puddling} furnace cut open from side to side (diagram). A wall keeps coal and metal apart, so that sulphur from the coal does not spoil the iron.}
+\end{omfigure}
+
+Each step had been tried before; Cort joined them. The largest South Wales ironmaster, Richard Crawshay, had made ten tons of bar iron a week in 1787. In 1812 he made more than ten thousand tons a year,
+with rollers and \omterm{def:nin:britains-industrial-revolution:puddling}{puddling} furnaces on Cort's plan. % ledger: nin:cort
+The country's output of pig iron, as cast iron from the blast furnace is called, was estimated at \num{17350}~tons in 1740, \num{68300} in 1788, \num{250000} in 1806 and
+\num{653000} in 1830. % ledger: nin:iron-output
+
+Steam came more slowly than the legend has it. Between \num{2400} and \num{2500} engines may have been built in Britain in the whole eighteenth century, fewer than 500 of them by Boulton and
+Watt. % ledger: nin:engines-1800
+Most pumped water. Cotton changed that: in the Lancashire mills of 1834--1835 \omterm{def:nin:britains-industrial-revolution:factory}{factory} inspectors counted \num{21387} horsepower of steam and \num{2831} of water. % ledger: nin:lancashire-mills
+\Cref{ch:nin:steam-railways-telegraph} explains the engines.
+
+\begin{measure}[A revolution without a boom]
+In the 1770s nobody saw national output leap, and later calculation agrees. Output per worker grew by less than 0.4~per cent a year for sixty years after 1770. The new textiles, metals and
+machines employed only 13.4~per cent of British workers even in 1851. By 1830--1860, however, the growth of \omterm{def:nin:britains-industrial-revolution:tfp}{total factor productivity} had reached 0.6 to 0.8~per cent a year, and it did not stop, as earlier spells of
+growth had. Meanwhile there were many more people to feed: Great Britain had 10.9~million in 1801 and 16.5~million in 1831. % ledger: nin:tfp, nin:population-gb
+\end{measure}
+
+\begin{definition}[Total factor productivity]\label{def:nin:britains-industrial-revolution:tfp}
+\emph{Total factor productivity}\index{total factor productivity} is output compared with everything used to make it: labour, machines, buildings and land together. If it rises, people have found
+a better way of working, and have not only worked longer or bought more machines.
+\end{definition}
+
+\section{Inventors, patents and workshops}\label{sec:nin:britains-industrial-revolution:inventors}
+
+Few of the inventors were scholars. Hargreaves and Crompton were weavers, Arkwright a barber, Cartwright a clergyman, Watt an instrument maker who talked with professors. They worked in a
+country full of clockmakers, millwrights and lens grinders, whose tools could cut a gear or bore a cylinder. Clubs and societies brought them together with landowners and
+manufacturers. The Society of Arts, founded in London in 1754, paid prizes for useful inventions. % ledger: nin:why-ideas
+
+A patent cost \gbp{100} in fees alone, nearly four years' wages at ten shillings a week, and it could be lost. Rivals copied Arkwright's machines and he went to law. In 1781 he lost, because the description filed with his patent of 1775 was
+unclear. One of the men who had helped him write it told the court that he meant it ``to be as obscure as the nature of the case could possibly admit''. In 1785 the patent was
+cancelled. % ledger: nin:arkwright-spec, nin:arkwright, nin:patent-fee
+Other men, his opponents said, had by then put \gbp{300000} into works outside it. % ledger: nin:arkwright
+Arkwright died rich all the same, with a knighthood. Crompton took no patent. Parliament voted him \gbp{5000} in 1812, which Baines called ``very inadequate''. Cort had pledged his patents to a navy paymaster who lent him money, and lost them when that man turned out to owe the Crown a fortune. The reward for an invention depended on capital, on lawyers and on speed. % ledger: nin:mule-grant, nin:cort-partner
+
+\section{Who gained and who lost}\label{sec:nin:britains-industrial-revolution:losers}
+
+Machines first took the work of spinners at the wheel. Over a million women and children may have spun around 1750, mostly wool, and in poor families their pay was often more than a third of the income. Their loss was spread over
+many villages and left few records. % ledger: nin:hand-spinners
+ Weavers had the opposite experience at first. Cheap yarn needed weavers, and their number grew from \num{37000} in 1780 to \num{240000} in 1820. In 1805 a cotton handloom
+weaver earned 276~pence a week. The trade was easy to learn, and more men entered it. Power looms spread. By 1830 the weekly wage was 75~pence, the same in money as in 1770, and in 1850 only \num{43000} weavers were left. % ledger: nin:weavers-wages
+
+Others gained. Everybody who bought thread or cloth paid far less for it. Morgan Kelly, Joel Mokyr and Cormac \'O~Gr\'ada find that real wages rose sharply in the industrial north and collapsed in the south, which had been the richer part. New kinds of work multiplied at the same time: clerks, shopkeepers and other families of the lower middle class were 8.6~per cent of all in 1798 and 15.4~per cent in 1846. % ledger: nin:why-kmo-wages, nin:new-tasks
+
+\begin{definition}[Luddites]\label{def:nin:britains-industrial-revolution:luddites}
+The \emph{Luddites}\index{Luddites} were bands of textile workers who broke machines in the Midlands and the north of England from 1811 to 1813. They signed threats with the name of a leader, Ned Ludd, whom nobody ever found.
+\end{definition}
+
+The first frames were broken near Nottingham in 1811. Stocking knitters there rented their frames; war had closed export markets and bread was dear. They did not attack all
+machines. They broke the frames of employers who paid less than the agreed price or used wide frames for cheap work. In the West Riding of Yorkshire the croppers, skilled men who trimmed the surface of
+woollen cloth with heavy shears, attacked the machines that did it for them. % ledger: nin:luddites, nin:linthwaite
+On 11~April 1812 a crowd tried to storm William Cartwright's mill at Rawfolds. He had armed the building and had soldiers inside. One of them refused to fire. Two attackers died of their wounds. Two weeks later men shot the
+manufacturer William Horsfall on the road from Huddersfield; he too died. The government placed \num{1000}~soldiers in the district. % ledger: nin:rawfolds
+Parliament made frame breaking punishable by death. At York in January 1813 seventeen men were hanged, among them the three convicted of killing Horsfall, and others were
+transported to the colonies. % ledger: nin:luddites, nin:york-1813
+The machines stayed.
+
+\section{Why Britain?}\label{sec:nin:britains-industrial-revolution:why}
+
+France had as many learned men, the Dutch Republic had higher incomes until about 1800, and Lancashire was not the only place with streams. Explanations have to fit the timing, the place and the wages. % ledger: nin:gdp-britain
+
+\begin{debate}[Why did it begin in Britain?]
+\textbf{Dear labour, cheap coal.} Robert Allen holds that inventors look for what pays. British wages were high ``relative to capital prices'', and coal was cheap, so a jenny or an engine saved
+money in Lancashire that it would not have saved in France or India. His evidence is wages, fuel prices and calculated returns. Jane Humphries and Benjamin Schneider answer that most of the labour saved was
+women's. From payments to hand spinners they conclude that spinning was ``low-wage'' work and that its pay did not rise before the jenny. Allen replied in 2018 that the payments do not say how many hours a woman had spun, so that they cannot show her wage for an hour, and that the figures for output came mostly from schools and charities, which took in the least productive. % ledger: nin:why-allen, nin:why-humsch, nin:why-allen-reply
+
+\textbf{Skilled hands.} Morgan Kelly, Joel Mokyr and Cormac \'O~Gr\'ada compared 41 English counties. Industry grew most where wages had been \emph{low} and where many men were trained in metal and
+machine work. Nearness to coal, literacy and banks did not explain the difference. Coal helped all the same, they say, by its heat, which had fed the metal trades for generations. The comparison stays inside England, however, and cannot show why England as a whole came before Belgium or France. % ledger: nin:why-kmo
+
+\textbf{Ideas and liberty.} For Mokyr the root lies in an ``Industrial Enlightenment'': people came to expect that knowledge, freely exchanged, would improve production. Deirdre McCloskey goes further. Trade, coal and
+savings had existed elsewhere; what was new, first among the Dutch and then in Britain, was that merchants and inventors were respected and left free to try. Their evidence is societies, letters and the way people wrote about business. But respect and liberty are hard to measure, and learned societies met in Paris and Berlin too. % ledger: nin:why-ideas
+
+The accounts explain partly different things: why one machine paid, why one county changed first, why inventions did not stop. Each leaves a question to the others.
+\end{debate}
+
+Slavery enters the same question. British merchants owned slave ships, and British families owned sugar estates in the Caribbean. Stephan Heblich, Stephen Redding and Hans-Joachim Voth traced
+where the owners lived. In their model, Britain's national income was 3.5~per cent higher than it would have been without this wealth, which equals around a decade of growth, and more than 40~per cent higher in the places
+most involved. David Eltis and Stanley Engerman compared sugar and the slave trade with other British industries and found that they ``were not particularly large''. The two results measure different things: the effect of invested wealth, and the size of
+one trade. Neither includes the cotton that American slaves grew for the mills. % ledger: nin:slavery-income, nin:slavery-eltis, nin:cotton-origin
+
+\section{How do we know?}\label{sec:nin:britains-industrial-revolution:sources}
+
+Edward Baines, a newspaper man of Leeds, published a long history of the cotton trade in 1835. He took his figures from customs returns, from the \omterm{def:nin:britains-industrial-revolution:factory}{factory} inspectors and from the manufacturers themselves, and he admired what he described. % ledger: nin:baines-book
+
+\begin{source}{The cost of a pound of yarn in England and India}{John Kennedy, Manchester spinner, table given to a committee of Parliament on trade with India; printed by E. Baines, 1835, p. 353 (extract)}
+% rights: public domain (printed 1835, author died 1890)
+\centering\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{England, labour} & \multicolumn{2}{c}{England, whole cost} & \multicolumn{2}{c}{India, 1812 and 1830}\\
+yarn & 1812 & 1830 & 1812 & 1830 & labour & whole cost\\
+\midrule
+No. 40 & 1s 0d & 7\textonehalf d & 2s 6d & 1s 2\textonehalf d & 3s 4d & 3s 7d\\
+No. 100 & 2s 10d & 2s 2\textonehalf d & 5s 2d & 3s 4\textonequarter d & 11s 11d & 12s 4d\\
+\bottomrule
+\end{tabular}
+\par\smallskip\raggedright The wages in England are taken ``at 20d. a day'' in both years. % ledger: nin:yarn-india
+\end{source}
+
+What can the table show? Kennedy owned mills, knew his costs, and had reason to be exact before a committee that could call his rivals. The higher the number, the finer the thread. For No.~40 most of the English saving between 1812 and
+1830 came from cheaper cotton and less waste, not from labour: labour fell by 4\textonehalf~pence, the whole cost by 15\textonehalf. For the Indian spinner, labour was almost the whole cost.
+What can it not show? It gives the same Indian figures for 1812 and 1830, so nobody had measured them twice. The English daily wage is an average of men, women and children. And the committee was discussing the trade with India: a table that proved Indian yarn dear suited every spinner who wished to sell there.
+Baines himself warned against figures that travel from book to book. One pamphlet put the whole cotton manufacture at \gbp{200000} in 1767. Customs returns show that exports alone were worth \gbp{220759} the year before. % ledger: nin:baines-warning
+
+\begin{beforeafter}
+\textbf{Before:} a rise in population had usually ended in dearer bread and lower wages, because food, fuel and raw materials all needed land. \textbf{After:} coal, machines and
+imported cotton loosened that limit. Steam moved from mills to rails and ships (\cref{ch:nin:steam-railways-telegraph}); neighbours copied the machines, bought the engineers and
+protected their own mills (\cref{ch:nin:industry-spreads}); wages and \omterm{def:nin:britains-industrial-revolution:factory}{factory} laws came later (\cref{ch:nin:standards-living-factory-work}).
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:nin:britains-industrial-revolution:order}
+Put in order, with a date for each: Cort's patent for \omterm{def:nin:britains-industrial-revolution:puddling}{puddling}; the attack on Rawfolds mill; the mill at Cromford; Crompton's mule; the first Watt engine in a cotton mill; Hargreaves's patent for the jenny.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:nin:britains-industrial-revolution:map}
+Use the map. (a) Which towns named on it lie on or beside a hatched area? (b) Which one lies far from any coalfield, and how did coal reach it? (c) Cromford lies close to a coalfield, but Arkwright did not choose it for coal. What did he choose it for?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:nin:britains-industrial-revolution:machines}
+For the jenny, the \omterm{def:nin:britains-industrial-revolution:jenny}{water frame} and the mule, say (a) how the cotton was stretched, (b) what turned the machine at first, (c) whether it could stand in a cottage. For (c) give the reason.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:nin:britains-industrial-revolution:energy}
+Read the energy chart. (a) About how much coal energy did a person use in the 1750s and in the 1850s? (b) By what factor did it grow? (c) Did energy from people, animals and wood per person rise or fall between 1700 and 1850? (d) What does the answer to (c) mean for land?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:nin:britains-industrial-revolution:cotton}
+Britain imported 3.87~million pounds of raw cotton in 1764 and 303.7~million in 1833. (a) By what factor did imports grow? (b) What is the average yearly rate of growth? (c) In 1833, 226 of the 283~million pounds spun came from the United States. What share is that, and what does it tell about who worked for the British cotton trade?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:nin:britains-industrial-revolution:evidence}
+For each statement say what evidence would test it, and whether the chapter gives any: (a) ``The jenny was invented because spinners were expensive.'' (b) ``Steam engines drove the Industrial Revolution from the start.'' (c) ``The \omterm{def:nin:britains-industrial-revolution:luddites}{Luddites} hated all machines.''
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:nin:britains-industrial-revolution:eden}
+In 1795 Sir Frederick Eden recorded the budget of a farm labourer's family of six at Streatley, Berkshire. They earned about \gbp{46} a year. Their expenses were bread \textsterling 36~8s; cheese, butter, bacon and milk \textsterling 10~12s~4d; sugar, tea and oatmeal \textsterling 5~4s; rent, fuel, candles and soap \textsterling 5~12s~4d; shoes and clothes \textsterling 6~2s; in
+all \textsterling 63~18s~8d. (a) Check the sum (20~shillings to the pound, 12~pence to the shilling) and find the gap between earnings and expenses. (b) What share went on bread? (c) Bacon is entered at ``\textonehalf~lb. a week, at 3d. the lb.'', with \textsterling 3~5s for the year. Is that possible? (d) The parish paid part of the gap. What does this family tell, and not tell, about
+British wages? % ledger: nin:streatley
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:nin:britains-industrial-revolution:why}
+``High wages explain the Industrial Revolution.'' Write a paragraph for the statement and a paragraph against it, each with two pieces of evidence from this chapter. Then say what finding would settle the matter for spinning.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Breaking frames, 1811--1812]\label{pb:nin:britains-industrial-revolution:documents}
+\textbf{Document 1.} A magistrate at Nottingham to the Home Office, 6~February 1812. ``For some time before these troubles broke out, in many places a fifth of the frame workers were out of employ, and this naturally induced some hosiers (not perhaps of the first reputation) to give them particular kinds of
+work at reduced prices; and the hosiers who were giving the higher prices found themselves undersold \dots\ The first emotion was resentment against the hosiers who paid the under-prices and the unemployed and ill-disposed went about disguised to break the frames belonging to these particular persons, and also all frames that
+facilitated the work by being made wider than the old ones \dots\ They have seldom made free with other property although opportunities at all times have presented themselves.'' % ledger: nin:nottingham-letter
+
+\textbf{Document 2.} ``Fellow Weavers!'', handbill printed at Manchester, March 1812, signed ``An Old Weaver''. ``Spinners and Weavers, are ye injured? Least of all persons are ye entitled to complain. For four times your number are employed since the invention of machinery: --- and why? Because your little children, by the help of
+machinery, can earn their own livelihood, and it is easy to rear a family \dots\ Which of us will not go to the cheap baker, the cheap carpenter, and why not to the cheap manufacturer? --- When all but a few receive benefit, what right have those few to complain?'' % ledger: nin:manchester-handbill
+
+\textbf{Document 3.} House of Lords, 27~February 1812, on the bill to punish frame breaking by death. The Earl of Liverpool, for the government (reported speech): he believed ``that the terror of the law would in many cases operate, where the apprehension of lesser punishments would be found ineffectual''; the act ``was proposed but as a
+temporary one''. Lord Byron, against: ``The perseverance of these miserable men in their proceedings, tends to prove that nothing but absolute want could have driven a large, and once honest and industrious, body of the people, into the commission of excesses so hazardous to themselves, their families and the community.'' % ledger: nin:lords-1812
+
+\textbf{Document 4.} Cotton handloom weavers in Britain, as modern historians estimate them. % ledger: nin:weavers-wages
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+year & weavers & year and weekly wage\\
+\midrule
+1780 & \num{37000} & 1770: 75 pence\\
+1820 & \num{240000} & 1805: 276 pence\\
+1850 & \num{43000} & 1830: 75 pence\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{enumerate}
+\item Who wrote Document~1, to whom, and why would he try to be accurate?
+\item According to him, what happened before the first frames were broken? List the steps in order.
+\item Which two kinds of frame were broken?
+\item What does he say about other property, and why does it matter for judging the frame breakers' aims?
+\end{enumerate}
+Now use Document~2.
+\begin{enumerate}[resume]
+\item What two arguments does the handbill give in favour of machines?
+\item Check the claim ``four times your number are employed'' against Document~4. Is it possible?
+\item The handbill is signed ``An Old Weaver''. Give one reason to believe this and one to doubt it.
+\item What does it say about ``those few'' who lose? What does it leave out?
+\end{enumerate}
+Now use Documents~3 and~4.
+\begin{enumerate}[resume]
+\item State in one sentence each what Liverpool and Byron think makes men break frames or stop breaking them.
+\item Does Byron deny that the breakers did wrong? Quote the words that show it.
+\item On which point do Byron and the magistrate of Document~1 agree?
+\item By what percentage did the weekly wage fall between 1805 and 1830? Can power looms explain all of the fall? Use the dates in the chapter.
+\item A weaver of 1812 predicts that machines will destroy his trade; the ``Old Weaver'' predicts more work for all. Judge both predictions by 1820 and by 1850.
+\item Plan an essay in three parts: ``Were the \omterm{def:nin:britains-industrial-revolution:luddites}{Luddites} enemies of the machine?'' Give for each part a title, two arguments and the documents you would use.
+\end{enumerate}
+\end{problem}

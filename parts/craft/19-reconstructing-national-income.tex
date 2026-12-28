@@ -1,0 +1,416 @@
+% Book 9C, chapter 19. Ledger: sources/ledger/book9C.md
+\chapter{Reconstructing national income}\label{ch:crf:reconstructing-national-income}
+
+How rich was China in 1700? One well-known table says 600 dollars a head a year. Another, of 2017, says \num{1103}. Both are in ``international dollars of 1990'', a money that nobody in 1700 had seen and that nobody has ever held in his hand. No official of the Qing dynasty added up the income of the empire. Both figures were made in the last fifty years, from land registers, tax quotas and guesses. % ledger: crf:ch-b1700, crf:ch-m1700
+
+Tables of this kind now stand in most histories of the world, and the earlier books of this series use them too. This chapter takes some of them apart. We follow the first people who added up a kingdom, rebuild one line of a modern estimate from its acres and bushels, turn silver into dollars, and ask at each step what was measured and what was assumed. % prose-ok: "first people" means those followed first here
+
+\begin{recall}
+\emph{Purchasing power parity} compares incomes by what they buy and not by the exchange rate (Book~5). The planned economies measured \emph{net material product}, which left out most services; the Soviet figures had rivals (Book~8). Output per worker in Britain grew slowly in the first decades of the Industrial Revolution (Book~6). The income of the Roman Empire is an estimate that some historians refuse (Book~3). A \omterm{def:crf:prices-wages-living-standards:index}{price index} and its weights are in \cref{ch:crf:prices-wages-living-standards}.
+\end{recall} % ledger: cwd:harr-slow, nin:tfp, anc:gdp-doubt
+
+\begin{chronology}{People who added up an economy}
+  \event{about 1665}{William Petty reckons what England spends and earns}
+  \event{1688}{The year of Gregory King's table, drawn up in 1696}
+  \event{1870}{Dadabhai Naoroji estimates the income of India}
+  \event{1962}{Phyllis Deane and W.~A.~Cole publish two and a half centuries of British growth}
+  \event{2010}{Stephen Broadberry and others take English output back to 1270}
+  \event{2016}{Kent Deng and Patrick O'Brien reject such figures for China}
+\end{chronology} % ledger: crf:petty-income, crf:king-rows, crf:nao-1870, crf:ir-dc, crf:eng-land, crf:ch-deng
+
+\section{One total, three roads}\label{sec:crf:reconstructing-national-income:roads}
+
+\begin{definition}[Gross domestic product]\label{def:crf:reconstructing-national-income:gdp}
+\emph{Gross domestic product}\index{gross domestic product} (GDP) is the value of all goods and services produced in a country in one year for final use, counted once each. Divided by the population it is GDP \emph{per head}.
+\end{definition}
+
+``Counted once'' is the hard part. Take an invented island where a farmer sells wheat to a miller, the miller sells flour to a baker, and the baker sells bread.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+ & Sales & Bought in & \omterm{def:crf:reconstructing-national-income:value-added}{Value added} & Wages & Rent and profit\\
+\midrule
+Farmer & 100 & 0 & 100 & 55 & 45\\
+Miller & 140 & 100 & 40 & 25 & 15\\
+Baker & 200 & 140 & 60 & 45 & 15\\
+\midrule
+Sum & 440 & 240 & 200 & 125 & 75\\
+\bottomrule
+\end{tabular}\par\nopagebreak\smallskip
+{\footnotesize An invented island economy of three trades, in pounds.}
+\end{center}
+
+\begin{definition}[Value added]\label{def:crf:reconstructing-national-income:value-added}
+The \emph{value added}\index{value added} by a producer is the value of what he sells minus the value of what he bought from other producers to make it.
+\end{definition}
+
+The sales add up to \pounds440, but the wheat is in that sum three times. The island produced bread worth \pounds200. There are three roads to that number. The \emph{output} road adds the \omterm{def:crf:reconstructing-national-income:value-added}{value added} of each trade: $100+40+60=200$. The \emph{income} road adds what people earned: $125+75=200$. The \emph{expenditure} road adds what the final buyers paid: 200. In a real country imports are taken off the third sum and exports put on. % no-ledger: invented island
+
+In a perfect world the three agree, by definition. In an \omterm{def:crf:archives-libraries:archive}{archive} they never have the same gaps, and that makes them useful. Harvests give the output road, tax rolls and wages the income road, budgets and customs books the expenditure road. A total reached by two roads from different documents has been checked. One reached by a single road has not.
+
+\begin{example}[Petty closes the gap]\label{ex:crf:reconstructing-national-income:petty}
+About 1665 William Petty, a doctor and surveyor, set down that England and Wales had six million people. Each spent \pounds6~13s.~4d. a year, or near $4\frac12$d. a day, on food, housing, clothes and all other needs. That makes \pounds40~million. Then he listed the kingdom's land, houses, ships, cattle and money, and judged that they yielded \pounds15~million a year. ``Then the labour of the People must furnish the other 25.'' If three million people worked, each had to earn \pounds8~6s.~8d. a year, or 7d. a day after Sundays and holidays. % ledger: crf:petty-income
+
+He used two roads, spending and income. But look at what carries the weight. The wages were not measured; they are what was missing. The sum closes because it was made to close. As a \emph{test} it is worth something all the same: 7d. a day for men, women and children who worked was a believable average, and 7s. would not have been. % ledger: crf:petty-income
+\end{example}
+
+\section{Gregory King adds up England}\label{sec:crf:reconstructing-national-income:king}
+
+In 1696 the herald Gregory King drew up a ``scheme of the income and expense of the several families of England'' for the year 1688. He went by the income road. He divided the people into 26 ranks and gave each a number of families, a number of heads in a family and a yearly income. The table below follows the print of 1802; we have grouped the ranks that need no comment. % ledger: crf:king-rows, crf:king-total, crf:king-others
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & Families & Persons & \pounds{} a family & Total printed, \pounds\\
+\midrule
+Esquires & \num{3000} & \num{30000} & 450 & \num{1200000}\\
+Gentlemen & \num{12000} & \num{96000} & 280 & \num{2880000}\\
+Merchants by sea & \num{2000} & \num{16000} & 400 & \num{800000}\\
+Lesser freeholders & \num{140000} & \num{700000} & 50 & \num{7000000}\\
+Farmers & \num{150000} & \num{750000} & 44 & \num{6600000}\\
+Artisans & \num{60000} & \num{240000} & 40 & \num{2400000}\\
+Fifteen other ranks & \num{144586} & \num{843520} & & \num{13615800}\\
+\midrule
+\emph{Upper part} & \num{511586} & \num{2675520} & 67 & \num{34495800}\\
+\midrule
+Labourers, out-servants & \num{364000} & \num{1275000} & 15 & \num{5460000}\\
+Cottagers and paupers & \num{400000} & \num{1300000} & $6\frac12$ & \num{2000000}\\
+Seamen and soldiers & \num{85000} & \num{220000} & 20; 14 & \num{1490000}\\
+Vagrants & & \num{30000} & & \num{60000}\\
+\midrule
+\emph{All} & \num{1360586} & \num{5500520} & 32 & \num{43505800}\\
+\bottomrule
+\end{tabular}\par\nopagebreak\smallskip
+{\footnotesize Gregory King's table for 1688, shortened. Source: Chalmers, 1802, pp.~424--425.}
+\end{center}
+% ledger: crf:king-rows, crf:king-total, crf:king-others
+
+The first check of any table is to do its sums again. The columns add up. The \emph{rows} do not all agree: three of them fail.
+
+\begin{example}[Three rows that do not multiply]\label{ex:crf:reconstructing-national-income:rows}
+Multiply families by income. Merchants: $2000\times400=\num{800000}$, as printed. Esquires: $3000\times450=\num{1350000}$, but the print has \num{1200000}. Gentlemen: $\num{12000}\times280=\num{3360000}$, against \num{2880000}. Cottagers: $\num{400000}\times6\frac12=\num{2600000}$, against \num{2000000}. % ledger: crf:king-errors, crf:king-rows
+
+Now divide the printed totals by the families. They give \pounds400, \pounds240 and \pounds5 exactly. A slip of the pen would hardly give three round numbers. It looks as if the totals were worked out from earlier, lower incomes, and as if someone raised the incomes later and forgot the totals. That is our \omterm{def:crf:facts-sources-inference:inference}{inference}, not something the table says. % ledger: crf:king-errors
+
+With the three rows put right the kingdom has \pounds\num{44735800} instead of \pounds\num{43505800}. The difference is \num{1230000}, or 2.8~per cent. % ledger: crf:king-errors, crf:king-total
+\end{example}
+
+A second copy can test this. Charles Davenant printed the same table in 1699 in another form, with the \emph{expense} and the \emph{yearly increase} of each head. In his version esquires have \pounds45 a head and ten heads to a family, which is \pounds450; the raised incomes are there too. But other ranks differ: he has \num{120000} lesser freeholders, not \num{140000}. His rows, multiplied out, come to \pounds45.2~million. The averages printed under them imply 43.5. George Chalmers, who printed the longer version in 1802, says that Davenant had copied it ``with some inaccuracies''. So one careful man's work has come down in two versions of one table, neither of them consistent with itself. And the total printed in modern books, 43.5, is the sum of a column that does not follow from the two beside it. % ledger: crf:dav-version, crf:dav-rows, crf:king-total, crf:king-chalmers
+
+How did King know? Davenant tells us what lay on the desk.
+
+\begin{source}{Where the poor came from}{Charles Davenant, \work{An Essay upon the Probable Methods of Making a People Gainers in the Balance of Trade}, 1699; spelling modernised.}
+% rights: public domain (Davenant d. 1714)
+``Upon a survey of the hearth books, made in Michaelmas 1685, it was found, that of the \num{1300000} houses in the whole kingdom, those of one chimney amounted to \num{554631}; but some of these having land about them, in all our calculations, we have computed the cottagers but at \num{500000} families. But of these a large number may get their own livelihood, and are no charge to the parish, for which reason Mr King very judiciously computes his cottagers and paupers decreasing the wealth of the nation but at \num{400000} families.''
+\end{source}
+% ledger: crf:dav-hearth
+
+The houses are a count, made for a tax on hearths. The step from \num{554631} to \num{500000} and then to \num{400000} is judgement. The income of \pounds6~10s. has no source that we know of. Each rank of the table has the same anatomy: a counted number, a reasoned multiplier and an income put down from experience. % ledger: crf:dav-hearth, crf:king-rows
+
+And why these ranks? King called the upper part those who increase the wealth of the kingdom and the lower part those who decrease it: he reckoned that they spent more than they earned and lived partly on others. Davenant put the table to use at once in a dispute about taxes, to show that duties on beer, salt or leather fall on ``the common sort''. The line drawn across the table serves such questions. A table made to study diet would have drawn it elsewhere. % ledger: crf:dav-classes, crf:dav-excise
+
+\section{From harvests to a kingdom}\label{sec:crf:reconstructing-national-income:harvests}
+
+King had one year. In 2010 Stephen Broadberry, Bruce Campbell and three colleagues published English output for every year from 1270 to 1700, by the output road. Here is one cell of their work, wheat in the years around 1300. % ledger: crf:eng-land
+
+\begin{method}[Building one cell]\label{met:crf:reconstructing-national-income:cell}
+\begin{enumerate}[nosep]
+  \item \textbf{Land.} Some 2.43~million acres were sown with wheat.
+  \item \textbf{Yield.} An acre gave 7.99~bushels, after seed and tithe were taken off. This average comes from manor accounts like that of Cuxham (\cref{ch:crf:account-books-tax-rolls}).
+  \item \textbf{Quantity.} $2.43\times7.99=19.4$~million bushels.
+  \item \textbf{Price.} Multiply by the price of wheat in one fixed year, so that only quantities move.
+  \item \textbf{Add.} Do the same for each crop, for milk, meat, wool, cloth, tin, iron, building, trade and government, and add them with weights.
+\end{enumerate}
+\end{method} % ledger: crf:eng-land
+
+Each step can be checked, and each has a weak place. The authors state theirs openly:
+
+\begin{itemize}[nosep]
+  \item The yields come from the lords' own land. Peasants worked most of the soil. Michael Postan thought that they harvested less from an acre than the lords, on poorer land with less capital; David Stone, that they harvested 11~per cent more. The authors took the two as equal. % ledger: crf:eng-assume, crf:eng-yields
+  \item For the arable land of 1600 there was no source. It was ``obtained by interpolating backwards in line with population''. % ledger: crf:eng-assume
+  \item House room and domestic service were assumed to grow exactly as the population grew. They make 46.6~per cent of services about 1700, and services 34.2~per cent of all output. % ledger: crf:eng-assume, crf:eng-shares
+\end{itemize}
+
+The last point deserves a sum: $0.466\times34.2=15.9$. About a sixth of English GDP in 1700 has a constant output per head \emph{because it was given one}. That part of the curve cannot show that people grew richer, nor that they did not. % ledger: crf:eng-assume, crf:eng-shares
+
+\begin{method}[What is measured, what is assumed?]\label{met:crf:reconstructing-national-income:assumed}
+Before you use a long series, look for its table of sources and mark each part:
+\begin{enumerate}[nosep]
+  \item counted at the time (tax, customs, accounts);
+  \item estimated from a sample that may not be typical;
+  \item filled in between two known years;
+  \item tied to something else, such as population or the towns.
+\end{enumerate}
+Then never use the series to prove a link that was put into it. A series in which building follows population cannot show that population drives building.
+\end{method}
+
+\subsection*{Taking the prices out}
+
+In the money of the time English GDP rose from \pounds3.2~million a year in the 1270s to \pounds54.1~million about 1700. That is 17~times as much. Prices rose 6.3~times. % ledger: crf:eng-nominal, crf:eng-real
+
+\begin{definition}[Deflator]\label{def:crf:reconstructing-national-income:deflator}
+A \emph{deflator}\index{deflator} is the \omterm{def:crf:prices-wages-living-standards:index}{price index} of everything that GDP contains. GDP in the prices of the time, or \emph{nominal} GDP, divided by the deflator gives \emph{real} GDP.
+\end{definition}
+
+\begin{example}[Four centuries in four lines]\label{ex:crf:reconstructing-national-income:deflate}
+Nominal growth: $54.1\div3.2=16.9$ times.\\
+Real growth: $16.9\div6.3=2.7$ times.\\
+Population: from 4.40 to 5.14~million, 1.17 times.\\
+Real GDP per head: $2.7\div1.17=2.3$ times in some 420~years, or 0.2~per cent a year. % ledger: crf:eng-nominal, crf:eng-real
+
+The \emph{one} number that looked large, 17~times, was mostly prices. The one that tells of living better is the last, and it inherits the errors of all the others.
+\end{example}
+
+\subsection*{Could they have lived on it?}
+
+An estimate of output can be tested against the stomach. The authors turned their harvests and herds into food. A person needs about \num{2000}~kilocalories a day; with garden vegetables, poultry and fish, some \num{1500} from field and flock might do. For 1300--1309 they found 1381, already less than that; if peasants harvested a tenth more than the lords, 1481. The authors speak of ``an economy under pressure''. The decade of the great famine, 1310--1319, gives 1334. The 1380s, after the Black Death, give 2042. % ledger: crf:eng-food, crf:eng-yields
+
+The test works both ways. Suppose that someone puts the population of 1300 at six million instead of 4.7. Spread the same food over six million mouths: $1381\times4.72\div6=1086$. A people cannot live on that for years. Either there were fewer people, or there was more grain. The test does not say which, but it rules out the pair. % ledger: crf:eng-food
+
+\section{Dollars that never existed}\label{sec:crf:reconstructing-national-income:dollars}
+
+To compare two countries we need one unit. In 1840 China's output came to about 13~\emph{taels} of silver a head, Britain's to \pounds27. By their silver, a pound was 3.20~taels. That makes China's income 15~per cent of the British. But rice and wheat were cheap in China. Stephen Broadberry, Hanhui Guan and David Daokui Li collected seven prices in both countries. % ledger: crf:ch-bench, crf:ch-ppp
+
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+ & Taels for what & Chinese & British\\
+ & \pounds1 buys in Britain & weights & weights\\
+\midrule
+Rice & 0.56 & 0.201 & 0\\
+Wheat & 1.30 & 0.134 & 0.335\\
+Sugar & 2.24 & 0.134 & 0.134\\
+Tea & 0.72 & 0.134 & 0.134\\
+Salt & 4.07 & 0.067 & 0.067\\
+Iron & 10.44 & 0.046 & 0.046\\
+Cotton cloth & 1.83 & 0.284 & 0.284\\
+\midrule
+Weighted average & & 1.96 & 2.11\\
+\bottomrule
+\end{tabular}\par\nopagebreak\smallskip
+{\footnotesize Prices in China and Britain, 1840. Source: Broadberry, Guan and Li, 2017.}
+\end{center}
+% ledger: crf:ch-ppp
+
+\begin{example}[From taels to dollars]\label{ex:crf:reconstructing-national-income:taels}
+\begin{enumerate}[nosep]
+  \item Multiply each ratio by its weight and add. Chinese weights give 1.96~taels to the pound, British weights 2.11. The middle, as in Fisher's index, is $\sqrt{1.96\times2.11}=2.03$.
+  \item At this rate China's 13.05~taels are worth $13.05\div2.03=\pounds6.43$.
+  \item Compare: $6.43\div27.07=24$~per cent of the British income, no longer 15.
+  \item British income in 1840 is put at 2521 international dollars of 1990. So China's is $0.2376\times2521=599$. % ledger: crf:ch-bench, crf:ch-ppp
+\end{enumerate}
+\end{example}
+
+So the 599~dollars are the end of a chain: Chinese silver, seven prices, a share of the British income, and a rate for the pound taken from the late twentieth century. Iron, with less than 5~per cent of the weight, makes about a quarter of the average, because by its silver price it was three times as dear in China (10.44~taels against 3.20). Exercise~\ref{exo:crf:reconstructing-national-income:harmonic} shows how far the result moves if the ratios are averaged in another way. % ledger: crf:ch-bench, crf:ch-ppp
+
+\begin{definition}[Benchmark year]\label{def:crf:reconstructing-national-income:benchmark}
+A \emph{benchmark year}\index{benchmark year} is a year for which the level of income is worked out in full from its own data. Other years are hung on it by growth rates.
+\end{definition}
+
+\begin{definition}[Back-casting]\label{def:crf:reconstructing-national-income:back}
+\emph{Back-casting}\index{back-casting} starts from a benchmark and walks back in time, dividing by the estimated growth of each period.
+\end{definition}
+
+\omterm{def:crf:reconstructing-national-income:back}{Back-casting} multiplies small errors. Suppose a country has an income of \num{10000} today and we want its income 200~years ago. With growth of 1~per cent a year it was 1367. If the true rate was 0.75, it was 2244; if 1.25, it was 834. A quarter of a point, which no statistician would care about in a single year, has become the difference between hunger and comfort. % no-ledger: calculation with invented figures
+
+\begin{omchart}{An income of \num{10000} today, walked back 200~years at three rates of growth. Small doubts about the rate become large doubts about the level.}{calculation}
+\begin{tikzpicture}
+\begin{axis}[omrecord, width=0.80\linewidth, height=5.6cm, xmin=0, xmax=200, ymin=0, ymax=10500, x dir=reverse, xtick={200,150,100,50,0}, ytick={0,2000,4000,6000,8000,10000}, scaled y ticks=false, xlabel={years before today}, ylabel={income per head}, legend style={draw=none, font=\footnotesize, at={(0.03,0.97)}, anchor=north west}, legend cell align=left]
+\addplot[omProp, thick, dashed] table[x=ago, y=low] {figdata/craft/19-reconstructing-national-income/out/walk.csv};
+\addplot[omThm, very thick] table[x=ago, y=mid] {figdata/craft/19-reconstructing-national-income/out/walk.csv};
+\addplot[omProp, thick, dotted] table[x=ago, y=high] {figdata/craft/19-reconstructing-national-income/out/walk.csv};
+\legend{0.75 per cent: 2244 at the start, 1 per cent: 1367, 1.25 per cent: 834}
+\end{axis}
+\end{tikzpicture}
+\end{omchart} % no-ledger: calculation with invented figures
+
+\section{Rival figures}\label{sec:crf:reconstructing-national-income:rivals}
+
+\begin{omchart}{Income per head in China, dollars of 1990: two estimates. The bars show the margins that Broadberry, Guan and Li give for theirs: up to 15~per cent before 1644, less than 5 after.}{Broadberry, Guan and Li, 2017; Maddison, as given by Deng and O'Brien, 2016}
+\begin{tikzpicture}
+\begin{axis}[omrecord, width=0.84\linewidth, height=6cm, xmin=960, xmax=1870, ymin=0, ymax=1300, xtick={1000,1200,1400,1600,1800}, xticklabel style={/pgf/number format/1000 sep=}, ytick={0,300,600,900,1200}, ylabel={dollars of 1990}]
+\addplot[omProp, thick, mark=*, mark size=1.6pt, error bars/.cd, y dir=both, y explicit] table[x=year, y=gdp, y error=half] {figdata/craft/19-reconstructing-national-income/out/bgl.csv};
+\addplot[omThm, thick, dashed, mark=square*, mark size=1.6pt, mark options={solid}] table[x=year, y=gdp] {figdata/craft/19-reconstructing-national-income/out/maddison.csv};
+\node[font=\footnotesize, anchor=south, omProp] at (axis cs:1240,1060) {Broadberry, Guan and Li};
+\node[font=\footnotesize, anchor=north, omThm] at (axis cs:1400,560) {Maddison};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: crf:ch-b980, crf:ch-b1400, crf:ch-b1700, crf:ch-b1850, crf:ch-m1000, crf:ch-m1300, crf:ch-m1850, crf:ch-grades
+
+The two lines tell two stories. In Maddison's China is poor and still for five centuries. In the other it is well off, already behind Britain in 1500, and then grows poorer after 1700. They meet at 600~dollars in 1850. The difference is not a matter of better or worse arithmetic. Angus Maddison worked back from estimates for 1933 and 1990 and filled the early centuries with assumed rates of growth. The later authors multiplied land by yield, dynasty by dynasty. % ledger: crf:ch-m1700, crf:ch-b1700, crf:ch-b1850, crf:ch-reply, crf:ch-gb, crf:ch-deng
+
+\begin{definition}[Reliability grade]\label{def:crf:reconstructing-national-income:grade}
+A \emph{reliability grade}\index{reliability grade} is a judgement by the makers of an estimate on how far it may be from the truth. Charles Feinstein used four: \textbf{A}, firm, less than 5~per cent either way; \textbf{B}, good, 5 to~15; \textbf{C}, rough, 15 to~25; \textbf{D}, conjecture, more than~25. He judged that the truth lay inside the margin nine times in ten; for China the authors claim eight.
+\end{definition} % ledger: crf:grades, crf:ch-low
+
+A grade is not a \omterm{def:crf:scientific-dating:error}{standard error}. No sample was drawn, and nothing was measured twice. It is an informed opinion about one's own work, which is more than many tables give.
+
+\begin{method}[The margin of a product]\label{met:crf:reconstructing-national-income:margin}
+An estimate is often a product: people $\times$ kilograms $\times$ price.
+\begin{enumerate}[nosep]
+  \item \textbf{Worst case.} Put all the high values together, then all the low ones. For three factors, each good to 10~per cent: $1.1^3=1.33$ and $0.9^3=0.73$. The truth may lie a quarter below the estimate or a third above it.
+  \item \textbf{Independent errors.} If the errors have nothing to do with each other, they partly cancel. Add the squares and take the root: $\sqrt{10^2+10^2+10^2}=17$~per cent.
+  \item \textbf{Shared errors.} If output was itself worked out from population, then a mistake in the population is in both, and it drops out of output per head. It is still there in the total.
+\end{enumerate}
+Say which of the three you assume. The weakest factor counts most: improving a firm one changes little.
+\end{method} % no-ledger: calculation
+
+\subsection*{How fast was the Industrial Revolution?}
+
+In 1962 Phyllis Deane and W.~A.~Cole had output per worker in Britain growing by 1.3~per cent a year between 1800 and 1830. Nicholas Crafts calls this ``much too high''. The series used today gives 0.31. Over 30~years the first makes 47~per cent, the second 10. The cotton mills are the same in both. Such totals can move without any new fact about the mills, by a change in the \emph{weights}: how large a part of the economy the fast trades are allowed to be. % ledger: crf:ir-dc
+
+\begin{example}[An invented country with one new industry]\label{ex:crf:reconstructing-national-income:weights}
+Cotton grows by 8~per cent a year, everything else by 1. If cotton is a twentieth of the economy, the whole grows by $0.05\times8+0.95\times1=1.35$~per cent. If you believe that cotton is a fifth, because its records are splendid and those of the shoemakers are lost, you find $0.2\times8+0.8\times1=2.4$. Nobody has miscounted a single bale. % no-ledger: invented country
+\end{example}
+
+New industries leave accounts, inspectors' reports and admirers. Old trades leave little. A sum of what is documented will therefore grow too fast. Even in 1851 textiles, metals and machines employed only 13.4~per cent of British workers. % ledger: nin:tfp
+
+\subsection*{When the state keeps the books}
+
+\begin{omchart}{Growth of Soviet national income per year, by three reckonings.}{Harrison, 2002}
+\begin{tikzpicture}
+\begin{axis}[omrecord, ybar, bar width=7pt, width=0.84\linewidth, height=5.4cm, xmin=-0.6, xmax=4.6, ymin=0, ymax=9.2, xtick={0,1,2,3,4}, xticklabels={1960--65,1965--70,1970--75,1975--80,1980--85}, ytick={0,2,4,6,8}, ylabel={per cent a year}, legend style={draw=none, font=\footnotesize, at={(0.98,0.98)}, anchor=north east, legend columns=3}]
+\addplot[fill=omThm!70, draw=omThm] table[x=row, y=official] {figdata/craft/19-reconstructing-national-income/out/soviet.csv};
+\addplot[fill=omProp!70, draw=omProp] table[x=row, y=cia] {figdata/craft/19-reconstructing-national-income/out/soviet.csv};
+\addplot[fill=black!35, draw=black!60] table[x=row, y=khanin] {figdata/craft/19-reconstructing-national-income/out/soviet.csv};
+\legend{official, CIA, Khanin}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: crf:su-1960, crf:su-1965, crf:su-1970, crf:su-1975, crf:su-1980
+
+Compound the bars over 25~years and Soviet income grows 3.8~times by the official figures, 2.2~times by those of the American CIA and 1.9~times by those of the Soviet economist Grigorii Khanin. The people who filled in the forms were rewarded for output, and a dearer product could pass for a better one (Book~8). That is an error with a \emph{direction}. No amount of averaging removes it, because all the errors push the same way. % ledger: crf:su-comp, cwd:goodhart
+
+The rivals had interests as well. An intelligence service that overrates its opponent can hope for a larger budget; one that underrates him may lose a war. What makes the three series useful is that they lean in different ways and still agree on the shape: after 1970 growth slowed in every one of them.
+
+\section{How do we know?}\label{sec:crf:reconstructing-national-income:know}
+
+\begin{evidence}[Two Englands of 1688]
+King's table gives England and Wales \pounds43.5~million. The modern series, for England without Wales, has \pounds43.3~million for the single year 1688 and \pounds50.1~million for the ten years around it. Three centuries lie between the two. Are they independent? King's name does stand in the modern paper: the number of people at work in each trade about 1700 goes back to him. But the level of the series does not. It was reached by walking back from a table of the British economy in 1841, with prices and outputs that King never saw. So here the agreement counts as \omterm{def:crf:facts-sources-inference:corroboration}{corroboration}. How much? The single year and the ten years differ by a sixth, and Wales is missing. ``Somewhere between 43 and 50~million'' is what the two roads have in common. % ledger: crf:king-prose, crf:eng-nominal, crf:eng-level, crf:eng-assume
+\end{evidence}
+
+Often the answer is no. Estimates borrow from one another: a population from one book, a ratio from the next. The Roman totals of exercise~\ref{exo:crf:reconstructing-national-income:rome} look like two figures and are one. Before you write that ``three studies agree'', follow each number to where it was made.
+
+\begin{debate}[Can income before 1800 be measured?]
+\textbf{No, say the doubters.} Kent Deng and Patrick O'Brien (2016) hold that Chinese figures in international dollars are ``not fit for that purpose''. The sources are tax quotas, not counts. Published guesses for the population of 1700 run from 56 to 160~million. The \emph{mu}, the unit of land, varied by a factor of 4.6 across the empire. What is missing has been replaced by proxies for data that are ``simply not there''. If Maddison's series is priced in rice instead of dollars, China stays ahead of Europe until the middle of the nineteenth century. They do not believe that either. It shows how much the unit decides. Andrew Wilson says something similar of Rome: there is no meaningful figure per head. % ledger: crf:ch-deng, crf:ch-pop, anc:gdp-doubt
+
+\textbf{Yes, within margins, say the users.} Broadberry, Guan and Li (2017) agree that the early figures of Maddison were ``controlled conjectures''. But the dynasties did register land, people, salt and iron for centuries. To discard this ``on the grounds that it does not provide a complete picture without making assumptions'' would be ``an astonishing act of neglect''. Whoever writes in words that China was prosperous has made an estimate too, only without showing it. And no margin of error, they say, would move the falling behind of China into the nineteenth century. % ledger: crf:ch-reply, crf:ch-grades, crf:ch-gb
+
+\textbf{Each has an objection to answer.} To the users: you grade the Qing figures~A, within 5~per cent, while other scholars differ threefold about the population. They reply that errors in different series partly offset one another, and that an error in the population largely cancels in output per head. Yet they mention themselves a third team, which has China at 472~dollars in 1850, a fifth below their 600. Their bar for that year ends at 570. To the doubters: if nothing can be said about levels, you cannot say either that China was as rich as Europe. They accept that too: in their view no such figures can date the parting of the two. % ledger: crf:ch-grades, crf:ch-pop, crf:ch-deng, crf:ch-low
+
+\textbf{What the evidence allows.} The order of magnitude is on firm ground, because people must eat and an empire cannot consume what its land cannot grow. Differences of a tenth between two early years are not. Between them lies the field in which the choice of method decides.
+\end{debate}
+
+\begin{method}[Quoting an income of the past]\label{met:crf:reconstructing-national-income:quote}
+\begin{enumerate}[nosep]
+  \item Name the author, the year of publication and the unit: ``dollars of 1990'' and ``dollars of 2011'' must never meet in one table.
+  \item Say whether the year is a benchmark, a yearly estimate or a point filled in.
+  \item Round. \num{1103} means ``about \num{1100}, by this method''.
+  \item Prefer ratios and directions to levels, and test them on a rival series.
+  \item Never compute a growth rate from two different authors.
+  \item An average tells nothing about how income was shared.
+\end{enumerate}
+\end{method} % ledger: crf:ch-b1700
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:crf:reconstructing-national-income:cloth}
+In an invented town a shepherd sells wool for \pounds30 to a weaver. The weaver sells cloth for \pounds80 to a tailor. The tailor sells coats for \pounds150. The weaver pays \pounds35 in wages, the tailor \pounds40, the shepherd none. Find the GDP of this town by three roads, and say what is wrong with adding the three sales.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:crf:reconstructing-national-income:king}
+In the print of 1802 King gives common seamen \num{50000} families, three heads to a family and \pounds20 a year; common soldiers \num{35000} families, two heads and \pounds14.
+\begin{enumerate}[nosep]
+  \item Compute the persons and the total income of each rank.
+  \item What is the income per head of the seamen? Of the cottagers (table on p.~\pageref{sec:crf:reconstructing-national-income:king})?
+  \item King's average is \pounds32 a family. Is that what a typical family had?
+\end{enumerate}
+\end{exercise} % ledger: crf:king-others, crf:king-total
+
+\begin{exercise}[$\star$]\label{exo:crf:reconstructing-national-income:sort}
+Sort these parts of the English series into measured, sampled, filled in, or tied to something else:
+(a)~customs accounts of wool exported; (b)~yields of wheat in 1300; (c)~the arable land of 1600; (d)~housing in 1500; (e)~the share of finance, set at that of 1907. Which of them can say nothing about growth per head?
+\end{exercise} % ledger: crf:eng-assume
+
+\begin{exercise}[$\star\star$]\label{exo:crf:reconstructing-national-income:davenant}
+Davenant's version gives, for each head, the yearly expense and the yearly increase, and for each rank the general increase. Artisans: \pounds9, 10s., \pounds\num{120000}. Farmers: \pounds8~5s., 5s., \pounds\num{187500}. Cottagers and paupers: \pounds2~5s., a \emph{decrease} of 5s., \pounds\num{325000}.
+\begin{enumerate}[nosep]
+  \item Work out the number of persons in each rank. Compare with the table of 1802.
+  \item Work out the income per head and per rank. Which agree with the table of 1802?
+  \item What does this method of recovering a lost column show about old tables?
+\end{enumerate}
+\end{exercise} % ledger: crf:dav-rows
+
+\begin{exercise}[$\star\star$]\label{exo:crf:reconstructing-national-income:rome}
+Walter Scheidel and Steven Friesen give the Roman Empire 70~million people and an income of 20~billion sesterces, worth 50~million tonnes of wheat.
+\begin{enumerate}[nosep]
+  \item Compute the income per head in wheat and in sesterces.
+  \item Which price of wheat, in sesterces a \emph{modius} of 6.55~kilograms, links the two totals? Prices known from Sicily run from 2 to~3.5, at Pompeii 3, in Egypt 1.75 to~2.
+  \item Are the two totals two independent estimates?
+\end{enumerate}
+\end{exercise} % ledger: anc:gdp, anc:modius-weight
+
+\begin{exercise}[$\star\star$]\label{exo:crf:reconstructing-national-income:margin}
+You estimate the grain eaten in a kingdom as people $\times$ kilograms a head. The population is a grade~C figure, 5~million give or take 25~per cent. The ration is grade~B, 250~kilograms give or take 10~per cent.
+\begin{enumerate}[nosep]
+  \item Give the central estimate and the worst cases on both sides.
+  \item Give the margin if the errors are independent.
+  \item You can afford to improve one of the two factors. Halving its margin costs a year's work in either case. Which do you choose, and what do you gain?
+\end{enumerate}
+\end{exercise} % no-ledger: invented kingdom
+
+\begin{exercise}[$\star\star\star$]\label{exo:crf:reconstructing-national-income:harmonic}
+Look again at the seven prices of 1840. When the weights are shares of spending in the \emph{later} or \emph{other} country, the average that belongs to them is the harmonic one, $1\div\sum(w/r)$ (\cref{ch:crf:prices-wages-living-standards}, Paasche's index).
+\begin{enumerate}[nosep]
+  \item Compute this average for the Chinese weights.
+  \item Combine it with the British 2.11 as Fisher does, and find China's income in per cent of the British.
+  \item Which goods make the two averages so different? Why does iron count for so much in one and rice in the other?
+  \item Does this change the claim that China was poorer than Britain in 1840? Does it change the \emph{599~dollars}?
+\end{enumerate}
+\end{exercise} % ledger: crf:ch-ppp, crf:ch-bench
+
+\begin{exercise}[$\star\star\star$]\label{exo:crf:reconstructing-national-income:essay}
+``National accounts for the centuries before national statistics are fiction with decimals.'' Write a page that discusses this sentence. Use at least three cases of this chapter. Say what a historian loses by refusing all such figures, and what by accepting them all.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[What did India earn?]\label{pb:crf:reconstructing-national-income:india}
+Dadabhai Naoroji (1825--1917) had taught mathematics in Bombay and traded in London. He argued that British rule kept India poor (Book~6). To show it he needed a number that no government had published in 1870. These papers are from his book of 1901. Money is in pounds, shillings (20 to the pound) and rupees (Rs), one rupee being taken as 2s. % ledger: nin:naoroji-life, crf:nao-1870, crf:nao-punjab
+
+\medskip
+\textbf{Document 1. Naoroji, July 1870.} ``The whole produce of India is from its land. The gross land-tax is put down for 1870--71 a little above \pounds\num{21000000}. Now, I suppose I shall be within the mark if I say that Government takes for this land-tax, on an average, one-eighth of the gross produce, if not more. This gives for the gross production of the country, say, about \pounds\num{168000000}; add to this---gross opium revenue about \pounds\num{7000000}; gross salt revenue, \pounds\num{6000000}; gross forest, \pounds\num{600000}. The total [\dots] amounts to under \pounds\num{182000000}---to be on the safe side, let us say \pounds\num{200000000} [\dots]. Now, the population of the whole of British India is nearly \num{150000000}; giving, therefore, less than 27s. a head.'' He then raised the total to \pounds\num{300000000} to include manufactures and ``a large margin for any omissions''. % ledger: crf:nao-1870
+
+\medskip
+\textbf{Document 2. Naoroji, paper of 1873, for the good season 1867--1868} (summary, in million pounds). Area $\times$ produce per acre $\times$ price, province by province: 277 for 170.5~million people. Straw and grazing are left out, since the cattle of the farms needed them. Less 6~per cent for seed: 260. Salt, opium, coal, profits of trade: 17. Manufactures: 17. Milk, meat and fish: 15, ``as a guess only''. Together ``about 307''. For contingencies: 30. ``At the utmost'' 340 for 170~million people. Counting bad seasons too, ``I cannot help thinking that the result will be nearer 30s.\ than 40s.\ a head''. He adds that official averages are useless: the Central Provinces give rice at Rs~2.79 a maund, by adding up the prices of the districts and dividing by their number, ``when in reality the correct average will be only'' Rs~1.50. % ledger: crf:nao-1873, crf:nao-average
+
+\medskip
+\textbf{Document 3. F.~C.~Danvers of the India Office, 28~June 1880,} on a later estimate of Naoroji's for the Punjab, Rs~20 a head. Danvers had made such tables himself, and says of them: ``I do not, however, put much faith in the accuracy of the figures from which these calculations are made.'' In parts, such as ``the large and wealthy Presidency of Bengal, no statistics of agricultural produce are available''. Naoroji ``has added an arbitrary sum'' for the increase of farm animals and other omitted items. He ``omits all reference to railway wealth, Government stock, house property, profits of trade, salaries, pensions, non-agricultural wages, professional incomes, and returns to investments, and all other sources from which a man who does not grow food himself may obtain the means of purchasing it''. Of \num{17611498} people in the Punjab \num{9689650} were agriculturists and about \num{4500000} lived by industry; ``nearly \num{3500000}'' lived by neither. Last, Naoroji puts the bare necessaries of a labourer at Rs~34 a year, ``but he omits to explain how, under these circumstances, the people of the Punjab managed to live''. By Naoroji's own figures, says Danvers, the grain grown would give everyone 550~pounds a year and leave \num{450000}~tons for export. % ledger: crf:nao-danvers, crf:nao-danvers2, crf:nao-punjab
+
+\medskip
+\textbf{Document 4. Naoroji's reply.} ``I consult a doctor, or a solicitor. The mere act of my consulting these professional gentlemen does not enable me to create money to pay them. I must pay them from my income as an agriculturist, or a miner, or a manufacturer [\dots]; and my such income is all and solely derived from the material production of the country.'' Of railways: wealth ``must be produced from the materials of the earth till the great discovery is made of converting motion into matter''. How did people live on 20 when they needed 34? ``Why, that is the very question I want Government to answer.'' His own answer: on ``scanty subsistence, and dying away by millions at the very touch of drought'', while ``the capital-wealth of the country is being drawn upon''. He quotes the late viceroy Lord Lawrence, who had said in 1873 that the mass of the people had ``barely the means of subsistence''. On the surplus of grain he writes only that he ``need not discuss'' the rest of the paper. % ledger: crf:nao-reply, crf:nao-reply2
+
+\medskip
+\textbf{Document 5. Evelyn Baring, finance minister of India, budget speech, 1882.} ``It has been calculated that the average income per head of population in India is not more than Rs.~27 a year; and, though I am not prepared to pledge myself to the absolute accuracy of a calculation of this sort, it is sufficiently accurate to justify the conclusion that the tax-paying community is exceedingly poor.'' Naoroji asked him for the calculation, ``but he declined''. % ledger: crf:nao-baring
+
+\medskip
+\begin{enumerate}[nosep]
+  \item Redo the sums of Document~1. Is ``less than 27s.'' right? What does the raised total give per head?
+  \item Which one assumption carries almost the whole of Document~1? Who would know whether it was true?
+  \item Redo the result if the land tax took a tenth of the produce, and if it took a sixth.
+  \item Redo the sums of Document~2, line by line. Do they reach 307? What is the income per head?
+  \item Documents~1 and~2 both arrive at 40s. Does the second confirm the first? Does the figure of 1882?
+  \item A province has two districts. In one, \num{1000} maunds of rice are sold at Rs~4; in the other \num{9000} maunds at Rs~1. Compute the average as the officials did and as Naoroji wants it. Which of the two do you need to value the harvest?
+  \item Naoroji calls his figure a high estimate and says that he has been generous at every step. Why does he say so? Find a place where he was generous and one where something is missing.
+  \item On which road to GDP is Naoroji? On which road is Danvers when he lists salaries and pensions?
+  \item By the definition of GDP in this chapter, sort Danvers's items: which must be added to material production, and which are only passed from hand to hand?
+  \item Judge the argument about the doctor (Document~4). Whose rule of counting did the planned economies of the twentieth century share?
+  \item Apply the test ``could they have lived on it?'' to 20~rupees of income and 34 of necessaries. Give two explanations of the gap. What does the surplus of grain add, and what does Naoroji leave unanswered?
+  \item Suppose that the people of the Punjab who lived neither by farming nor by industry earned as much a head as the others. By how much does an estimate based on farming and industry alone fall short? Correct the 40s.
+  \item Naoroji sets India's \pounds2 a head beside ``about \pounds30'' in the United Kingdom. Which two corrections of this chapter would a historian make today? In which direction does each work? % ledger: crf:nao-compare
+  \item What interest had each of the two men? What did each of them admit that did not serve it?
+  \item Plan an essay of six paragraphs: ``What could be known about the income of India in 1870?'' For each paragraph write its claim, the documents used and the margin that you would put on the figure.
+\end{enumerate}
+\end{problem}

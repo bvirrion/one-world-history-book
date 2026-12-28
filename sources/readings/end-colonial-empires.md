@@ -1,0 +1,6 @@
+# The end of the colonial empires (Book 2 ch. 37), readings, 2026-12-24
+- Facts: Book 8 ch. 10, 13, 14, 18 to 22 on disk and their rows. New rows g12:co-*.
+- Opened at the source: Churchill, Commons, 9 September 1941; Lords, 20 February 1947 (Pethick-Lawrence reads Attlee's statement; Cranborne answers); FLN proclamation (marxists.org, English); resolution 1514 (Yearbook text on Wikisource); Rhodesia's declaration of 1965 (Wikisource); report of the French Conseil economique et social, 2007 (Evian guarantees, note of May 1962, transports of harkis, estimates); Rodney 1970; abstract of Acemoglu, Johnson, Robinson; State Department pages on decolonisation and on Suez; dates of admission to the United Nations (own count, tested: 51, 99, 166).
+- First account read for contested questions: Churchill and Cranborne in 1941-47, Marseille, Ayittey, Bauer; then Rodney, Lumumba, FLN.
+- Swap test: each war gives the dead of each side by whose count; Oran and the harkis stand in the same table as the Algerian dead; both the FLN and Paris appear in the close source.
+- Refused or absent: ohchr.org, tandfonline, persee, BBC, Hoover, NAS, Commons page of 20 February 1947 (404; the Lords page has the same statement). R. Bates could not be opened and is not named.

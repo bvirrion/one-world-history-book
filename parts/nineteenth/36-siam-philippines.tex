@@ -1,0 +1,311 @@
+% Book 6C, main region SE, main theme P.
+% Outline: reform and independence; Spain, revolution, American rule
+\chapter{Siam and the Philippines}\label{ch:nin:siam-philippines}
+
+In 1867 King Mongkut of Siam wrote to his envoy about the French, who were pressing him, and the British. Should Siam give itself up to the crocodile, he asked, or swim out to sea and lean on the whale? ``The only weapons on which we can fully rely'', he added, ``are our intelligence and negotiating skill.'' % ledger: nin:siam-crocodile
+In 1914 Siam was the only state of South-East Asia with a king and a government of its own. Across the sea the Philippines had passed in 1898 from Spain to the United States, against the arms of a republic that Filipinos had just proclaimed. % ledger: nin:siam-buffer, nin:phil-paris, nin:phil-malolos
+This chapter follows both.
+
+\begin{recall}
+\Cref{ch:nin:java-indochina-burma} told how Britain took Burma and the Malay states, and France Vietnam, Cambodia and Laos. The volume on the first global age described the kingdom of Siam and Spanish Manila. \Cref{ch:nin:united-states-becomes-largest} described the United States of the 1890s.
+\end{recall}
+
+\begin{ommap}{Siam in 1911, approximate borders (yellow), between British (blue) and French (violet) possessions. The dashed lines show Siam and the princes who paid tribute to Bangkok in 1870. The dates are those of the losses told in this chapter.}{Natural Earth; Cliopatria}
+  \input{figdata/nineteenth/36-siam-philippines/out/siam.tex}
+  \place{100.5}{13.75}{above}{Bangkok}
+  \place{98.98}{18.79}{below}{Chiang Mai}
+  \place{102.13}{19.89}{above}{Luang Prabang}
+  \place{103.2}{13.1}{below right}{Battambang}
+  \place{102.1}{12.6}{below left}{Chantabun}
+  \place{106.7}{10.8}{right}{Saigon}
+  \place{103.85}{1.29}{above right}{Singapore}
+  \region{104.9}{17.6}{Laos 1893}
+  \region{104.2}{13.85}{1907}
+  \region{103.8}{6.2}{1909}
+\end{ommap}
+% ledger: nin:siam-1893, nin:siam-1907, nin:siam-1909
+
+\begin{timebars}{1850}{1914}{10}{Siam and the Philippines}
+  \timebar{1851}{1868}{Siam: Mongkut}
+  \timebar{1868}{1910}{Siam: Chulalongkorn}
+  \timebar[omProp]{1850}{1898}{Philippines under Spain}
+  \timebar[omThm]{1896}{1897}{Rising against Spain}
+  \timebar[omThm]{1899}{1902}{War with the United States}
+  \timebar[omMeth]{1898}{1914}{American rule}
+  \timemark{1855}{Bowring treaty}
+  \timemark{1893}{Laos lost}
+  \timemark{1905}{Law on slavery}
+\end{timebars}
+% ledger: nin:siam-mongkut, nin:siam-chula, nin:siam-bowring, nin:siam-1893, nin:siam-law1905, nin:phil-katip, nin:phil-truce, nin:phil-outbreak, nin:phil-end, nin:phil-paris
+
+\section{Siam opens its trade}
+
+Mongkut had been a Buddhist monk for twenty-seven years when he became king in 1851. He had learned Latin and English, and he followed the news of the region in the papers of Singapore. He read there that Britain had beaten China in 1842 and was at war with Burma in 1852. % ledger: nin:siam-mongkut, nin:siam-papers
+A British envoy had been turned away in 1850. The new king let it be known that another would be welcome. Before one came he lowered import duties and allowed rice to be exported. % ledger: nin:siam-brooke, nin:siam-before
+
+Sir John Bowring came in 1855 and had his treaty in six days. Duties on imports were fixed at 3~per cent. The royal monopolies of trade were given up. A British consul would judge British subjects, a rule for which \cref{ch:nin:china-opium-taiping-reform} gives the name. The United States, France and nine other states soon had treaties of the same kind. % ledger: nin:siam-bowring, nin:siam-treaties
+
+Was the king forced? Prince Damrong, the founder of modern Thai history writing, held that the court was frightened by British gunboats, and Thai schoolbooks have followed him. A recent study of British and Thai papers, by Wisarut Junsook, finds no threat in the talks. It finds a court that wanted more revenue from trade, and hoped by signing to avoid a war like those of its neighbours. The court knew of the wars in China and Burma in either case. % ledger: nin:siam-forced
+
+In 1850 rice had been less than 3~per cent of Siam's exports, and sugar about an eighth. Sixty years later rice was the great export, loaded at Bangkok for the ports of Asia. % ledger: nin:siam-1850
+
+\omrecon{images/book6/ai/nin-siam-philippines-mill.jpg}{0.55\linewidth}{Rice boats at a mill on the river at Bangkok, 1890s}
+
+\begin{omchart}{Rice exported by Siam, yearly mean, in thousand tonnes, 1857--1914. The source gives piculs, here counted as 60~kilograms.}{J.~C.~Ingram, \emph{Economic Change in Thailand}, p.~38; conversion after N.~Owen (1971)}
+\begin{tikzpicture}
+\begin{axis}[omrecord, ybar, bar width=13pt, ymin=0, ymax=1000, xmin=0.4, xmax=12.6, width=0.84\linewidth, height=0.34\linewidth, ylabel={thousand tonnes},
+  xtick={1,2,3,4,5,6,7,8,9,10,11,12}, xticklabels={57--59,60--64,65--69,70--74,75--79,80--84,85--89,90--94,95--99,00--04,05--09,10--14}, xticklabel style={font=\scriptsize}, yticklabel style={/pgf/number format/.cd, 1000 sep={\,}}]
+\addplot[fill=omProp!55, draw=omProp] table[x=row, y=tonnes] {figdata/nineteenth/36-siam-philippines/out/rice.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: nin:siam-rice, nin:siam-picul
+
+The rice was grown by Siamese farmers who cleared new land in the plain. Much of the milling and trade was in the hands of Chinese, who also collected many taxes for the king under contract. By 1910 nearly one person in ten was Chinese. % ledger: nin:siam-chinese
+In that year the kingdom had about 8.3~million people, against 5.8~million in 1870. % ledger: nin:siam-pop
+
+\section{Chulalongkorn's reforms}
+
+Mongkut died of malaria in 1868. His son Chulalongkorn was still a minor. He used the years of the regency to see how Europeans governed Java and India. At his coronation in 1873 he ended the custom of lying face down before the king. The next year men of the old order rose behind another prince, and he learned to go slowly. % ledger: nin:siam-chula, nin:siam-1874
+
+\omphoto{images/book6/nin-siam-philippines-chulalongkorn.jpg}{0.3\linewidth}{King Chulalongkorn in a uniform of European cut, with sash and orders.}{Library of Congress, Wikimedia Commons, public domain}
+% ledger: nin:photo-chula
+
+What he had to change was the way the kingdom held its people. ``Land was plentiful, manpower was lacking'', writes a historian of Siam. % ledger: nin:siam-land
+A lord counted his wealth in men.
+
+\begin{definition}[Phrai]\label{def:nin:siam-philippines:phrai}
+A \emph{phrai}\index{phrai} was a free commoner of Siam, registered under a prince or a noble, to whom or to the king he owed labour or a payment in place of it.
+\end{definition}
+
+Below the \emph{\omterm{def:nin:siam-philippines:phrai}{phrai}} stood the slaves. Most were people who had sold themselves, or had been sold by their family, for a debt. They could buy themselves out. A French bishop, Pallegoix, thought about 1854 that a third of the people were slaves; on another page he wrote a quarter. Others were captives of war and their descendants. % ledger: nin:siam-slaves
+
+Slavery ended by steps. A law of 1874 was to free all children born to slaves from October 1868 on, and limited new sales. In 1897 the king repeated that there must be no more sales, a sign that there still were. In 1905 a last law forbade making anyone a slave and let every debt slave's debt fall by four ticals a month until it was gone. Forced labour went the same way: a head tax in money and an army of conscripts, by a law of 1903, took its place. Hired workers, often Chinese, did public works better than villagers doing their turn. % ledger: nin:siam-steps, nin:siam-law1905, nin:siam-corvee, nin:siam-army
+Why did the masters give way? One explanation is that land by the canals had become worth more than men. The historian who examined it found it likely but not proved. % ledger: nin:siam-landvalue
+
+Around the king stood his brothers and half-brothers. Prince Devawongse studied the governments of Europe in 1887, and twelve ministries on their pattern followed. Prince Damrong, at the Interior from 1893, sent paid officials to provinces where local families had ruled. A railway reached Ayutthaya in 1897, and 640~miles were open in 1909. Foreigners were hired as advisers and officers, Danes and Norwegians in the navy among them. In the monasteries, where nearly every boy spent some time, almost \num{100000} pupils were learning. % ledger: nin:siam-minis, nin:siam-rail, nin:siam-navy, nin:siam-schools
+All power stayed with the king: he named the ministers and the 45~members of the council that discussed laws. % ledger: nin:siam-council
+
+\begin{measure}[What Siam lived on, 1908--1909]
+Revenue: 58~million ticals, about £4.3~million. Of every hundred ticals, about 31 came from land, forests, mines and head tax, 19 from opium, 18 from spirits, gambling and other monopolies, 15 from customs, 8 from railways, post and telegraphs, and 9 from fees and the rest. % ledger: nin:siam-revenue
+The duty on imports could not be raised without the consent of the treaty powers. Loans of £1~million in 1905, £3~million in 1907 and £4~million in 1909, the last for railways in the south, were raised abroad. % ledger: nin:siam-loans, nin:siam-bowring
+\end{measure}
+
+\section{Between the crocodile and the whale}
+
+Laos was the first great loss. Its princes paid tribute to Bangkok, and France, now master of Vietnam, claimed the land in Vietnam's name. In 1893 there was fighting on the Mekong. A French officer was taken prisoner and French-led soldiers were killed. French gunboats came up the river to Bangkok, though Siamese ships tried to bar the way. France demanded all the land east of the Mekong and an indemnity, and blockaded the coast for ten days. Siam gave way. % ledger: nin:siam-1893, nin:siam-gunboats
+
+Three years later London and Paris agreed that neither would send troops into the valley of the Menam, the heart of Siam. % ledger: nin:siam-1896
+
+\begin{definition}[Buffer state]\label{def:nin:siam-philippines:buffer}
+A \emph{buffer state}\index{buffer state} is an independent country between two stronger powers that each prefers to see left alone rather than taken by the other.
+\end{definition}
+
+The edges went on shrinking. In 1907 Siam ceded Battambang, taken from Cambodia in 1811, and Siem Reap to French Cambodia, and got back two districts that it had given up three years before. In 1909 it gave up to Britain its rights over four Malay states, Kedah, Kelantan, Trengganu and Perlis, with about a million people. In return Britain gave up most of its consuls' power to judge, and the loan for the southern railway came from the British Malay states. % ledger: nin:siam-1907, nin:siam-1909, nin:siam-loans
+
+Why was Siam not annexed? Two answers can be given. The first looks outside: Britain and France each wanted a buffer. The second looks inside: Bangkok had made itself a government with ministries, paid officials, an army and signed treaties, so that nobody could claim there was no state to deal with. % ledger: nin:siam-buffer, nin:siam-minis
+Neither is enough alone. Burma was a buffer too, between India and French Indochina, and was taken in 1885. Reform did not save Laos or the Malay states. Some historians call Siam ``semi-colonial'', since foreigners judged their own people there and its duties were fixed by treaty. Yet it also extended its own rule: in the outer provinces, where local lords had governed, the new officials came from Bangkok. % ledger: nin:siam-semi, nin:siam-1893, nin:siam-bowring, nin:siam-minis, nin:burma-1885
+
+\section{The Spanish Philippines}
+
+Spain had ruled the islands since the sixteenth century with few Spaniards. In most towns the only one was the parish priest, a friar of one of the great orders. He kept the registers, watched over the school, and had his say in taxes and elections. % ledger: nin:phil-friars
+In the south the Muslim sultanates of Sulu and Mindanao were hardly under Spanish rule at all. % ledger: nin:phil-moro
+
+\begin{ommap}{The Philippines, with the places named in this chapter.}{Natural Earth}
+  \input{figdata/nineteenth/36-siam-philippines/out/phil.tex}
+  \place{120.98}{14.6}{right}{Manila}
+  \place{120.81}{14.95}{above left}{Malolos}
+  \place{120.85}{14.4}{left}{Cavite}
+  \place{121.05}{13.76}{below left}{Batangas}
+  \place{120.6}{18.2}{right}{Ilocos Norte}
+  \place{122.45}{17.05}{right}{Palanan}
+  \place{125.4}{11.1}{below right}{Balangiga}
+  \place{123.4}{8.65}{below right}{Dapitan}
+  \place{122.56}{10.7}{below left}{Iloilo}
+  \place{121.0}{6.05}{left}{Sulu}
+  \region{121.4}{16.3}{Luzon}
+  \region{125.2}{12.1}{Samar}
+  \region{125.0}{7.6}{Mindanao}
+\end{ommap}
+
+\begin{definition}[Friar estate]\label{def:nin:siam-philippines:estate}
+A \emph{friar estate}\index{friar estate} was farmland in the Philippines owned by a Catholic religious order and let to tenants, who often let it again to those who worked it.
+\end{definition}
+
+The orders held about \num{400000}~acres in all, \num{125000} of them in the province of Cavite, near Manila. % ledger: nin:phil-estates
+Many who rented large pieces of it were mestizos, families of Chinese and Filipino descent who had made money in trade. The world market reached them: exports of sugar rose from about \num{6000}~tons in 1855 to \num{300000} in 1893, and Manila hemp went into the ropes of the world's ships. The profits sent sons to university in Manila and in Europe. % ledger: nin:phil-mestizo, nin:phil-sugar
+Spain also opened state schools. There were 593 in 1867 and \num{2150}, with over \num{200000} pupils, in 1898, in a country of six million. % ledger: nin:phil-schools
+
+What the educated asked for was a place inside Spain. Filipinos trained as priests were kept out of the good parishes: they had 181 of 792 in 1870. In January 1872 about 200 soldiers and workers mutinied at Cavite. The governor saw a plot and had three Filipino priests who had led the protest garrotted, against the plea of the archbishop. % ledger: nin:phil-parishes, nin:phil-1872
+
+\begin{definition}[Propaganda Movement]\label{def:nin:siam-philippines:propaganda}
+The \emph{Propaganda Movement}\index{Propaganda Movement} was the campaign of educated Filipinos in the 1880s and early 1890s, mostly in Spain, for equal rights with Spaniards, seats in the Spanish parliament, Filipino parish priests and an end to forced labour.
+\end{definition}
+
+Its best-known writer was Jos\'e Rizal, a physician. His \work{Noli me tangere}, printed in Berlin, showed friars, officials and Filipinos alike without flattery, and was banned. He came home in June 1892 and in July founded a peaceful league. He was arrested and sent into exile at Dapitan. % ledger: nin:phil-rizal, nin:phil-propaganda
+
+Andr\'es Bonifacio, a self-taught man from a poor family, then founded a secret society, the \emph{Katipunan}\index{Katipunan}, to win independence by arms. It had about \num{30000} members when it was betrayed to the police in August 1896 and rose. Rizal had never joined it. A military court condemned him as its accomplice all the same, and he was shot in Manila on 30~December 1896. % ledger: nin:phil-katip, nin:phil-rizaldeath
+The rebels then divided. In Cavite a young mayor, Emilio Aguinaldo, was elected president. Bonifacio withdrew and formed a government of his own; Aguinaldo's men arrested and tried him, and he was executed in May 1897. Neither side could win the war. In December Aguinaldo took a truce and money, and sailed to Hong Kong. % ledger: nin:phil-bonifacio, nin:phil-truce
+
+\section{1898 and the American war}
+
+The next move came from the other side of the world. Cubans had risen against Spain in 1895. The Spanish general there had villagers moved into guarded towns, and by the figures of the Library of Congress at least 30~per cent of them died, of hunger and disease. American opinion turned against Spain. An American warship blew up in Havana harbour, nobody knew why, and in April 1898 the two countries were at war. % ledger: nin:phil-cuba, nin:phil-cubacamps
+
+\begin{definition}[Reconcentration]\label{def:nin:siam-philippines:reconcentration}
+\emph{Reconcentration}\index{reconcentration} was the order, given by an army fighting guerrillas, that all people of a district must live inside marked zones or camps, so that those found outside could be treated as enemies.
+\end{definition}
+
+On 1~May 1898 an American squadron under George Dewey destroyed the Spanish ships in Manila Bay. More than 380 Spaniards died, and one American. Dewey urged Aguinaldo to come back from Hong Kong. Filipino forces took the garrisons around the capital, shut the Spaniards up in Manila, and on 12~June proclaimed independence. In August the Spanish governor and the Americans arranged a mock battle, after which he surrendered the city to them and not to the Filipinos, who were kept out. % ledger: nin:phil-manilabay, nin:phil-indep, nin:phil-mock
+
+A congress met in the church of Malolos and wrote a constitution on French, Belgian and Latin American lines. The republic it founded in January 1899 ran schools, an army and a currency. In Paris Spain had already ceded the islands to the United States for 20~million dollars. No Filipino was heard. % ledger: nin:phil-malolos, nin:phil-paris
+
+Americans were divided about it. President McKinley promised ``benevolent assimilation''. Senator Beveridge spoke of a duty and of markets in China. Against them stood the anti-imperialists, among them the economist William Graham Sumner, who held that a republic could not rule others without harm to its own liberty. The Senate accepted the treaty by one vote more than it needed, two days after the shooting had begun at Manila. % ledger: nin:phil-mckinley, nin:phil-bev-text, nin:phil-sumner-text, nin:phil-senate, nin:phil-outbreak
+
+Fighting broke out on the night of 4~February 1899. Aguinaldo wrote that the Americans attacked lines that were almost empty, on the eve of a feast. The American commander cabled that the Filipinos had attacked. Historians still differ. One account has American sentries firing first, at Filipino soldiers who approached. Brian Linn, who has written the fullest military history, lays the outbreak at the door of the Filipino side, though not of Aguinaldo himself. % ledger: nin:phil-outbreak, nin:phil-aguinaldo, nin:phil-linn
+
+Some \num{126000} American soldiers served in the islands. In open battle the Filipino army lost badly. Its best general, Antonio Luna, was murdered by men of his own side in June 1899. In November Aguinaldo ordered his forces to break up and fight as guerrillas. By day they were farmers. % ledger: nin:phil-126, nin:phil-luna, nin:phil-guerrilla
+
+The Americans offered schools, elected town councils and an amnesty to those who swore loyalty. Guerrilla leaders feared this policy and had Filipinos who served the Americans killed. The historian John Gates writes that many of them ordered terror against their own people. From December 1900 the army also deported, imprisoned and executed supporters of the guerrillas. Soldiers on some expeditions tortured prisoners for information. Aguinaldo was captured in March 1901, by Filipino scouts under an American officer, and called on his people to accept American rule. Gates holds that the reforms in the towns, more than violence, won the war for the army; Paul Kramer stresses how far it was fought as a war between races. % ledger: nin:phil-attraction, nin:phil-terror, nin:phil-1900, nin:phil-capture, nin:phil-gates, nin:phil-kramer
+
+Two provinces fought on. At Balangiga, on the island of Samar, several hundred men with bush knives came into town in the autumn of 1901 as if for a church feast. They surprised an American company at breakfast and killed between forty-five and forty-eight soldiers. General Jacob Smith was sent to Samar. He was later court-martialled over orders to ``kill and burn'' and to ``kill everything over ten years old''. The court did not dismiss him; the president put him on the retired list. How many people died on Samar is not known. % ledger: nin:phil-balangiga, nin:phil-smith
+In Batangas General Franklin Bell gathered the people into zones. About \num{100000} lived in them in the first months of 1902. Crops and houses outside were destroyed. The last general of the republic, Miguel Malvar, surrendered in April. % ledger: nin:phil-bell, nin:phil-camps, nin:phil-gates
+
+\begin{measure}[The dead of the war]
+\textbf{American soldiers:} \num{4234}, about a thousand of them killed in battle; the others of disease and accidents. \textbf{Filipino soldiers:} \num{16000} in some accounts, over \num{20000} in others. % ledger: nin:phil-dead-us, nin:phil-dead-fil
+\textbf{Civilians:} there is no count. John Gates, an American historian of the army's campaign, puts all Filipino deaths caused directly by the war, soldiers included, at \num{34000} at least, and adds that as many as \num{200000} people may have died in the cholera epidemic at its end. The State Department's historians and others print \num{200000} civilian deaths from violence, famine and disease, Paul Kramer up to \num{250000}, and a study at MIT at least \num{400000}. % ledger: nin:phil-dead-gates, nin:phil-dead-civ
+The figures differ mainly on one question: how many of the deaths from hunger and cholera belong to the war. They came while fields lay waste, most cattle had died of disease and people had been crowded together, but cholera also killed where there was no fighting. No answer is a count of people killed by soldiers.
+\end{measure}
+
+\section{American rule}
+
+A commission under William Howard Taft began to make laws in September 1900, while the war went on: 499 in two years. Military rule ended in most provinces on 4~July 1901, and President Roosevelt declared the war over a year later. Bands fought on for years in some districts. In the Muslim south the army ruled until 1914, and ended slavery there. % ledger: nin:phil-taft, nin:phil-end, nin:phil-moro
+
+The commission's first act paid for roads. A health department, new courts and a civil service entered by merit followed; by 1909 there were some 640~km of good road. % ledger: nin:phil-works
+
+Schools were the largest work. In 1902 there were 928 American teachers. By 1910 over \num{6000} Filipino teachers had charge of \num{500000} pupils, taught in English, out of about two million children of school age. Church and state were separated. In 1904 the government bought most of the \omterm{def:nin:siam-philippines:estate}{friar estates}, \num{166000}~hectares, for 7.2~million dollars. They were to go to their tenants, but most of the land ended with owners of estates. % ledger: nin:phil-teachers, nin:phil-church, nin:phil-friarland
+
+In July 1907 Filipinos elected an assembly. It shared the making of laws with a commission named in Washington. To vote a man needed property, a tax bill of 30~pesos, a former office under Spain, or the ability to read and write Spanish or English. About \num{100000} votes were cast. The largest party asked for independence. % ledger: nin:phil-1907
+From 1909 most goods passed between the islands and the United States without duty. That sold more sugar and hemp, and tied the export crops to one customer. % ledger: nin:phil-trade
+Many of the men who governed the towns and sat in the assembly were of the same landed families as before 1898. Taft worked through them. In 1916 Congress promised independence as soon as a stable government could be set up. % ledger: nin:phil-elite, nin:phil-jones
+
+\section{How do we know?}
+
+In 1902 a committee of the United States Senate asked how the war had been fought. Its chairman, Henry Cabot Lodge, was for keeping the islands; several members were against. The hearings were printed in full. One of the witnesses was a former corporal of the 12th~Infantry, Daniel Evans, from Kansas. % ledger: nin:phil-lodge, nin:phil-evans
+
+\begin{source}{A corporal before the senators}{Testimony of Daniel J.~Evans, US Senate, \work{Affairs in the Philippine Islands} (Washington, 1902), pp.~2061--2062}
+% rights: public domain (United States government document, 1902)
+``They tried to get him to tell where the rest of the insurgents were at that time. \dots\ They refused to tell this one path and they commenced this so-called `water cure.' The first thing one of the Americans---I mean one of the scouts for the Americans---grabbed one of the men by the head and jerked his head back, and then they took a tomato can and poured water down his throat until he could hold no more \dots. Then one man, an American soldier \dots\ struck this native in the pit of the stomach as hard as he could strike him \dots. Finally he told them he would tell \dots.''
+
+\emph{Senator Rawlins:} ``Was there any effort to conceal it?'' ``Not in the least.'' ``Was it a matter of common knowledge?'' ``Yes, sir; it has been the talk of almost the whole army.'' \dots\
+\emph{The Chairman:} ``Did you witness any other cases?'' ``No, sir; I could have witnessed others, but I did not.''
+\end{source}
+% ledger: nin:phil-evans
+
+General R.~P.~Hughes, who had commanded in the Visayas, answered in May 1902.
+
+\begin{source}{A general's answer}{R.~P.~Hughes to H.~C.~Corbin, San Francisco, 8~May 1902, in the same volume, p.~2441}
+% rights: public domain (United States government document, 1902)
+``There were about \num{25000} troops in my command, first and last, and I am certain that no one of them can truthfully assert that I ever consciously, verbally or in writing, directly or indirectly, by sign or signal, authorized, instructed, or ordered any of them to use the so-called `water cure' in any form or of any character whatever.''
+\end{source}
+% ledger: nin:phil-hughes
+
+Do they contradict each other? Take the corporal first. He says what he saw and what he only heard. He saw one case, about August 1900, in the north of Luzon. That ``almost the whole army'' talked of it is hearsay, though he was well placed to hear. He also tells the senators that prisoners were fed, that Filipino wounded were nursed like Americans, and that the captain, 200~yards away, did not see what was done. And what he told did no honour to his own company. % ledger: nin:phil-evans, nin:phil-evans2
+
+The general denies something else. He says that he gave no order. He does not say that it never happened. Both statements can be true at once. Together they suggest an act that was against the rules, was widely known, and was seldom stopped or punished. How often it was done neither can tell. For that a historian needs many such witnesses, the records of courts martial, and the letters of soldiers and of Filipinos. John Gates, who read them, holds that schools and town councils mattered more to the outcome than violence did. Paul Kramer, who read many of the same papers, holds that the war was fought as a war between races, and that this made such acts easier. % ledger: nin:phil-gates, nin:phil-kramer
+The prisoner's own words are missing. Nobody asks the witness for his name.
+
+\begin{beforeafter}
+\textbf{Before.} The volume on the first global age tells how Spain came to Manila and Siam to Bangkok. \textbf{After.} \Cref{ch:nin:china-opium-taiping-reform} turns to China. \Cref{ch:nin:meiji-transformation-japan} follows Japan's reforms. The volume on the world wars tells how the Philippines became independent.
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:nin:siam-philippines:map}
+Use the map of Siam. (a)~Which two empires were its neighbours in 1911? (b)~In which directions did it lose land, and to whom? (c)~Which part did London and Paris agree in 1896 to leave alone, and why did it matter most?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:nin:siam-philippines:words}
+Say which term fits: \omterm{def:nin:siam-philippines:phrai}{phrai}, \omterm{def:nin:siam-philippines:buffer}{buffer state}, \omterm{def:nin:siam-philippines:estate}{friar estate}, \omterm{def:nin:siam-philippines:reconcentration}{reconcentration}. (a)~A family in Cavite pays rent to a religious order. (b)~A Siamese villager works for his registered lord, or pays instead. (c)~From January 1902 the people of Batangas must live inside zones. (d)~Two powers prefer that neither should take the country between them.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:nin:siam-philippines:order}
+Put in order, with the year: Dewey's victory in Manila Bay; the first election of a Philippine assembly; the execution of Rizal; the treaty of Paris; the capture of Aguinaldo; the execution of three priests at Manila.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:nin:siam-philippines:rice}
+Siam exported \num{1870} thousand piculs of rice a year in 1870--1874 and \num{15220} thousand in 1910--1914. Its population was about 5.8~million in 1870 and 8.7~million in 1913. A picul is about 60~kilograms. % ledger: nin:siam-rice, nin:siam-picul, nin:siam-pop
+(a)~By what factor did exports grow, and the population? (b)~How many kilograms per inhabitant were exported at each date? (c)~Give two things in the chapter that explain the difference. (d)~What does the chart not say about the life of a farmer?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:nin:siam-philippines:debt}
+A woman in Siam is held for a debt of 60~ticals on 1~April 1905. (a)~When will she be free under the law, if she never leaves her master? (b)~What happens to the count if she runs away for five months? (c)~Why might a king choose this way and not free all debt slaves on one day? Give one reason for and one against.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:nin:siam-philippines:revenue}
+Use the box on Siam's revenue. (a)~How much did opium, spirits and gambling bring together, in million ticals? (b)~Why was it hard for the king to give up this money, although reformers wished it? (c)~Customs brought only 15 of every hundred ticals. Which treaty explains this?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:nin:siam-philippines:batangas}
+The province of Batangas had \num{312192} people by an atlas of 1899 and \num{257715} by the census of 1903. On 18~December 1901, before the camps opened, its Filipino secretary reported that war, disease and hunger had reduced it ``to a little over \num{200000} the more than \num{300000} inhabitants which in former years the province had''. % ledger: nin:phil-batangas
+(a)~Compute the fall from 1899 to 1903 in people and in per cent. (b)~Give three reasons why this fall is not a number of people killed. (c)~Which of the two later figures raises a doubt about the other? (d)~General Bell reported 163 guerrillas killed in his campaign. Can all these figures be true together?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:nin:siam-philippines:compare}
+Siam remained independent; the first Philippine republic did not. Some say that Siam was better governed. (a)~List three differences between the two in 1898 that have nothing to do with the quality of government. (b)~List two things that Siam's rulers did that a historian may count as reasons. (c)~Write a paragraph that uses both lists.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Reform, revolt, empire]\label{pb:nin:siam-philippines:voices}
+Five voices on who may change a country, and how.
+
+\begin{source}{A. Law for the abolition of slavery, Bangkok, 31~March 1905}{English text sent to Washington by the American minister, in \work{Papers Relating to the Foreign Relations of the United States}, 1905, no.~930}
+% rights: public domain (United States government document, 1905)
+``Although slavery in our realm is very different from slavery as it has existed in many other countries---most slaves being persons who have become so voluntarily and not by force and the powers of the master over the slaves being strictly limited---yet we have always considered that the institution, even in this modified form, is an impediment to the progress of our country. \dots\ Sec.~3. All children born of parents who are slaves shall be free \dots. Sec.~4. No person now free can be made a slave. \dots\ Sec.~5. \dots\ the master shall credit upon the principal of the debt for which he is held a slave the sum of four (4) ticals for each month \dots, provided that no credit shall be allowed for any time during which the slave may desert his master.''
+\end{source}
+% ledger: nin:siam-law1905
+
+\begin{source}{B. Two Filipinos in a novel, 1887}{Jos\'e Rizal, \work{The Social Cancer} (\work{Noli me tangere}), translated by Charles Derbyshire (Manila, 1912), ch.~49}
+% rights: public domain (Rizal d. 1896, Derbyshire d. 1933)
+Elias asks for ``more respect for a man's dignity, more security for the individual, less force in the armed forces, fewer privileges for that corps which so easily abuses what it has''. Ibarra, a rich young man home from Europe, answers: ``These corporations have their faults, they are necessary at this time. They are what is known as a necessary evil. \dots\ Has the Philippines forgotten what she owes to those orders? Has she forgotten the immense debt of gratitude that is due from her to those who snatched her from error to give her the true faith \dots?'' Elias: ``The country does not ask for their expulsion but only for reforms required by the changed circumstances and new needs.''
+\end{source}
+% ledger: nin:phil-noli
+
+\begin{source}{C. Treaty between the United States and Spain, Paris, 10~December 1898}{Articles III and IX}
+% rights: public domain (treaty, 1898)
+``Spain cedes to the United States the archipelago known as the Philippine Islands \dots. The United States will pay to Spain the sum of twenty million dollars (\$\num{20000000}) within three months after the exchange of the ratifications of the present treaty. \dots\ The civil rights and political status of the native inhabitants of the territories hereby ceded to the United States shall be determined by the Congress.''
+\end{source}
+% ledger: nin:phil-paris
+
+\begin{source}{D. Two Americans}{Senator A.~J.~Beveridge in the Senate, 9~January 1900; Professor W.~G.~Sumner, \work{The Conquest of the United States by Spain} (1899)}
+% rights: public domain (Beveridge d. 1927, Sumner d. 1910)
+\textbf{Beveridge:} ``The Philippines are ours forever \dots. And just beyond the Philippines are China's illimitable markets. We will not retreat from either. \dots\ They are not capable of self-government. How could they be? \dots\ It has been charged that our conduct of the war has been cruel. Senators, it has been the reverse. I have been in our hospitals and seen the Filipino wounded as carefully, tenderly cared for as our own.''
+
+\textbf{Sumner:} ``The reason why liberty, of which we Americans talk so much, is a good thing, is, that it means leaving people to live out their own lives in their own way, while we do the same. If we believe in liberty, as an American principle, why do we not stand by it? Why are we going to throw it away to enter upon a Spanish policy of dominion and regulation?''
+\end{source}
+% ledger: nin:phil-bev-text, nin:phil-sumner-text
+
+\begin{source}{E. The president of the Philippine republic, September 1899}{Emilio Aguinaldo, \work{True Version of the Philippine Revolution} (Tarlac, 1899)}
+% rights: short quotation, two sentences (published 1899; Aguinaldo d. 1964)
+``There came the fatal day of the 4th February, during the night of which day the American forces suddenly attacked all our lines, which were in fact at the time almost deserted, because being Saturday, the day before a regular feast day, our Generals and some of the most prominent officers had obtained leave to pass the Sabbath with their respective families. \dots\ General Otis \dots\ telegraphed to Washington stating that the Filipinos had attacked the American Army.''
+\end{source}
+% ledger: nin:phil-aguinaldo
+
+\begin{enumerate}
+  \item In document~A, how does the king describe slavery in Siam? Whom may he want to convince?
+  \item What reason does he give for ending it? What reason does he not give?
+  \item Section~5 protects two people at once. Which two, and how?
+  \item Pallegoix counted a third or a fourth of the people as slaves (section~2). Why do his figures and the king's words need care?
+  \item In document~B, what does Elias ask for? Does he ask for independence?
+  \item What are Ibarra's two arguments against him? Why may Rizal have given both good ones?
+  \item A novel is not a report. What can a historian learn from this page all the same?
+  \item In document~C, who decides on the rights of the inhabitants? Who was not asked?
+  \item Put Beveridge's commercial reason and his reason about people in your own words.
+  \item Which statement of Beveridge does corporal Evans support, and which not?
+  \item What does Sumner mean by liberty? What does he fear for his own country?
+  \item In document~E, what does Aguinaldo want his readers to conclude from the feast day?
+  \item Compare his account with those of General Otis and of Brian Linn. What would decide who fired first, and would that settle who caused the war?
+  \item Aguinaldo dedicated his book ``especially to the great North American Republic''. Does it matter?
+  \item Plan an essay of three parts: ``Between 1855 and 1914, who changed Siam and the Philippines: their own people or foreigners?''
+\end{enumerate}
+\end{problem}

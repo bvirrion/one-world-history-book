@@ -1,0 +1,315 @@
+% Book 6A, chapter 26.
+\chapter{Latin America's export economies}\label{ch:nin:latin-americas-export-economies}
+\chaptermark{Latin America's exports}
+
+At the end of 1909 the state of São Paulo, in Brazil, owned 8.4~million bags of coffee. That was half a million tonnes, about half of what the whole world drank in a year, and most of it lay in warehouses abroad. The state had bought it so that nobody should drink it yet. For three years it had tried to hold up the price of the one thing its people lived by. This chapter is about countries that grew by selling one or two things to the rest of the world: what it brought them, what it cost them, and why historians still quarrel about the result. % ledger: nin:la-stock, nin:la-consumption, nin:la-convention
+
+\begin{recall}
+By 1825 most of the Americas from Mexico to Chile were free of Spain and Portugal, and at war with themselves (\cref{ch:nin:independence-spanish-america-brazil}). \omterm{def:nin:farming-world-food-market:guano}{Guano}, wheat and frozen meat changed European farms and tables (\cref{ch:nin:farming-world-food-market}). London lent to the world, and nearly lost Barings in 1890 (\cref{ch:nin:free-trade-gold-finance}). Slavery in Brazil ended in 1888 (\cref{ch:nin:ending-atlantic-slave-trade}). Mexico has a chapter of its own (\cref{ch:nin:mexican-revolution}).
+\end{recall}
+
+\begin{chronology}{Latin America's exports, 1840--1914}
+  \event{1840s}{The \omterm{def:nin:farming-world-food-market:guano}{guano} boom begins in Peru.} % ledger: nin:la-guano
+  \event{1864--1870}{War of Paraguay.} % ledger: nin:la-par-start, nin:la-par-war
+  \event{1876}{Peru stops paying its debts.} % ledger: nin:la-guano-debt
+  \event{1879}{Conquest of the pampas; war for nitrate begins.} % ledger: nin:la-desert, nin:la-pac-start
+  \event{1890}{Crash in Argentina.} % ledger: nin:la-arg-1890
+  \event{1891}{Civil war in Chile.} % ledger: nin:la-1891
+  \event{1906}{Three states of Brazil agree to hold back coffee.} % ledger: nin:la-convention
+  \event{1907}{Strikers shot at Iquique.} % ledger: nin:la-iquique
+\end{chronology}
+
+\section{What the world wanted}\label{sec:nin:latin-americas-export-economies:goods}
+
+\begin{definition}[Export economy]\label{def:nin:latin-americas-export-economies:export}
+An \emph{export economy}\index{export economy} is an economy whose growth, public revenue and foreign loans depend on the sale abroad of a few raw products.
+\end{definition}
+
+Peru was the first to live through the whole cycle. In the 1840s it began to sell the dung of sea birds from its islands. In thirty years some 12~million tonnes went to the fields of Europe and North America, and nearly 500~million dollars to the state. Chinese labourers under contract dug the \omterm{def:nin:farming-world-food-market:guano}{guano}, in conditions that \cref{ch:nin:farming-world-food-market} describes. The money did real things. It paid old debts, helped to end slavery in 1854, and did away with the tribute that Indians alone had to pay. It also made the government a borrower. The engineer Henry Meiggs drove railways up the Andes with Chinese labourers. Peru became the largest borrower in London, on the security of a heap of dung that grew smaller every year. In 1876, with the islands nearly bare and trade depressed, it stopped paying. % ledger: nin:la-guano, nin:la-guano-debt
+
+\begin{ommap}{South America in 1880 (left) and in 1914 (right), with what each region sold. Hatched: the coast that Chile took from Bolivia and Peru in the war of 1879--1883. Borders are approximate, above all in the forests and in the far south; the atlas leaves blank in 1880 what lay outside them.}{Cliopatria; Natural Earth; hatched lands drawn by the authors}
+  \input{figdata/nineteenth/26-latin-americas-export-economies/out/south1880.tex}
+  \region{-52}{-9}{Brazil}
+  \region{-65}{-35}{Argentina}
+  \region{-64.4}{-17}{Bolivia}
+  \region{-75.2}{-9.5}{Peru}
+  \region{-58.6}{-22.9}{Par.}
+  \place{-70.4}{-23.65}{left}{Antofagasta}
+  \place{-70.15}{-20.2}{left}{Iquique}
+  \place{-77.04}{-12.05}{left}{Lima}
+  \place{-57.6}{-25.3}{right}{Asunción}
+  \place{-58.4}{-34.6}{right}{Buenos Aires}
+  \place{-70.65}{-33.45}{left}{Santiago}
+\end{tikzpicture}\hfill\begin{tikzpicture}[font=\footnotesize]
+  \input{figdata/nineteenth/26-latin-americas-export-economies/out/south1914.tex}
+  \region{-61}{-6.5}{rubber}
+  \region{-39}{-8}{sugar}
+  \region{-49}{-19}{coffee}
+  \region{-62.5}{-33.5}{wheat}
+  \region{-64.5}{-38}{beef}
+  \region{-76.6}{-22}{nitrate}
+  \draw[black!70, thin] (-73.6,-22) -- (-70.2,-22);
+  \region{-65.5}{-19.2}{silver}
+  \place{-46.3}{-23.95}{right}{Santos}
+  \place{-73.25}{-3.75}{right}{Iquitos}
+  \place{-58.4}{-34.6}{right}{Buenos Aires}
+  \place{-71.6}{-33.05}{left}{Valparaíso}
+\end{ommap}
+
+Others followed with other goods. In the late 1860s Brazil grew nearly half of the world's coffee. Argentina had sheep and cattle, and soon wheat; Chile had copper, silver and wheat; the forests of the Amazon had rubber. Steamers and railways made it worth while to carry cheap and heavy things across an ocean (\cref{ch:nin:steam-railways-telegraph}). How far did these sales carry each country? % ledger: nin:la-brazil-1870, nin:la-rubber, nin:la-arg-cattle, nin:la-chile-goods
+
+\begin{omchart}{Income per person in four countries, 1870--1913, in dollars of 2011. For Argentina the years 1871--1874 are filled with a straight line.}{Maddison Project Database 2023}
+\begin{tikzpicture}
+\begin{axis}[omrecord, xmin=1870, xmax=1921, ymin=0, ymax=6500, width=0.9\linewidth, height=0.44\linewidth, ylabel={dollars of 2011}, xtick={1870,1880,1890,1900,1910}, ytick={0,1000,2000,3000,4000,5000,6000}, x tick label style={/pgf/number format/1000 sep=}]
+  \addplot[omThm, very thick] table[x=year, y=argentina] {figdata/nineteenth/26-latin-americas-export-economies/out/income.csv}; % ledger: nin:la-gdp
+  \addplot[omProp, very thick] table[x=year, y=chile] {figdata/nineteenth/26-latin-americas-export-economies/out/income.csv}; % ledger: nin:la-gdp
+  \addplot[omDef, very thick] table[x=year, y=brazil] {figdata/nineteenth/26-latin-americas-export-economies/out/income.csv}; % ledger: nin:la-gdp
+  \addplot[black!60, very thick, dashed] table[x=year, y=peru] {figdata/nineteenth/26-latin-americas-export-economies/out/income.csv}; % ledger: nin:la-gdp
+  \node[omThm, anchor=west, font=\small] at (axis cs:1913.4,6052) {Argentina};
+  \node[omProp, anchor=west, font=\small] at (axis cs:1913.4,4836) {Chile};
+  \node[black!60, anchor=west, font=\small] at (axis cs:1913.4,1800) {Peru};
+  \node[omDef, anchor=west, font=\small] at (axis cs:1913.4,900) {Brazil};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+Argentina and Chile multiplied their income per person by about two and a half. In 1913 an average Argentine had more than an average Italian or Spaniard, and three fifths of the income of an average American. Brazil, the greatest seller of coffee on earth, ended where it had begun. Peru fell by almost half after the \omterm{def:nin:farming-world-food-market:guano}{guano} years, and needed until 1913 to climb back. One word, export, covers four different stories. % ledger: nin:la-gdp
+
+\section{Coffee, slaves and Italians}\label{sec:nin:latin-americas-export-economies:coffee}
+
+In the 1840s coffee was half of what Brazil sold abroad; in the 1870s, three fifths. Slaves picked it. The census of 1872 counted 1.5~million of them, 15 people in a hundred. When the Atlantic trade was closed in 1850, planters in the poorer north-east sold theirs to the coffee districts of the south. A railway built with British money climbed from the port of Santos in 1868, and the plantations moved west along the new lines, clearing forest as they went. % ledger: nin:la-coffee-export-share, nin:la-slaves-1872, nin:la-slaves-south, nin:la-santos-rail, nin:la-coffee-frontier
+
+Who would pick the coffee after 1888? São Paulo went to look for its workers in Europe, and spent public money on it. % ledger: nin:la-passage
+
+\begin{definition}[Colono]\label{def:nin:latin-americas-export-economies:colono}
+On the coffee estates of São Paulo a \emph{colono}\index{colono} was a settler who worked with the whole family under a yearly contract with the owner of the land.
+\end{definition}
+
+By the end of 1896 \num{700000} immigrants had settled in the state, seven in ten of them Italian. What did they find? The ruling families wanted cheap labour and a whiter population, and thought public schooling of little use. The same estates, says an encyclopaedia of 1911, gave contracts that in some districts ``resulted very profitably'' to the Italians. Both can be true. A planter who paid badly lost his workers to a neighbour or to Argentina: the spokesman whom you will read below admits that wages could not be cut, because the men would have left. % ledger: nin:la-italians, nin:la-whiten, nin:la-passage, nin:la-lecture-words, nin:la-move
+
+\omphoto{images/book6/nin-latin-americas-export-economies-coffee.jpg}{0.45\linewidth}{Coffee estate of Guatapará, state of São Paulo, about 1904: the channel that carries the washed coffee to the drying floors.}{Guilherme Gaensly, Wikimedia Commons, public domain}
+
+A coffee tree needs five or six years to give its first full crop. In the early 1890s the price was high, and everybody planted. The trees all came into bearing around 1900. % ledger: nin:la-coffee-tree, nin:la-price-9095, nin:la-price-9500
+
+\begin{omchart}{The price of coffee in Europe, in francs for 50~kilograms, averages of five years. Line: what it cost to grow the coffee and bring it there, by the same source. The source shows no figure for 1875--1880 or 1885--1890.}{F.~Ferreira Ramos, lecture at Antwerp, 1907, plate 1}
+\begin{tikzpicture}
+\begin{axis}[omrecord, ybar, bar width=20pt, ymin=0, ymax=112, xmin=0.4, xmax=6.6, width=0.84\linewidth, height=0.31\linewidth, ylabel={francs}, xtick={1,2,3,4,5,6}, xticklabels={1865--70, 1870--75, 1880--85, 1890--95, 1895--1900, 1900--05}, x tick label style={font=\footnotesize}, ytick={0,25,50,75,100}, nodes near coords, every node near coord/.append style={font=\footnotesize, /pgf/number format/.cd, fixed, precision=0}]
+  \addplot[fill=omProp!75, draw=omProp!90!black] table[x=row, y=price] {figdata/nineteenth/26-latin-americas-export-economies/out/coffee.csv}; % ledger: nin:la-price-6570, nin:la-price-7075, nin:la-price-8085, nin:la-price-9095, nin:la-price-9500, nin:la-price-0005
+  \draw[omThm, thick, dashed] (axis cs:0.4,50) -- (axis cs:6.6,50); % ledger: nin:la-coffee-cost
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+\begin{definition}[Valorisation]\label{def:nin:latin-americas-export-economies:valorisation}
+\emph{Valorisation}\index{valorisation} is the purchase and storage of a product by a government in order to raise its price or to keep it from falling.
+\end{definition}
+
+In 1906 São Paulo, Rio de Janeiro and Minas Gerais signed a treaty at the town of Taubaté. They would buy coffee above a fixed price with a foreign loan of up to 15~million pounds, and pay the interest from a tax on every bag exported. A commissioner of São Paulo toured northern Europe to explain why. % ledger: nin:la-convention, nin:la-lecturer
+
+\begin{source}{Should a state save its planters?}{F.~Ferreira Ramos, lecture to the Society for the Study of Colonial Questions, Antwerp, 29 January 1907}
+% rights: public domain (published 1907); English edition of the lecture, printed at Antwerp
+``[The planters] could not, however, materially cut down the wages of the workmen on the plantations, who would not have delayed abandoning the work altogether. \ldots
+
+What was to be done in face of these untoward circumstances: leave the planter to himself, to his own resources, or accord him official support? Left to himself he would have been compelled to abandon the cultivation of coffee. \ldots\ Should we allow such a vast public fortune to disappear, never perhaps to be regained?''
+
+The coffee bought will be sold only when prices are good, ``so that the planter may obtain a reasonable profit and thus not only avert ruin but, in addition, those extreme variations in the price which are always harmful to the consumer''. % ledger: nin:la-lecture-words
+\end{source}
+
+\begin{method}[Reading a lecture by an interested expert]\label{met:nin:latin-americas-export-economies:expert}
+\textbf{Who pays the speaker?} Ferreira Ramos is an engineer, a member of the planters' society and the paid agent of their government. Antwerp buys and stores coffee. \textbf{What does he call public?} The ``public fortune'' is made of private estates. Ask what the state would lose: nearly two thirds of its revenue came from the tax on coffee. \textbf{What does he admit against his interest?} That workers could leave, that planters had planted too much, and that a law already forbade new trees in all but name. Such admissions weigh more than his praise. \textbf{What does he foretell, and was he right?} He expected small crops until 1911 and stocks down to 4 or 5~million bags. At the end of 1909 the state held 8.4~million, and its position, says the encyclopaedia, was ``desperate'' until a new loan came. % ledger: nin:la-lecturer, nin:la-lecture-forecast, nin:la-stock, nin:la-coffee-tax, nin:la-coffee-revenue
+\end{method}
+
+\section{The pampas}\label{sec:nin:latin-americas-export-economies:pampas}
+
+``To govern is to populate.'' The Argentine lawyer Juan Bautista Alberdi wrote it for a country that he saw as a desert. In 1852 his book gave the makers of the constitution a plan: railways, free rivers, treaties that would protect foreigners, freedom for every religion, and Europeans by the million. Schools alone would not do. A hundred years of the best teaching, he wrote, would not turn a gaucho into an English workman; the workman had to be brought. Later he complained that people quoted the phrase and forgot the rest. He meant ``civilised'' settlers from the north of Europe, not Chinese or Africans, and not the poor of the great cities: London and Paris, he said, held more barbarism than Patagonia. % ledger: nin:la-alberdi, nin:la-alberdi-later
+
+The desert had people in it. South of a line of small forts the pampas belonged to mounted peoples, the Ranqueles among them, who lived by herds, hunting, trade, and raids on the farms to the north. The settlers of Buenos Aires, Córdoba and San Luis had buried victims of those raids for generations. In 1878 and 1879 the war minister, Julio Roca, ended the matter with several columns, in which some Indians served too. The introduction to the official scientific report counts more than \num{14000} dead and prisoners, and concludes that at least \num{15000} people had lived there. It says why so hard: the land had to be cleared so completely that capital, ``the most timid of timid things'', would dare to come. Some survivors were put in settlements, others scattered; women and children were handed out to wealthy families in Buenos Aires. In 1881 the land was put up for auction, in lots of 2700~hectares from 80~pounds a lot. In southern Chile the army broke the Mapuche in 1882, put them on reservations, and large estates took their land. % ledger: nin:la-desert, nin:la-desert-raids, nin:la-desert-after, nin:la-auction, nin:la-mapuche
+
+\begin{definition}[Concession]\label{def:nin:latin-americas-export-economies:concession}
+A \emph{concession}\index{concession} is a right that a state grants to a company, for a time and on conditions, to build and run a railway or a port or to work a mine, often with a promise of income or a monopoly.
+\end{definition}
+
+\textbf{How it was paid for.} European savers put their money into the railways of Argentina because the state guaranteed them interest. The network grew from 2500~kilometres in 1880 to 9400 in 1890 and \num{19800} in 1906. Some guarantees were given out of favour, and some lines failed. The new pastures were sown with lucerne and stocked with English bulls, and the herds doubled in twenty years. Between 1857 and 1903 almost 2.9~million people landed, nearly half of them Italians. More than a million left again: many came for one harvest, and went home with the wages. % ledger: nin:la-arg-rail, nin:la-arg-cattle, nin:la-arg-migrants
+
+In 1890 the bubble burst. Mortgage banks failed, paper money fell, and debts went unpaid. Within two years imports dropped by more than half. The farms went on producing. Exports tripled between 1891 and 1905, and it was wheat and meat that paid the country's way out. % ledger: nin:la-arg-1890, nin:la-arg-exports
+
+\section{Paraguay: the war of 1864--1870}\label{sec:nin:latin-americas-export-economies:paraguay}
+
+Not every war of the time was about exports. In 1864 Brazil, with the consent of Buenos Aires, sent troops into Uruguay to help one party to power. The ruler of Paraguay, Francisco Solano López, saw the small states of the river threatened. He seized a Brazilian ship, invaded Brazil, and, when Argentina refused him passage, invaded Argentina too. In May 1865 the two large countries and the new government of Uruguay allied against him. Their treaty spoke of removing López; it also shared out land that Paraguay claimed. % ledger: nin:la-par-start
+
+Paraguay had some \num{450000} people, its enemies 11~million; but it began with \num{64000}~soldiers, when Brazil had a standing army of \num{18000}. The allied armies offered terms and were refused, then took more than three years to reach Asunción. López called up every man, then boys of ten to fifteen. He had thousands of his own people shot or speared as plotters, two of his brothers among them, and about 500 foreigners. As he retreated he had every town and village burnt and the cattle killed; women who could no longer carry stores for the army were left by the road or murdered. His English engineer called him ``a monster without parallel''. Paraguay has honoured him since the 1930s as the man who died fighting for it. He was killed in March 1870. Brazil and Argentina took the land they claimed, and Brazilian troops stayed until 1876. % ledger: nin:la-par-forces, nin:la-par-war, nin:la-par-lopez
+
+\begin{measure}[How many Paraguayans died?]
+\textit{How many people?} In 1911 the \emph{Encyclopaedia Britannica} wrote that the war had cut the country from 1.3~million people to \num{221000}. The first figure is three times too high. In the 1990s a real count came to light, taken in 1870--1872: \num{116351} people, with some villages missing.\\
+\textbf{60 to 69 per cent.} Whigham and Potthast add \num{25000} to \num{50000} for the missing villages, and set the result against the \num{420000} to \num{450000} they find before the war.\\
+\textbf{43 to 52 per cent.} Kleinpenning answers that a ruined state counts badly. A second census, in January 1873, found \num{221079}, and people do not multiply so fast. On the same pre-war figure about half are missing.\\
+\textbf{24 to 31 per cent}, with the same second census and the smaller population that Reber finds before the war. Reber had once put the loss at no more than 18.\\
+On one point the first count speaks clearly: there were four grown women for each grown man. And ``missing'' is not ``killed'': cholera, hunger and flight are in all these figures. % ledger: nin:la-par-eb, nin:la-par-1870, nin:la-par-1873, nin:la-par-reber
+\end{measure}
+
+\section{Nitrate}\label{sec:nin:latin-americas-export-economies:nitrate}
+
+The next war was about exports. In the Atacama desert it never rains, and the ground holds nitrate, which feeds crops and makes explosives. In the 1870s the desert belonged to Bolivia and Peru; most of the firms that dug it were Chilean and British. Peru, short of money, had decided in 1875 to buy out all the works on its side with paper certificates. In 1878 Bolivia asked for a tax of ten cents a quintal on its own. The Chilean company said that a treaty forbade it; the Bolivian side could answer that the treaty had never been ratified. When Bolivia moved to seize the company's goods, Chilean troops landed at Antofagasta, on 14 February 1879. Peru offered to mediate. It had a secret alliance with Bolivia, Chile knew it, and declared war on both. % ledger: nin:la-pac-start, nin:la-pac-peru-monopoly
+
+Chile won at sea in 1879 and took Lima in January 1881. Peruvians fought on in the mountains until 1883. Chile kept the nitrate coast of both countries. Bolivia lost its whole coast. Two more provinces of Peru, Tacna and Arica, were to vote on their future after ten years; Chile put off the vote. % ledger: nin:la-pac-end
+
+\textbf{How it was made.} Workers blasted the crust of the desert, broke up the white \emph{caliche} beneath, and loaded it on mule carts, paid by the cartload. Steam crushers ground it day and night. It was boiled in iron tanks, and the liquid was run into open vats, where the nitrate settled as crystals. In 1889 the journalist William Howard Russell saw men and women living in huts of zinc, matting and sacking. He heard of several men who had fallen into the boiling tanks while he was there; one works had begun to cover them. The company shop took its price straight from the wages. Without that, said the managers, the men would drink their pay. Russell noted the ``handsome profits'' of the shops. He was travelling as the guest of John Thomas North, the ``nitrate king'', who owned works, a railway and the water ships. % ledger: nin:la-nitrate-works, nin:la-russell
+
+Chile did not own most of the works, but it taxed what left. The duty was far higher than Peru's had been. It soon gave more than a third of the state's revenue, later often more than half, and the revenue nearly quadrupled in ten years. Schools and railways were built with it. No tax was laid on land, and landowners dominated Congress. % ledger: nin:la-congress, nin:la-pac-duty, nin:la-nitrate-1888, nin:la-nitrate-share, nin:la-nitrate-1906
+
+\section{Who ruled}\label{sec:nin:latin-americas-export-economies:rule}
+
+These were republics with constitutions, and few people chose their governments. In Brazil \num{627000} of 22~million could vote in 1910. Local bosses, the ``colonels'', chose the governors of the states; the governors chose the president, by turns from São Paulo and Minas Gerais. When a religious settlement at Canudos, in the poor north-east, was taken for a nest of monarchists, the republic sent 9500~soldiers against perhaps \num{30000} people, in 1897. The defenders held out for months and wounded 4193~soldiers. Then the town was destroyed, and its people were killed, taken or fled. In Chile a voter had to be able to read, and three in four people could not. % ledger: nin:la-voters, nin:la-coroneis, nin:la-canudos, nin:la-arg-school
+
+Chile's Congress and its president fought over who commanded. José Manuel Balmaceda built railways and schools, spoke of a larger Chilean share in nitrate, gave contracts by favour and meddled in elections. When Congress refused him the budget of 1891, he prolonged the old one by decree. Congress rose with the navy, took the nitrate north and its taxes, and beat the army in August. Balmaceda killed himself on the last day of his term. British mine owners had favoured Congress, and the Chilean left later made him a martyr of the fight against foreign capital. Most research puts the quarrel over the powers of Congress first. % ledger: nin:la-1891
+
+In December 1907, with prices rising, the nitrate workers struck. Between \num{15000} and \num{23000} joined, and thousands walked down to Iquique. The companies would not talk before work began again. The authorities forbade meetings and ordered the strikers out of the town; those camped in the Santa María school refused to go, though the governor had threatened to use force. On 21 December General Roberto Silva Renard had his soldiers fire on them. Witnesses counted more than 200 bodies on the square. Of 200 to 400 wounded, over 90 died that night. % ledger: nin:la-iquique
+
+\omphoto{images/book6/nin-latin-americas-export-economies-iquique.jpg}{0.45\linewidth}{The Santa María school at Iquique, about 1907.}{Museo Histórico Nacional de Chile, Wikimedia Commons, public domain}
+
+Deep in the forest there was no state to call in. On the Putumayo, claimed by Peru and Colombia, the firm of Julio César Arana, of Iquitos, gathered rubber. It then became a London company, with Englishmen on its board. Its agents flogged, maimed and killed Indians who brought too little. An American traveller, W.~E.~Hardenburg, told a London paper in 1909. The company and the government of Peru denied it. The British consul Roger Casement was sent out, and confirmed it: he reckoned \num{30000} lives for 4000~tonnes of rubber in twelve years. A judge sent by Peru then issued 237~warrants. % ledger: nin:la-putumayo, nin:la-putumayo-claims
+
+\section{Did it work?}\label{sec:nin:latin-americas-export-economies:debate}
+
+\begin{debate}[Did the export economy hold Latin America back?]
+\textbf{Yes: trade made it dependent.} In 1950 the Argentine economist Raúl Prebisch argued that raw products lose value against manufactures over time. In 1966 Andre Gunder Frank went further: the poverty of poor countries is not a late start but the product of their long relation with the rich. The case most often given is Peru, whose \omterm{def:nin:farming-world-food-market:guano}{guano} was, in the words of the historian Magnus Mörner, ``on the whole, a developmental opportunity missed''.\\
+\textbf{No: trade was the way up.} Prados de la Escosura finds that between 1870 and 1913 income per person in Latin America grew by 1.7~per cent a year, and that no other region kept pace with the United States. Until the 1890s the prices of its exports rose against those of its imports, very fast, say Bértola and Williamson; only afterwards did they slip.\\
+\textbf{Look at home.} The same authors point inside. Independence had brought wars, weak courts and insecure property. \omterm{def:nin:free-trade-gold-finance:tariff}{Tariffs} were among the highest in the world, mostly because governments needed the revenue: this was not \omterm{def:nin:free-trade-gold-finance:tariff}{free trade}. Williamson adds that the gap between rich and poor, not wide before 1870, was by 1913 as wide as in Britain and the United States.\\
+\textbf{Test them on the chart of incomes.} Two countries of the four grew fast, so exports did not condemn a country to poverty. Brazil sold three quarters of the world's coffee and stood still, so exports were not enough. What differed? In 1900 half of the Argentines over six could not read; three quarters of Chileans; four fifths of Brazilians. Prados points to slavery: Brazil and Cuba, where it lasted longest, fell behind, while Mexico and the south caught up. % ledger: nin:la-dependency, nin:la-prados, nin:la-terms, nin:la-inequality, nin:la-gdp, nin:la-arg-school, nin:la-brazil-share
+\end{debate}
+
+\section{How do we know?}\label{sec:nin:latin-americas-export-economies:how}
+
+Customs houses give the longest series, since the states lived on them. They must be read with care. The Argentine customs valued imports by a fixed list, which the encyclopaedia of 1911 calls ``arbitrary and incorrect''; so did the Chilean. Weights are safer than prices. Smuggling is in neither. % ledger: nin:la-customs
+
+Income per person before 1900 is rebuilt from such pieces: exports, taxes, a few harvests, a few wages. The food that most Brazilians grew for themselves hardly appears. Travellers such as Russell saw the works, the dinners and the huts; ask each time who paid for the journey. The people who dug, picked and were shot at left few pages of their own, and we meet them mostly in the reports of consuls, generals and shareholders. % ledger: nin:la-russell, nin:la-subsistence
+
+\begin{beforeafter}
+In 1840 the pampas belonged to their horsemen, slaves picked Brazil's coffee, and \omterm{def:nin:farming-world-food-market:guano}{guano} was a new trade. In 1913 Buenos Aires had electric trams and streets full of Italians, coffee fed São Paulo, and Chile's budget rose and fell with the fertiliser that German, Dutch and French farmers ordered. The buyers were elsewhere, and so was much of the decision.
+\end{beforeafter}
+% ledger: nin:la-guano, nin:la-arg-migrants, nin:la-arg-trams, nin:la-nitrate-demand, nin:la-coffee-revenue, nin:la-nitrate-share, nin:la-desert-raids
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:nin:latin-americas-export-economies:stock}
+At the end of 1909 São Paulo held 8.4~million bags of coffee of 60~kilograms.
+\begin{enumerate}
+\item[(a)] How many tonnes is that?
+\item[(b)] The world drank about 17~million bags a year. For how many months would the stock have lasted?
+\item[(c)] Why had the state bought it?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:nin:latin-americas-export-economies:map}
+Use the two maps.
+\begin{enumerate}
+\item[(a)] Which two countries lost land to Chile, and what was sold from it?
+\item[(b)] What changed in the shape of Argentina between 1880 and 1914?
+\item[(c)] Which event of the chapter explains it?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:nin:latin-americas-export-economies:income}
+Use the chart of incomes and the text below it.
+\begin{enumerate}
+\item[(a)] Which two countries grew most?
+\item[(b)] Describe the line of Peru, and explain its fall with two facts from the chapter.
+\item[(c)] Can the chart tell you how a nitrate worker lived? Explain.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:nin:latin-americas-export-economies:tree}
+Use the chart of coffee prices.
+\begin{enumerate}
+\item[(a)] By how many francs was the price above or below the cost in 1890--95 and in 1900--05?
+\item[(b)] A tree bears after five or six years. Explain how the first figure helped to cause the second.
+\item[(c)] The source leaves out two periods. What could a planter's spokesman gain by it, and how would you check?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:nin:latin-americas-export-economies:paraguay}
+Use the box on the dead of Paraguay.
+\begin{enumerate}
+\item[(a)] With a first count of \num{141351} to \num{166351} people and \num{450000} before the war, find the loss in per cent, twice.
+\item[(b)] What does Kleinpenning change in the calculation?
+\item[(c)] Why can the ratio of women to men be trusted more than the total?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:nin:latin-americas-export-economies:populate}
+Alberdi wrote that to govern is to populate.
+\begin{enumerate}
+\item[(a)] Name three things in his plan that would attract immigrants.
+\item[(b)] Which people did he want, and which not?
+\item[(c)] Compare his wish with who came to Argentina.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:nin:latin-americas-export-economies:desert}
+The official report on the campaign of 1879 says that the pampas had to be cleared so completely that capital, ``the most timid of timid things'', would come.
+\begin{enumerate}
+\item[(a)] Which two reasons for the campaign does the chapter give?
+\item[(b)] The report counts more than \num{14000} dead and prisoners, and infers from it that at least \num{15000} people lived there. What can you conclude, and what can you not conclude?
+\item[(c)] The author of the report belonged to the expedition. In which direction would you expect him to bend the figures? Give an argument each way.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:nin:latin-americas-export-economies:debate}
+``Selling coffee, meat and nitrate made Latin America poor.''
+\begin{enumerate}
+\item[(a)] Give the strongest evidence in the chapter for this sentence.
+\item[(b)] Give the strongest evidence against it.
+\item[(c)] Write a more exact sentence, in at most forty words, that both kinds of evidence support.
+\end{enumerate}
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Who shall have the nitrate?]\label{pb:nin:latin-americas-export-economies:documents}
+\textbf{Document 1.} \emph{President Balmaceda to the Congress of Chile, as translated by W.~H.~Russell.} ``It is true that we should not exclude the free competition and manufacture of nitrate in Tarapacá; but we cannot consent that this rich and extensive region should become simply a foreign factory.'' He proposes that 4000~plots of the best state land be worked by Chilean companies, whose shares may not be sold to foreigners. % ledger: nin:la-balmaceda-words
+
+\textbf{Document 2.} \emph{Russell's comment, 1890.} ``The President did not attempt to explain why it was that Chilians, on ground which had been made their own by force of arms, needed special legislation to enable them to work nitrate fields, which were as open to them as they were to the strangers whose capital and enterprise were to be handicapped by restrictive legislation. \ldots\ There are very wealthy people in Chile \ldots\ But \ldots\ there has not been a very marked tendency to turn the money possessed by merchants and landed proprietors to the extension of the nitrate industry. No bank would lend money on property over which it can exercise no legal rights.'' % ledger: nin:la-russell-words
+
+\textbf{Document 3.} \emph{Nitrate and the Chilean state.} The peso did not keep its value: compare figures of the same year only.
+\begin{center}
+\begin{tabular}{lr}
+\toprule
+ & million pesos\\
+\midrule
+Nitrate exported, 1888 & 33.9\\ % ledger: nin:la-nitrate-1888
+Export duty paid on it, 1888 & 17.8\\ % ledger: nin:la-nitrate-1888
+\midrule
+All revenue of the state, estimate for 1906 & 149.1\\ % ledger: nin:la-nitrate-1906
+Nitrate taxes in it & 62.2\\ % ledger: nin:la-nitrate-1906
+Taxes on land in it & 0\\ % ledger: nin:la-nitrate-1906
+\bottomrule
+\end{tabular}
+\end{center}
+
+The total of 1906 adds gold pesos, in which the nitrate tax was paid, to paper pesos, which were worth less.
+
+\textbf{Document 4.} \emph{Iquique, December 1907, from the National Library of Chile.} The strike broke out on 10 December; prices had risen with the fall of the peso. Five days later over two thousand workers walked to Iquique to ask for better pay and conditions. The companies refused to negotiate until work began again. On 21 December, after the strikers had refused to leave the Santa María school, the general ordered his troops to fire. % ledger: nin:la-iquique, nin:la-iquique-walk
+
+\medskip
+\textit{Reading the documents}
+\begin{enumerate}
+\item In document 1, what does Balmaceda accept, and what does he refuse?
+\item Who were the ``strangers'' of document 2? Name one from the chapter.
+\item Which two arguments does Russell use against the plan?
+\item With whom was Russell travelling? Does that make his arguments false?
+\item From document 3, find the share of the value of the nitrate exported in 1888 that went to the state as duty.
+\item Find the share of nitrate in the revenue of 1906.
+\end{enumerate}
+\textit{Thinking further}
+\begin{enumerate}[resume]
+\item Use your answer to question 5 to discuss the phrase ``a foreign factory''.
+\item Russell writes that the fields were open to Chileans. Which fact in document 2 supports him? What else could explain it?
+\item What does the last line of the table tell you about Congress?
+\item How had Chile come to own Tarapacá? What might a Peruvian have answered to both men?
+\item List, from document 4, what each side refused.
+\item The state lived from the duty on nitrate. How may this have weighed on its choice in 1907? Say what the documents prove and what they only suggest.
+\item Why is ``Balmaceda fell because he attacked foreign capital'' too simple? Use the section on who ruled.
+\item Which fact would you need to say whether the workers were better off than farm labourers in the south?
+\item Write the plan of an essay in three parts: ``Did nitrate make Chile rich?''
+\end{enumerate}
+\end{problem}

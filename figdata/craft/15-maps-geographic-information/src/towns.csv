@@ -1,0 +1,46 @@
+town,lon,lat,year,expected,verdict
+Carthage,10.32,36.85,-300,Carthage,sea
+Alexandria,29.9,31.2,-100,Ptolemies,right
+Babylon,44.42,32.54,-550,Babylon,right
+Pataliputra,85.1,25.6,-250,Maurya,right
+Antioch,36.16,36.2,100,Rome,right
+Jerusalem,35.2,31.8,1150,Kingdom of Jerusalem,right
+Jerusalem,35.2,31.8,1195,Ayyubids,right
+Toledo,-4.0,39.86,1000,Caliphate of Cordoba,right
+Toledo,-4.0,39.86,1090,Castile,right
+Constantinople,28.9,41.05,1210,Latin Empire,sea
+Baghdad,44.4,33.3,1000,Buyids,right
+Baghdad,44.4,33.3,1260,Mongols,right
+Kaifeng,114.3,34.8,1100,Song,right
+Kaifeng,114.3,34.8,1130,Jin,wrong
+Delhi,77.2,28.6,1250,Sultanate of Delhi,right
+Delhi,77.2,28.6,1600,Mughals,right
+Timbuktu,-3.0,16.8,1350,Mali,right
+Timbuktu,-3.0,16.8,1500,Songhai,right
+Cuzco,-72.0,-13.5,1500,Incas,right
+Cuzco,-72.0,-13.5,1600,Spain,right
+Tenochtitlan,-99.1,19.4,1500,Aztecs,right
+Granada,-3.6,37.2,1480,Emirate of Granada,right
+Lwow,24.0,49.8,1700,Poland-Lithuania,right
+Lwow,24.0,49.8,1800,Habsburgs,right
+Strasbourg,7.7,48.6,1700,France,right
+Strasbourg,7.7,48.6,1900,Germany,right
+Vilnius,25.3,54.7,1850,Russia,right
+Manila,121.0,14.6,1850,Spain,right
+Manila,121.0,14.6,1905,United States,right
+Cape Town,18.5,-33.95,1700,Dutch,right
+Cape Town,18.5,-33.95,1850,British,right
+Algiers,3.05,36.7,1700,Ottomans,right
+Algiers,3.05,36.7,1850,France,right
+Luanda,13.3,-8.85,1700,Portugal,right
+Bogota,-74.1,4.6,1825,Gran Colombia,right
+San Francisco,-122.4,37.7,1840,Mexico,right
+San Francisco,-122.4,37.7,1860,United States,right
+Salonica,22.95,40.65,1900,Ottomans,right
+Salonica,22.95,40.65,1914,Greece,right
+Seoul,127.0,37.55,1920,Japan,right
+Harbin,126.6,45.75,1935,Manchukuo,name
+Danzig,18.6,54.33,1930,Free City,right
+Jerusalem,35.2,31.8,1930,British mandate of Palestine,name
+Leopoldville,15.3,-4.35,1900,Congo Free State,name
+Kiev,30.5,50.45,1960,Soviet Union,right

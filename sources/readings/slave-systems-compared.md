@@ -1,0 +1,12 @@
+# Readings: Book 5, chapter 34, Slave systems compared
+
+Contested: whether the systems can be called by one word, what caused them, whether slave work was dear or profitable, who began to end them. The web searches of the session were exhausted: every reading below is a page opened directly.
+
+- **Thomas Sowell**, read first, in Richard Ebeling's review of *Black Rednecks and White Liberals* and Lawrence Reed's extracts of *Conquests and Cultures* (slavery universal and older than race; attacked on principle first in the West). **Adam Smith** III, 2 and IV, 7 in the original (slave work dear; pride; the slave safer under an arbitrary government). **Fogel and Engerman** through Tadman.
+- **David Eltis and Stanley Engerman**, opening pages of the *Cambridge World History of Slavery*, vol. 3 (kinds of slavery; class, state and land-labour explanations, each with what it leaves open; Finley's two designations). Publisher's summaries of the volume's chapters by Hellie, Crossley and others.
+- **Evsey Domar** 1970, first page, and as presented by Eltis and Engerman. **Richard Hellie** on slavery and enserfment in Russia (with Patterson's "socially dead"). **Fynn-Paul**, summary (religion and who could be enslaved).
+- **Academy of Korean Studies**, main article on the nobi and three smaller ones, read in Korean; **Rhee and Yang** 2010, abstract (nobi beside American slaves).
+- In the original or in public-domain translation: the Russian code of 1649, chapters XI and XX; the Qing code by Staunton; Manu by Bühler; the *Hedaya*; the *Code noir*; Virginia 1662, 1691, 1705; Pennsylvania 1780, Vermont 1777; Equiano.
+- Not read (closed or not found): the books of Patterson, Finley, Kolchin and Nieboer themselves; no claim is given to them beyond what the works above report. Kim's chapter on Joseon slavery in the Palgrave handbook comes from a host that refuses us and is not used.
+- Swap test: the tables give each system the same columns; an empty cell means that no source was read. Killing by an owner is compared in four laws (Virginia, France, Russia, China), one after the other. Outsiders enslaved and own people enslaved are both described without a verdict. No system is ranked, and the text says why.
+- Left reader: may want the weight of racial slavery stated more strongly; it is there as law, share of the people and length of life. Right reader: may want the Western origin of abolition stated more strongly; it is there with Sowell's name, the acts of 1777 and 1780, and the Korean and Russian measures beside them. Book 6 has the rest.

@@ -1,0 +1,10 @@
+grain,when,jital,ledger
+wheat,Alauddin,7.5,med:delhi-grain-prices
+barley,Alauddin,4,med:delhi-grain-prices
+chickpeas,Alauddin,5,med:delhi-grain-prices
+wheat,Muhammad,12,med:umari-prices
+barley,Muhammad,8,med:umari-prices
+chickpeas,Muhammad,4,med:umari-prices
+wheat,Firuz,8,med:firuz-prices
+barley,Firuz,4,med:firuz-prices
+chickpeas,Firuz,4,med:firuz-prices

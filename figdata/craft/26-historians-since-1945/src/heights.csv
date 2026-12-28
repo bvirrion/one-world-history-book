@@ -1,0 +1,6 @@
+ages,males,females,ledger
+3--4,0.3,0.3,crf:h2-steckel-table
+5--9,1.2,1.8,crf:h2-steckel-table
+10--14,1.7,1.3,crf:h2-steckel-table
+15--19,3.0,15.8,crf:h2-steckel-table
+23--49,16.9,24.7,crf:h2-steckel-table

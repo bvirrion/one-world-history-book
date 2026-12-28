@@ -1,0 +1,298 @@
+\chapter{The course of the Cold War}\label{ch:cwd:course-cold-war}
+
+On the afternoon of 27~October 1962 an American destroyer on the watch around Cuba dropped hand grenades into the sea to make a submarine come up. It did not know what was below. The Soviet submarine B-59 had a torpedo
+with a nuclear warhead; its captain, who had lost contact with Moscow, believed that war had begun and ordered it made ready. Another officer on board, Vasily Arkhipov, talked him out of it, and the boat surfaced. % ledger: cwd:b59
+American and Soviet veterans of that afternoon compared notes for the first time at a conference in Havana forty years later.
+
+\begin{recall}
+By the end of 1949 Europe was divided between states allied to the United States and states allied to the Soviet Union, with two Germanys and a divided Berlin in the middle (\cref{ch:cwd:europe-divided-1945-1949}).
+The weapons and their numbers are the subject of the next chapter; the wars in Korea and Vietnam have chapters of their own.
+\end{recall}
+
+\begin{chronology}{From two alliances to a second round, 1949--1985}
+  \event{1955}{Western Germany joins NATO; the Warsaw Treaty is signed. Conference of Bandung.}
+  \event{1958--1961}{Berlin crisis; the Wall is begun on 13~August 1961.}
+  \event{October 1962}{Soviet missiles in Cuba; agreement on 28~October.}
+  \event{March 1969}{Chinese and Soviet troops fight on the Ussuri river.}
+  \event{February 1972}{President Nixon in Beijing.}
+  \event{May 1972}{SALT~I and the treaty on missile defence are signed in Moscow.}
+  \event{1 August 1975}{Helsinki Final Act, signed by 35 states.}
+  \event{November 1975}{Cuban troops land in Angola.}
+  \event{December 1979}{Soviet troops enter Afghanistan.}
+  \event{March 1983}{Reagan announces research on missile defence in space.}
+  \event{November 1983}{NATO's command exercise Able Archer.}
+\end{chronology}
+
+\begin{definition}[Cold war]\label{def:cwd:course-cold-war:cold-war}
+A \emph{cold war}\index{cold war} is a lasting hostility between states that arm against each other, compete for allies and fight by other hands, but whose own armies do not fight each other openly. \emph{The} Cold War is the one between the
+United States and the Soviet Union, from about 1947 to about 1989.
+\end{definition}
+
+\section{Two alliances and those who stayed out}
+
+\begin{ommap}{The alliances in 1980, approximate borders. Dark blue: members of NATO; light blue: other states with an American defence treaty (Japan, South Korea, the Philippines, Australia, New Zealand). Dark orange: the
+Warsaw Treaty; light orange: Mongolia, Cuba and Vietnam, tied to it through its economic organisation, Comecon. Green: China. Yellow: Afghanistan, under Soviet occupation. Not coloured: most states of Latin America and Thailand, which had defence treaties with the United States, and Spain, which joined NATO in 1982.}{Cliopatria; Natural Earth}
+  \input{figdata/cold-war/02-course-cold-war/out/world1980.tex}
+  \region{-100}{40}{United States}
+  \region{95}{62}{Soviet Union}
+  \region{103}{34}{China}
+  \region{78}{22}{India}
+  \region{-52}{-10}{Brazil}
+  \region{17}{-12}{Angola}
+  \region{40}{8}{Ethiopia}
+\end{ommap}
+% ledger: cwd:rio-manila
+
+NATO began in 1949 as a promise. After the war in Korea started in June 1950 it became an organisation, with a joint headquarters near Paris under an American general; in May 1955 western Germany
+joined. % ledger: cwd:nato-korea
+On 14~May 1955 the Soviet Union answered with the Warsaw Treaty,
+signed by Albania, Bulgaria, Czechoslovakia, East Germany, Hungary, Poland and Romania. In form the two were alike, since each member promised to defend the others. In practice the
+Soviet Union took most decisions of its alliance, and twice sent troops into a member state, Hungary in 1956 and Czechoslovakia in 1968, told in \cref{ch:cwd:eastern-europe-communist-rule}. NATO's members quarrelled openly, and when France took its forces out of the joint command in 1966, the headquarters moved to Belgium. % ledger: cwd:warsaw-pact, cwd:nato-korea
+
+Most of the new states of Asia and Africa signed neither treaty. In April 1955 twenty-nine governments met at Bandung, in Indonesia, invited by Burma, Ceylon, India, Indonesia and Pakistan. They asked for the end of colonial rule, respect for frontiers and economic cooperation. They were not of one mind: Pakistan and Turkey were allies of Washington, and China was
+an ally of Moscow. % ledger: cwd:bandung
+
+\begin{definition}[Non-alignment]\label{def:cwd:course-cold-war:nonalignment}
+\emph{Non-alignment}\index{non-alignment} is the policy of a state that joins neither of two opposed alliances and keeps the right to deal with both.
+\end{definition}
+
+Behind the two alliances stood economies of unequal weight. By the estimates of the Maddison project the Soviet economy was about 35~per cent of the American in 1950, reached 44~per cent in the early 1970s, and was back near 36 in 1989. % ledger: cwd:gdp-ratio
+To keep level in arms, the smaller economy had to give a larger share. The United States spent 7~per cent of its output on defence in 1971, during the war in Vietnam, 5 on average in 1975--1979, and nearly 6 in 1980--1984. For the Soviet Union the estimates used by the
+World Bank run from 10--13~per cent in 1960 to 12--16 in the 1980s. % ledger: cwd:us-burden, cwd:su-burden
+
+\begin{omchart}{Total output of the United States, the Soviet Union and China, 1950--1989, in million million international dollars of 2011. The Soviet and Chinese figures are reconstructions, less certain than the American.}{Maddison Project Database 2023}
+\begin{tikzpicture}
+\begin{axis}[omtime, width=0.84\linewidth, height=0.42\linewidth, ymin=0, ymax=9.8, xmin=1950, xmax=1989, xtick={1950,1955,1960,1965,1970,1975,1980,1985},
+  ylabel={million million dollars}, legend pos=north west]
+\addplot+[omDef, thick] table[x=year,y=USA] {figdata/cold-war/02-course-cold-war/out/gdp.csv}; \addlegendentry{United States}
+\addplot+[omThm, thick] table[x=year,y=SUN] {figdata/cold-war/02-course-cold-war/out/gdp.csv}; \addlegendentry{Soviet Union}
+\addplot+[omMeth, thick] table[x=year,y=CHN] {figdata/cold-war/02-course-cold-war/out/gdp.csv}; \addlegendentry{China}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+\begin{measure}[How do you count another country's army bill?]
+The Soviet budget printed one line, ``defence'', which left out most weapons and research. The American intelligence agency therefore counted what it could see (tanks, ships, missiles, men) and priced it. In 1975 it discovered that it had the prices wrong:
+Soviet factories paid far more for a missile than it had assumed. Overnight its estimate went from 6--8~per cent of Soviet output to 11--13. Not one tank had been added. The new figure said something else, though: the arms industry was much less efficient than had been thought. % ledger: cwd:cia-burden
+\end{measure}
+
+\section{Berlin and Cuba, 1958--1962}
+
+Stalin died in March 1953, and tension eased for a time. The fighting in Korea stopped that summer. In 1955 the occupying powers left Austria, which became neutral, and Khrushchev spoke to President Eisenhower of ``peaceful coexistence''. % ledger: cwd:thaw-1955
+The contest went on elsewhere: American agents helped to overthrow the governments of Iran in 1953 and of Guatemala in 1954 (\cref{ch:cwd:iran-political-islam,ch:cwd:latin-america-coups-revolution}), and Soviet tanks put down the Hungarian rising of 1956. % ledger: cwd:iran-1953, cwd:lat-gua54
+
+Berlin was the one place where anyone could pass between the two camps, by underground train. By 1958 so many East Germans were leaving that Nikita Khrushchev, now leader in Moscow, asked for a change. On 10~November he announced that the occupation of Berlin must end, and on 27~November he gave the three western powers six months to agree to a ``free city'' without troops; otherwise East Germany would control their roads. They stayed. Talks at % ledger: cwd:berlin-note
+Camp David in 1959 calmed the matter; then on 1~May 1960 the Soviet Union shot down an American U-2 spy aircraft, and a meeting of leaders in Paris broke up. % ledger: cwd:berlin-1958
+
+Rivalry also took milder forms. In the summer of 1959 each country showed its goods in the rival capital. On 24~July, in the model kitchen of the American exhibition in Moscow, vice-president Richard Nixon and Khrushchev argued before
+journalists about capitalism and communism, with a washing machine beside them. % ledger: cwd:kitchen
+
+\omphoto{images/book8/cwd-course-cold-war-kitchen-debate.jpg}{0.4\linewidth}{Khrushchev and the American vice-president, Richard Nixon, argue before reporters at the American exhibition in Moscow, 24 July 1959. The exhibition's model kitchen gave the dispute its name.}{Thomas J. O'Halloran, 1959; Wikimedia Commons, public domain.}
+
+\begin{definition}[Summit]\label{def:cwd:course-cold-war:summit}
+A \emph{summit}\index{summit meeting} is a meeting at which the heads of states or governments negotiate themselves, not through their ministers.
+\end{definition}
+
+At the next \omterm{def:cwd:course-cold-war:summit}{summit}, in Vienna in June 1961, Khrushchev gave the new American president, John F. Kennedy, six months again. The East Germans did not wait for the result: between 2~and 11~August the reception centre at Marienfelde in west Berlin registered from \num{1100} to \num{1900} refugees every day. % ledger: cwd:marienfelde, cwd:berlin-1958
+During the night of 12--13~August East German police and troops closed the border inside the city with barbed wire, and a wall followed. Kennedy protested and did no more; the western garrisons were still there. The Wall ended the crisis, and for twenty-eight years it divided families. At least 140~people
+died at it: 101 while trying to flee, 31 others, and 8 border soldiers. % ledger: cwd:wall-dead, cwd:berlin-1958
+
+\begin{ommap}{Cuba in October 1962, approximate borders: San Crist\'obal, where the missile sites were first photographed; Banes, where a U-2 was shot down; Guant\'anamo, the American naval base on the island.}{Cliopatria; Natural Earth}
+  \input{figdata/cold-war/02-course-cold-war/out/cuba1962.tex}
+  \place{-82.38}{23.13}{above}{Havana}
+  \place{-83.05}{22.72}{below left}{San Crist\'obal}
+  \place{-75.72}{20.97}{above right}{Banes}
+  \place{-75.15}{19.95}{below}{Guant\'anamo}
+  \place{-80.2}{25.77}{left}{Miami}
+  \region{-82}{29}{United States}
+  \sea{-84.8}{25.6}{Gulf of\\Mexico}
+\end{ommap}
+
+In Cuba Fidel Castro had taken power in January 1959, and in April 1961 his army defeated a landing of Cuban exiles organised by the American intelligence agency. Washington then ran a secret programme of sabotage, code name Mongoose, which was to bring Castro down; plans to kill him were part of it. In July 1962 he and Khrushchev agreed in secret that Soviet nuclear missiles would be stationed on the island. % ledger: cwd:cuba-origin
+Khrushchev gave the defence of Cuba as his reason. The missiles would also have brought most American cities within range from nearby, at a time when the United States had far more long-range missiles than the Soviet Union; historians still weigh the two motives.
+
+On 14~October 1962 a U-2 photographed the sites. All the Joint Chiefs of Staff advised an air strike and an invasion. On 22~October Kennedy announced instead a naval ``quarantine'': ships bringing weapons would be turned back. The word was chosen because a blockade is an act of war. On 24~October the first Soviet ships stopped
+short of the line. American bombers were put on their highest alert below war. % ledger: cwd:cuba-days
+
+\omphoto{images/book8/cwd-course-cold-war-san-cristobal.jpg}{0.42\linewidth}{A missile site near San Crist\'obal, Cuba, photographed by a U-2 on 14~October 1962. American analysts added the labels: launchers, trailers, tents.}{John F. Kennedy Presidential Library; Wikimedia Commons, public domain.}
+
+What did each side not know? American intelligence counted about \num{16000} Soviet troops on the island even in November; there were more than \num{40000}. It never found the nuclear warheads: they had been there since 4~October, and by 27~October they were ready, among them those of short-range weapons meant for an American landing force. % ledger: cwd:cuba-unknown
+Robert McNamara, then secretary of defense, learnt thirty years later that the warheads had numbered about 162. % ledger: cwd:cuba-162
+Moscow for its part did not control its own men. On 27~October two Soviet generals in Cuba had a U-2 shot down without asking, and its pilot was killed. Khrushchev was alarmed. % ledger: cwd:cuba-u2
+
+Two letters from Moscow had arrived meanwhile. The first, on 26~October, offered to withdraw the missiles if the United States promised not to invade Cuba. The second, next day, added a demand: American Jupiter missiles must leave Turkey. Kennedy answered the first letter and accepted its terms in public. The same evening his brother
+Robert told the Soviet ambassador, in private, that the missiles in Turkey would go too, but that Washington would deny any bargain. On 28~October Khrushchev announced that the weapons would be crated and sent home. The Jupiters were removed in April 1963. % ledger: cwd:cuba-days, cwd:cuba-turkey
+Castro, who had not been consulted, refused all inspection. A direct line between the White House and the Kremlin was opened in 1963, and a treaty banned nuclear tests in the air, though France and China did not sign it. % ledger: cwd:cuba-days, cwd:ptbt
+
+\section{D\'etente, 1969--1979}
+
+\begin{definition}[D\'etente]\label{def:cwd:course-cold-war:detente}
+\emph{D\'etente}\index{detente@d\'etente}, a French word for loosening, is the name given to the years from about 1969 to 1979, when Washington and Moscow signed treaties on arms, frontiers and trade while they went on competing elsewhere.
+\end{definition}
+
+Three things pushed in that direction. The arsenals had become so large that neither side could gain from adding more. The United States wanted to leave Vietnam. And the communist camp had split. China and the Soviet Union had quarrelled since the late 1950s over doctrine, aid and frontiers. On 2~March 1969 Chinese troops fired on a Soviet patrol
+on Zhenbao, an island in the Ussuri river; about fifty Soviet soldiers were killed. That summer a Soviet diplomat asked an American official what Washington would do if Moscow bombed China's nuclear plants. % ledger: cwd:zhenbao
+
+Mao Zedong and Richard Nixon each concluded that the enemy of his enemy was worth a conversation. After secret visits by Henry Kissinger through Pakistan, Nixon came to Beijing in February 1972 and met Mao. The two governments did not hide what divided them. In the communiqu\'e of 27~February each wrote its own
+paragraphs, and on Taiwan the American side stated only that it ``does not challenge'' the view, held on both shores of the strait, that there is one China. % ledger: cwd:nixon-china, cwd:shanghai
+Moscow, afraid of being left out, received Nixon three months later. On 26~May he and Leonid Brezhnev signed SALT~I, the first limit on missiles, and the treaty that restricted defences against them. In July the Soviet Union, whose harvest had failed, contracted to buy 750~million dollars' worth of American grain over three years. % ledger: cwd:salt1, cwd:grain-1972
+
+In Europe the largest step was German. Chancellor Willy Brandt's government recognised the frontiers of 1945 in treaties with Moscow and Warsaw in 1970, and dealt with East Germany as a state. % ledger: cwd:ostpolitik
+On 1~August 1975 thirty-five states signed the Final Act of Helsinki. Each side got something. The Soviet Union obtained the sentence it had sought since 1954, that all frontiers in Europe are ``inviolable''. The western states had obtained a promise to ``respect human rights and fundamental freedoms, including the freedom of thought, conscience, religion or belief''.
+Critics in the West said that Ford had signed away eastern Europe. In Moscow, Prague and Warsaw small groups took the second promise at its word and reported on how it was kept. % ledger: cwd:helsinki
+
+\section{War by other hands, and the second round}
+
+\begin{definition}[Proxy war]\label{def:cwd:course-cold-war:proxy-war}
+A \emph{proxy war}\index{proxy war} is a war in which outside powers arm, pay or advise the two sides and avoid fighting each other themselves. The word leaves open how far the local side obeys: it usually had aims, and a will, of its own.
+\end{definition}
+
+Angola shows why the caution is needed. When Portugal left in November 1975, three armed movements wanted the country. The Soviet Union armed one, the MPLA; the United States, Zaire and China helped the FNLA; South Africa, encouraged by Washington, sent troops with UNITA. Thousands of Cubans then crossed the ocean and saved the MPLA in Luanda. Washington was sure that Moscow
+had sent them. Piero Gleijeses, a historian admitted to the Cuban archives, found the reverse: Castro, who had had instructors there since August, decided on 4~November, after the South African advance, without telling Moscow. In January 1976 Moscow offered ten charter flights for more of his soldiers. % ledger: cwd:angola, cwd:angola-cuba, cwd:angola-aeroflot
+
+The table sets Angola beside five more wars in which both camps had a hand. Between them they killed several million people, almost none of them in Europe or North America; the chapters named in the last column give the numbers and say how uncertain they are.
+
+\begin{center}\small
+\begin{tabular}{@{}ll>{\raggedright}p{0.25\linewidth}>{\raggedright}p{0.27\linewidth}l@{}}
+\toprule
+War & Years & Helped by Moscow or its allies & Helped by Washington or its allies & Told in\\
+\midrule
+Korea & 1950--53 & North; Chinese army fought & South; UN armies fought & \cref{ch:cwd:korea-war-two-states}\\
+Vietnam & to 1975 & North & South; American army fought & \cref{ch:cwd:wars-vietnam}\\
+Angola & from 1975 & MPLA; Cuban troops fought & FNLA, UNITA; South African troops fought & \cref{ch:cwd:independent-african-states}\\
+Ethiopia, Somalia & 1977--78 & Ethiopia; Cuban troops fought & none openly & \cref{ch:cwd:independent-african-states}\\
+Afghanistan & 1979--89 & government; Soviet army fought & guerrillas & \cref{ch:cwd:gorbachevs-soviet-union}\\
+Nicaragua & 1980s & Sandinista government & ``Contras'' & \cref{ch:cwd:latin-america-coups-revolution}\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: cwd:wars-table, cwd:angola
+
+In the Ogaden war of 1977--1978 the partners changed places in the middle: the Soviet Union, which had armed Somalia for years, went over to Ethiopia when a military government there declared itself Marxist, and Cuban troops led the counter-attack of March 1978. About \num{650000} people fled into Somalia. % ledger: cwd:ogaden
+
+Afghanistan ended \omterm{def:cwd:course-cold-war:detente}{d\'etente}. A communist party had seized power in Kabul in April 1978 and met armed revolt all over the country. Its leaders asked for Soviet troops about twenty times in 1979. In March the Politburo refused; the prime minister, Kosygin, advised the Afghans to arm their workers. % ledger: cwd:afghan-refusal
+On 3~July President Carter secretly authorised help for the rebels: propaganda, and up to \num{695000}~dollars in cash or supplies other than weapons. % ledger: cwd:afghan-finding
+In September one Afghan leader, Hafizullah Amin, had another, Taraki, killed. In Moscow three men, Andropov of the secret police, Ustinov of defence and Gromyko of foreign affairs, now feared that Amin would turn to the Americans. On 12~December the Politburo approved ``measures'' in a country that the handwritten paper calls only ``A''. On 27~December Soviet
+special troops killed Amin in his palace. % ledger: cwd:afghan-decision
+The reaction was wide: President Carter imposed trade sanctions, asked the Senate to put off the SALT~II treaty, called for a boycott of the Moscow Olympic Games and sent the Afghan guerrillas more help. % ledger: cwd:afghan-reaction
+
+Ronald Reagan, president from January 1981, raised military spending further. In 1983 three things came together. On 23~March he announced research into weapons that would make nuclear missiles ``impotent and obsolete''. On 1~September a Soviet fighter shot down a South Korean airliner that had strayed over Soviet territory, with 269
+people on board. In November American medium-range missiles began to arrive in western Germany and Britain, in answer to the SS-20 which the Soviet Union had placed facing Europe since 1977. Reagan had offered in 1981 to give them up if the SS-20 went; Moscow had refused, and now left the talks. % ledger: cwd:sdi, cwd:kal007, cwd:zero-option
+In that month NATO practised the release of nuclear weapons in a command exercise named Able Archer. Whether Moscow took it for the real thing is disputed below. Reagan was told so in 1984, and called it ``really scary''. % ledger: cwd:able-pro
+In March 1985 the Soviet leadership chose Mikhail Gorbachev, whose story begins in a later chapter.
+
+\section{How do we know?}
+
+During the Cold War each side's papers were secret, and much was guessed. Since 1991 parts of the Moscow archives, and nearly all of the East German, Czech and Polish ones, have been open. They settled some old questions. Stalin approved the attack on South Korea in advance. The missiles in Turkey were part of the bargain of 1962. The Politburo did not want to go
+into Afghanistan until late in 1979. Other files are closed again or have never been opened: those of the Russian president and the secret police in Moscow, most of the Chinese and Cuban ones, and part of the American intelligence record. % ledger: cwd:archives, cwd:cuba-turkey
+
+\begin{source}{The knot of war}{Nikita Khrushchev to John F. Kennedy, 26 October 1962, translation of the American embassy in Moscow, \work{Foreign Relations of the United States}, 1961--1963, volume VI, no.~65.}
+% rights: two sentences of a state letter, printed in a publication of the United States government
+``If, however, you have not lost your self-control and sensibly conceive what this might lead to, then, Mr. President, we and you ought not now to pull on the ends of the rope in which you have tied the knot of war, because the more the two of us pull, the tighter that knot will be tied. And a moment may come when that knot will be tied so tight that even he who tied it will
+not have the strength to untie it, and then it will be necessary to cut that knot, and what that would mean is not for me to explain to you, because you yourself understand perfectly of what terrible forces our countries dispose.''
+\end{source}
+% ledger: cwd:khr-26oct
+
+\emph{Who, when, for whom?} One leader wrote to another at night in Moscow, by a private channel; the embassy translated in haste. The letter was not for publication. \emph{What it shows.} Khrushchev looks for a way out and says so without waiting for a victory. \emph{What to doubt.} The knot is one that ``you have tied'': the letter never mentions
+that he had put the missiles there in secret and denied it. It calls the arms a means of defence. A sincere fear and a one-sided account can stand in the same sentence. % ledger: cwd:khr-26oct
+
+\begin{debate}[Who kept the Cold War going?]
+\textbf{Moscow and its doctrine.} John Lewis Gaddis, in \work{We Now Know} (1997), argued from the new archives that as long as Stalin ruled a \omterm{def:cwd:course-cold-war:cold-war}{cold war} could not be avoided: he wanted security for himself alone, and could get it only by taking it from everyone else. The western alliance was asked for by its members, the eastern one was imposed.
+Reviewers praised the book, and one objected that ``we now know'' mostly from communist files, while the western ones stay closed. % ledger: cwd:gaddis
+
+\textbf{Two missions.} Odd Arne Westad, in \work{The Global Cold War} (2005), looks at Asia, Africa and Latin America. Both powers, he finds, believed that they had a model for all countries, and both intervened because of it, from Indochina to Nicaragua. The American creed was individual liberty, free markets and progress; the Soviet one was collective, hostile to religion and to private capital, and as sure of progress. A reviewer objects that the cases were chosen to suit the thesis: in the Nigerian war of 1967--1970 Moscow and London armed the same side, and several American presidents chose not to intervene. % ledger: cwd:westad
+\end{debate}
+
+\begin{debate}[November 1983: a near war?]
+\textbf{Yes, nearly.} A board that advised the American president examined hundreds of secret papers in 1990. Soviet aircraft in East Germany and Poland had been put on alert during Able Archer, and it concluded that the United States ``may have inadvertently placed'' relations ``on a hair trigger''. % ledger: cwd:able-pro
+
+\textbf{No.} Simon Miles went through the files of the Warsaw Pact states and found no plan to strike and no belief that an attack was coming; NATO officers who took part remembered no alarm either.
+
+The Russian military files that might decide are closed. % ledger: cwd:able-pro, cwd:able-con
+\end{debate}
+
+\begin{beforeafter}
+\textbf{Rivalry without war between great powers.} Before: Britain and Russia in Asia, in the volume on the nineteenth century. After: the end of the confrontation, 1985--1991, in the last chapters of this book.\\
+\textbf{Conference diplomacy.} Before: the congresses after 1815. After: the Helsinki meetings became a permanent organisation.
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:cwd:course-cold-war:match}
+Match each year with an event: 1955, 1961, 1969, 1972, 1975, 1979. Events: Soviet troops enter Afghanistan; Nixon goes to Beijing; the Warsaw Treaty; the Helsinki Final Act; fighting on the Ussuri; the Berlin Wall.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:cwd:course-cold-war:map}
+Look at the map of 1980. (a) Name two members of NATO that border the Soviet Union or lie across a narrow sea from it. (b) Which ally of the Soviet Union lies nearest to the United States? (c) Which are the two most populous states of Asia, and what does their colour, or its absence, say?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:cwd:course-cold-war:quarantine}
+Why did Kennedy speak of a ``quarantine'' and not of a blockade? What did each side promise in public on 27 and 28~October 1962, and what was promised in private?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:cwd:course-cold-war:burden}
+In 1980 American output was about 6.7~million million dollars and Soviet output 2.7. Suppose that the United States spent 5.8~per cent on defence and the Soviet Union 14. (a) Compute both sums. (b) Compare the two burdens and the two sums. (c) If the Soviet share was really 12, or 16, what changes in your conclusion?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:cwd:course-cold-war:prices}
+In 1975 the American intelligence agency doubled its estimate of the Soviet defence burden without counting one more weapon. Explain how this is possible. Which conclusions had to change, and which did not?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:cwd:course-cold-war:helsinki}
+What did each side want from the Helsinki Final Act, and what did it get? Use the two passages quoted in the chapter.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:cwd:course-cold-war:proxies}
+``In the Cold War the small states were pieces moved by the large ones.'' Test the sentence with Cuba in 1962, Angola in 1975 and Afghanistan in 1979.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:cwd:course-cold-war:able}
+Set out the evidence for and against the claim that the world came close to nuclear war in November 1983. What kind of document would settle the question, and why does the memory of NATO officers not settle it?
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[What was said and what was hidden]\label{pb:cwd:course-cold-war:documents}
+Four texts on the most dangerous day of the Cuban crisis, 27~October 1962. Two were read by the whole world the same day. The third stayed secret for decades, and the fourth is a memory.
+\begin{source}{Document 1. Moscow's second letter}{Nikita Khrushchev to John F. Kennedy, 27 October 1962, broadcast by Radio Moscow, \work{Foreign Relations of the United States}, 1961--1963, volume VI, no.~66.}
+% rights: two sentences of a state letter, printed in a publication of the United States government
+``You say that this disturbs you because it is 90 miles by sea from the coast of the United States of America. But Turkey adjoins us; our sentries patrol back and forth and see each other.''
+\end{source}
+
+\begin{source}{Document 2. The President's public answer}{John F. Kennedy to Nikita Khrushchev, 27 October 1962, given to the press, same volume, no.~67.}
+% rights: public domain (document of the United States government)
+``1)~You would agree to remove these weapons systems from Cuba under appropriate United Nations observation and supervision; and undertake, with suitable safeguards, to halt the further introduction of such weapons systems into Cuba. 2)~We, on our part, would agree [\dots] (a)~to remove promptly the quarantine measures now in effect and (b)~to give assurances against an
+invasion of Cuba. [\dots] The effect of such a settlement on easing world tensions would enable us to work toward a more general arrangement regarding `other armaments', as proposed in your second letter which you made public.''
+\end{source}
+
+\begin{source}{Document 3. The brother's report}{Robert Kennedy, Attorney General, memorandum to the Secretary of State, 30 October 1962, top secret, on his meeting with Ambassador Dobrynin on the evening of 27 October, \work{Foreign Relations of the United States}, 1961--1963, volume XI, no.~96.}
+% rights: public domain (document of the United States government)
+``He then asked me about Khrushchev's other proposal dealing with the removal of the missiles from Turkey. I replied that there could be no quid pro quo---no deal of this kind could be made. This was a matter that had to be considered by NATO and that it was up to NATO to make the decision. I said it was completely impossible for NATO to take such a step under the present
+threatening position of the Soviet Union.
+
+\emph{[Typed at the end of this paragraph, then crossed out:]} If some time elapsed---and per your instructions, I mentioned four or five months---I said I was sure that these matters could be resolved satisfactory.''
+\end{source}
+
+\begin{source}{Document 4. The secretary of defense looks back}{Robert McNamara, interview for a television series on the Cold War, National Security Archive, episode 11.}
+% rights: one sentence of an interview, quoted for comment
+``We didn't learn until nearly 30 years later, that the Soviets had roughly 162 nuclear warheads on this isle of Cuba, at a time when our CIA said they believed there were none.''
+\end{source}
+% ledger: cwd:khr-27oct, cwd:ken-27oct, cwd:rfk-memo, cwd:cuba-162
+
+\begin{enumerate}
+\item Sort the four documents: public or secret at the time? Written during the crisis or after it?
+\item What comparison does document~1 make, and what does it ask for without saying so in these two sentences?
+\item Which promise of each side does document~2 list?
+\item How does document~2 deal with the demand about Turkey? Quote the words.
+\item Why could Kennedy not say publicly that he accepted the exchange? Think of NATO and of Turkey.
+\item What does the text of document~3, as sent, say about a bargain?
+\item What does the crossed-out sentence add? Who is meant by ``your instructions''?
+\item Suggest two reasons why the sentence was crossed out.
+\item The missiles left Turkey in April 1963. Compare this with the ``four or five months'' of the crossed-out sentence.
+\item What would have been missing from a history of the crisis written in 1965 from public documents? Which lesson about firmness might a reader of that history have drawn, and why is it incomplete?
+\item What does document~4 change in our judgement of the advice to invade the island?
+\item Document~4 is a memory. What makes it stronger or weaker as evidence for the number 162?
+\item What do the four documents not tell us about Cuba itself?
+\item Plan an essay in three parts: ``Who gave way in October 1962?''
+\end{enumerate}
+\end{problem}

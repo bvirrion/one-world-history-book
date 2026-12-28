@@ -1,0 +1,329 @@
+\chapter{Societies at war, 1914--1918}\label{ch:war:societies-war-1914-1918}
+
+On the evening of 14~October 1915 a crowd gathered in Eberty Street, in a workers' district of Berlin. It stood before a branch of Assmann, a chain of butter shops. Windows were broken, and butter, eggs and cheese were thrown into the street or carried off. The next evening the crowds were larger.
+By eight o'clock 500 to 600 people had smashed the window of an egg shop in Reichenberger Street, and the police came too late to catch anyone. The police president wrote it all down for his minister. The newspapers were not allowed to say much about it. % ledger: war:butter-1915
+The front lay hundreds of kilometres away, and the German army was winning in Poland. Why was there a fight over butter in the capital?
+
+\begin{recall}
+The war that began in August 1914 was expected to be short. By November the armies had dug in, and both sides needed shells, coal, cloth and food for years, not weeks (\cref{ch:war:first-world-war-europe}). Britain's navy cut Germany off from overseas trade; Germany answered with submarines (\cref{ch:war:war-outside-europe}).
+A war in which a state turns its whole economy and population to fighting is called a \omterm{def:war:first-world-war-europe:total-war}{total war}.
+\end{recall}
+
+\begin{chronology}{The war at home}
+\event{Aug.\ 1914}{Emergency laws and press control in every country at war; civilians shot in Belgium and Serbia}
+\event{Oct.\ 1914}{First price ceilings for bread grain in Germany}
+\event{Spring 1915}{Bread rationed in Germany}
+\event{May 1915}{General \omterm{def:war:societies-war-1914-1918:internment}{internment} of enemy men in Britain}
+\event{1916}{Conscription in Britain; Hindenburg Programme and labour duty in Germany}
+\event{Winter 1916--17}{The turnip winter}
+\event{July 1917}{Lieutenant Sassoon's protest is read in the House of Commons}
+\event{Jan.\ 1918}{Mass strikes in Austria and Germany; sugar rationed in Britain}
+\event{Feb.\ 1918}{British women over 30 get the vote}
+\event{July 1919}{The blockade of Germany ends}
+\end{chronology}
+
+\section{Paying for it}
+
+Before the war the governments of Europe spent about a tenth of what their countries produced. By 1916 Britain, France and Germany spent around half or more. % ledger: war:gov-uk, war:gov-fr, war:gov-de
+
+\begin{omchart}{Government spending as a share of national income (GDP), per cent.}{Broadberry and Harrison, 2005, table~5}
+\begin{tikzpicture}
+\begin{axis}[xmin=1912.8, xmax=1919.9, ymin=0, ymax=72, width=0.92\linewidth, height=5.6cm, ylabel={per cent of GDP}, axis lines*=left,
+  xtick={1913,1914,1915,1916,1917,1918}, x tick label style={/pgf/number format/1000 sep={}}]
+\addplot[omDef, very thick, mark=*, mark size=1.3pt] table[x=year, y=uk] {figdata/world-wars/03-societies-war-1914-1918/out/spending.csv};
+\addplot[omThm, very thick, mark=square*, mark size=1.3pt] table[x=year, y=de] {figdata/world-wars/03-societies-war-1914-1918/out/spending.csv};
+\addplot[omMeth, very thick, mark=triangle*, mark size=1.6pt] table[x=year, y=fr] {figdata/world-wars/03-societies-war-1914-1918/out/spending.csv};
+\addplot[black!70, very thick, mark=diamond*, mark size=1.6pt] table[x=year, y=us] {figdata/world-wars/03-societies-war-1914-1918/out/spending.csv};
+\node[font=\footnotesize, text=omMeth, anchor=west] at (axis cs:1918.1,57) {France};
+\node[font=\footnotesize, text=omThm, anchor=west] at (axis cs:1918.1,48.5) {Germany};
+\node[font=\footnotesize, text=omDef, anchor=south] at (axis cs:1916,64.5) {Britain};
+\node[font=\footnotesize, text=black!70, anchor=west] at (axis cs:1918.1,16.6) {United States};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+A government can find such sums in three ways, and all of them used all three. It can \emph{tax}. Britain raised income tax and, from 1915, took a share of the profits that a firm made above its level before the war: half at first, and four fifths from January 1917. % ledger: war:epd
+In 1917--18 this one duty brought in \gbp{220}~million. % ledger: war:epd-sum
+Yet over the five years 1914 to 1918 revenue covered only 37~per cent of what the British state spent, 35~per cent in Italy and 21~per cent in France. Germany taxed less still, and counted on the loser to pay. % ledger: war:revshare, war:bonds-de
+
+It can \emph{borrow}, and this was the main way.
+
+\begin{definition}[War bond]\label{def:war:societies-war-1914-1918:war-bond}
+A \emph{war bond}\index{war bond} is a paper that a government sells to its citizens in wartime. The buyer lends money today; the state pays interest each year and promises to give the sum back on a fixed date.
+\end{definition}
+
+Banks had bought the first loans. Then posters, schools, churches and newspapers carried the campaign to small savers. In Germany nine loans, at 5~per cent, brought in about 98~thousand million marks, and 7~million people subscribed to the largest. In Britain more than 5~million bought the loan of 1917, and in the United States 21~million bought one
+loan of 1918. % ledger: war:bonds-de, war:bond-heads
+A bond did more than bring in money. Each buyer now had a personal interest in victory, since a beaten state might not pay.
+
+It can also \emph{create money}. The state gives the central bank its promise to pay and receives new notes for it. More money then chases fewer goods, and prices rise. By 1918 prices had doubled in Britain and France and tripled in Germany. They doubled in neutral Spain too: the whole world was buying and few were producing for ordinary customers. % ledger: war:prices
+
+\begin{omchart}{Consumer prices, 1913 = 100. In Germany many prices were fixed by law, so the index shows less than people paid on the black market.}{Jord\`a--Schularick--Taylor Macrohistory Database}
+\begin{tikzpicture}
+\begin{axis}[xmin=1912.8, xmax=1919.9, ymin=80, ymax=330, width=0.92\linewidth, height=5.6cm, ylabel={1913 = 100}, axis lines*=left,
+  xtick={1913,1914,1915,1916,1917,1918}, x tick label style={/pgf/number format/1000 sep={}}]
+\addplot[omThm, very thick] table[x=year, y=de] {figdata/world-wars/03-societies-war-1914-1918/out/prices.csv};
+\addplot[omMeth, very thick] table[x=year, y=fr] {figdata/world-wars/03-societies-war-1914-1918/out/prices.csv};
+\addplot[omDef, very thick] table[x=year, y=uk] {figdata/world-wars/03-societies-war-1914-1918/out/prices.csv};
+\addplot[omExo, very thick, densely dashed] table[x=year, y=es] {figdata/world-wars/03-societies-war-1914-1918/out/prices.csv};
+\addplot[black!70, very thick] table[x=year, y=us] {figdata/world-wars/03-societies-war-1914-1918/out/prices.csv};
+\node[font=\footnotesize, text=omThm, anchor=west] at (axis cs:1918.05,313) {Germany};
+\node[font=\footnotesize, text=omExo, anchor=west] at (axis cs:1918.05,233) {Spain (neutral)};
+\node[font=\footnotesize, text=omMeth, anchor=west] at (axis cs:1918.05,212) {France};
+\node[font=\footnotesize, text=omDef, anchor=west] at (axis cs:1918.05,191) {Britain};
+\node[font=\footnotesize, text=black!70, anchor=west] at (axis cs:1918.05,152) {United States};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+Rising prices are a tax that nobody voted. They fell hardest on people with fixed incomes, such as clerks, pensioners and holders of bonds. The Allies had one more resource, their friends' credit. Britain lent \usd{8.7}~thousand million to its allies, and the United States \usd{9.5}~thousand million. Germany had nobody rich to turn to. % ledger: war:loans-allies
+Britain's debt, about a quarter of a year's national income in 1914, was nearly one and a half times a year's income in 1919. % ledger: war:debt-uk
+
+\section{Making shells}
+
+\begin{definition}[War economy]\label{def:war:societies-war-1914-1918:war-economy}
+A \emph{war economy}\index{war economy} is one in which the state, instead of buyers and sellers, decides what the main industries produce, who gets the raw materials and where people work, so that the army is served first.
+\end{definition}
+
+No general staff had planned for one. In August 1914 the industrialist Walther Rathenau persuaded the Prussian war ministry that Germany would soon run out of copper, wool, rubber and saltpetre. He was put in charge of a new office that counted, seized and shared out raw materials. % ledger: war:kra
+Between autumn 1914 and spring 1916 Germany's monthly output of carbines rose from \num{40000} to \num{250000}, that of machine guns from 200 to \num{2300}. % ledger: war:arms-de
+
+What could not be imported had to be replaced.
+
+\begin{definition}[Ersatz]\label{def:war:societies-war-1914-1918:ersatz}
+\emph{Ersatz}\index{Ersatz@\emph{Ersatz}} is the German word for a substitute: a product made to replace one that can no longer be had, such as cloth of paper yarn, coffee of acorns or bread stretched with potato.
+\end{definition}
+
+The hardest thing to replace was people. Millions of men had left their work bench or plough. Skilled workers were sent back from the front to the factories. Germany held almost 2.5~million prisoners of war and made most of them work, in mines, factories and above all on farms. Hard labour on poor food killed many. Austria-Hungary put its prisoners to work as well, \num{80000} on Austrian farms alone in 1915. % ledger: war:pow-de, war:pow-ah
+And employers took on women. In Britain the number of women working for pay rose from 5.97~to 7.31~million between July 1914 and July 1918. % ledger: war:women-uk
+
+\begin{omchart}{Women working for pay in Britain: change from July 1914 to July 1918, thousands.}{British report of 1919 in Andrews and Hobbs, 1921}
+% ledger: war:women-ind, war:women-com, war:women-gov, war:women-oth, war:women-tra, war:women-agr, war:women-dom
+\begin{tikzpicture}
+\begin{axis}[xbar, bar width=9pt, bar shift=0pt, width=0.74\linewidth, height=6.2cm, xmin=-640, xmax=980, ymin=0.4, ymax=7.6, axis lines*=left, axis y line*=left, xlabel={thousand women},
+  ytick={7,6,5,4,3,2,1}, yticklabels={Industry,Commerce,{Government and schools},Transport,Farming,{Hotels, professions,\\own account},{Domestic service}}, yticklabel style={align=right, font=\footnotesize},
+  nodes near coords, nodes near coords align={horizontal}, nodes near coords style={font=\footnotesize}, point meta=explicit]
+\addplot[fill=omDef!55, draw=omDef] table[x=change, y=pos, meta=change] {figdata/world-wars/03-societies-war-1914-1918/out/women.csv};
+\draw[black!60] (axis cs:0,0.4) -- (axis cs:0,7.6);
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+The chart corrects a common picture. Six million women had worked before the war. Many who filled shells in 1917 had been maids or seamstresses in 1914, and munitions paid better. They worked in shifts by day and by night, with explosives that turned the skin yellow. Trade unions often resisted them, for fear that women at lower wages would bring down everybody's pay, and governments promised
+that the change was for the war only. In March 1919 nearly half a million British women were registered as out of work. % ledger: war:women-1919
+In Germany women made up more than 37~per cent of the workers at Krupp, the great arms firm, when the war ended. % ledger: war:women-de
+
+\omphoto{images/book7/war-societies-war-1914-1918-chilwell.jpg}{0.72\linewidth}{Munitions workers guide 6-inch howitzer shells to the floor of the filling factory at Chilwell in England, July 1917.}{Horace Nicholls; Imperial War Museums, Q~30040; public domain}
+
+In the autumn of 1916, after Verdun and the Somme, Germany's new commanders Hindenburg and Ludendorff demanded twice the ammunition and three times the machine guns and artillery. A law of December 1916 put every man from 17 to 60 who was not in the army at the service of the war. % ledger: war:hindenburg-prog
+In return it gave the workers' unions a voice in the factories that they had never had. The programme asked too much of the railways and the coal mines. Output fell at first, trains that had carried potatoes now carried steel, and the goals were met only in the spring of 1918. % ledger: war:hindenburg-prog
+
+Wages rose for skilled metalworkers, but prices rose faster: real wages in Germany fell by about 35~per cent on average. % ledger: war:wages-de
+People saw that some firms grew rich on the war, and spoke of ``war profiteers''.
+
+\section{Bread}
+
+\begin{definition}[Rationing]\label{def:war:societies-war-1914-1918:rationing}
+\emph{Rationing}\index{rationing} is the sharing out of a scarce good by the state: each person may buy a fixed quantity, with a card or coupons, at a fixed price.
+\end{definition}
+
+Before the war Germany had bought about a quarter of its food abroad. % ledger: war:imports-de
+The blockade cut most of this off, and with it the fertiliser that German fields needed. The rest of the damage was done at home. The army took the men, and one million horses. In October 1914 the government set a ceiling on the price of bread grain, so that the poor could pay. Farmers then fed grain and potatoes to pigs, which sold at a high price. In the spring of 1915 the state had a third of all pigs slaughtered, and ceilings on nearly every other product followed.
+Each new ceiling pushed food from the shop to the black market. % ledger: war:food-de
+Between 1913 and 1918 the potato crop fell from 52 to 29~million tonnes; grain fell from 27 to 17~million tonnes between 1914 and 1918. % ledger: war:harvest-de
+
+Bread was rationed from the spring of 1915, then nearly everything. A card gave its owner a right, but it could not make a loaf appear in the shop. In the wet autumn of 1916 the potato crop was only half an average one, and swedes, which farmers grew for cattle, took its place. The Germans called these months the turnip winter. % ledger: war:turnip
+In the second half of the war the official rations covered on average about a third of what people had eaten before. Whoever had money, a garden or a cousin on a farm found the rest. On Sundays trains full of townspeople went out to the villages to buy, exchange or steal. % ledger: war:rations-third
+
+\omphoto{images/book7/war-societies-war-1914-1918-berlin-queue.jpg}{0.66\linewidth}{A queue, most of it women, outside a dairy shop in Berlin, dated 1917 by the archive. The sign says ``Butter''.}{Bundesarchiv, Bild 183-N0703-343, Donath, CC~BY-SA~3.0~DE}
+
+Austria's cities were worse off. Before the war they had eaten grain from Hungary, which now kept most of what it had: in 1917 Austria's imports of grain were a fiftieth of what they had been in peace. % ledger: war:hungary-grain
+On 14~January 1918 the flour ration was cut by half. The workers of an engine factory near Vienna walked out that morning, and within a week perhaps \num{750000}~people were on strike in the monarchy. Two weeks later about a million struck in Germany, more than \num{400000}
+of them in Berlin. They asked for peace and bread. % ledger: war:strike-at, war:strike-de
+
+Britain depended on the sea even more: in 1914 four fifths of its wheat and two fifths of its meat came from abroad. % ledger: war:uk-imports
+Food prices rose by 61~per cent in two years. % ledger: war:uk-prices
+But ships kept coming, farmers were paid high prices to plough up grassland, and \omterm{def:war:societies-war-1914-1918:rationing}{rationing}, which began with sugar in January 1918, shared out what was really there: half a pound (230~g) of sugar a week, 5~ounces (140~g) of butter or margarine. % ledger: war:uk-ration
+British queues grew shorter in 1918 while German ones grew longer. In the Ottoman lands hunger killed on a far larger scale, above all in Mount Lebanon (\cref{ch:war:end-ottoman-empire}).
+
+\begin{debate}[Blockade or bad administration?]
+Who starved Germany? The German government blamed the blockade alone. Many historians agree that it was the main cause: it took away imported food, fodder and fertiliser, and the Allies kept it up for eight months after the \omterm{def:war:first-world-war-europe:armistice}{armistice}, though food was let in from March 1919. % ledger: war:block-end
+Economic historians such as Stephen Broadberry and Mark Harrison point to agriculture and prices. In every country with many small farms, blockaded or not, peasants stopped selling when the state paid little and the shops had nothing to offer them; food was short in Russia too, a great exporter of grain. % ledger: war:gdp-1918
+Niall Ferguson has called the idea that Germany was starved into defeat ``almost certainly wrong'', and notes that those who ate worst were not those who decided to stop. % ledger: war:ferguson
+The first two readings can both be true: a blockade makes a country poorer, and its own rules decide who goes hungry. The third asks a different question, whether hunger decided the war.
+\end{debate}
+
+\section{Consent, censorship and dissent}
+
+\begin{ommap}{Europe at the end of 1917. Red-brown: the Allies (Russia signed a ceasefire in December); blue: the Central Powers; uncoloured: neutral countries. Black: the front lines (schematic); red-brown land behind them was under occupation. Red: the British blockade, by mines and patrols in the Channel and by patrols in the north. Borders of 1914, approximate.}{Cliopatria; Natural Earth}
+  \input{figdata/world-wars/03-societies-war-1914-1918/out/blocs1917.tex}
+  \place{-0.12}{51.51}{above left}{London}
+  \place{2.35}{48.86}{below left}{Paris}
+  \place{13.4}{52.52}{above}{Berlin}
+  \place{16.37}{48.21}{below}{Vienna}
+  \place{30.3}{59.94}{below}{Petrograd}
+  \place{4.35}{50.85}{right}{Brussels}
+  \place{12.5}{41.9}{below left}{Rome}
+  \place{28.98}{41.01}{above right}{Constantinople}
+  \region{-3.7}{40.2}{Spain}
+  \region{15}{62}{Sweden}
+  \sea{3.2}{56.6}{North\\Sea}
+\end{ommap}
+
+How do governments keep millions of people working and dying for years? Force was one part of the answer. Britain, which had no conscription in 1914, brought it in at the beginning of 1916. Everywhere emergency laws let the state arrest people, close newspapers and forbid strikes. Britain passed its Defence of the Realm Act in the first days of the war; in Germany the
+army's regional commanders took over the censorship. % ledger: war:dora
+
+Force alone would not have been enough. Most people believed that their own country was defending itself. Parties and unions that had fought their governments for decades voted the money for the war. Priests, teachers and professors explained it. In 1915 the young English officer Rupert Brooke, who had seen almost no fighting, wrote:
+\begin{quote}
+If I should die, think only this of me:\\
+\hspace*{1.2em}That there's some corner of a foreign field\\
+That is for ever England. % ledger: war:brooke
+\end{quote}
+He died of blood poisoning on the way to Gallipoli, and the poem was read in churches. Two years later a decorated officer of the same generation, Siegfried Sassoon, sent his colonel a different text. ``I believe'', he wrote, ``that this War, upon which I entered as a war of defence and liberation, has now become a war of aggression and
+conquest.'' It was read out in the House of Commons on 30~July 1917. The government did not put him on trial; it declared him ill and sent him to a hospital for nerves. % ledger: war:sassoon
+
+In Britain a man could ask a tribunal to excuse him from fighting for reasons of conscience. Some \num{16000}~did so, many of them Quakers; later counts go up to \num{20000}. About \num{6000}~were refused. Most objectors accepted other work, on farms or with stretchers. Those who refused every order went to prison, and about 70~died there or soon after. % ledger: war:co
+Most countries at war recognised no such right.
+
+\begin{definition}[Internment]\label{def:war:societies-war-1914-1918:internment}
+\emph{Internment}\index{internment} is the holding of people in camps without trial, because of what they are, usually citizens of an enemy state, and not because of anything they are charged with.
+\end{definition}
+
+German waiters, barbers and sailors were living in Britain in 1914, some of them for decades. After the \emph{Lusitania} was sunk in May 1915 crowds attacked shops with German names, and the government interned most German and Austrian men of military age, the largest number on the Isle of Man. % ledger: war:aliens-1915
+In July 1918 a peer told the Lords that \num{31000}~Germans were held in the whole empire and \num{4000}~British in Germany. % ledger: war:aliens
+Germany, France, Russia and the United States had such camps too.
+
+\section{Under occupation}
+
+\begin{definition}[Occupation]\label{def:war:societies-war-1914-1918:occupation}
+\emph{Occupation}\index{occupation} is the rule of an army over enemy territory that it holds but that has not been made part of its own state. Under the Hague rules of 1907 the occupier must keep order, respect the laws of the country as far as it can, and may not punish a whole population for the acts of individuals. % ledger: war:hague-occ
+\end{definition}
+
+It began with killings. Between August and October 1914 the German army put to death about \num{5500}~Belgian civilians, 384 at Tamines and 674 at Dinant, of whom 76 were women and 38 children under fifteen, and it burned the university library of Leuven. % ledger: war:belgium-1914
+The soldiers believed that civilians were shooting at them from windows, as in the stories they had been told of the French war of 1870. Allied propaganda added inventions of its own, of children with their hands cut off. After the war many people concluded that everything had been invented. It had not, as the last section of this chapter shows.
+
+Other armies acted in the same way. In Serbia the Austro-Hungarian command ordered hostages to be taken from the middle of August; their houses were to be burned if its soldiers were attacked. At Šabac a division killed 80~civilian prisoners on the square before the church. In Galicia the same army hanged or shot its own Ruthenian (Ukrainian) subjects as spies for Russia, and it sent thousands of
+others to a camp near Graz, where many died in the first winter. The Hungarian prime minister complained to the Emperor. Austrian officers, for their part, reported that Serbian fighters had tortured and mutilated prisoners and wounded men. % ledger: war:ah-serbia, war:ah-thalerhof
+
+In East Prussia the Russian army command ordered in the autumn of 1914 that civilians in the districts it held be collected and sent into Russia, whatever their age or sex. About \num{12000} went, by the data of relief workers. Many had no warm clothes, no food and no papers, and nobody at the other end had been told what to do with them. A Lithuanian relief society found \num{8000} of them, as far away as Irkutsk, and reckoned that some 40 per cent of the children had died of hunger. % ledger: war:eprussia-deport
+
+For four years most of Belgium and a strip of northern France lived under German military rule. About \num{60000}~Belgians were taken to Germany for forced labour in the winter of 1916--17. The protest, also from neutral countries, was so strong that this was given up. % ledger: war:deport-be
+Belgium imported three quarters of its food, and neither the occupier nor the blockading navy wished to feed it. A private commission led by the American engineer Herbert Hoover won the consent of both sides. It brought in some 5~million tons of food and helped to feed more than 9~million people a day in Belgium and northern France. % ledger: war:crb
+In the east the German army ruled Poland and Lithuania, and Austria-Hungary ruled Serbia, whose people had no such commission.
+
+\section{Grief and return}
+
+Nine to ten million soldiers did not come home. Behind the figure stood wives, parents and children. In 1921 Britain paid war pensions to \num{239000}~widows and \num{393000}~children, and more than a million men drew a pension for a wound or an illness. % ledger: war:widows-uk, war:pensions-uk
+Germany and France too owed pensions to millions of disabled men, widows and orphans. States that had asked for everything found that they had also taken on duties.
+
+Hundreds of thousands of the dead had no known grave. On 11~November 1920 an unidentified British soldier was buried among the kings in Westminster Abbey, and an unidentified French soldier was carried to the Arc de Triomphe on the same day. Any mother could think that he was her son. % ledger: war:unknown, war:arc
+In France a law of October 1919 offered the \num{36000}~communes a grant for a monument, and nearly all of them built one in the next few years. % ledger: war:memorials
+Most show names only, in alphabetical order.
+
+Did the war free women, as was often said? It speeded up a change that women had long demanded. British women over 30 who met a property condition received the vote in February 1918, those in Germany, from the age of 20, in November 1918. British women had to wait until 1928 for equal terms, and in France the Chamber of Deputies voted for women's suffrage in May 1919 by 329 to 95, but the Senate stopped the law in 1922. % ledger: war:vote-women, war:vote-fr
+Most women who had entered the factories left them again in 1919, some willingly, many because they were dismissed.
+
+\section{How do we know?}
+
+What a war does to a population is written in its registers of deaths. But who may read them, and when? In December 1918, a month after the revolution had ended censorship, doctors and officials met in Berlin and said aloud what they had known for a year. A journal printed a summary. % ledger: war:censor-de
+
+\begin{source}{What had been kept back}{\emph{Sociale Praxis}, 28th year, 1918--19; \omourtranslation}
+% rights: anonymous report in a German journal, 1918-19, public domain; own translation. ledger: war:censor-de
+``The worst is that these facts had long been known in the places that mattered, but that every means of the censorship was used to keep them from becoming known. Privy Councillor Rubner reported that the censored statements of the press made the health of the population appear good. But a confidential inquiry in December 1917 showed a rapid rise of all deaths, especially from tuberculosis.
+The reports from institutions where only the rationed food was given were desperate \dots\ Until 1916 the good appearance of the children deceived; but the children were well fed only because the parents went hungry \dots\ The deaths of the civilian population as a whole show an increase of 32~per cent in 1917, and of 34~per cent in the first three quarters of 1918, compared with 1913. The cases of influenza are not counted.''
+\end{source}
+
+Read it as a historian would. The speakers were physiologists and officials with access to the files, and Max Rubner was the best-known expert on nutrition in Germany. That is a reason to trust them. But the date matters too. Germany was asking the Allies to lift the blockade, so high numbers were useful, and the speakers had their own silence to explain.
+One sentence is a clue that no table gives: in asylums and prisons, where nobody could buy on the black market, the official ration showed what it was worth.
+
+\begin{measure}[\num{763000} or \num{424000}?]
+In December 1918 the German Health Office announced that the blockade had killed \num{763000}~civilians. A later German study found \num{424000}. % ledger: war:blockdead
+Neither office counted people dead of hunger. Both counted \emph{excess deaths}: the deaths of each year of war minus the deaths of a normal year. The result depends on the year taken as normal, on the illnesses included and on whether influenza is taken out. The sum also gives no cause. A death from tuberculosis in a cold and crowded flat, with little food, belongs to the war, but to the
+blockade only in part. Printed as a range, from \num{424000} to \num{763000}, it says honestly what is known. Recent German museum pages still give \num{700000} or \num{750000}, without explaining the choice. % ledger: war:blockdead-lemo
+
+There is a check that depends on no government. From 1914 to 1924 schools all over Germany weighed and measured their pupils. The historian Mary Elisabeth Cox has studied some \num{600000}~of these measurements. Children were clearly shorter for their age in 1917 to 1922 than in 1914. Those of workers fell furthest behind, with the lowest point in 1918, and recovered fastest. One reason may be the food for children that Herbert Hoover's American organisation and the Quakers sent after the war. % ledger: war:cox, war:cox-aid
+Hunger was real, and it was not shared equally.
+\end{measure}
+
+\begin{evidence}[Were there snipers in Dinant?]
+In 1915 a British committee under Lord Bryce said that the Germans had killed peaceful people; a German White Book answered that the people had shot first. The committee had not sworn its witnesses or named them, and the White Book rested on statements of soldiers taken by their own army. In the 1920s Allied propaganda was exposed, and many readers threw out Bryce with the rest. Later historians went to the
+local records, among them some two hundred testimonies from Dinant, and to the diaries of German soldiers. They found confused troops, French fire from across the river, much drink and a deep belief in snipers, but no organised resistance by civilians. % ledger: war:belgium-1914
+Since these studies, of John Horne and Alan Kramer above all, German and Belgian historians agree on the killings and on the number.
+\end{evidence}
+
+\begin{beforeafter}
+\textbf{Before:} in 1914 most states taxed little, issued money backed by gold and left prices to the market. \textbf{After:} they had shown that they could direct a whole economy, and they were left with debts, pensions and paper money. Germany's prices ran out of control in the next years (\cref{ch:war:inflation-recovery-1920s}). Hunger and strikes had already brought down the tsar
+(\cref{ch:war:russian-revolutions-civil-war}). In 1918, on top of all this, came an illness that killed more people than the shells (\cref{ch:war:influenza-1918}).
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:war:societies-war-1914-1918:pay}
+Say for each case whether the state taxes, borrows or creates money, and who pays in the end. (a) A teacher puts her savings into the sixth German war loan. (b) A shell factory hands over 80~per cent of its extra profits. (c) The Treasury gives the central bank a bill and receives new notes. (d) Britain receives dollars from Washington to buy wheat.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:war:societies-war-1914-1918:map}
+Use the map of Europe at the end of 1917. (a) Name five neutral countries. (b) Name four Allied countries that were wholly or partly occupied. (c) Through which two sea passages would a ship have to go from New York to Hamburg, and what waited there? (d) Why could Dutch and Danish trade be a problem for the blockade?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:war:societies-war-1914-1918:terms}
+Define in your own words \emph{\omterm{def:war:societies-war-1914-1918:rationing}{rationing}}, \omterm{def:war:societies-war-1914-1918:ersatz}{\emph{Ersatz}}, \emph{\omterm{def:war:societies-war-1914-1918:internment}{internment}} and \emph{\omterm{def:war:societies-war-1914-1918:occupation}{occupation}}, and give one example of each from the chapter.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:war:societies-war-1914-1918:women}
+Women in industry in Britain: \num{2178000} in July 1914, \num{2970000} in July 1918. In transport: \num{18200} and \num{117200}. In all paid work: \num{5966000} and \num{7311000}. (a) Compute the growth of each in per cent. (b) A poster says: ``In transport women's work grew six times over; the war transformed women's lives.'' What does the poster leave out? (c) Domestic service lost \num{400000}~women. How does this change the way you read the total? (d) What figure would you need to
+know whether the change lasted?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:war:societies-war-1914-1918:deaths}
+Before the war 14.3~of every \num{1000}~German women died in a year; late in the war it was 21.6. In England the figures were 12.2 and 14.6. % ledger: war:femdeath
+Germany had about 32.5~million women and girls. (a) How many extra deaths of women does the German change mean in one year? (b) How many would there have been with the English rise, 2.4 per \num{1000}? (c) Compare your answers with the two official totals for the whole population. Which seems too low, or too high? (d) Name two things that this calculation takes for granted.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:war:societies-war-1914-1918:rations}
+In November 1918 a British minister gave Parliament these weekly scales (1~ounce = 28~g). Civilians: meat 16~ounces, jam~4, butter and margarine~5, lard~2. Captured German officers: meat~14, no jam, edible fat~4, bread~56, potatoes~140. % ledger: war:uk-scale
+(a) Convert the civilian meat and the officers' bread into grams a day. (b) For bread and potatoes the list for civilians is empty. What does this tell you about \omterm{def:war:societies-war-1914-1918:rationing}{rationing} in Britain? (c) Why did members of Parliament ask such a question in November 1918? (d) A German adult in 1917 mostly received less than \num{1000}~calories a day. A gram of bread gives about 2.4~calories, a gram of potato about 0.8.
+How many did the officers' bread and potatoes give?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:war:societies-war-1914-1918:ceilings}
+A government fixes the price of milk below its cost, but not the price of butter or cheese. (a) What will a farmer do with the milk? (b) The government then fixes the prices of butter and cheese. What next? (c) Britain paid its farmers a high guaranteed price and rationed the buyer. Who bears the cost in this case? (d) Why could a poorer country, or one that was blockaded, not simply copy it?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:war:societies-war-1914-1918:consent}
+``People went on because they were forced to.'' ``People went on because they believed in it.'' Find three facts in this chapter for each sentence, then write a paragraph of ten to fifteen lines that uses all six and reaches your own conclusion.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Hunger, killings and protest, 1914--1918]\label{pb:war:societies-war-1914-1918:documents}
+\textbf{Document 1.} From the diary of the Berlin physician Alfred Grotejahn (\omourtranslation). 17~March 1916: ``From week to week the people of Berlin look more like Mongols. The cheekbones stand out, and the skin, having lost its fat, lies in folds.'' 20~February 1917: ``General mortality is now rising strongly \dots\ Slowly but surely we are sliding into a famine, though for the time being still a well-organised
+one.'' % ledger: war:grotejahn
+
+\textbf{Document 2.} From the \emph{Report of the Committee on Alleged German Outrages}, London, 1915, on the town of Dinant, 23~August 1914. ``Unarmed civilians were killed in masses at other places near the prison. About 90~bodies were seen lying on the top of one another in a grass square opposite the convent \dots\ This witness asked a German officer why her husband had been shot, and he told her that it was because two of her sons had been in the civil guard and had shot at the
+Germans. As a matter of fact one of her sons was at that time in Liège and the other in Brussels \dots\ We have no reason to believe that the civilian population of Dinant gave any provocation, or that any other defence can be put forward to justify the treatment inflicted upon its citizens.'' % ledger: war:bryce
+
+\textbf{Document 3.} From the German White Book, Berlin, May 1915 (translation of 1921). ``Without doubt it is deeply regrettable that, in consequence of the events of August 23rd and 24th, the flourishing town of Dinant with its suburbs was burnt and laid in ruins and a great number of human lives were destroyed. The responsibility for this lies not on the German Army, but only on the population. The inhabitants collectively engaged in conflict with the German troops contrary to
+international law and in a fanatical and treacherous manner.'' % ledger: war:whitebook
+
+\textbf{Document 4.} Demands of the strikers' council of Greater Berlin, January 1918 (extracts; \omourtranslation). ``1.~Speedy conclusion of peace without annexation, without war indemnity, on the basis of the right of peoples to self-determination \dots\ 3.~A more plentiful supply of food, by registering the stocks of food in the farms and in the stores of the merchants, so that it reaches all parts of the population
+evenly. 4.~The state of siege is to be lifted at once. The right of association comes fully into force again, as does the right to express opinions freely in the press and in meetings \dots\ 6.~All persons sentenced or arrested for political acts are to be released at once.'' % ledger: war:strike-de
+
+\begin{enumerate}
+\item (Document~1) Who writes, for whom, and what does his profession add to his testimony?
+\item What had changed between the two entries? Use the text of the chapter to explain the date of the second.
+\item What does Grotejahn mean by a ``well-organised'' famine?
+\item His comparison with ``Mongols'' tells you something about the writer and his time. What?
+\item (Document~2) On what kind of evidence does the committee rely here? Which detail makes the officer's answer doubtful?
+\item Who set up this committee, and when? Name one reason to use its report with care.
+\item (Document~3) Which facts does the White Book admit? Which does it deny?
+\item Compare the last sentence of Document~2 with the last sentence of Document~3. Is there anything in the two documents alone that lets you decide?
+\item What did later historians do to decide, and what did they find?
+\item Suppose that one shot had really been fired from a house in Dinant. Would the killing of 674~people have been allowed under the rules of 1907? Give your reason.
+\item (Document~4) Sort the demands: which concern peace, which food, which freedom?
+\item What does demand~3 assume about the cause of the hunger? Compare it with the debate box.
+\item Why could a German newspaper not simply print Documents 1 and~4 at the time?
+\item Which of the four documents would you use in a chapter on (a) hunger, (b) propaganda, (c) the fall of the German monarchy? Give a reason for each.
+\item Write the plan, in three parts, of an essay on the question: ``Was the First World War decided at home as much as at the front?'' For each part give its main idea and two facts or documents.
+\end{enumerate}
+\end{problem}

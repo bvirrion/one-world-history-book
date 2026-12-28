@@ -1,0 +1,307 @@
+% Book 9A, main region AF, main theme M.
+\chapter{Oral history and tradition}\label{ch:crf:oral-history-tradition}
+
+Between 1907 and 1909 a Hungarian traveller, Emil Torday, sat with the elders of the Kuba in the forest country south of the Congo bend. They had no writing. They recited their kings by name, and of one of them, long ago, they said that in his reign the sun had gone out by day. Astronomers can calculate when that happened. The answer was a year in the seventeenth century, and a kingdom without a line of script had a fixed point in time. Most of what human beings ever told each other about their past was never written down. This chapter asks when the historian may use it, how it is tested, and how an interview is done so that somebody else can use it later.
+% ledger: crf:oral-kuba
+
+\begin{chronology}{Spoken words and the year in which they were written down}
+\event{1120s}{Ari the Learned writes down what old people know of Iceland.}
+\event{1390s}{Ibn Khaldun writes down the kings of Mali from the words of travellers.}
+\event{1864}{A Makah leader tells James Swan of a flood on the Pacific coast.}
+\event{1900}{British officials write down the founding story of Gonja.}
+\event{1910}{Torday and Joyce print the traditions of the Kuba.}
+\event{1930s}{American writers interview the last people born as slaves.}
+\event{1970s}{Alessandro Portelli records the steelworkers of Terni.}
+\end{chronology}
+% ledger: crf:oral-iceland, med:mali-kings, crf:oral-makah, crf:oral-gonja, crf:oral-kuba, crf:oral-hamlin-a, crf:oral-trastulli
+
+\section{Words handed down}
+
+\begin{definition}[Oral tradition, oral history]\label{def:crf:oral-history-tradition:tradition}
+An \emph{oral tradition}\index{oral tradition} is an account of the past handed down by word of mouth over more than one generation: the teller was not there. \emph{Oral history}\index{oral history} is the recorded interview with a person about what this person has lived through.
+\end{definition}
+
+The two need different questions. With an interview one asks how well this person saw, remembers and wants to tell. With a tradition one asks about a chain: who taught whom, on what occasions, and who gained by which version. A tradition is not a letter that has been lying in a drawer. Every teller has made it anew for the listeners of the day.
+
+This is a weakness, and it has a use. In a tradition two things are mixed: something about the time told of, and much about the time of telling. The craft lies in separating them.
+
+\begin{definition}[Griot]\label{def:crf:oral-history-tradition:griot}
+A \emph{griot}\index{griot} is, in the western Sudan and Senegambia, a man or woman whose family has the hereditary task of keeping and performing genealogies, praises and tales of great houses, often to music.
+\end{definition}
+
+\omphoto{images/book9/crf-oral-history-tradition-griots.jpg}{0.56\linewidth}{Three \omterm{def:crf:oral-history-tradition:griot}{griots} with lutes, in the service of Sambala, king of Medina on the upper Senegal; engraving of 1890 after a photograph.}{P.-G. Jeanniot after Barbier, in Colonel Frey's \emph{Côte occidentale d'Afrique}; Wikimedia Commons, public domain}
+% ledger: crf:oral-griots
+
+A \omterm{def:crf:oral-history-tradition:griot}{griot} is trained, and his listeners know the story and correct him. That protects a text. He also lives on the gifts of the houses that he praises, and that shapes it. Specialists of this kind existed in many places: the men who knew the genealogies of Polynesian chiefs, the lawspeakers of Iceland, the keepers of the king list among the Kuba.
+
+\section{Tested by a neighbour who wrote}
+
+\begin{example}[Sundiata]\label{ex:crf:oral-history-tradition:sundiata}
+\emph{The tradition.} \omterm{def:crf:oral-history-tradition:griot}{Griots} tell how Sundiata, a lame child, pulled himself up on an iron rod, went into exile, came back, and defeated the sorcerer king of the Susu. One version was printed in 1913 from the mouth of a teller.
+
+\emph{The independent witness.} In Cairo in the late fourteenth century Ibn Khaldun questioned people from Mali. He names a king Mari Djata who overcame the Susu and ruled twenty-five years. He lived about five hundred years before the printed tale, and the \omterm{def:crf:oral-history-tradition:griot}{griots} had not read him.
+% ledger: med:mali-kings
+
+\emph{Comparison.} Both have the conqueror and the enemy whom he overcame. That is the core, and it stands. Ibn Khaldun knows nothing of iron rod, exile and sorcery. This does not refute them, since he wrote a short list.
+
+\emph{Look for the time of telling.} In the version of 1913 the conqueror's slaves carry guns. There were no guns in thirteenth-century Mali. A teller had dressed the army as armies looked in his own country. The guns date a layer of the tale and leave the core untouched.
+% ledger: med:sundiata-tale
+\end{example}
+% ledger: med:sundiata-tale, med:mali-kings
+
+One must ask of the neighbour, too, whether he is independent. If a schoolbook has told the story of Sundiata for two generations, a \omterm{def:crf:oral-history-tradition:griot}{griot} who tells it today may have it from the book. Historians call this \emph{feedback}\index{feedback}. For the same reason a tradition recorded in 1900 is as a rule worth more than one recorded in 1990, even from a better teller.
+
+\section{Tested by the sky, the earth and the sea}\label{sec:crf:oral-history-tradition:sky}
+
+\emph{The sky.} The Kuba told Torday's party that a total eclipse of the sun fell in the reign of the successor of Shamba Bolongongo, their greatest king. His companion Hilton-Simpson wrote that Torday could therefore fix Shamba ``with certainty'' at the beginning of the seventeenth century. How certain is it? A calculation can answer that.
+% ledger: crf:oral-kuba
+
+\begin{omchart}{The path of the middle of the shadow in the five total eclipses of 1600--1760 that came within 400 km of the capital of the Kuba (dot). Total darkness reached 80 to 130 km to each side of a line. The path of 1680 passes closest.}{calculation for this book; dates, hours and widths from NASA's catalogue of eclipses}
+\begin{tikzpicture}
+\begin{axis}[omrecord, width=0.66\linewidth, height=0.46\linewidth, xmin=10, xmax=33, ymin=-14, ymax=6, xtick={10,15,20,25,30}, ytick={-10,-5,0,5}, xlabel={degrees east}, ylabel={degrees north (+) or south ($-$)}, legend pos=outer north east, legend style={draw=none, font=\footnotesize, fill=none}]
+\addplot[omProp, thick, dashed] table[x=lon,y=lat]{figdata/craft/08-oral-history-tradition/out/e1619.csv};
+\addplot[omMeth, thick, densely dotted] table[x=lon,y=lat]{figdata/craft/08-oral-history-tradition/out/e1640.csv};
+\addplot[black!55, thick, dashdotted] table[x=lon,y=lat]{figdata/craft/08-oral-history-tradition/out/e1676.csv};
+\addplot[omDef, very thick] table[x=lon,y=lat]{figdata/craft/08-oral-history-tradition/out/e1680.csv};
+\addplot[ocYellow!80!black, thick, densely dashed] table[x=lon,y=lat]{figdata/craft/08-oral-history-tradition/out/e1701.csv};
+\addplot[only marks, mark=*, mark size=2.6pt, omThm] table[x=lon,y=lat]{figdata/craft/08-oral-history-tradition/out/kuba.csv};
+\legend{11 July 1619, 13 November 1640, 5 December 1676, 30 March 1680, 4 August 1701, capital of the Kuba}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: crf:oral-kuba-calc
+
+\begin{example}[How good is the eclipse?]\label{ex:crf:oral-history-tradition:eclipse}
+\emph{Candidates.} Between 1600 and 1760 the middle of the moon's shadow passed the capital within 400~kilometres five times. Darkness is total only in a narrow band. In 1680 the line ran 104~kilometres to the north, and the band was 99~kilometres wide on that side: the capital lay at the very edge, and the north of the kingdom was in the dark, shortly before noon. In the other four years the capital lay 90 to 290~kilometres outside the band. The sun was then a thin sickle, and the day turned dull without turning into night.
+% ledger: crf:oral-kuba-calc
+
+\emph{Result.} If the tradition means night by day, 30~March 1680 is the best date by far. That supports Torday: a successor in 1680 puts Shamba earlier in the century. (Others held this tradition against the tables of eclipses long before us: Torday himself with T.~A. Joyce, later Richard Gray and Jan Vansina. We could not read their sums, only references to them. Ours is made anew and agrees with Torday's century.)
+% ledger: crf:oral-kuba-lit, crf:oral-kuba-calc
+
+\emph{What remains uncertain.} The calculation errs by perhaps 20 or 30~kilometres, so the edge is not sharp. The word ``total'' is Hilton-Simpson's; if the elders only said that the sun grew dark, 1676 or 1701 would do. The eclipse may have moved from one king to another, since great events are drawn to great names. And nobody can say how long before 1680 Shamba died. ``Seventeenth century, probably before 1680'' is what the evidence carries; ``with certainty'' is too much.
+% ledger: crf:oral-kuba, crf:oral-kuba-calc
+\end{example}
+% ledger: crf:oral-kuba-calc, crf:oral-kuba
+
+\omphoto{images/book9/crf-oral-history-tradition-king.jpg}{0.16\linewidth}{Shamba Bolongongo, or Shyaam, as his name is written today; carved in the eighteenth century, long after his death. Each king had an object as his sign. The game board is Shamba's.}{British Museum; Ji-Elle, Wikimedia Commons, CC BY-SA 4.0}
+% ledger: crf:oral-ndop
+
+\emph{The earth.} In the 1120s Ari the Learned wrote that the first settlers had come to Iceland about 870 and that all land was taken within sixty years. He names three old people as his witnesses. In the twentieth century some archaeologists held that settlers had come two hundred years before. Then a layer of volcanic ash was found over much of the island, just below the oldest farms, and the same ash in the ice of Greenland, where the years can be counted: 871, give or take two years. More than a hundred sites lie on top of it. Under it, at two places only, there are walls of enclosures, but no houses: somebody had come a little earlier and had not stayed, or not yet. After two hundred and fifty years Ari's date was right to within a few years. How can memory do that? The end of this chapter will tell. His other statement has held less well. He says that nobody came to settle after the sixty years, but bones from the graves show that people from abroad arrived through the whole tenth century.
+% ledger: crf:oral-iceland, crf:oral-iceland-under
+
+\emph{The sea.} On 12~January 1864 Billy Balch, a leader of the Makah at the north-western tip of the United States, told James Swan of a flood ``not at a very remote period''. The sea had left the bay dry for four days, then risen ``without any swell or waves''. Canoes were left hanging in the trees, and ``numerous lives were lost''. Geologists have since found the traces of a very great earthquake under this coast, and in the records of Japanese harbours the wave that it sent across the ocean. It struck in the evening of 26~January 1700. Balch did not mention an earthquake. The drying of the bay, the canoes in the trees and the dead fit a tsunami; four days and the calm rise do not. The core held for more than a century and a half; measures and dates did not.
+% ledger: crf:oral-makah, crf:oral-cascadia
+
+\section{Tested and found wanting}
+
+\begin{evidence}[Seven sons, then five]
+When the British came to Gonja in what is now northern Ghana, about 1900, they wrote down how the kingdom had begun. The founder Jakpa had seven sons and gave each a division to rule. The chiefs of these seven divisions took turns as king of the whole. Soon afterwards two divisions disappeared. One was merged with its neighbour because its rulers had backed the wrong side in a war, the other fell to a change of boundaries.
+% ledger: crf:oral-gonja
+
+Sixty years later the story was recorded again. Jakpa now had five sons. Nobody mentioned the other two.
+
+Nobody had lied. The story explained why certain chiefs could become king, and when the chiefs changed, the explanation changed too. We know it only because somebody had written the older version down. How often did it happen where nobody wrote?
+\end{evidence}
+% ledger: crf:oral-gonja
+
+The anthropologists Jack Goody and Ian Watt, who reported the case, concluded that a genealogy in a society without writing is a \emph{charter} for the present rather than a record of the past. The Tiv of Nigeria gave the reverse of the same coin. British officials had written down their long genealogies for use in court. Forty years later the officials held the lists for facts, and the Tiv said that they were incorrect. For the Tiv a genealogy that did not fit the living had to be mistaken.
+% ledger: crf:oral-gonja, crf:oral-tiv
+
+\begin{debate}[Can tradition be used for dates and events?]
+\textbf{Yes, with tests.} Jan Vansina, who worked among the Kuba after Torday, treated traditions as documents: collect many versions, find out who tells them and why, compare, look for outside checks. Other wonders, too, are told of the king of the eclipse. Vansina saw in them no reason for doubt: a real eclipse had drawn them to this king.
+
+\textbf{Rarely.} David Henige compared the eclipses in traditions and old books with those in the sky. Of about 250~reports in ancient literature, a study by Alexander Demandt found more than 200 inaccurate or untrue. Chroniclers borrowed eclipses from each other to honour a death or a battle. For him the burden of proof lies with whoever wants to use the tradition.
+
+\textbf{What the cases here say:} the core of a striking event may last for centuries; order, numbers and dates seldom do; and whatever founds a claim of the living must be suspected first.
+\end{debate}
+% ledger: crf:oral-henige, crf:oral-vansina, crf:oral-gonja
+
+\section{Counting generations}\label{sec:crf:oral-history-tradition:generations}
+
+Often a list of ancestors is all there is. ``From the first king to the present one there are twenty names.'' How many years are that?
+
+\begin{definition}[Telescoping]\label{def:crf:oral-history-tradition:telescoping}
+A genealogy is \emph{telescoped}\index{telescoping} when generations have dropped out in the middle: the founder and the grandfathers of the living are remembered, and those between them are pushed together. The opposite error stretches a list, by turning brothers into fathers and sons.
+\end{definition}
+
+\begin{measure}[Years from names]
+In 157~societies of hunters and gatherers and 360~of modern states a father was on average about 31~years older than his child, a mother about 26 or 27. So for a line of fathers one reckons
+\[
+T \approx 30\,g \quad\text{years for $g$ steps from father to child.}
+\]
+\emph{Error.} Single steps vary widely. In the family of the Ottoman sultans the first accession of each generation followed that of the generation before after 8 to 59~years, 29 on average, with a standard deviation of 15. Errors of independent steps add up like $\sqrt g$: over ten steps $15\sqrt{10}\approx 47$. So ten generations are 300~years, give or take about fifty, \emph{if} the list is complete and every step is one from father to child.
+% ledger: crf:oral-ottoman
+
+\emph{A list of kings is something else.} Brothers and cousins follow each other, and reigns are shorter than generations: 36~sultans ruled for 622~years, 17~years each.
+\end{measure}
+% ledger: crf:oral-generation, crf:oral-ottoman
+
+\begin{omchart}{A list of kings that can be checked: accession of the 36 Ottoman sultans, and the same list dated backwards from 1918 as if each had been the son of the one before.}{calculation for this book from A. D. Alderson, \emph{The Structure of the Ottoman Dynasty}, 1956}
+\begin{tikzpicture}
+\begin{axis}[omrecord, width=0.72\linewidth, height=0.38\linewidth, xmin=0, xmax=37, ymin=800, ymax=2000, xtick={1,10,20,30,36}, ytick={800,1000,1200,1400,1600,1800,2000}, yticklabel style={/pgf/number format/1000 sep={}}, xlabel={number of the sultan in the list}, ylabel={year of accession}, legend pos=south east, legend style={draw=none, font=\footnotesize, fill=none}]
+\addplot[omDef, only marks, mark=*, mark size=1.5pt] table[x=number,y=real]{figdata/craft/08-oral-history-tradition/out/sultans.csv};
+\addplot[omProp, thick, dashed] table[x=number,y=each_a_son]{figdata/craft/08-oral-history-tradition/out/sultans.csv};
+\legend{real, thirty years for each name}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: crf:oral-ottoman
+
+Thirty years for each of the 36~names would put Osman, the founder, in 868 instead of 1300. The family tables show 21~generations, and $1876-20\times30=1276$ is right to within a quarter of a century. The lesson: before you count, find out whether the names are sons or successors.
+% ledger: crf:oral-ottoman
+
+The Pacific gives a warning at full scale. In 1938 the Maori scholar Peter Buck, one of the best of his time, counted back through the genealogies of the islands and put the settlement of the Society Islands in the fifth century. More than a thousand radiocarbon dates now place it between about 1025 and 1120. The lists were some five or six centuries too long at the far end, where nobody could check them.
+% ledger: med:pac-buck, med:pac-dates
+
+\section{The interview}\label{sec:crf:oral-history-tradition:interview}
+
+\begin{definition}[Interviewer effect]\label{def:crf:oral-history-tradition:interviewer}
+The \emph{interviewer effect}\index{interviewer effect} is the influence that the person who asks has on the answer: by being of a certain sex, age, race, party or office, and by the way of asking.
+\end{definition}
+
+\begin{method}[An interview that others can use]\label{met:crf:oral-history-tradition:interview}
+\emph{Before.} (1)~Read what is written: dates, places, names. Whoever knows nothing cannot ask further. (2)~Tell the person who you are, what the interview is for, who will hear it and where it will be kept. Agree in writing. The person may refuse a question, stop, close the recording for years, or be given another name.
+
+\emph{During.} (3)~Say on the recording: names, date, place. (4)~Begin with open questions: ``Tell me about the street where you grew up.'' Then go closer: Who? Where did you stand? What did you see yourself, and what did you hear later? (5)~Be silent after an answer; the second half often comes then. (6)~Never offer the answer in the question.
+
+\emph{After.} (7)~Write down the same evening how it went and who else was in the room. (8)~Make a transcript and let the person read it. Get the release signed. (9)~Check names and dates against paper. (10)~Leave recording, transcript and notes in an \omterm{def:crf:archives-libraries:archive}{archive}.
+\end{method}
+% ledger: crf:oral-practice
+
+Memory is not a film that fades. It is built again each time, with what one has heard and read since. Dates suffer first; the order of events suffers next; the look of a room, a smell, a sentence that hurt often last. A mistake that many people share is itself a finding.
+
+\begin{example}[The wrong year of a death]\label{ex:crf:oral-history-tradition:trastulli}
+On 17~March 1949 the police met a march of steelworkers in Terni in Italy, and a worker, Luigi Trastulli, was killed. The march was directed against the Atlantic alliance. Newspapers and court papers leave no doubt. Alessandro Portelli interviewed old workers in the town in the 1970s. Many placed the death in the street battles of 1953, when some two thousand men had been dismissed. In these nobody died. Even a careful book repeated the mistake, since it relied on the workers.
+% ledger: crf:oral-trastulli
+
+\emph{Portelli's reading.} The workers remembered the years from 1949 to 1953 as one long struggle, and the dead man as its martyr. A death of such weight needs a scene and a cause of the same weight. The dismissals, which had cut into every family, and the barricades of 1953 gave them; a march like many others did not. So memory moved the dead man to the place where he had a meaning. In a marginal way, Portelli adds, something else may have helped. By the 1970s the Communist Party had made its peace with the alliance, and to have died against it made little sense.
+% ledger: crf:oral-trastulli
+
+\emph{What follows?} For the date we go to the newspaper. For what the events meant to the town thirty years later the newspaper of 1949 has nothing to say, and the wrong date is the best evidence there is.
+\end{example}
+% ledger: crf:oral-trastulli
+
+\section{How do we know?}\label{sec:crf:oral-history-tradition:know}
+
+Why was Ari right? He says himself how he found his date, in one long sentence at the beginning of his book. And Snorri Sturluson, a century later, tells more about the people whom he asked.
+
+\begin{source}{Where the date comes from}{Ari the Learned, \work{The Book of the Icelanders}, chapter 1, 1120s; translated by Siân Grønlie, 2006, extract.}
+% rights: short quotation of a modern translation, with the reference: Viking Society for Northern Research, 2006
+``Iceland was first settled from Norway [\dots] at the time (according to the estimate and reckoning of my foster-father Teitr, son of Bishop Ísleifr and the wisest man I have known, and of my paternal uncle Þorkell Gellisson, who remembered a long way back, and of Þóríðr daughter of Snorri goði, who was both wise in many things and reliably informed) when Ívarr, son of Ragnarr loðbrók, had St~Edmund, king of the Angles, killed; and that was 870 years after the birth of Christ, according to what is written in his saga.''
+\end{source}
+% ledger: crf:oral-ari-date
+
+\begin{source}{Whom Ari asked}{Snorri Sturluson, preface to the \work{Heimskringla}, about 1230; translated by Thomas Ellwood, 1898.}
+% rights: public domain (T. Ellwood, edition of 1898)
+``Ari got manifold knowledge from Thurid daughter of Snorri the priest, a woman wise of wit. She remembered Snorri her father who was near thirty-five when Christ's faith came to Iceland, therefore nothing wonderful it is that Ari knew many ancient tales both of our lands and the outlands, inasmuch as he had learned them from old men and wise.''
+\end{source}
+% ledger: crf:oral-ari
+
+\textbf{Count the links.} Christianity came to Iceland in the year 1000. The priest Snorri, near thirty-five then, was born about 965. His daughter Thurid (Þóríðr) knew him; Ari, born about 1067, knew her. From 965 to Ari there is \emph{one} person between. And from the first settlers to the priest's birth there are some 95~years, three generations. The whole way is five or six links.
+% ledger: crf:oral-ari, crf:oral-iceland
+
+\textbf{What did the old people know?} Read Ari's sentence again. They did not know a year. They knew a \emph{link}: our people came when the sons of Ragnar killed King Edmund, over there in England. The year stood in Edmund's saga, that is, in a book, probably a Latin life of the saint. So memory gave the link, and writing gave the number. (Today the death is put in 869.) Ari had seen how useful this is. He counts all the rest from Edmund: the land was full 60 years after the killing, and Christianity came 130 years after it.
+
+That is the answer to the riddle. No memory had carried the figure 870 through two hundred and fifty years. It had carried two events side by side, and one of them had happened among people who wrote. The eclipse of the Kuba works in the same way, with the sky in the place of the book.
+% ledger: crf:oral-ari-date, crf:oral-iceland
+
+\textbf{What else speaks for it?} The witnesses are named, so others could go and ask. \textbf{And what speaks against?} Ari counted three of the four chief settlers among his own ancestors, and who had come first and taken which land was no idle question. Such interests made two sons vanish in Gonja. And a famous saint draws events to himself, as an eclipse does. \textbf{So why do we believe the date?} Because of the ash. It knows nothing of saints or land, and it says 871, give or take two years. Without it Ari's careful method would make him probable. With it he is confirmed on one point, the beginning. For the rest of his book that is only an argument by analogy.
+% ledger: crf:oral-ari, crf:oral-ari-date, crf:oral-iceland, crf:oral-gonja
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:crf:oral-history-tradition:sort}
+\omterm{def:crf:oral-history-tradition:tradition}{Oral tradition}, \omterm{def:crf:oral-history-tradition:tradition}{oral history}, or neither? (a)~A woman of eighty tells how she fled at the age of nine. (b)~Her grandson retells it to his class. (c)~A \omterm{def:crf:oral-history-tradition:griot}{griot} recites the ancestors of a village chief. (d)~A recorded speech by a minister. (e)~A letter in which somebody describes what an uncle told about the war. For each name the first question that you would ask.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:crf:oral-history-tradition:count}
+A chief born in 1900 names fourteen ancestors in the male line, father to father, up to the founder. (a)~In what year was the founder born, reckoned with 30~years for each step? (b)~Give the error from the variation of the steps (15~years for each). (c)~What happens to your answer if three generations have been \omterm{def:crf:oral-history-tradition:telescoping}{telescoped}? If four of the fourteen were brothers of their predecessors?
+\end{exercise}
+% ledger: crf:oral-ottoman
+
+\begin{exercise}[$\star$]\label{exo:crf:oral-history-tradition:questions}
+Improve these questions, and say what is wrong with each: (a)~``You must have been terribly afraid, weren't you?'' (b)~``Was the strike in 1951 or in 1952?'' (c)~``Why did people support the regime?'' (d)~``Did you see the soldiers and what did they do and was your brother there?''
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:oral-history-tradition:eclipse}
+A people who live 400~kilometres south of the capital of the Kuba tell that the stars came out at noon when their fourth king was enthroned. (a)~Use the chart: which path crosses their country? (b)~By calculation this eclipse was total there at half past five in the afternoon by the sun, less than an hour before sunset. Does it fit the story? (c)~The fourth king was enthroned when the third died. The list goes on with nine more kings, down to one who died in 1890, all said to be sons of the one before. Do list and eclipse agree? (d)~What could a sceptic object to the whole operation? Sum up in one sentence.
+\end{exercise}
+% ledger: crf:oral-kuba-calc
+
+\begin{exercise}[$\star\star$]\label{exo:crf:oral-history-tradition:gonja}
+(a)~Explain to somebody who has not read the chapter why neither the version with seven sons nor that with five proves how many sons Jakpa had. (b)~What does each version prove? (c)~Find a written parallel: a document of a literate society that is rewritten when power changes.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:oral-history-tradition:makah}
+James Swan wrote in his diary on 12~January 1864: ``Billy also related an interesting tradition. [\dots] at not a very remote period the water flowed from Neeah bay through the Waatch prairie, and Cape Flattery was an Island. That the water receded and left Neeah Bay dry for four days and became very warm. It then rose again without any swell or waves and submerged the whole of the cape and in fact the whole country except the mountains back of Clyoquote. As the water rose those who had canoes put their effects into them and floated off with the current which set strong to the north. [\dots] when the waters again resumed their accustomed level a portion of the tribe found themselves beyond Nootka where their descendants now reside [\dots]. Many canoes came down in the trees and were destroyed, and numerous lives were lost.'' Divide the account into statements. For each: does it fit a tsunami after an earthquake, does it contradict it, or can nothing be said? Then judge the following sentence: ``The Makah remembered the earthquake of 1700.''
+\end{exercise}
+% ledger: crf:oral-makah, crf:oral-cascadia
+
+\begin{exercise}[$\star\star\star$]\label{exo:crf:oral-history-tradition:trastulli}
+Portelli explains the wrong year by the weight of the death. Give at least two simpler explanations. Which observations would decide between them and his? Is his explanation one that could be refuted at all?
+\end{exercise}
+% ledger: crf:oral-trastulli
+
+\begin{exercise}[$\star\star\star$]\label{exo:crf:oral-history-tradition:project}
+Plan a project of ten interviews on the closing of a factory, a mine or a school in your region. Write: the question; whom you choose and whom you will miss by it; the paper sources that you read first; six open questions in their order; the text of the agreement in at most ten sentences; and what you do if somebody accuses a living neighbour of a crime.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[One woman, three conversations]\label{pb:crf:oral-history-tradition:documents}
+Between 1936 and 1938 the American government paid out-of-work writers to interview people who had been slaves. In Charleston, South Carolina, two of them visited the same old woman at 17~Henrietta Street. The one was Jessie Butler, a white woman. The other was Augustus Ladson; his own race is not recorded, and the way in which she speaks to him suggests that he was black. The spelling of her speech is that of the interviewers. The \num{104} and \num{101} years are her own statements.
+% ledger: crf:oral-hamlin-a, crf:oral-hamlin-b, crf:oral-hamlin-who
+
+\begin{source}{Document A. To Jessie Butler, 6 July}{Federal Writers' Project, \work{Slave Narratives}, vol.~XIV, South Carolina; extracts.}
+% rights: public domain (US government)
+\emph{[Butler:]} ``Upon hearing me inquire for her she assumed that I was from the Welfare office, from which she had received aid prior to its closing. I did not correct this impression, and at no time did she suspect that the object of my visit was to get the story of her experience as a slave.''
+
+``You know I is old when I been a grown woman when the Civil War broke out. I was hired out then [\dots]. I got seven dollars a month for looking after children [\dots]. I did not get the money, Mausa got it.'' ``Don't you think that was fair?'' I asked. ``If you were fed and clothed by him, shouldn't he be paid for your work?'' ``Course it been fair,'' she answered, ``I belong to him and he got to get something to take care of me.''
+
+``I belonged to Mr. Edward Fuller, he was president of the First National Bank. He was a good man to his people till de Lord took him. [\dots] A man come here about a month ago, say he from de Government, and dey send him to find out 'bout slavery. I give him most a book, and what he give me? A dime. [\dots] He ask me dis and he ask me dat, didn't de white people do dis and did dey do dat but Mr. Fuller was a good man [\dots].''
+
+``Sometimes chillen was sold away from dey parents. [\dots] He sell de baby and de ma scream and holler, you know how dey carry on. [\dots] Mr. Fuller didn't sell none of us.''
+
+\emph{[Butler's note:]} ``The name is Hamlin not Hamilton, and her name prior to her marriage was Calder not Collins. [\dots] I would judge Susan to be in the late nineties.''
+\end{source}
+% ledger: crf:oral-hamlin-a
+
+\begin{source}{Document B. To Augustus Ladson}{The same volume; extracts. The heading: ``Ex-slave 101 years of age. Has never shaken hands since 1863.''}
+% rights: public domain (US government)
+``Mr. Fuller, my master, who was president of the Firs' National Bank, owned the fambly of us except my father. [\dots] Most o' them wus hired out. De house in which we stayed is still dere [\dots] on St. Phillip Street.
+
+My pa b'long to a man on Edisto Island. Frum what he said, his master was very mean. Pa real name wus Adam Collins but he took his master' name.
+
+I'll always 'member Clory, de washer. [\dots] One day our missus gone in de laundry an' find fault with de clothes. Clory didn't do a t'ing but pick her up bodily an' throw 'er out de door. Dey had to sen' fur a doctor 'cause she pregnant an' less than two hours de baby wus bo'n. Afta dat she begged to be sold fur she didn't want to kill missus, but our master ain't nebber want to sell his slaves. [\dots] Dey whip' 'er until dere wasn't a white spot on her body. [\dots]
+
+All time, night an' day, you could hear men an' women screamin' to de tip of dere voices as either ma, pa, sister, or brother wus take without any warnin' an' sell. [\dots]
+
+Sence Lincoln shook hands with his assasin who at de same time shoot him, frum dat day I stop shakin' hands.''
+\end{source}
+% ledger: crf:oral-hamlin-b
+
+\begin{source}{Document C. To Jessie Butler, a later meeting in the street}{The same volume; extracts.}
+% rights: public domain (US government)
+``Come tuh see me 'gain, I tell you some mo'. I like tuh talk 'bout dem days; 'taint many people left now kin tell 'bout dat time. [\dots] I goes 'round tuh de ole house, an' I t'ink 'bout all dem little chillen I is nuss [\dots]. I ober a hund'ed, I stahtin' tuh forgit de years. [\dots] I kin 'member dem when I been a big girl, most grown, when de bombardment come ober de city.''
+\end{source}
+% ledger: crf:oral-hamlin-c
+
+\begin{enumerate}
+  \item How do we know that A and B come from the same woman? List the points.
+  \item Which statements about her life agree in A and B? What are they worth, and why?
+  \item Order the two interviews in time, from the text alone.
+  \item The war began in Charleston in April 1861. What age do 101~years, 104~years, ``late nineties'', ``a grown woman'' and ``a big girl, most grown'' give her at that time? Take 1937 for the interviews.
+  \item Butler writes ``Calder not Collins''. Solve the contradiction with the help of B. What does it say about Butler's note?
+  \item Examine Butler's questions in A. Which are leading, and where do they lead?
+  \item What did the old woman believe that the visitor could do for her? What effect may this have had?
+  \item Compare what A and B say about the sale of slaves and about punishment. Where is there a contradiction in fact, and where only in choice?
+  \item ``Mr. Fuller was a good man'': who says it to whom, and right after what? Give two readings.
+  \item May one conclude that B is true and A is polite? What could have influenced B?
+  \item The heading of B gives 1863, the text means another year. Which? Whose mistake may it be? What about the handshake itself?
+  \item Both call Mr. Fuller president of the First National Bank. National banks were created by a law of 1863. What follows, and where would you look further?
+  \item The two writers spell her speech differently. What is lost and what is added when speech is written like this?
+  \item Judge Butler's conduct by the rules of \cref{met:crf:oral-history-tradition:interview}. Should her text still be used?
+  \item What can the three conversations prove about slavery in Charleston, and what not? Name the other sources that you need.
+  \item Essay plan: ``The spoken word is a source for the time of speaking.'' Use this set and three cases of the chapter.
+\end{enumerate}
+\end{problem}

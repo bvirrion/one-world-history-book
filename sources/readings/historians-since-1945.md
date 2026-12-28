@@ -1,0 +1,13 @@
+# Readings for Book 9 ch. 26, How historians have worked, since 1945
+
+**Order.** Conservative and classical liberal work was read first: Ashton (through Time, 1954), Hartwell 1959, Nardinelli, Elton's opening pages of 1949, Watts on Elton, Clare College on Elton, reviews of Himmelfarb, Conquest's biography, Kedourie's contents page; then the Marxists, the others, and the critics of all.
+
+Opened as texts: Order No. 00447 (Russian); Douglass 1845; Weston's rules 1856 and the plantation jottings of 1845 (Phillips 1910); Steckel's paper on 146,168 slaves (tables) and the abstract of 1986; the opening of Coelho and McGuire 2000; Hayami, chapter 1 of the monograph on the Nobi region; Khlevniuk 2015; Griffin 2018; Watts on the king's council; Scott 1987; Bearman 2026 on Ginzburg; the notes of Zambelli 1985; Kreuze 2022 (table of the Fugger letters); Pilbeam 2021 on Cobban.
+
+Known only through others: Braudel (Weiner; Oregon course page; the Cambridge article on Venetian news), Fogel and Engerman (encyclopaedia, Crimson 1975, Coelho and McGuire, Tadman), Thompson's book of 1963 (La Vie des idees; the article of 1991 on the moral economy was opened for Book 5), Hobsbawm, Ashton's essay and Hayek's volume, Elton's book of 1953, McFarlane's letter, Himmelfarb, Cobban, Soboul and Furet, Taylor (Univ. of Sussex, Time), Williams (Quillette against, The Nation for), Gaddis and Leffler, Conquest and Getty (Werth, Khlevniuk), Ginzburg and Elliott, Said (two reviews of Irwin), Guha and Chibber (Steinmetz), Pomeranz (the rows of Book 5; Perdue).
+
+**Counts (words of running text, without definitions).** Annales 276, quantitative 327, Marxist 330, conservative 282, classical liberal 309, revisionist 314, micro-history 257, global 236; gender and postcolonial together 191 (after the fresh reading of 24 December about 200 each, in the same form as the others).
+
+**Decisions.** Conservative and classical liberal historians have two entries, not one, because their questions differ (institutions; markets). Conquest is set against Getty in "How do we know?", since the archives tested both. The table "Tested by evidence" has ten rows, with claims from all sides. Politics are told together in one paragraph; for Braudel, Fogel, Steckel, Hayami, Hartwell, Ginzburg and Pomeranz nothing sourced that bears on the pages used was found. Elton's and Himmelfarb's conservatism is the label of the literature; no party membership could be sourced.
+
+**Left out.** Kedourie (only the publisher's page was opened), Oakeshott (ch. 23), Barrow, Skinner, Maddox on Williams (known only by a search result), Hobsbawm's figures on meat (same), Fogel's early politics (same).

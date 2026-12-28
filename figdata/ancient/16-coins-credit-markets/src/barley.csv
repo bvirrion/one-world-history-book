@@ -1,0 +1,5 @@
+label,start,end,mean,sd,ledger
+Babylonian kings,573,539,1.04,0.45,anc:coin-babprices
+Persian kings,539,484,4.39,3.15,anc:coin-babprices
+Persian kings,484,331,4.59,2.77,anc:coin-babprices
+Seleucid kings,300,140,2.09,1.35,anc:coin-babprices

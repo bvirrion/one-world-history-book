@@ -1,0 +1,438 @@
+% Book 7B, main region W, main theme E.
+\chapter{Inflation and recovery in the 1920s}\label{ch:war:inflation-recovery-1920s}
+
+On 3 January 1923 a kilogram of rye bread cost 163 marks in Berlin. On 1 October it cost \num{9474000} marks, and on 3 December
+467 thousand million. Ten years before it had cost 28 hundredths of a mark. Germany is the best-known case of a general fact: the war of 1914--1918 was paid
+for largely with borrowed and newly printed money, and in the years after it every country had to settle what its money was worth. By 1928 most of
+them had tied their currencies to gold again, and production had passed the level of 1913. This chapter follows the two halves of that decade, and the web of
+debts between countries that joined them. % ledger: war:bread-berlin, war:prices-berlin-1923
+
+\begin{recall}
+The Treaty of Versailles made Germany liable for \emph{\omterm{def:war:peace-settlements-league:reparations}{reparations}}, payments for war damage; in 1921 the sum was put at 132 thousand million gold marks in name, of which bonds for 82 were to wait until Germany could pay, so that 50 were really asked for (\cref{ch:war:peace-settlements-league}). Before 1914 the main trading countries were on
+the \emph{gold standard}: each currency was a fixed weight of gold and could be exchanged for it (the volume on the nineteenth century).
+\end{recall}
+% ledger: war:repar-bonds
+
+\begin{chronology}{Money and debts, 1919--1929}
+  \event{June 1919}{The Treaty of Versailles is signed. The dollar costs 14 marks.}
+  \event{1920--1921}{Prices fall in Britain, the United States and Sweden; unemployment rises.}
+  \event{May 1921}{The Allies present the bill for \omterm{def:war:peace-settlements-league:reparations}{reparations}: 132 thousand million gold marks.}
+  \event{July 1922}{Germany stops cash payments.}
+  \event{August 1922}{Wholesale prices rise by 91 per cent in a month: \omterm{def:war:inflation-recovery-1920s:hyperinflation}{hyperinflation} begins.}
+  \event{11 January 1923}{French and Belgian troops enter the Ruhr.}
+  \event{November 1923}{The mark is fixed at 4.2 million million to the dollar.}
+  \event{1924}{Dawes Plan: smaller payments and an American loan.}
+  \event{28 April 1925}{Britain returns to gold at the \omterm{def:war:inflation-recovery-1920s:parity}{parity} of 1914.}
+  \event{June 1928}{France fixes the franc by law at a fifth of its old value.}
+  \event{1929}{Young Plan. In September the American share index reaches 381, six times its level of August 1921.}
+\end{chronology}
+% ledger: war:dollar-marks, war:whole-1922, war:dawes, war:franc, war:dow, war:gold-1925
+
+\begin{ommap}{The Rhineland and the Ruhr in 1923; approximate borders. Hatched: the land west of the Rhine and the bridgeheads of Cologne, Coblenz and Mainz, garrisoned by the Allies under the treaty (with the Saar, which a League commission governed).
+Red: the Ruhr, occupied by French and Belgian troops from 11 January 1923 (schematic outline).}{Cliopatria; Natural Earth; Treaty of Versailles, articles 428--429}
+  \input{figdata/world-wars/09-inflation-recovery-1920s/out/ruhr1923.tex}
+  \place{6.96}{50.94}{left}{Cologne}
+  \place{7.6}{50.36}{above left}{Coblenz}
+  \place{8.27}{50.0}{right}{Mainz}
+  \place{7.01}{51.46}{below right}{Essen}
+  \place{7.47}{51.51}{right}{Dortmund}
+  \place{6.77}{51.22}{below left}{Düsseldorf}
+  \place{4.35}{50.85}{right}{Brussels}
+  \region{9}{51.3}{GERMANY}
+  \region{5.3}{49.4}{FRANCE}
+  \region{5.2}{50.35}{BELGIUM}
+  \region{5.6}{52.2}{NETHERLANDS}
+  \place{6.13}{49.61}{below}{Luxembourg}
+\end{ommap}
+% ledger: war:rhine-occupation, war:ruhr
+
+\section{What the war left}
+
+\subsection*{Debt and prices}
+
+No government had paid for the war out of taxes alone. In Germany ordinary income covered about an eighth of the spending of 1914--1918; war loans, bought by some millions of families, brought about 98 thousand million marks, and the central bank, the Reichsbank, supplied
+the rest. Public debt rose from 28 per cent of a year's output to 138 per cent in Britain between 1913 and 1920, from 66 to 170 per cent in France, and from 3 to 27 per cent in the United States. More money had been spent on fewer goods, and prices had
+risen everywhere. Taking the level of 1913 as 100, consumer prices in 1920 stood at 202 in the United States, 257 in Britain, 274 in neutral Sweden and 366 in France. In Germany they stood at about \num{1000}. % ledger: war:warfinance-de, war:debt-gdp, war:cpi-1920
+
+\begin{omchart}{Consumer prices in four countries, 1913--1929; 1913 $=$ 100. Each step of the grid is a doubling. Germany is left out: its average for 1923 was more than a hundred thousand million times that of 1913.}{Jordà--Schularick--Taylor Macrohistory Database}
+\begin{tikzpicture}
+\begin{semilogyaxis}[omtime, log basis y=2, xmin=1913, xmax=1929.6, ymin=90, ymax=820, ytick={100,200,400,800}, yticklabels={100,200,400,800}, xtick={1913,1917,1921,1925,1929}, height=0.42\linewidth, legend pos=north west, legend cell align=left]
+\addplot[omThm, thick] table[x=year, y=FRA] {figdata/world-wars/09-inflation-recovery-1920s/out/prices.csv};
+\addplot[omExo, thick, densely dotted] table[x=year, y=SWE] {figdata/world-wars/09-inflation-recovery-1920s/out/prices.csv};
+\addplot[omDef, thick] table[x=year, y=GBR] {figdata/world-wars/09-inflation-recovery-1920s/out/prices.csv};
+\addplot[omMeth, thick, dashed] table[x=year, y=USA] {figdata/world-wars/09-inflation-recovery-1920s/out/prices.csv};
+\legend{France, Sweden, Britain, United States}
+\end{semilogyaxis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: war:cpi-1920
+
+The chart shows two answers to the same problem. Britain, Sweden and the United States brought prices down, by raising interest rates and balancing budgets. The fall was fast, and it came with a slump: between 1920 and 1921 unemployment went from 2.0 to 11.3 per cent of the
+labour force in Britain, from 2.2 to 8.3 in Sweden and from 5.2 to 11.7 in the United States. The American slump was as short as it was sharp: by 1923 the figure was 2.4 per cent. The British one never quite ended. The second answer, that of France, was
+to let prices go on rising; in Germany they rose without limit. The choice was about who should bear the cost of the war. Falling prices raise the real weight of a debt and favour the lender; rising prices lighten it. % ledger: war:unemp-jst
+
+\subsection*{Who owed what to whom}
+
+\begin{definition}[War debt]\label{def:war:inflation-recovery-1920s:wardebt}
+The \emph{war debts}\index{war debt} between the Allies were the loans that one Allied government had made to another during the war and just after it, to pay for arms, food and coal.
+\end{definition}
+
+The United States had lent its allies more than 10 thousand million dollars. Britain had borrowed there and had itself lent to France, Italy and Russia; France owed money to both. Washington held that these were business loans, to be repaid whatever Germany did. The French and the
+British held that they had paid in lives for a common victory, and that they could repay only what Germany paid them. \omterm{def:war:peace-settlements-league:reparations}{Reparations} and \omterm{def:war:inflation-recovery-1920s:wardebt}{war debts} were thus two halves of one account for those who owed, and two separate matters for the main creditor. % ledger: war:wardebts-us
+
+\section{Hyperinflation in Germany}
+
+\subsection*{From inflation to hyperinflation}
+
+The German state came out of the war with a large debt, pensions to pay to the wounded and to widows, soldiers to bring home, and a new republican government that armed movements of both left and right tried to overthrow. In the financial year 1920 its deficit was 6.1 thousand million gold marks, about 65 per cent of its
+spending. It covered the gap by selling short-term bills to the Reichsbank, which paid with new notes. Between January 1919 and July 1921 the notes and coin in circulation grew from 35 to 87 thousand million marks. % ledger: war:deficit-treaty, war:money-count, war:money-1921
+
+\begin{definition}[Hyperinflation]\label{def:war:inflation-recovery-1920s:hyperinflation}
+\emph{Hyperinflation}\index{hyperinflation} is inflation so fast that people give up holding money. Economists usually follow Phillip Cagan's rule of 1956: it begins in the month when prices rise by at least 50 per cent. At that rate a price is multiplied by about 130 in a year.
+\end{definition}
+
+The fall of the mark went by jumps. A first came in the summer of 1919, after the treaty was signed. Then for more than a year, from the spring of 1920, the mark moved without a trend, between 39 and 77 to the dollar: many Germans and foreigners believed that it would recover, and foreigners bought marks. The second jump followed the ultimatum of May 1921,
+when the Allies fixed the total of \omterm{def:war:peace-settlements-league:reparations}{reparations} and threatened to occupy the Ruhr. The first thousand million gold marks were paid by 31 August; more than half of it was foreign money which the government bought, for paper marks, or took from the Reichsbank. The dollar went from 62 marks in May to 263 in November. % ledger: war:cash-1921, war:dollar-1921, war:dollar-marks
+
+The third jump was the last. In June 1922 a committee of bankers under the American J. P. Morgan reported that nobody would lend to Germany unless \omterm{def:war:peace-settlements-league:reparations}{reparations} were reduced, and France refused to reduce them. In the same month the foreign minister, Walther Rathenau, who had argued for paying as much as Germany could, was shot dead in Berlin by members of a nationalist secret society. Hope of a recovery of the mark vanished. Germans who had savings bought dollars, shares or goods, anything but marks. Wholesale prices quadrupled between June and September. % ledger: war:morgan-1922, war:whole-1922, war:rathenau, war:mark-flight
+
+\begin{omchart}{Germany, 1920--1923, by month: the dollar, wholesale prices, and money in circulation, each as a multiple of its level in 1913. Each step of the grid multiplies by \num{100}.}{Statistisches Reichsamt, \work{Zahlen zur Geldentwertung in Deutschland 1914 bis 1923} (1925)}
+\begin{tikzpicture}
+\begin{semilogyaxis}[omtime, log basis y=10, xmin=1920, xmax=1924.05, ymin=1, ymax=10000000000000, ytick={1,100,10000,1000000,100000000,10000000000,1000000000000}, yticklabels={1,$10^{2}$,$10^{4}$,$10^{6}$,$10^{8}$,$10^{10}$,$10^{12}$}, xtick={1920,1921,1922,1923,1924}, height=0.46\linewidth, legend pos=north west, legend cell align=left]
+\addplot[omThm, thick] table[x=t, y=dollar] {figdata/world-wars/09-inflation-recovery-1920s/out/monthly.csv};
+\addplot[omDef, thick, dashed] table[x=t, y=wholesale] {figdata/world-wars/09-inflation-recovery-1920s/out/monthly.csv};
+\addplot[omMeth, thick] table[x=t, y=money] {figdata/world-wars/09-inflation-recovery-1920s/out/monthly.csv};
+\legend{price of the dollar, wholesale prices, money in circulation}
+\end{semilogyaxis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: war:dollar-1920, war:dollar-1921, war:dollar-1922, war:dollar-1923, war:whole-1920, war:whole-1921, war:whole-1922, war:whole-1923, war:money-1920, war:money-1921, war:money-1922, war:money-1923
+
+\subsection*{The Ruhr}
+
+At the end of 1922 Germany was behind in its deliveries of timber and coal. On 11 January 1923 the French government of Raymond Poincaré, with Belgium and against the advice of Britain, sent troops into the Ruhr, the district that produced most of Germany's coal and steel, to take payment on the spot. About \num{60000} soldiers took part.
+The German government answered with a refusal to work. % ledger: war:ruhr
+
+\begin{definition}[Passive resistance]\label{def:war:inflation-recovery-1920s:passive}
+\emph{Passive resistance}\index{passive resistance} is the refusal to obey or to work for an authority, without the use of arms. In the Ruhr in 1923 miners, railwaymen and officials carried it out on their government's orders, and on its pay.
+\end{definition}
+
+The French ran the railways with their own men and expelled between \num{120000} and \num{150000} people from the occupied lands. German nationalists and communists carried out sabotage and bomb attacks against the occupiers. The French sentenced saboteurs to death, and one of them, the National Socialist Albert Leo Schlageter, became a martyr for many Germans. Berlin had to pay the wages of the strikers and the losses of their employers just as it lost the Ruhr's taxes and coal, and it paid with notes. By
+September, wrote a British journalist, four of the 89 blast furnaces of the Ruhr were working. On 26 September a new chancellor, Gustav Stresemann, called the resistance off. % ledger: war:ruhr, war:ruhr-sabotage, war:ruhr-end
+
+\subsection*{Living with it}
+
+By October 1923 thirty paper mills worked for the Reichsbank, and a hundred private printers helped its own works. Employers paid an advance on Tuesday and the rest on Friday, later three times a week or every day; the money was spent at once, because by evening it would buy less. Restaurants, shops
+and landlords changed prices between morning and night, and towns and firms issued notes of their own. A miner's wage illustrates the race. A hewer in the Ruhr earned 40.50 marks a week in 1913. In July 1923 he earned \num{1118664} marks, which bought what 19 marks had bought; in August 34 million, which bought what 32 had. The average hides
+the difference between a good week and a bad one. % ledger: war:printing, war:wage-days, war:wage-miner
+
+\omrecon{images/book7/ai/war-inflation-recovery-1920s-pay-day.jpg}{0.6\linewidth}{Pay day at a German factory gate, late summer 1923. Wages were paid in bundles, several times a week, and spent the same day.}
+
+\omphoto{images/book7/war-inflation-recovery-1920s-berlin-bank.jpg}{0.55\linewidth}{Banknotes stacked to the ceiling in a Berlin bank, 1923. A clerk checks the bundles against a list.}{Bain News Service, Library of Congress; Wikimedia Commons, public domain.}
+
+There were gains as well as losses, and they did not follow the line between rich and poor. Whoever owed marks was freed. A farmer who had borrowed on his land before the war could repay with the price of a few eggs, and the state's own debt, 58.5 thousand million gold marks at the end of the war, vanished. Whoever was owed marks was ruined: holders of war loans and savings
+books, widows and retired people living on interest, charities, universities. Income from interest and dividends fell from 12.5 per cent of the national income in 1913 to 2.0 per cent in 1925. Foreigners who had bought marks in hope lost at least 15 thousand million gold marks, more than Germany had transferred in cash. % ledger: war:debt-wiped, war:capital-share, war:foreign-loss, war:reparations-paid
+
+Wage earners had work: until the autumn of 1922 there was almost no unemployment in Germany, at a time when a tenth of the British labour force was idle. In 1923 that ended too. Farmers would not sell for paper, factories closed, and the
+number of supported unemployed outside the occupied area went from \num{249000} on 1 September to \num{1265000} on 15 November. Output per person, which had climbed back to within 9 per cent of the level of 1913, dropped by 17 per cent in a year. % ledger: war:unemp-1923, war:unemp-jst, war:gdppc-1920s
+
+\begin{debate}[Reparations or the budget?]
+\textbf{The budget.} The economist Costantino Bresciani-Turroni, who worked in Berlin for the Reparation Commission, held that the state and the Reichsbank had caused the inflation. The government spent far more than it raised, and the Bank gave it, and private firms, whatever notes they asked for. Of the deficits of 1920--1923, 18.7 thousand
+million gold marks, expenses under the treaty made up 6.5, about a third; a deficit of a good 10 thousand million existed before the treaty was signed. When the printing for the treasury stopped, in November 1923, the inflation stopped, though \omterm{def:war:peace-settlements-league:reparations}{reparations} were still owed.
+
+\textbf{\omterm{def:war:peace-settlements-league:reparations}{Reparations} and the exchange.} The German statistical office blamed the balance of payments, and historians such as Carl-Ludwig Holtfrerich have given a modern version of the case. Each jump of the dollar came after a political shock about \omterm{def:war:peace-settlements-league:reparations}{reparations}, and before the jump in prices and in money. A falling mark made imports dearer and taxes, paid months later, worth less; so the
+deficit was as much an effect as a cause. Holtfrerich adds that no government of the time could have raised taxes for the victors, or accepted mass unemployment, and survived.
+
+\textbf{What would decide it?} The order of events favours the second view for 1921 and 1922: the dollar moved first. The size of the deficit in 1919 and 1920, and the way the inflation was ended, favour the first. Both sides accept that from 1922 the two fed one another, and that the notes were printed by a German bank.
+\end{debate}
+% ledger: war:deficit-treaty, war:deficit-before, war:morgan-1922
+
+\section{Stopping it}
+
+\subsection*{The rentenmark}
+
+On 15 October 1923 a decree founded a new bank, the Rentenbank. Its notes, the \emph{rentenmarks}, were backed on paper by a charge on all the land and industry of Germany. Nobody could have claimed a field for a banknote; what mattered was that there was a limit to the issue. From 16 November the Reichsbank stopped
+lending to the government. On 20 November the price of a dollar was fixed at 4.2 million million paper marks, and one rentenmark was made equal to a million million of them: twelve noughts disappeared, and a dollar cost 4.20 marks, as before the war. Prices stopped rising within weeks. % ledger: war:rentenmark
+
+The budget was balanced by hard means. The state dismissed officials, and new taxes were reckoned in gold. The debt to the Reichsbank, 197 million million million paper marks, was repaid with 197 million rentenmarks. In 1924 Hjalmar Schacht, the new head of the Reichsbank, cut off credit to firms for a time, and
+a gold-backed \emph{reichsmark} followed. A law of July 1925 gave some of the losers a part of their money back: old mortgages were to be repaid at 25 per cent of their gold value. % ledger: war:debt-wiped, war:revaluation
+
+\omphoto{images/book7/war-inflation-recovery-1920s-hundred-billion-note.jpg}{0.72\linewidth}{A note for a hundred million million marks (in German \emph{hundert Billionen}), dated 15~February 1924 and worth 100 rentenmarks. This one is a specimen: \emph{Muster} is printed across it in red, and its number is all noughts. The head is taken from a portrait by Albrecht Dürer.}{Reichsbank; Wikimedia Commons, public domain.}
+% ledger: war:photos-9-13, war:rentenmark
+
+Germany was not alone. The countries that came out of the Habsburg and Russian empires had new borders, few taxes and many mouths to feed, and most of them printed money. The table shows how five of them stopped.
+
+\begin{center}\small
+\begin{tabular}{@{}p{2.6cm}p{2.5cm}p{9.2cm}@{}}
+\toprule
+Country & Prices steady & Means\\
+\midrule
+Czechoslovakia & no \omterm{def:war:inflation-recovery-1920s:hyperinflation}{hyperinflation} & Taxes on property and on income under the finance minister Alois Rašín, who was murdered in 1923.\\
+Austria & end of 1922 & A loan of 650 million gold crowns arranged by the League of Nations for the chancellor, Ignaz Seipel. A commissioner of the League controlled spending; the plan was to cut \num{100000} public posts, about a third.\\
+Germany & November 1923 & A new note with a fixed limit, a balanced budget, then the Dawes loan.\\
+Poland & 1924, again 1926 & Special powers for the prime minister, Władysław Grabski: a tax on property, a new bank and currency, no foreign loan. The złoty slid again in 1925.\\
+Hungary & June 1924 & A loan and a commissioner of the League, as in Austria.\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: war:austria-loan, war:poland-czech, war:hungary-1924, war:rentenmark
+
+The methods differ, but one thing is common to all: the state stopped paying its bills with new notes. The cost showed at once, in dismissed officials, higher taxes, and work lost when easy credit ended; Austria and Hungary also accepted a foreign controller.
+
+\subsection*{The Dawes Plan and the circle of payments}
+
+\begin{definition}[Transfer problem]\label{def:war:inflation-recovery-1920s:transfer}
+The \emph{transfer problem}\index{transfer problem} is the difficulty of paying a large sum to another country. The state must first raise it at home, in taxes; it must then turn it into foreign money, which the country can earn only by selling abroad more than it buys, or borrow.
+\end{definition}
+
+The occupation of the Ruhr had shown that force brought in little. In 1924 a committee under the American banker Charles Dawes proposed payments that began low and rose with Germany's recovery, a foreign agent in Berlin to see that transfers did not upset the currency, and a loan of 200 million dollars from foreign banks.
+French and Belgian troops left the Ruhr in 1925. The Young Plan of 1929 asked for payments that came to 121 thousand million gold marks in all, spread over 58 years. % ledger: war:dawes
+
+From 1924 to 1930 Germany transferred 10.1 thousand million reichsmarks in \omterm{def:war:peace-settlements-league:reparations}{reparations}. Over the same years its current account was in deficit by 20.0 thousand million: it bought far more abroad than it sold, and foreign lenders, Americans first, covered the difference. In effect the instalments were paid with borrowed money, and as much again was left for Germany's own uses. A circle had formed. American investors lent to Germany; Germany paid France, Belgium and Britain; France and Britain paid their \omterm{def:war:inflation-recovery-1920s:wardebt}{war debts} to the United States. It turned as long as Americans went on lending. % ledger: war:repar-1924, war:repar-1925, war:repar-1926, war:repar-1927, war:repar-1928, war:repar-1929, war:repar-1930
+
+\begin{omfigure}
+\begin{tikzpicture}[bx/.style={draw=black!60, rounded corners=2pt, align=center, font=\small, inner sep=5pt, minimum width=3.4cm}, ar/.style={-{Stealth[length=2.6mm]}, line width=1pt}]
+\node[bx, fill=omDef!12] (us) at (0,2.6) {United States};
+\node[bx, fill=omThm!12] (de) at (-4.4,0) {Germany};
+\node[bx, fill=omMeth!12] (al) at (4.4,0) {Britain, France,\\Belgium, Italy};
+\draw[ar, omDef] (us.west) to[bend right=18] node[above left, font=\small, align=center] {loans} (de.north);
+\draw[ar, omThm] (de.east) -- node[below, font=\small] {reparations} (al.west);
+\draw[ar, omMeth] (al.north) to[bend right=18] node[above right, font=\small] {war debts} (us.east);
+\end{tikzpicture}
+
+\smallskip{\small The circle of payments, 1924--1929.}
+\end{omfigure}
+
+\begin{omchart}{Germany: reparations transferred, and deficit of the current account (what the country borrowed abroad, net), million reichsmarks a year. Below zero, in 1931 and 1932, Germany sold more than it bought.}{Ritschl (2012), table 2.2}
+\begin{tikzpicture}
+\begin{axis}[omtime, ybar, bar width=7pt, xmin=1923.4, xmax=1932.6, ymin=-900, ymax=5600, xtick={1924,1926,1928,1930,1932}, ytick={0,1000,2000,3000,4000,5000}, height=0.4\linewidth, area style, axis on top=false, legend pos=north east, legend cell align=left]
+\addplot[fill=omThm!40, draw=omThm] table[x=year, y=reparations] {figdata/world-wars/09-inflation-recovery-1920s/out/reparations.csv};
+\addplot[fill=omDef!35, draw=omDef] table[x=year, y=borrowed] {figdata/world-wars/09-inflation-recovery-1920s/out/reparations.csv};
+\legend{reparations, borrowed abroad}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: war:repar-1931, war:repar-1932
+
+\section{Back to gold}
+
+\begin{definition}[Parity]\label{def:war:inflation-recovery-1920s:parity}
+The \emph{parity}\index{parity} of a currency on the gold standard is its value in gold as fixed by law; two currencies with gold parities have a fixed rate between them. Before 1914 a pound was worth 4.86 dollars.
+\end{definition}
+
+Bankers and ministers of all parties looked on fixed exchange rates as the condition of trade, and on gold as a guard against governments that printed. But prices had risen faster than the stock of gold. A conference at Genoa in 1922 recommended a way to economise it. % ledger: war:genoa
+
+\begin{definition}[Gold exchange standard]\label{def:war:inflation-recovery-1920s:exchange}
+Under a \emph{gold exchange standard}\index{gold exchange standard} a central bank keeps part of its reserves not in gold but in the money of a country that pays in gold, such as pounds or dollars deposited in London or New York.
+\end{definition}
+
+The system saved gold, and made it fragile: a doubt about the pound could now bring the central banks of other countries to London to ask for gold.
+
+Each country also had to choose its \omterm{def:war:inflation-recovery-1920s:parity}{parity}. Britain chose the old one. On 28 April 1925 Winston Churchill, the Chancellor of the Exchequer, told the House of Commons that the Bank of England would again sell gold for export, in bars of 400 ounces and at the price of 1914. Gold coins did not return. Australia, New Zealand and
+the Netherlands moved with London; South Africa gave notice for July. The old \omterm{def:war:inflation-recovery-1920s:parity}{parity} was a promise kept to those who had lent to Britain, and a claim to the rank of the leading money market. It also meant that British goods became dearer abroad, by about a tenth, unless wages and prices fell. They fell little. Coal exporters asked their men for lower pay; the miners refused, and in May 1926 a
+general strike in their support lasted nine days (\cref{ch:war:how-countries-responded}). % ledger: war:gold-1925, war:gold-keynes
+
+France chose the opposite. The franc had fallen since 1919, and in July 1926 it was in free fall, when Poincaré returned to power at the head of a broad coalition, raised taxes and cut spending. Money that had left the country came back. He held the franc steady from December and fixed it by law in June 1928, at a fifth of its weight in gold of 1914. Those who had lent to the French state in 1914--1918 thus lost four fifths
+of their money for good. French goods were cheap, and gold flowed in: France's share of the world's monetary gold rose from 7 per cent in 1927 to 27 per cent in 1932. % ledger: war:franc, war:france-gold
+
+\begin{debate}[Was the pound too high in 1925?]
+On the facts there is wide agreement. John Maynard Keynes wrote in 1925 that sterling was about 10 per cent too dear. Lionel Robbins judged in 1934 that the \omterm{def:war:inflation-recovery-1920s:parity}{parity} ``was almost certainly too high'', and the League of Nations' experts said the same. They differ on what followed. For Keynes the error was to choose a
+rate that could be kept only by forcing wages down, one industry at a time. For Robbins the \omterm{def:war:inflation-recovery-1920s:parity}{parity} was a mistake, but costs could have adjusted if wages had not become rigid, through trade-union bargaining and unemployment pay. The figures set a limit to both arguments: unemployment was already 7.2 per cent of the labour force in 1924,
+before the return to gold, and 7.3 in 1929. Coal, cotton and ships had lost markets during the war that no exchange rate would have given back.
+\end{debate}
+% ledger: war:gold-keynes, war:gold-robbins, war:gold-golddel, war:unemp-jst
+
+\section{The American boom}
+
+The United States came out of the war as the world's largest lender. From the end of 1921 its output grew almost every year, with steady prices and little unemployment: 3.2 per cent of the labour force in 1929. The engine was a group of new goods, cars, electric appliances and radio sets, made on assembly lines and often sold on credit (\cref{ch:war:cars-radio-electric-homes}). The cars registered in the
+country went from 8.1 million in 1920 to 23.1 million in 1929, about one for every five inhabitants, and with them went roads, petrol, glass, rubber and steel. Not everyone gained. Farmers who had borrowed to buy land at the high prices of the war had to repay when wheat and cotton were cheap, and many country banks failed with them. % ledger: war:unemp-jst, war:cars-us
+
+Americans also lent abroad. The United States, Britain and France together exported capital at a rate of 1.5 to 2 thousand million dollars in each of the years 1927 and 1928. Much of it went to Germany; some went to countries that sold raw materials. In Latin America lenders liked to see a sound currency first. Edwin Kemmerer, a professor at Princeton, travelled from capital to
+capital with a small team and the same advice: a balanced budget, a central bank with limited powers, the gold standard. Colombia founded such a bank in 1923, Chile in 1925, Ecuador in 1927, Bolivia in 1928 and Peru in 1931, and loans from New York and London usually followed. % ledger: war:capexports, war:kemmerer
+
+\begin{example}
+Fixed exchange rates tied decisions together. In 1924 and again in 1927 the Federal Reserve, the American central bank, kept interest rates low, partly to help the Bank of England: if money earned less in New York, gold would stay in London. Looking back after the crash, a member of its own board, Adolph Miller, told the Senate that the operation of 1927 was ``the greatest and boldest operation ever undertaken by the Federal Reserve System'', and one of its most costly errors, because the cheap money had also reached the stock exchange. From 1928 the Federal Reserve raised rates to check speculation, and American lending abroad dried up.
+\end{example}
+% ledger: war:fed-1927, war:gold-robbins, war:foreign-issues
+
+Share prices rose with profits, then faster. The Dow Jones index went from 63 in August 1921 to 381 in September 1929. Many people bought on credit, and typically paid only 10 per cent of the price themselves. Whether that was a justified bet on new industries or a bubble was disputed at the time, and is still. What followed is the subject of \cref{ch:war:great-depression}. % ledger: war:dow, war:margin
+
+\begin{beforeafter}
+\textbf{Before.} In 1913 the main currencies had been fixed in gold for a generation, prices moved by a few per cent a year, and London was the centre of lending. \textbf{After.} In 1928 most currencies were fixed in gold again, but at parities chosen one by one, on reserves partly held in other currencies, with New York as the lender and with large debts running between
+governments. German savers had lost their savings once, and remembered it. GDP per person in 1929 was above its level of 1913 in Germany (by 11 per cent), Britain (7), France (35) and the United States (18). The next two chapters show how quickly this order came apart.
+\end{beforeafter}
+% ledger: war:gdppc-1920s
+
+\section{How do we know?}
+
+Money leaves good records. The Reichsbank published its note issue every week, and the statistical office collected prices in the towns, in 1923 every week, because wages were tied to its index. In 1925 the office gathered the whole in one special issue, from which the chart and the bread prices of this chapter come. The figures have weak points all the same. An index of the cost of living leaves out
+what cannot be had. A monthly average means little when prices double in three days: the average wholesale price of November 1923 is 725.7 thousand million times that of 1913, but no one paid that average. Real wages for 1923 depend on the hour at which the pay was spent. % ledger: war:whole-1923, war:bread-berlin, war:wage-miner
+
+Private letters and diaries show what the indices do not. A woman wrote from Berlin in February 1923 that a litre of milk cost 560 marks, and that in her house, ``where many old ladies live on small pensions'', someone died almost every week of exhaustion, ``starved to death''. One letter is not a statistic; it points to the people whom the wage tables leave out. % ledger: war:ghdi-letter
+
+\begin{source}{Keynes on debauching the currency}{John Maynard Keynes, \work{The Economic Consequences of the Peace} (London, 1919), ch.~VI.}
+% rights: public domain (published 1919, author died 1946)
+``Lenin is said to have declared that the best way to destroy the Capitalist System was to debauch the currency. By a continuing process of inflation, governments can confiscate, secretly and unobserved, an important part of the wealth of their citizens. By this method they not only confiscate, but they confiscate \emph{arbitrarily}; and, while the process impoverishes many, it actually enriches some. \dots
+
+Lenin was certainly right. There is no subtler, no surer means of overturning the existing basis of society than to debauch the currency. The process engages all the hidden forces of economic law on the side of destruction, and does it in a manner which not one man in a million is able to diagnose.''
+\end{source}
+% ledger: war:keynes-lenin
+
+The passage is often quoted as a saying of Lenin. Did he say it? Keynes gives no reference, only ``is said to have declared''. The economic historian Frank Fetter looked for the sentence in Lenin's published writings, did not find it, and guessed that Keynes had picked up a story at the peace conference in Paris. In 2009 Michael White and Kurt Schuler showed where it came from: London and New York newspapers had printed, in April 1919, a report of an interview with Lenin.
+They also found that Lenin answered Keynes in a speech, which is in his collected works. So there is a trace, but it is a newspaper's report of Lenin's words, never reprinted after 1919, and not a text of his own. That Fetter found nothing did not prove that there was nothing; he had looked only where Lenin's own texts were kept. As evidence on what a well-informed British economist feared in 1919, four years before the German collapse, the passage is first-hand. % ledger: war:keynes-lenin, war:lenin-trace
+
+\begin{measure}[Paid by whom, and how much?]
+How much did Germany pay by 1924? The Reparation Commission credited it with 8.1 thousand million gold marks; the German government counted 51.7. The first left out what it did not regard as reparation, or valued it low; the second put a high price on lost ships, state property in ceded lands and the work of prisoners. In cash, 2.6 thousand million had been transferred. A sentence that gives one of these figures without saying which has already
+taken a side.
+\end{measure}
+% ledger: war:reparations-paid
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:war:inflation-recovery-1920s:dates}
+Put in order and date: the occupation of the Ruhr; the Dawes Plan; Britain's return to gold; the rentenmark; the franc fixed by law; the ultimatum on \omterm{def:war:peace-settlements-league:reparations}{reparations}.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:war:inflation-recovery-1920s:gainers}
+For each person, say whether the inflation of 1914--1923 made them richer or poorer, and why: a widow living on interest from war loans; a farmer with a mortgage of 1910; a French investor who bought marks in 1920; the German state as a borrower.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:war:inflation-recovery-1920s:circle}
+Using the diagram of the circle of payments, explain in three sentences what happens to France and Britain if American lending to Germany stops.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:war:inflation-recovery-1920s:threshold}
+The rule for \omterm{def:war:inflation-recovery-1920s:hyperinflation}{hyperinflation} is a rise of prices by at least 50 per cent in a month.
+\begin{enumerate}
+\item Prices rise by 50 per cent a month. By how much are they multiplied after three months? After six?
+\item Wholesale prices stood at 192 in August 1922, 287 in September and 566 in October (1913 $=$ 1). By what percentage did they rise in each of the last two months? Does each month meet Cagan's rule?
+\item Why does the rule use a month, and not a year?
+\end{enumerate}
+\end{exercise}
+% ledger: war:whole-1922, war:cagan
+
+\begin{exercise}[$\star\star$]\label{exo:war:inflation-recovery-1920s:real}
+Between January and July 1923 money in circulation in Germany went from 329 to \num{7231} times its level of 1913, and wholesale prices from \num{2785} to \num{74787} times.
+\begin{enumerate}
+\item By what factor was each multiplied in these six months?
+\item Divide money by prices for each of the two months. What does the result measure, and how did it change?
+\item German officials said that there was a shortage of notes, not too many. Explain how both this and a flood of notes can be observed at once.
+\end{enumerate}
+\end{exercise}
+% ledger: war:money-1923, war:whole-1923
+
+\begin{exercise}[$\star\star$]\label{exo:war:inflation-recovery-1920s:parities}
+Compare the choices of \omterm{def:war:inflation-recovery-1920s:parity}{parity} of Britain (1925) and France (1926--1928): the rate chosen, who gained and who lost at home, and the effect on trade and gold.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:war:inflation-recovery-1920s:debate}
+``\omterm{def:war:peace-settlements-league:reparations}{Reparations} caused the German \omterm{def:war:inflation-recovery-1920s:hyperinflation}{hyperinflation}.'' Discuss, using at least four figures of the chapter. Say which evidence would make you change your answer.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:war:inflation-recovery-1920s:slump}
+Between 1920 and 1923 American consumer prices fell from 202 to 173 (1913 $=$ 100), unemployment rose from 5.2 to 11.7 per cent and came back to 2.4 per cent. Between 1920 and 1924 British prices fell from 257 to 189, and unemployment went from 2.0 to 11.3 per cent and came back only to 7.2.
+\begin{enumerate}
+\item Compute the fall of prices in each country.
+\item Give two reasons, from the chapter, why the British recovery may have been weaker.
+\item A writer concludes that ``falling prices do no harm if one waits''. A second concludes that ``falling prices always ruin a country''. What do the two cases allow one to say?
+\end{enumerate}
+\end{exercise}
+% ledger: war:cpi-1920, war:unemp-jst
+
+\section*{Weekend problem}
+
+\begin{problem}[What is a mark, what is a pound worth?]\label{pb:war:inflation-recovery-1920s:worth}
+Five documents on the value of money between 1923 and 1932.
+
+\begin{center}\small
+\textbf{Document 1.} Retail prices in Berlin on fixed days, in marks per kilogram.\\[4pt]
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Day & Rye bread & Butter\\
+\midrule
+1913--1914 (average) & 0.28 & 2.70\\
+3 January 1923 & 163 & \num{3600}\\
+6 June 1923 & \num{1316} & \num{26000}\\
+6 August 1923 & \num{8421} & \num{600000}\\
+3 September 1923 & \num{273684} & \num{14000000}\\
+1 October 1923 & \num{9474000} & \num{240000000}\\
+5 November 1923 & \num{78000000000} & \num{420000000000}\\
+3 December 1923 & \num{467000000000} & \num{5600000000000}\\
+\bottomrule
+\end{tabular}\\[4pt]
+{\footnotesize Statistisches Reichsamt, \work{Zahlen zur Geldentwertung in Deutschland 1914 bis 1923} (1925), p.~35.}
+\end{center}
+% ledger: war:prices-berlin-1923
+
+\begin{enumerate}
+\item By what factor did the price of bread rise between 3 September and 1 October 1923? And that of butter?
+\item How many kilograms of bread did a kilogram of butter buy in 1913--1914, on 6 August 1923, on 5 November 1923 and on 3 December 1923? What does the variation show about prices in a \omterm{def:war:inflation-recovery-1920s:hyperinflation}{hyperinflation}?
+\item From 20 November 1923 a million million paper marks made one new mark. Express the bread price of 3 December in new marks and compare it with 1913--1914. Were things back to normal?
+\end{enumerate}
+
+\begin{center}\small
+\textbf{Document 2.} Weekly wage of a hewer in the coal mines of the Ruhr.\\[4pt]
+\begin{tabular}{@{}lrr@{}}
+\toprule
+ & Marks paid & Value in marks of 1913\\
+\midrule
+1913 & 40.50 & 40.50\\
+January 1923 & \num{28176} & 19.32\\
+June 1923 & \num{309438} & 28.68\\
+July 1923 & \num{1118664} & 19.26\\
+August 1923 & \num{34200000} & 31.80\\
+October 1923 & \num{441000000000} & 32.88\\
+\bottomrule
+\end{tabular}\\[4pt]
+{\footnotesize The same publication, p.~40. The second column divides the wage by the index of the cost of living.}
+\end{center}
+% ledger: war:wage-miner
+
+\begin{enumerate}[resume]
+\item What share of his wage of 1913 did the hewer have in July 1923? In August?
+\item The wage of a printer was 31.65 marks in 1913 and worth 11.30 marks of 1913 in October 1923. Who had done better, and what may explain it? (Think of what a government at odds with France needed in the Ruhr.)
+\item Give two reasons to doubt the second column for the months after July 1923.
+\end{enumerate}
+% ledger: war:wage-printer
+
+\begin{source}{Document 3. The return to gold}{Winston Churchill, Chancellor of the Exchequer, House of Commons, 28 April 1925 (Hansard, vol.~183, cols 52--56, extracts).}
+% rights: Open Parliament Licence
+``A return to an effective gold standard has long been the settled and declared policy of this country. Every Expert Conference since the War---Brussels, Genoa---every expert Committee in this country, has urged the principle of a return to the gold standard. No responsible authority has advocated any other policy. \dots\ We thus resume our international position as a gold standard country from
+the moment of the declaration that I have made to the Committee. That is an important event, but I hasten to add a qualification. Returning to the international gold standard does not mean that we are going to issue gold coinage. \dots\ We have accumulated a gold reserve of £\num{153000000}. That is the amount considered necessary by the Cunliffe Committee, and that gold reserve we shall use without
+hesitation, if necessary with the Bank Rate, in order to defend and sustain our new position.''
+\end{source}
+% ledger: war:gold-1925
+
+\begin{enumerate}[resume]
+\item On what kind of argument does Churchill rest the decision? What does he not mention, among the matters discussed in the chapter?
+\item The ``Bank Rate'' was the interest rate of the Bank of England. How does a higher rate defend the pound, and who pays for the defence?
+\end{enumerate}
+
+\begin{source}{Document 4. The case against}{John Maynard Keynes, ``The Economic Consequences of Mr.\ Churchill'' (1925), in \work{Essays in Persuasion} (London, 1931).}
+% rights: public domain (author died 1946)
+``Thus the policy of improving the exchange by 10 per cent involves a reduction of 10 per cent in the sterling receipts of our export industries. \dots\ Thus Mr.\ Churchill's policy of improving the exchange by 10 per cent was, sooner or later, a policy of reducing every one's wages by 2s.\ in the £. He who wills the end wills the means. \dots
+
+Why should coal miners suffer a lower standard of life than other classes of labour? \dots\ On grounds of social justice, no case can be made out for reducing the wages of the miners. They are the victims of the economic Juggernaut.''
+\end{source}
+% ledger: war:gold-keynes
+
+\begin{enumerate}[resume]
+\item A ton of British coal sells for 20 shillings. How many dollars does the buyer pay at 4.40 dollars to the pound, and at 4.86? (A pound has 20 shillings.) By what percentage has the price in dollars risen?
+\item Two shillings in the pound: check that this is the 10 per cent of which Keynes speaks. If the general level of British prices had also fallen by 10 per cent, would the miners have been poorer?
+\item Separate in Document 4 what is reasoning from what is an appeal to feeling. Could a supporter of the \omterm{def:war:inflation-recovery-1920s:parity}{parity} accept the first and refuse the second?
+\end{enumerate}
+
+\begin{source}{Document 5. Looking back}{League of Nations, \work{Report of the Gold Delegation of the Financial Committee} (Geneva, 1932), §37.}
+% rights: short quotation (League of Nations report, two sentences)
+``Great Britain had returned to gold \omterm{def:war:inflation-recovery-1920s:parity}{parity} under conditions which necessitated a fall in domestic price-levels. In fact, however, certain groups of prices and wages in Great Britain proved to be particularly rigid, so that, as commodity prices slowly declined in world markets, the export trade fell off and unemployment increased.''
+\end{source}
+% ledger: war:gold-golddel
+
+\begin{enumerate}[resume]
+\item Compare Documents 4 and 5: on what do they agree? What word in Document 5 leaves open where the remedy lies?
+\item Unemployment was 7.2 per cent of the British labour force in 1924 and 7.3 per cent in 1929. Does this confirm Document 5, contradict it, or neither?
+\item Which of the five documents were written to persuade, and which to record? Does that make the second kind neutral?
+\item Essay plan: ``In the 1920s every way of settling the cost of the war was a way of choosing who paid.'' Give a plan in three parts, with two facts from the chapter or the documents for each, and one limit to the statement.
+\end{enumerate}
+\end{problem}
+% ledger: war:unemp-jst

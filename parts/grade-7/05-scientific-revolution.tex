@@ -1,0 +1,262 @@
+% Book 1C, main region EU, main theme T.
+% Outline: Copernicus, Galileo, Newton; experiments and instruments
+\chapter{The Scientific Revolution}\label{ch:g7:scientific-revolution}
+
+Go outside in the morning and look at the Sun. It stands low in the east. In the evening it stands in the west. The ground under your feet has not moved at all. You would swear that the Sun goes round the Earth, and for thousands of years nearly everybody did. Then some people said that the Earth is a ball that spins and flies round the Sun, and that we feel nothing of it.
+How could they find out? And why did others not believe them? This chapter follows the question for a hundred and fifty years.
+
+\begin{recall}
+Greek astronomers knew that the Earth is round. Ptolemy, who lived in Egypt in the second century, put it at rest in the middle of the world. Scholars in Baghdad and other Muslim cities corrected his numbers (\cref{ch:g5:islam-caliphates}). Printing brought the same books and pictures to many towns (\cref{ch:g6:printing-renaissance-reformation}).
+\end{recall}
+
+\begin{timebars}{1470}{1730}{50}{Lives of six people who measured the sky or the body.}
+  \timebar[omProp]{1473}{1543}{Nicolaus Copernicus}
+  \timebar[omProp]{1546}{1601}{Tycho Brahe}
+  \timebar[omDef]{1564}{1642}{Galileo Galilei}
+  \timebar[omDef]{1571}{1630}{Johannes Kepler}
+  \timebar[omMeth]{1578}{1657}{William Harvey}
+  \timebar[omThm]{1643}{1727}{Isaac Newton}
+\end{timebars}
+% ledger: emo:sci-lives, emo:med-harvey
+
+\section{What everybody could see}
+
+The stars turn round us every night, all together. Seven lights do not keep their place among them: the Sun, the Moon, and five \emph{planets}, from a Greek word for wanderers. The planet Mars drifts to the east for months. Then it stops, goes back for about ten weeks, stops again and goes on. Why?
+% ledger: emo:sci-retro
+
+Ptolemy let Mars run on a small circle, and the middle of this small circle run on a large one round the Earth. With such circles one could work out where Mars would be next year. The answer was not far wrong. A theory that gives good answers for fourteen hundred years is not a silly one.
+
+It also had good reasons on its side. If the Earth moves, why is there no wind that never stops? And why do the stars never seem to shift, as trees seem to shift when you ride past them?
+% ledger: emo:sci-parallax
+
+\section{Copernicus moves the Earth}
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\footnotesize, scale=0.92]
+  \begin{scope}
+    \node at (0,2.75) {\textbf{Ptolemy}};
+    \foreach \r in {0.55,1.1,1.65,2.2} {\draw[black!45] (0,0) circle (\r);}
+    \fill[omDef] (0,0) circle (0.14); \node[below=2pt] at (0,0) {Earth};
+    \fill[black!45] (110:0.55) circle (0.08); \node[anchor=south east, inner sep=1pt] at (110:0.6) {Moon};
+    \fill[black!70] (200:1.1) circle (0.08); \node[anchor=north east, inner sep=1pt] at (200:1.1) {Venus};
+    \fill[omProp] (30:1.65) circle (0.16); \node[anchor=west] at (30:1.8) {Sun};
+    \fill[omThm] (-50:2.2) circle (0.09); \node[anchor=north west, inner sep=1pt] at (-50:2.25) {Mars};
+  \end{scope}
+  \begin{scope}[xshift=7cm]
+    \node at (0,2.75) {\textbf{Copernicus}};
+    \foreach \r in {0.7,1.35,2.2} {\draw[black!45] (0,0) circle (\r);}
+    \fill[omProp] (0,0) circle (0.18); \node[below=3pt] at (0,0) {Sun};
+    \fill[black!70] (200:0.7) circle (0.08); \node[anchor=east, inner sep=2pt] at (200:0.75) {Venus};
+    \fill[omDef] (40:1.35) circle (0.11); \draw[black!45] (40:1.35) circle (0.3); \fill[black!45] ($(40:1.35)+(100:0.3)$) circle (0.06);
+    \node[anchor=west, align=left, inner sep=1pt] at ($(40:1.35)+(0.36,0.05)$) {Earth\\ and Moon};
+    \fill[omThm] (-50:2.2) circle (0.09); \node[anchor=north west, inner sep=1pt] at (-50:2.25) {Mars};
+  \end{scope}
+\end{tikzpicture}\par\smallskip
+{\small Two pictures of the world, simplified. Not to scale. The small extra circles and the other planets are left out.\par}
+\end{omfigure}
+
+Nicolaus Copernicus worked for the Church at Frombork, on the Baltic coast. He saw that Mars does not really turn back. The Earth goes round the Sun faster than Mars and overtakes it. As we pass, Mars seems to fall behind, like a slow cart beside a road.
+% ledger: emo:sci-cop, emo:sci-retro
+
+\begin{definition}[Orbit]\label{def:g7:scientific-revolution:orbit}
+The \emph{orbit}\index{orbit} of a planet is the path on which it goes round the Sun. The orbit of the Moon goes round the Earth.
+\end{definition}
+
+He hesitated for nearly thirty years. He was afraid of being laughed at. A cardinal and a bishop urged him to print his book, and a young professor from \omterm{def:g6:printing-renaissance-reformation:reformation}{Protestant} Wittenberg took it to a printer in Nuremberg. It came out in 1543, the year in which Copernicus died. In Wittenberg his system was taught as a way to calculate, but only one scholar there believed that the Earth really moves. The new system was about as complicated as the old one, and Copernicus had no proof.
+% ledger: emo:sci-cop, emo:sci-friends, emo:sci-wittenberg
+
+\section{Tycho measures, Kepler calculates}
+
+Tycho Brahe, a Danish nobleman, thought that people should stop arguing and measure. The king gave him an island. There he and his helpers measured the sky on every clear night for twenty years. They had no telescope, only huge instruments and patient eyes. Their mistakes were smaller than one sixtieth of a degree. That is the size of a small coin seen from sixty metres.
+% ledger: emo:sci-tycho, emo:sci-angle
+
+Tycho looked for the shift of the stars and did not find it. So he kept the Earth at rest. His last assistant, Johannes Kepler, believed Copernicus. For years he tried to fit a circle to Tycho's numbers for Mars. The best circle missed by eight sixtieths of a degree, a quarter of the width of the full Moon. Another man would have been content. Kepler trusted Tycho's eyes and threw the circle away.
+Planets, he found, move on a slightly flattened circle, an \emph{ellipse}. In 1619 he found one more rule, which links the distance of a planet with the length of its year.
+% ledger: emo:sci-tycho, emo:sci-kepler, emo:sci-angle
+
+\omphoto{images/book5/emo-science-quadrant.jpg}{0.4\linewidth}{Tycho's great quadrant, a brass arc fixed to a wall. One man looks at a star, one reads the clock, one writes. The large figure behind them is a painting on the wall. Engraving of 1598.}{Tycho Brahe, \emph{Astronomiae instauratae mechanica}; Wikimedia Commons, public domain.}
+
+\begin{omchart}{How far a planet is from the Sun, and how many of our years it needs for one round. The distances are Kepler's, with the Earth at 1. The curve is his rule.}{Newton, \emph{The System of the World}; \emph{Encyclopaedia Britannica} (1911); our chart}
+\begin{tikzpicture}\begin{axis}[omrecord, width=0.7\linewidth, height=0.4\linewidth, xmin=0, xmax=10.9, ymin=0, ymax=33, xtick={0,2,4,6,8,10}, ytick={0,10,20,30}, xlabel={distance from the Sun (Earth = 1)}, ylabel={years for one round}]
+  \addplot[draw=omProp, thick, mark=none] table[x=dist, y=period] {figdata/grade-7/05-scientific-revolution/out/law.csv};
+  \addplot[only marks, mark=*, mark size=2pt, omDef] table[x=dist, y=period] {figdata/grade-7/05-scientific-revolution/out/planets.csv};
+  \node[anchor=north west, font=\footnotesize] at (axis cs:9.55,29) {Saturn};
+  \node[anchor=north west, font=\footnotesize] at (axis cs:5.25,11.6) {Jupiter};
+  \node[anchor=south, font=\footnotesize] at (axis cs:1.35,2.2) {Earth, Mars};
+\end{axis}\end{tikzpicture}
+\end{omchart}
+% ledger: emo:sci-orbits, emo:sci-kepler
+
+\section{Galileo's telescope}
+
+About 1608 spectacle makers in the Netherlands put two lenses into a tube, and far things looked near. Galileo Galilei, a professor at Padua in Italy, heard of it. He built better tubes and pointed them at the sky. The Moon was not a smooth ball: it had mountains. Four small moons went round Jupiter. So the Earth was not the centre of everything.
+% ledger: emo:sci-gal1610, g7:lippershey
+
+\omrecon{images/book1/ai/g7-scientific-revolution-lenses.jpg}{0.66\linewidth}{A spectacle maker's workshop in the Netherlands, about 1608. Two lenses held one behind the other make a far tower look near.}
+
+\omphoto{images/book1/g7-scientific-revolution-moon.jpg}{0.36\linewidth}{The Moon as Galileo drew it for his book of 1610. The edge between light and dark is rough, because mountains catch the first sunlight.}{Wikimedia Commons, public domain.}
+
+He also let balls roll down a sloping board and measured the time. In twice the time a ball goes four times as far. In three times the time it goes nine times as far. He had found a rule for falling things, and anyone with a board, a ball and a clock could try it again.
+% ledger: emo:sci-fall
+
+Galileo also had an answer to the old question about the wind. On a ship that sails smoothly, he wrote, a stone dropped from the mast falls at its foot, because it keeps the motion of the ship. In the same way we keep the motion of the Earth, and so does the air.
+% ledger: g7:galileo-ship
+
+\begin{definition}[Experiment]\label{def:g7:scientific-revolution:experiment}
+An \emph{experiment}\index{experiment} is a test that is set up on purpose to answer one question. Other people must be able to repeat it.
+\end{definition}
+
+\section{The trial of 1633}
+
+The astronomers of the Jesuits in Rome looked through their own telescopes, agreed with what Galileo had seen, and gave a banquet for him. The quarrel began when he said that the Earth really moves. The Bible seems to say that the Sun moves. The Bible, answered Galileo, does not teach astronomy.
+% ledger: emo:sci-1611, emo:sci-1616
+
+In 1616 a commission of the Church decided against the moving Earth. The book of Copernicus was withdrawn until some lines had been changed. Cardinal Bellarmine told Galileo to give the opinion up. He had also written why. If there were a real proof, he said, the Church would have to read those passages of the Bible again. He had not seen one. Galileo offered a proof from the tides of the sea. It was wrong.
+% ledger: emo:sci-1616, g7:bellarmine
+
+In 1632 Galileo printed a new book, with the permission of the Church's own censors. Two friends defend the moving Earth, and a third man, rather slow of mind, says no. The third man used an argument of the pope himself. The pope had once admired Galileo. Now he was angry. Before the judges Galileo swore that he had not held the opinion since 1616. They did not believe him. They found that he had disobeyed the order of 1616 and had held a doctrine ``contrary to the Scriptures''. On 22~June 1633, almost seventy years old, he had to kneel and give up his opinion.
+He was threatened but not tortured. He spent the rest of his life under house arrest near Florence, and wrote his best book there.
+% ledger: emo:sci-urban, emo:sci-1633, emo:sci-fall
+
+\omterm{def:g6:printing-renaissance-reformation:reformation}{Protestants} had doubts as well: Martin Luther seems to have spoken against the moving Earth. The Catholic Church kept the book of Copernicus on its list of forbidden books until 1835.
+% ledger: emo:sci-wittenberg, emo:sci-1616
+
+\section{Newton: one rule for the stone and the Moon}
+
+Why does a stone fall down, while the Moon does not? Isaac Newton, a professor at Cambridge in England, gave a surprising answer in 1687. The Moon does fall. It also flies forward, so it falls past the Earth again and again.
+% ledger: emo:sci-newton
+
+\begin{definition}[Gravitation]\label{def:g7:scientific-revolution:gravitation}
+\emph{Gravitation}\index{gravitation} is the pull between any two things. The more matter they hold, the stronger it is. It pulls a stone to the ground, keeps the Moon near the Earth and keeps the planets near the Sun. At twice the distance it is four times weaker.
+\end{definition}
+
+From this one rule, and three laws of motion, Newton worked out Kepler's ellipses, the tides and the fall of a stone. The same laws hold on the Earth and in the sky. He could not say what \omterm{def:g7:scientific-revolution:gravitation}{gravitation} \emph{is}, and he wrote so. Like Kepler before him, he held that the order of the sky was the work of God.
+% ledger: emo:sci-newton, emo:sci-hyp, emo:sci-keplergod
+
+\omphoto{images/book5/emo-science-principia.jpg}{0.5\linewidth}{Newton's own copy of his book of 1687. He wrote corrections in it for the second edition.}{Wren Library, Trinity College, Cambridge; Wikimedia Commons, CC0.}
+
+His friend Edmond Halley tested the rule on comets, which people feared as signs of misfortune. Three comets of the past, he said, were one and the same, and it would come back in 1758. Both men were dead by then. On 25~December 1758 it was seen. In France Émilie du Châtelet had put Newton's book into French and explained its mathematics. She finished the work shortly before her death in 1749.
+% ledger: emo:sci-halley, emo:sci-chatelet, emo:sci-lives
+
+The shift of the stars was still missing. It was found in 1838. The stars are so far away that the shift is twelve thousand times smaller than one degree. Now it was clear why Tycho had missed it.
+% ledger: emo:sci-parallax
+
+\section{Bodies, lenses and societies}
+
+The new habit of measuring did not stop at the sky. The English doctor William Harvey asked how much blood the heart pushes out. Even with a small amount at each beat, he found, it is more in half an hour than the whole body holds. The food that we eat could never make so much. So the same blood must go round and round. He printed this in 1628.
+% ledger: emo:med-harvey, emo:med-harveysum
+
+\begin{ommap}{Where they worked.}{Natural Earth}
+  \input{figdata/grade-7/05-scientific-revolution/out/europe.tex}
+  \place{19.68}{54.36}{below}{Copernicus: Frombork}
+  \place{12.70}{55.91}{above}{Tycho: island of Hven}
+  \place{14.42}{50.09}{right}{Kepler: Prague}
+  \place{11.88}{45.41}{left}{Galileo: Padua}
+  \place{11.25}{43.77}{right}{Florence}
+  \place{12.48}{41.90}{right}{Rome}
+  \place{0.12}{52.21}{above}{Newton: Cambridge}
+  \place{-0.12}{51.5}{below}{London}
+  \place{4.36}{52.01}{above right}{Leeuwenhoek: Delft}
+  \place{2.34}{48.84}{below}{Paris}
+\end{ommap}
+% ledger: emo:sci-cop, emo:sci-tycho, emo:sci-kepler, emo:sci-gal1610, emo:sci-newton, emo:med-leeuw
+
+In the Dutch town of Delft a seller of cloth, Antoni van Leeuwenhoek, looked at a drop of rainwater through a tiny lens in 1676. It was full of living things. He had not been to a university. In London learned men repeated the test, saw the little animals too, and made him a member of their society.
+% ledger: emo:med-leeuw
+
+This society, the Royal Society of London, had first met in 1660. Its motto means ``take nobody's word for it''. The king of France paid for an academy of his own in 1666. They printed letters from many countries, so that a discovery in one town could be tested in another. In Beijing too, claims were tested. Ferdinand Verbiest, a Jesuit from Flanders, found mistakes in the official calendar. The court had both sides tested with the instruments of the observatory. Verbiest was right, and in 1669 he was put in charge of it.
+% ledger: emo:sci-academies, emo:sci-beijing
+
+\section{How do we know?}
+
+\begin{source}{Four nights in January}{Galileo Galilei, \emph{The Sidereal Messenger} (Venice, March 1610); translated by E.~S. Carlos, 1880}
+% rights: public domain (translation of 1880)
+``I noticed [\dots] that three little stars, small but very bright, were near the planet [Jupiter]; and although I believed them to belong to the number of the fixed stars, yet they made me somewhat wonder, because they seemed to be arranged exactly in a straight line. [\dots] When on January 8th [\dots] I turned again to look at the same part of the heavens, I found a very different state of things, for there were three little stars all west of Jupiter. [\dots] I therefore waited for the next night with the most intense longing, but I was disappointed of my hope, for the sky was covered with clouds.''
+\end{source}
+% ledger: emo:sci-gal1610
+
+Galileo gives the date of each night. He tells us what he believed first, and that it was wrong. He even tells us about the clouds. A reader with a good telescope could go out and check him, and many did. This is what makes the text strong. Still, he wrote it in a hurry, because he wanted to be the first. And it proves only that moons go round Jupiter. It does not prove that the Earth moves.
+% ledger: emo:sci-gal1610, emo:sci-1611
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:g7:scientific-revolution:who}
+Match each person with what they did. People: Copernicus, Tycho, Kepler, Galileo, Newton. Deeds: measured the sky for twenty years; explained the falling stone and the Moon by one rule; put the Sun in the middle; saw the moons of Jupiter; found that planets move on ellipses.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g7:scientific-revolution:map}
+Look at the map and the time bars. (a)~Which of the towns lies on the Baltic Sea? (b)~Which two astronomers were alive at the same time and worked in Italy and in Prague? (c)~Was Newton born before Galileo died?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g7:scientific-revolution:sees}
+Explain in two sentences why we do not feel that the Earth moves, or give a case from daily life in which you move and do not feel it.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g7:scientific-revolution:mars}
+Why does Mars seem to go backwards for some weeks? Use the example of two runners, or two carts, on a round track.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g7:scientific-revolution:fall}
+A ball rolls down a sloping board and covers 10~cm in the first second, counted from the start. (a)~How far has it rolled after two seconds? After three? After four? (b)~How far does it roll during the fourth second alone? (c)~Why was a sloping board better for Galileo than a stone falling from a tower?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g7:scientific-revolution:kepler}
+Kepler's rule says: the time multiplied by itself equals the distance multiplied by itself twice, $T\times T=d\times d\times d$. (a)~A planet is 4~times as far from the Sun as the Earth. How many years does it need for one round? (b)~Jupiter is 5.2~times as far. Its round takes 11.86 years. Check the rule with a calculator. (c)~Read the chart: about how long does Saturn need?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g7:scientific-revolution:heart}
+Harvey's sum in modern units. Suppose that the heart pushes out 15~g of blood at each beat, and beats 1000~times in half an hour. (a)~How many kilograms is that in half an hour? (b)~A person has about 5~kg of blood. What follows? (c)~Harvey chose numbers that were too low on purpose. Why was that clever?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g7:scientific-revolution:doubts}
+It is the year 1600. Give three good reasons for \emph{not} believing Copernicus. Then say for each whether it was answered later, and by whom or when.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:g7:scientific-revolution:nobody}
+``Take nobody's word for it.'' (a)~Show with Leeuwenhoek's little animals what this means. (b)~You cannot test everything yourself. When may you trust what somebody else has found? Give two conditions.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:g7:scientific-revolution:shoulders}
+``Nobody makes a discovery alone.'' Write ten lines which show that his law needed the work of at least four other people. Name one of them who did not believe that the Earth moves.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Who may say how the heavens go?]\label{pb:g7:scientific-revolution:heavens}
+\textbf{Document~1. Copernicus to the pope, 1543.} ``The contempt which I had to fear because of the novelty and apparent absurdity of my view, nearly induced me to abandon utterly the work I had begun. [\dots] If perchance there shall be idle talkers, who, though they are ignorant of all mathematical sciences, nevertheless assume the right to pass judgment on these things, [\dots] I care not at all. [\dots] Mathematics are written for mathematicians.''
+
+{\small Dedication of \emph{On the Revolutions}; translation in C.~W. Eliot, \emph{Prefaces and Prologues}, 1910. \emph{Contempt}: being looked down on. \emph{Absurdity}: nonsense. \emph{Induced}: led.}
+% rights: public domain (published 1910)
+% ledger: emo:sci-cop
+
+\medskip\textbf{Document~2. Cardinal Bellarmine, 1615.} ``I say that if a real proof be found that the sun is fixed and does not revolve round the earth, but the earth round the sun, then it will be necessary, very carefully, to proceed to the explanation of the passages of Scripture which appear to be contrary, and we should rather say that we have misunderstood these than pronounce that to be false which is demonstrated.''
+
+{\small Letter to a priest who had defended Copernicus; translation in the \emph{Catholic Encyclopedia}, 1909. \emph{Scripture}: the Bible. \emph{Demonstrated}: proved.}
+% rights: public domain (1615; translation of 1909)
+% ledger: g7:bellarmine
+
+\medskip\textbf{Document~3. The sentence of 22~June 1633.} ``You, the said Galileo [\dots] have rendered yourself in the judgment of this Holy Office vehemently suspected of heresy, namely, of having believed and held the doctrine, which is false and contrary to the sacred and divine Scriptures, that the sun is the centre of the world and does not move from east to west, and that the earth moves.''
+
+{\small Translation in K. von Gebler, \emph{Galileo Galilei and the Roman Curia}, 1879. \emph{Holy Office}: the court of the Church. \emph{Vehemently}: strongly. \emph{Heresy}: a belief that the Church forbids.}
+% rights: public domain (translation of 1879)
+% ledger: emo:sci-1633
+
+\medskip\textbf{Document~4. What Galileo read aloud on the same day.} ``I, Galileo Galilei, [\dots] aged seventy years [\dots], kneeling before you, [\dots] with sincere heart and unfeigned faith I abjure, curse, and detest the aforesaid errors and heresies.''
+
+{\small Same book. \emph{Unfeigned}: honest. \emph{Abjure}: give up under oath. \emph{Aforesaid}: named before.}
+% rights: public domain (translation of 1879)
+% ledger: emo:sci-1633
+
+\begin{enumerate}
+  \item Put the four documents on a line of time. How many years lie between the first and the last?
+  \item What was Copernicus afraid of? Whom does he allow to judge his book?
+  \item Under what condition would Bellarmine read the Bible in a new way?
+  \item Had Galileo such a proof? Use the chapter.
+  \item What does the court in document~3 call false? Does it name a mistake in Galileo's measurements?
+  \item Compare documents~2 and~3. Do the cardinal and the court ask for the same thing?
+  \item Which words in document~4 were surely not chosen by Galileo? How can you tell?
+  \item Does document~4 prove that Galileo had changed his mind? What did he do in the years after it?
+  \item We know today that the Earth moves. Does this make Bellarmine's question a bad one?
+  \item Write eight lines: how can people settle a question about nature on which they disagree? Use one example from the documents and one from the rest of the chapter.
+\end{enumerate}
+\end{problem}

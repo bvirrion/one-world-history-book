@@ -1,0 +1,8 @@
+country,low,high,ledger
+Soviet Union,26.6,26.6,war:eu-dead-su
+China,12.8,20,war:cn-total
+Poland,5.6,6.028,war:eu-dead-pl-ipn
+Java (hunger),1.9,1.9,war:hu-java
+Bengal (hunger),1.5,3,war:hu-be-dead
+Vietnam (hunger),1,2,war:end-vn-range
+Yugoslavia,1.014,1.706,war:end-yu-range

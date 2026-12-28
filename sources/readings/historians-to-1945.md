@@ -1,0 +1,13 @@
+# Readings for Book 9 ch. 25, How historians have worked, to 1945
+
+Read as texts (public domain): Thucydides 1.20-22 and 6.53-59; Sima Qian, Shiji 13 and 130, letter to Ren An (Chinese); Ibn Khaldun, Prolegomena I 14-19 and 346-349 (French of de Slane); Kalhana, with Stein's introduction; Yan Ruoqu, argument 87 and the list of the 128 (Chinese); the imperial catalogue on Yan and on Mao Qiling, his opponent; Gibbon ch. 16 with the notes of Guizot and Milman; Ranke, preface of 1824 (page images) and the appendix on Sarpi and Pallavicini; Tocqueville, Old Regime (preface, II 3 and 6, the file of Ivry); Marx, Eighteenth Brumaire VII; Macaulay, chapters 1, 3 and 5 with the note of 1857; Paget 1861; Acton's letters to Creighton; Beard 1913 (pp. 149-151, 324-325, preface); Naito 1922 (Japanese); Bloch 1924 (pp. 97-103, 377-378 and the last chapter).
+
+Known only through others: Butterfield 1931 and Namier 1929 (quotations in the open Cambridge article on The Whig Interpretation); Margadant 1979 (review by J. Merriman, article of 1974 by Margadant himself opened); Brown, McDonald and McGuire on Beard (Graber 2014, White 2012); Sainte-Beuve, Lefebvre and Furet on Tocqueville (Nanni Soares 2019); Droysen and Varnhagen on Ranke (Eskildsen 2008); Le Goff on Bloch (Llinares Garcia 2019); Nohara and the Tokyo group on Naito (Zhang Guangda); Irwin on Ibn Khaldun (one review). F. Barlow's article of 1980 on the royal touch, which dates the regular rite later than Bloch, could not be opened and is not used.
+
+**Order.** Tocqueville, Acton, Butterfield and Namier were read before Marx and Beard.
+
+**Slant check.** Tocqueville and Marx get the same form, nearly the same length, and each a critic with evidence. The Whig habit is shown in a liberal, then the test is offered for Marx too. Public causes are told for each modern historian: Gibbon (member of Parliament), Ranke (paid by the Prussian state), Tocqueville (minister), Marx (Communist League), Macaulay (Whig cabinet), Beard (reformers of the law), Naito (journalist), Bloch (Resistance), Acton and Creighton (their Churches).
+
+**Left out.** Voltaire, Hume, Michelet, Mommsen, Burckhardt, Weber (ch. 23), Spengler and Toynbee, Turner: the chapter would have become a list.
+
+**After the fresh reading (24 December).** Answers now printed with the objections: Tocqueville's note on other districts, Gibbon's note 182, Beard's ``Far from it'', Bloch's three steps, Macaulay's arguments on Bird, the sum and the spelling. The politics of critics is given where a source was opened (Sainte-Beuve, Lefebvre, Furet, Droysen, Namier, McDonald, Naito); for Margadant, Brown and McGuire none was found, and the chapter says so.

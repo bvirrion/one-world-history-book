@@ -1,0 +1,7 @@
+source,rate,ledger
+coal,25,cwd:en-rates
+oil,18,cwd:en-rates
+gas,3,cwd:en-rates
+hydropower,1.3,cwd:en-rates
+wind,0.04,cwd:en-rates
+nuclear,0.03,cwd:en-rates

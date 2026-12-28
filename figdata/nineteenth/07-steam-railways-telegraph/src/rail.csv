@@ -1,0 +1,6 @@
+country,unit,y1840,y1860,y1880,y1900,ledger
+us,mile,2816,30600,87801,198964,nin:rail-us
+gb,km,2390,14603,25060,30079,nin:rail-gb-km
+de,km,469,11089,33838,51678,nin:rail-de-km
+fr,km,496,9167,23089,38109,nin:rail-fr-km
+ru,km,27,1626,22865,53234,nin:rail-ru-km

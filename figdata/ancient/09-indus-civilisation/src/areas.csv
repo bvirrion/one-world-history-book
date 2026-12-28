@@ -1,0 +1,15 @@
+city,start,end,hectares,ledger
+harappa,-2800,-2600,32,anc:indus-areas
+harappa,-2600,-2200,100,anc:indus-areas
+harappa,-2200,-1900,150,anc:indus-areas
+harappa,-1900,-1800,100,anc:indus-areas
+harappa,-1800,-1500,8,anc:indus-areas
+mohenjodaro,-2600,-2250,75,anc:indus-areas
+mohenjodaro,-2250,-1900,200,anc:indus-areas
+mohenjodaro,-1900,-1700,100,anc:indus-areas
+mohenjodaro,-1700,-1300,20,anc:indus-areas
+dholavira,-2550,-2200,30,anc:indus-areas
+dholavira,-2200,-2000,80,anc:indus-areas
+dholavira,-2000,-1900,100,anc:indus-areas
+dholavira,-1900,-1800,70,anc:indus-areas
+dholavira,-1650,-1450,15,anc:indus-areas

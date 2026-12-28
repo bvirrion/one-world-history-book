@@ -1,0 +1,420 @@
+% Book 9C, chapter 20. Ledger: sources/ledger/book9C.md
+\chapter{Estimating deaths}\label{ch:crf:estimating-deaths}
+
+On 28~August 2003 the Truth Commission of Peru announced how many people had died in the country's internal war between 1980 and 2000: \num{69280}. It did not have \num{69280} names. Its own investigators had \num{18397}. All the lists in the country together, with double entries removed, came to \num{24692}. Nearly two in three of the dead in that total were on nobody's list. % ledger: crf:peru-est, crf:peru-reports
+
+Newspapers print such totals in a single line. Behind the line stands a calculation, and it can be opened like any other. This chapter takes famines, wars, camps and massacres under many governments and asks the same questions of each: who counted, what, by which steps, and how large may the error be? % no-ledger: outline
+
+\begin{recall}
+\emph{Excess mortality} is the number of deaths above those expected in normal times (Book~7). The \emph{death rate} is deaths a year for every 1000 people. In \cref{ch:crf:counting-populations} we met \omterm{def:crf:counting-populations:under}{under-registration}, the \omterm{def:crf:counting-populations:balance}{balancing equation}, and \omterm{def:crf:counting-populations:capture}{capture and recapture}: two separate lists of $a$ and $b$ names with $m$ in common point to about $a\times b/m$ people.
+\end{recall} % no-ledger: recall
+
+\begin{chronology}{The cases worked through in this chapter}
+  \event{1846--1851}{Famine in Ireland; the census of 1851 asks each household about its dead}
+  \event{1943--1944}{Famine in Bengal; a commission of inquiry reports in 1945}
+  \event{1948--1953}{Two counts of the people of North Korea, before and after the war}
+  \event{1958--1961}{Famine in China, seen through \omterm{def:crf:estimating-deaths:registered}{registered death} rates}
+  \event{1975--1979}{Cambodia under the Khmer Rouge; estimated by simulation in 2015}
+  \event{1980--2000}{Internal war in Peru; estimated from overlapping lists in 2003 and 2019}
+\end{chronology} % ledger: nin:irish-count, crf:ben-judge, cwd:kor-northpop, cwd:glf-rates, cwd:kr-heuv, crf:peru-est, crf:peru-2019
+
+\section{What is a victim?}\label{sec:crf:estimating-deaths:victim}
+
+Before counting, decide what counts. Take a family of five in a famine. The father is shot for stealing grain. A child dies of hunger, the grandmother of typhus. A baby who would have been born in a normal year is not born. The mother walks over the frontier with the last child and stays there. A later census finds six people fewer than expected. One was killed and two died, two live elsewhere, and one has never lived. % no-ledger: invented
+
+\begin{definition}[Registered death]\label{def:crf:estimating-deaths:registered}
+A \emph{registered death}\index{registered death} is a death written down at the time by an office, a camp, an army or a priest, or later proved for one person by witnesses or remains.
+\end{definition}
+
+\begin{definition}[Population loss]\label{def:crf:estimating-deaths:loss}
+The \emph{population loss}\index{population loss} caused by a disaster is the number of people expected without it minus the number found. It is made up of excess deaths, of emigrants, and of \emph{averted births}\index{averted births}: children who would have been born and were not.
+\end{definition}
+
+These numbers differ greatly for one and the same event. For the Mexican Revolution Robert McCaa finds a loss of 2.1~million people between 1910 and 1921. Two thirds of it, 1.4~million, are excess deaths, a quarter are \omterm{def:crf:estimating-deaths:loss}{averted births}, and less than a tenth emigrants. And of the excess deaths most came through hunger and disease, with war as the root. Somebody who writes that ``2.1~million were killed'' has turned three things into one. % ledger: nin:mx-deaths
+
+Killed or died? The two words separate what a hand did from what a situation did, and writers draw the line in different places. The American political scientist R.~J.~Rummel counted all intentional killing of unarmed people by governments. He included deaths in deadly camps and ``a famine or epidemic during which government authorities withhold aid, or knowingly act in a way to make it more deadly''. Others keep hunger in a column of its own. A total can be read only together with its definition. % ledger: crf:rum-def
+
+\section{Method one: lists}\label{sec:crf:estimating-deaths:lists}
+
+The plainest method is to collect names. A list gives a floor: at least so many. It allows us to look each case up, and it cannot be blown up by a formula. Its weakness is mostly on one side: names are missing. (The other error, one person under two spellings, can be found and struck out.)
+
+The registers of the Soviet camps and colonies record 1.7~million dead prisoners between 1930 and 1955. The camps also released sick prisoners when they were about to die, and these deaths are on no camp's books. With them a recent study reaches 2.5~million; the highest estimate in print is 6~million. In the British camps of the South African War \num{27927} white inmates were registered as dead. For the camps of black inmates we have \num{14154}, but most of the records were destroyed, and the true number may be \num{20000} or more. In both cases the clerk wrote correctly, and the list is too short. % ledger: cwd:fl-dead, nin:boer-camps
+
+\omterm{def:crf:archives-libraries:archive}{Archives} can also pull a number down. In 1948 the British government believed that more than ten million people were held in Soviet camps, a figure worked out from outside. The camps' own books, now open to historians, show 2.5~million in camps and colonies at the peak, in the early 1950s. Another 2.5~million lived as exiles in special settlements. Even with them the outsiders had reckoned twice as many as there were (Book~8). % ledger: cwd:fl-uk10, cwd:fl-gulagn, cwd:fl-settlers
+
+Some lists were kept by the killers. For the Terror of 1937--1938 the ministry that shot people also kept the register. A report of the Soviet ministry of the interior in 1953 counted \num{681692} people sentenced to death. Memorial, a Russian society, later added the sentences of other courts and reached \num{764590}. The first number is an exact count of papers. It still leaves out whoever died under arrest, and the gaps in the files (Book~7). % ledger: war:su-shotall
+
+\omphoto{images/book6/nin-farming-world-food-market-skibbereen.jpg}{0.34\linewidth}{A boy and a girl look for potatoes in a field near Skibbereen, 1847. Four years later the census asked those who were left how many of their household had died. Of families that had vanished nobody could speak.}{James Mahony, \emph{Illustrated London News}, 20~February 1847; Wikimedia Commons, public domain} % ledger: nin:irish-count
+
+\begin{measure}[What a list can miss]
+Ask of every list: did somebody have to report the death, and who was left to do it? In Ukraine in 1933 about a third of the famine's dead were registered. In Ireland the census of 1851 asked households for their dead of the past ten years. A family that had died out, or had sailed whole to America, did not answer. In China some families hid a death in order to keep the ration. % ledger: war:co-regist, nin:irish-count, cwd:glf-census
+\end{measure}
+
+\section{Method two: excess deaths}\label{sec:crf:estimating-deaths:excess}
+
+Where registers go on working, we do not need to know what each person died of. We compare the bad years with ordinary ones.
+
+\begin{definition}[Baseline]\label{def:crf:estimating-deaths:baseline}
+The \emph{baseline}\index{baseline} is the number of deaths, or the death rate, that would have been expected without the disaster. It is usually taken from the years just before.
+\end{definition}
+
+\begin{example}[China, 1958--1961]\label{ex:crf:estimating-deaths:china}
+The registers of the People's Republic give these death rates. The population was about 660~million (Book~8).
+
+\begin{center}\small
+\begin{tabular}{lrrrrr}
+\toprule
+deaths per 1000 people & 1957 & 1958 & 1959 & 1960 & 1961\\
+\midrule
+registered rate & 10.1 & 12.0 & 15.0 & 25.4 & 14.2\\
+less the \omterm{def:crf:estimating-deaths:baseline}{baseline} of 1957 & & 1.9 & 4.9 & 15.3 & 4.1\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: cwd:glf-rates, crf:ch-calc
+
+The excess adds up to 26.2 in 1000. Multiplied by 660~million it makes 17.3~million deaths. All of it comes from official figures of the state itself. We take one year only as the \omterm{def:crf:estimating-deaths:baseline}{baseline}, because the rate had been falling fast and an average of earlier years would be too high. If it would have gone on falling, the excess is larger. % ledger: crf:ch-calc, cwd:glf-rates
+
+Now open the assumption that is hidden in the table: every death was registered. Is that likely? A normal rate of 10 in 1000 is low: Bengal's registers had shown 21 in ordinary years before 1943. Suppose that only 80 deaths in 100 reached the books, in good years and bad. Then every rate has to be divided by 0.8, and the excess becomes 32.7 in 1000, or 21.6~million. Suppose next that in the famine, with clerks starving and families silent, the share fell to 60 in 100. The true rates of the four years then add up to $66.6/0.6=111.0$, four normal years to $4\times 10.1/0.8=50.5$, and the excess is 60.5 in 1000: 39.9~million. % ledger: crf:ch-calc, crf:ben-year
+\end{example}
+
+\begin{definition}[Sensitivity test]\label{def:crf:estimating-deaths:sensitivity}
+A \emph{sensitivity test}\index{sensitivity test} repeats a calculation with other defensible values of one assumption at a time, to see how far the result moves.
+\end{definition}
+
+\begin{omchart}{Excess deaths in China, 1958--1961, in millions, worked out from one and the same set of registered rates. Each line assumes a different share of deaths registered in a normal year; the horizontal axis gives the share registered during the famine.}{Our calculation from the registered rates; the shares are assumptions}
+\begin{tikzpicture}
+\begin{axis}[omrecord, xmin=52, xmax=103, x dir=reverse, ymin=0, ymax=60, width=0.9\linewidth, height=0.42\linewidth, ylabel={millions}, xlabel={deaths registered in the famine years, per 100}, xtick={100,90,80,70,60}, ytick={0,10,20,30,40,50,60}, legend style={at={(0.03,0.96)}, anchor=north west, font=\footnotesize, draw=none, fill=white}, legend cell align=left, unbounded coords=jump]
+\addplot[omThm, line width=1.1pt, mark=*, mark size=1.5pt] table[x=share, y=all] {figdata/craft/20-estimating-deaths/out/china.csv};
+\addplot[omProp, line width=1.1pt, dashed, mark=square*, mark size=1.5pt, mark options={solid}] table[x=share, y=ninety] {figdata/craft/20-estimating-deaths/out/china.csv};
+\addplot[black!60, line width=1.1pt, dotted, mark=triangle*, mark size=2pt, mark options={solid}] table[x=share, y=eighty] {figdata/craft/20-estimating-deaths/out/china.csv};
+\legend{all registered in a normal year, 90 in 100 in a normal year, 80 in 100 in a normal year}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: crf:ch-calc
+
+Look at the direction of each error. If deaths were missed in the famine, the result goes up. If they were already being missed before it, the \omterm{def:crf:estimating-deaths:baseline}{baseline} goes up too, and the result comes down a little. The first effect is the stronger, because it works on the larger number. This is one reason why published estimates run from 16.5 to 45~million. Vaclav Smil notes that work with the official rates gives 16.5 to 23~million and most demographic studies 23 to 30. Frank Dikötter, who worked in party \omterm{def:crf:archives-libraries:archive}{archives} of the provinces, holds that at least 45~million died; Chris Bramall doubts the source of that total. Registers never tell us the share they missed. Demographers look for it by setting the censuses of 1953, 1964 and 1982 against one another. % ledger: cwd:glf-smil, cwd:glf-range, cwd:glf-dikmethod, cwd:glf-bramall, cwd:glf-census
+
+\begin{method}[Excess deaths]\label{met:crf:estimating-deaths:excess}
+\begin{enumerate}[nosep]
+  \item Fix the place, the borders and the first and last month.
+  \item Choose the \omterm{def:crf:estimating-deaths:baseline}{baseline}: several ordinary years, not one, and month by month if you can.
+  \item Subtract. State whether \omterm{def:crf:estimating-deaths:loss}{averted births} are left out. (They must be.)
+  \item Ask how many deaths went unregistered, before and during. Correct both.
+  \item Repeat with other values. Print the lowest and the highest result with the assumption that makes each.
+  \item Look at the years after. If fewer people than usual die, some of the victims had been close to death.
+\end{enumerate}
+\end{method}
+
+\section{Method three: the balance of a population}\label{sec:crf:estimating-deaths:balance}
+
+If nobody \omterm{def:crf:estimating-deaths:registered}{registered deaths}, two counts of the living may be left, one before and one after. Then we use the \omterm{def:crf:counting-populations:balance}{balancing equation} and solve it for the deaths. For this we also need the births between the two counts and the deaths of ordinary years, or an assumption about both.
+
+\begin{example}[North Korea, 1948--1953]\label{ex:crf:estimating-deaths:korea}
+A Soviet report found in a Russian \omterm{def:crf:archives-libraries:archive}{archive} quotes the North's own statisticians. It gives neither births nor ordinary deaths. We assume that without a war the people would have grown by 1.5 in 100 a year. % ledger: cwd:kor-northpop, crf:kor-growth
+
+\begin{center}\small
+\begin{tabular}{lr}
+\toprule
+people counted in 1948 & \num{9368592}\\
+people counted in 1953 & \num{7425939}\\
+\midrule
+fewer & \num{1942653}\\
+fled to the South or missing, by the same report & \num{796000}\\
+\midrule
+net loss, without births and ordinary deaths & \num{1146653}\\
+growth expected in five years (our assumption) & \num{724000}\\
+\midrule
+\omterm{def:crf:estimating-deaths:loss}{population loss}, without those who fled & about \num{1870000}\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: cwd:kor-northpop, crf:kor-calc, crf:kor-growth
+
+The net loss of 1.15~million is not the number of the dead. Every child born in the five years and alive in 1953 hides a loss; every ordinary death adds to it. That is why the expected growth must be put back: $\num{9368592}\times(1.015^5-1)$. With 1 in 100 a year the last line becomes 1.6~million, with 2 in 100 it is 2.1. Published estimates of the North's losses run from 1 to 2.5~million. % ledger: cwd:kor-northpop, crf:kor-growth
+
+The last line holds soldiers, prisoners who did not come back, deaths from hunger and disease, killings by both sides, children who were not born, and errors. The Soviet report puts those killed in air raids at \num{282000}. The rest is a remainder, and no single cause may claim it. Even the line of those who fled is softer than it looks, since ``fled'' and ``missing'' were put together. % ledger: cwd:kor-northpop, crf:kor-growth
+
+The government published another figure for 1953: \num{8491000}. With it the North had lost only \num{877592} people, and after taking away those who fled, \num{81592}. One changed count at the end, and more than a million people disappear from the sum. % ledger: cwd:kor-northpop, crf:kor-calc
+\end{example}
+
+A small remainder between two large numbers inherits the errors of both. If the first count is wrong by three in 100, the result moves by \num{281000}. So the method is strong for a disaster that carried off a fifth of a people, and useless for one that carried off a hundredth. % ledger: crf:kor-calc
+
+The starting number is the usual weak point. For the Congo there was no reliable count before 1925. Travellers' guesses, estimates that ran from 14 to 30~million in 1911, and projections back from later censuses lead some authors to a fall by half, others to hardly any fall. For the Armenians of the Ottoman Empire the Patriarchate gave 2.1~million people and the Ottoman returns 1.1~million. Any reckoning of the dead as ``those before less those after'' starts with that gap of a million. % ledger: nin:congo-romaniuk, nin:congo-estimates1911, nin:congo-pop-high, nin:congo-pop-low, war:arm-before
+
+\section{Method four: overlapping lists}\label{sec:crf:estimating-deaths:lists-overlap}
+
+One list gives a floor. Two lists made by different people give more, because they show how much each has missed.
+
+\begin{example}[A valley with 1000 dead (invented)]\label{ex:crf:estimating-deaths:valley}
+In a war 500 people die in the towns of a valley and 500 in the hills. A church and a newspaper each make a list. In the towns each finds 60 victims in 100, in the hills, where nobody goes, 10 in 100. So each has $300+50=350$ names. By chance 180 town names and 5 hill names stand on both.
+
+Treat the valley as one: $350\times 350/185=662$. A third of the dead are missing from the answer. The two lists agree so well because both looked in the same places.
+
+Treat the towns and the hills apart: $300\times 300/180=500$ and $50\times 50/5=500$. Together 1000. The method works when it is applied to groups whose members all had a similar chance of being found. But look at the hills: had only 4 names matched, the answer would be 625; with 6 it is 417. The finer we cut, the more hangs on a handful of names. % ledger: crf:inv-valley
+\end{example}
+
+\begin{definition}[Multiple systems estimation]\label{def:crf:estimating-deaths:mse}
+\emph{Multiple systems estimation}\index{multiple systems estimation} extends \omterm{def:crf:counting-populations:capture}{capture and recapture} to three or more lists. From the pattern of names found on one, two or all lists it estimates how many are on none, and it can allow for lists that depend on one another.
+\end{definition}
+
+\begin{example}[Peru: from the lists to the total]\label{ex:crf:estimating-deaths:peru}
+Three collections were compared name by name: that of the Truth Commission, that of the ombudsman, and those of human rights organisations. Here the last two are put together. % ledger: crf:peru-table
+
+\begin{center}\small
+\begin{tabular}{lrrr}
+\toprule
+victims of & state agents & Shining Path & others, unknown\\
+\midrule
+on the commission's list & 6253 & 8955 & 3189\\
+on the other lists & 7676 & 475 & 747\\
+on both & 2365 & 187 & 51\\
+\midrule
+simple estimate, $a\times b/m$ & \num{20295} & \num{22747} & \num{46709}\\
+report of 2003 & \num{20458} & \num{31331} & \num{15967}\\
+study of 2019 & \num{22331} & \num{33736} & 2099\\
+\bottomrule
+\end{tabular}\par\nopagebreak\smallskip
+{\footnotesize In the report the groups were estimated separately from the total. They add up to \num{67756}, not to \num{69280}.}
+\end{center}
+% ledger: crf:peru-table, crf:peru-simple, crf:peru-est, crf:peru-2019
+
+For victims of the state our simple sum falls close to the statisticians' result. For the Shining Path, the Maoist party that began the war, it does not, and the reason is in the lists. The ombudsman and the organisations had been set up to follow abuses by the state. Of the Shining Path's known victims 95 in 100 stand on the commission's list alone; of the state's, 34. With so few names in common the estimate has to lean on the model. The report worked region by region, with all three lists. % ledger: crf:peru-only, crf:peru-method, cwd:lat-peru-war
+
+In the third column our sum gives \num{46709}, from 51 matches. No conclusion can stand on that. The report found \num{15967} with a wide margin. This column mixes two things: known killers of other kinds, and records that name no killer. The study of 2019, with seven lists, shares the second kind out among the parties to the war, by the pattern of the other cases. It is left with 2099 in this column, and the two others grow. % ledger: crf:peru-simple, crf:peru-est, crf:peru-2019
+\end{example}
+
+The report gave its total with a margin: between \num{61007} and \num{77552}, an interval that should hold the true number 95 times in 100, if the model is right. The study of 2019 offers two results. A cautious version gives \num{58234} (\num{56741} to \num{61289}), a looser one \num{65958} (\num{61462} to \num{75387}). The interval of the first does not reach the old total. A margin covers the play of chance inside a model. It does not cover the choice of the model. % ledger: crf:peru-est, crf:peru-2019
+
+Before 2003 the figures in use had run from \num{23000} to \num{35000}. The new method doubled or trebled them. It also turned the order round. Among the names known, the state had more victims, \num{11564} against \num{9243} of the Shining Path. In the estimate the Shining Path stands first, with about 46~per cent of the dead, and the state has 30. % ledger: crf:peru-earlier, crf:peru-est, crf:peru-table
+
+Both results are disputed. In 2019 Silvio Rendón worked through the data of 2003 again, estimating each side directly. He found about \num{48000} dead, with a larger share for the state than for the Shining Path, and wrote that the commission ``actually introduced further distortion''. The statisticians answered that his analyses suffered from ``severe statistical deficiencies''. That argument is about method, and it is carried on with the tables open. % ledger: crf:peru-rendon, crf:peru-rendon2
+
+\section{The same form for every case}\label{sec:crf:estimating-deaths:form}
+
+Books~6 to~8 print many such numbers. Below, some of them are put into one form. The order is that of date. The lines cannot be added up or set in order of size, since they do not count the same thing. % no-ledger: method
+
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.19\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.28\linewidth}>{\raggedright\arraybackslash}p{0.22\linewidth}@{}}
+\toprule
+Case & What was counted & Range and authors & Weakest number\\
+\midrule
+Ireland, 1846--1851 & excess deaths & 1 to 1.1 million (Mokyr, Ó~Gráda); others 0.8 to 1.5 & families that vanished\\\addlinespace
+India, 1876--1878 & excess over two ordinary years, British provinces only & 5.25 million (Famine Commission, 1880) & registers ``still very incomplete''\\\addlinespace
+Congo, 1880--1920 & fall of the population & hardly any (Gilley) to a half, about 10 million (Ndaywel, Hochschild) & people at the start\\\addlinespace
+Camps of the South African War, 1900--1902 & \omterm{def:crf:estimating-deaths:registered}{registered deaths} & \num{27927} white, at least \num{14154} black, perhaps \num{20000} & destroyed records\\\addlinespace
+Armenians, 1915--1916 & killed, or dead in the deportations & \num{664000} to 1.2 million; Turkish authors about \num{300000} & people before 1915\\\addlinespace
+Blockade of Germany, 1914--1918 & excess deaths of civilians & \num{763000} (Health Office, 1918), \num{424000} (later study) & what else killed in 1918\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: nin:irish-dead, nin:irish-count, nin:famine1876, nin:congo-pop-low, nin:congo-pop-high, nin:boer-camps, war:arm-dead, war:arm-turkish, war:arm-before, war:blockdead
+
+Only one line of this first table, that of the camps, counts deaths written down one by one. Nearly all the others are the result of a subtraction, and each depends on a number that somebody had to choose: a normal death rate, or a population for which there was no census. % no-ledger: reading of the table
+
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.19\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.28\linewidth}>{\raggedright\arraybackslash}p{0.22\linewidth}@{}}
+\toprule
+Case & What was counted & Range and authors & Weakest number\\
+\midrule
+Soviet famine, 1930--1933 & excess deaths, censuses corrected for missing deaths & 5.5 to 6.5 million (Davies and Wheatcroft), about 7 (Conquest), 7.2 to 10.8 (two Russian demographers) & deaths not registered, two in three in Ukraine\\\addlinespace
+Spain, 1936 and after & people killed behind the lines, not in battle & Republican zone \num{50000} to \num{56000}; Franco's side \num{80000} to \num{100000}, and \num{30000} to \num{50000} after the war & killings without a trial\\\addlinespace
+Soviet Terror, 1937--1938 & people shot after a sentence & \num{681692} (ministry, 1953) to \num{800000} (Werth) & deaths under arrest; gaps in the files\\\addlinespace
+The Holocaust, 1941--1945 & Jews murdered; transport lists and killers' reports, checked by the balance of each country & about six million; 5.1 (Hilberg) to 6.2 (Benz, highest) & flight and moved borders\\\addlinespace
+Java under Japanese occupation, 1944--1945 & excess deaths & about 1.9 million (van der Eng, 2024); older figure 4 million & deaths not registered, above all of infants\\\addlinespace
+Hiroshima, to the end of 1945 & dead of the bomb & \num{70000} (American, 1940s) to \num{140000} (1977) & people in the city that day\\\addlinespace
+China, 1958--1961 & excess deaths & 16.5 million (Smil, from registered rates) to at least 45 (Dikötter) & share registered\\\addlinespace
+Cambodia, 1975--1979 & excess deaths, by simulation & 1.2 to 2.8 million, middle 1.9 (Heuveline) & people in April 1975\\\addlinespace
+Ethiopia, 1983--1985 & famine deaths & over \num{400000} (Africa Watch) to one million (Library of Congress) & no stated basis for the million (Africa Watch)\\\addlinespace
+Peru, 1980--2000 & killed or disappeared, by lists & about \num{48000} (Rendón) to \num{69280} (Truth Commission) & victims found by one list only\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: war:co-total, war:co-regist, war:sp-kill-pay, war:sp-kill-cas, war:sp-kill-led, war:ho-total, war:end-bomb-hiro, war:end-bomb-why, cwd:glf-range, cwd:kr-heuv, cwd:afr-eth-fam84, crf:peru-est, crf:peru-2019, crf:peru-rendon2, war:su-shotall, war:hu-java
+
+Read down the last column. The governments have little in common, and neither have the causes. The weak numbers come back again and again: how many people there were at the start, and what share of the deaths reached a register. % no-ledger: reading of the table
+
+\section{Errors that go up, errors that go down}\label{sec:crf:estimating-deaths:errors}
+
+It is often assumed that the higher figure is the braver one and the lower the more careful. Neither holds. Each kind of error has its own direction. % no-ledger: argument
+
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.47\linewidth}>{\raggedright\arraybackslash}p{0.47\linewidth}@{}}
+\toprule
+Makes the number too high & Makes the number too low\\
+\midrule
+A boast. Hülegü wrote in 1262 that his army had killed two million soldiers at Baghdad. & The recorder is gone. In Ukraine in 1933 one death in three was registered.\\\addlinespace
+A broken register read as a graveyard. The ``36~million dead'' of An~Lushan's rebellion are people the Tang clerks no longer listed. & Records destroyed, as in the black camps of the South African War.\\\addlinespace
+A starting population set too high, as with Stanley's 28~million for the Congo. & A definition with a gap: prisoners sent home to die.\\\addlinespace
+The missing read as dead: in 1958, some 2.2~million ``unexplained cases'' among the expelled Germans. & A register of sentences only. Those who died under arrest in the Soviet Terror are not among the \num{681692}.\\\addlinespace
+An interest in many dead: the government of Bangladesh gives 3~million for 1971. & An interest in few dead: Pakistan's inquiry gave \num{26000} for the same war. The surveys lie between.\\\addlinespace
+The worst village taken for the whole province. & Whole families gone, so that nobody can report.\\\addlinespace
+The same person on two lists under two spellings. & A list with a mandate, which leaves out the other side's victims.\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: med:baghdad-dead, war:co-regist, med:lushan-deaths, nin:boer-camps, nin:congo-romaniuk, cwd:fl-dead, war:end-expel-58, cwd:sasia-1971-deaths, crf:peru-only, nin:irish-count, war:su-shotall
+
+A mass grave needs the same care. In Cambodia researchers had mapped \num{20492} burial pits by the end of 1999 and estimated \num{1112829} bodies in them. Critics remark that not everybody in such a pit had been executed; people who starved were buried there too. The pits count the dead of a place. They do not tell us, by themselves, how each one died. % ledger: cwd:kr-graves
+
+\begin{debate}[Do hunger and shooting belong in one total?]
+R.~J.~Rummel answered yes, on one condition. If a government knowingly withholds food, or keeps prisoners where they must die, the deaths are killings, as they are when a mother lets her baby starve. He applied the rule to every state, and so put into the same column Soviet camps and the largely British blockade of the Central Powers. But he did not always apply it in the same way. The Chinese famine of 1958--1962 he first kept apart. Later he moved it into his column, from zero to 38~million, and in the same step he added 50~million for the colonies. His total for China doubled, though no new dead had been found. Robert Conquest likewise called the famine of 1932--1933 in Ukraine a terror famine, waged on purpose. % ledger: crf:rum-def, crf:rum-change, war:co-conq
+
+R.~W.~Davies and Stephen Wheatcroft saw that famine as the unexpected result of wrong-headed policies. For them its dead form a class of their own. Nicolas Werth and Andrea Graziosi stand in between: unplanned until the summer of 1932, then made worse on purpose in Ukraine. Werth calls this genocide, Davies and Wheatcroft do not. % ledger: war:co-dw, war:co-graz
+
+No register can settle this. The number of excess deaths is a question for demography, the intention one for letters, orders and dates. A page that prints the two columns apart lets a reader of either opinion find the figures. % no-ledger: method
+\end{debate}
+
+\begin{method}[Writing down a number of deaths]\label{met:crf:estimating-deaths:write}
+\begin{enumerate}[nosep]
+  \item Say what is counted: \omterm{def:crf:estimating-deaths:registered}{registered deaths}, killings, excess deaths or \omterm{def:crf:estimating-deaths:loss}{population loss}.
+  \item Give place, borders and dates. Two totals for ``the famine'' may cover one year and three.
+  \item Give the range, with an author at each end, and the method of each.
+  \item Name the weakest number in the chain and the direction in which it pulls.
+  \item Round. A margin of a million and a figure exact to the last man do not go together.
+  \item Do not add numbers made by different methods, and do not take the middle of a range because it is the middle.
+  \item Use the same words, and ask the same questions, whoever ruled.
+\end{enumerate}
+\end{method}
+
+\section{How do we know?}\label{sec:crf:estimating-deaths:know}
+
+\begin{source}{A false air of accuracy}{Famine Inquiry Commission, \emph{Report on Bengal}, New Delhi, 1945, part~II, chapter~I, paragraph~16}
+% rights: report of a commission appointed by the Government of India, published 1945; Indian government work, out of copyright; short quotation
+The above analysis is based largely on the mortality figures of the Public Health Department as they stand. The quotation of recorded mortality figures, including digits down to the tens and hundreds, and the calculation of percentages to one place of decimals, tends to give a false air of accuracy. We must again emphasize that all the figures given are inaccurate and should not be regarded as indicating more than general trends in mortality.
+\end{source} % ledger: crf:ben-air
+
+The commissioners had just printed that \num{1873749} people died in Bengal in 1943. They copied the figure exactly, so that others could check it, and told their readers not to believe its last five digits. Both acts belong to the craft. You will work on their pages in the weekend problem. % ledger: crf:ben-year, crf:ben-air
+
+Who makes these numbers? The state that ruled, and has something to hide or to show. Its enemies. Survivors, who know one place well. Commissions with a mandate and a closing date. Demographers, who often come decades later, when the \omterm{def:crf:archives-libraries:archive}{archives} open. An interest does not make a figure false. The ministries of Peru had given \num{22854} dead, and the lists now show more; the British government had put ten million people in Soviet camps, and the \omterm{def:crf:archives-libraries:archive}{archives} show fewer. In each case it was the working that settled the matter. % ledger: crf:peru-earlier, crf:peru-reports, cwd:fl-uk10, cwd:fl-gulagn
+
+What about the middle of a range? Rummel liked to give three figures, a low, a high and a ``mid-value''. For killings by the Khmer Rouge inside Cambodia he proposed \num{600000} to 3~million, with 2~million in the middle, near the average of several ways of reckoning. Patrick Heuveline in 2015 let a computer work the balance through \num{10000} times, each time with other possible values for births, normal deaths and migration. His results crowd around 1.9~million excess deaths; 95 in 100 lie between 1.20 and 2.76. The two numbers are near one another, but they do not count the same thing. Of Heuveline's 1.9~million some 1.1~million (0.7 to 1.5) died by violence. Rummel comes to 2~million killed because his definition takes in most of the hunger. In Heuveline's work the middle value has a meaning: it is where most of the possible stories end. % ledger: crf:rum-kh, cwd:kr-heuv
+
+For Hiroshima it has none, says the historian Alex Wellerstein. The low figure of \num{70000} and the high one of \num{140000} rest on two different beliefs about how many people were in the city. One of them is nearer the truth, and \num{105000} corresponds to nobody's evidence. Before you average two numbers, ask whether they are two shots at one target, or two targets. % ledger: war:end-bomb-hiro, war:end-bomb-why
+
+\begin{evidence}[What we know, and what we do not]
+Registers, censuses and lists of names allow a range for most disasters of the last two centuries, seldom narrower than a tenth and often as wide as two to one. For earlier ones, and for places without a census, the honest entry may be a sentence in place of a number. What is almost never known is the share of each cause. New \omterm{def:crf:archives-libraries:archive}{archives} and new lists still move these totals, up and down. % no-ledger: summary
+\end{evidence}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:crf:estimating-deaths:sort}
+For each statement say whether it gives \omterm{def:crf:estimating-deaths:registered}{registered deaths}, killings, excess deaths, \omterm{def:crf:estimating-deaths:loss}{population loss} or none of these. (a)~``The camp's books show 1204 burials.'' (b)~``The province had \num{90000} people fewer than expected at the census.'' (c)~``In the epidemic year \num{31000} people died, against \num{19000} in an ordinary year.'' (d)~``The court records name 212 people shot.'' (e)~``The village school had 40 pupils fewer than the year before.'' (The figures are invented.) % no-ledger: invented
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:crf:estimating-deaths:county}
+In an invented county the register of deaths shows 9600 in 1908, \num{10000} in 1909, 9800 in 1910, \num{14700} in 1911, \num{13100} in 1912 and 8200 in 1913. A drought ruled in 1911 and 1912. % no-ledger: invented
+\begin{enumerate}[nosep]
+  \item Find the \omterm{def:crf:estimating-deaths:baseline}{baseline} and the excess of 1911 and 1912.
+  \item What does the year 1913 suggest? What would the excess of the three years together be?
+  \item Suppose that in 1911 one death in five went unregistered. Correct the result for 1911.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:crf:estimating-deaths:mexico}
+A newspaper writes: ``The Mexican Revolution killed 2.1~million people.'' Use the figures of \cref{sec:crf:estimating-deaths:victim} to split the number into its three parts, in thousands. Then write one correct sentence of at most thirty words. % ledger: nin:mx-deaths
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:estimating-deaths:germans}
+In 1958 the West German statistical office drew up a balance of the Germans of the eastern provinces and of eastern Europe. It was left with \num{1338700} ``unexplained cases'' for the former eastern provinces of the Reich and about \num{890000} for other countries. Researchers who looked for deaths one by one find about \num{500000}. % ledger: war:end-expel-58, war:end-expel-500
+\begin{enumerate}[nosep]
+  \item Which method lies behind each figure?
+  \item Give four kinds of people who may be ``unexplained cases'' without having died in the flight and the expulsions.
+  \item Why may the lower figure be too low?
+  \item Write the entry for the table of \cref{sec:crf:estimating-deaths:form}.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:estimating-deaths:ayacucho}
+The department of Ayacucho in Peru had \num{503392} people in 1981. By 1993, \num{182420} children had been born there and were alive. In normal conditions \num{47136} of the people of 1981 would have died. Net emigration was put at 9500 a year for twelve years; for 1982 to 1987 there were no data. The census of 1993 found \num{492507} people. % ledger: crf:peru-ayac
+\begin{enumerate}[nosep]
+  \item How many people are missing?
+  \item Repeat with 8000 and with \num{11000} emigrants a year.
+  \item The lists give \num{26259} dead for the department. For which yearly emigration would the balance agree exactly?
+  \item Many people fled from the war in these years. In which direction does this push the first result?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:estimating-deaths:bangladesh}
+For the war of 1971 in Bangladesh these figures are in print. A Pakistani inquiry: \num{26000} killed by the army. A survey that asked people about their brothers and sisters: \num{269000} violent deaths, between \num{125000} and \num{505000}. A demographic study: about \num{500000} excess deaths, worked out from 868 in the district of Matlab. The government of Bangladesh: 3~million. A study of the refugee camps in India: \num{562915} deaths above the normal number. % ledger: cwd:sasia-1971-deaths, cwd:sasia-1971-refugee-deaths
+\begin{enumerate}[nosep]
+  \item For each figure name what is counted and, if you can, the method.
+  \item By what factor was the result of Matlab multiplied? What has to be true for that step?
+  \item May the refugees' deaths be added to the \num{500000}? To the \num{269000}?
+  \item Which figures have no stated method here? What would you ask their authors for?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:crf:estimating-deaths:pairs}
+In Peru, all victims together, the commission had \num{18397} names, the human rights organisations 6552 and the ombudsman 4778. On two lists stood: commission and organisations 1980, commission and ombudsman 1837, organisations and ombudsman 2432. % ledger: crf:peru-pairs
+\begin{enumerate}[nosep]
+  \item Make the three estimates that two lists allow.
+  \item All lists together hold \num{24692} different names. Which of your results is impossible? What has gone wrong?
+  \item Explain from the way the lists were made why two of them share so many names.
+  \item Which condition of \omterm{def:crf:counting-populations:capture}{capture and recapture} is broken, and which way does it push the result?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:crf:estimating-deaths:rewrite}
+Each sentence contains one error of method. Name it, and rewrite the sentence with the figures of this chapter. % ledger: med:lushan-deaths, nin:boer-camps, crf:kor-calc, war:end-bomb-hiro
+\begin{enumerate}[nosep]
+  \item ``The rebellion of An~Lushan killed 36~million people.''
+  \item ``\num{14154} black inmates died in the camps of the South African War.''
+  \item ``American bombing killed 1.9~million people in North Korea.''
+  \item ``Estimates for Hiroshima run from \num{70000} to \num{140000}, so \num{105000} died.''
+\end{enumerate}
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[How many died in Bengal?]\label{pb:crf:estimating-deaths:bengal}
+In 1943 famine struck Bengal, a province of British India at war (Book~7). In 1945 a commission of inquiry under Sir John Woodhead had to say how many people had died. You have part of its evidence. % ledger: crf:ben-judge, crf:ben-chair
+
+\textbf{Document 1. The register.} ``According to figures published by the Bengal Public Health Department, \num{1873749} people died in Bengal in 1943. The average number of deaths reported annually during the previous 5~years, 1938 to 1942, was \num{1184903}.'' From July to December 1943, \num{1304323} deaths were recorded, against \num{626048} on average; from January to June 1944, \num{981228}, an excess of \num{422371}. The census of 1941 had found \num{61460377} people. % ledger: crf:ben-year, crf:ben-census
+
+\medskip
+\textbf{Document 2. The register, month by month.}
+
+\begin{omchart}{Deaths registered in Bengal from July 1943 to June 1944, and average of the same months in the five years before, in thousands.}{Famine Inquiry Commission, 1945, graph on page 113}
+\begin{tikzpicture}
+\begin{axis}[omrecord, xmin=-0.4, xmax=11.4, ymin=0, ymax=360, width=0.9\linewidth, height=0.4\linewidth, ylabel={thousands}, xtick={0,1,2,3,4,5,6,7,8,9,10,11}, xticklabels={Jul,Aug,Sep,Oct,Nov,Dec,Jan,Feb,Mar,Apr,May,Jun}, ytick={0,50,100,150,200,250,300,350}, legend style={at={(0.98,0.96)}, anchor=north east, font=\footnotesize, draw=none, fill=white}, legend cell align=left]
+\addplot[omProp, line width=1.1pt, mark=*, mark size=1.6pt] table[x=month, y=deaths] {figdata/craft/20-estimating-deaths/out/bengal.csv};
+\addplot[omThm, line width=1.1pt, dashed, mark=square*, mark size=1.5pt, mark options={solid}] table[x=month, y=normal] {figdata/craft/20-estimating-deaths/out/bengal.csv};
+\legend{1943--1944, average of five years}
+\node[font=\scriptsize, anchor=south] at (axis cs:5,329) {329};
+\node[font=\scriptsize, anchor=south west] at (axis cs:6,228) {228};
+\node[font=\scriptsize, anchor=south] at (axis cs:5,142) {142};
+\node[font=\scriptsize, anchor=north] at (axis cs:6,108) {112};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: crf:ben-m01, crf:ben-m06, crf:ben-m07, crf:ben-m12
+
+\medskip
+\textbf{Document 3. The watchman.} ``In rural Bengal, as elsewhere in India, the primary collector of mortality statistics is a village functionary to whom deaths are reported by relations of the deceased in the village. [\dots] In certain places the salaries of \emph{chowkidars} were not paid and they deserted their posts to obtain work on military projects and aerodromes. During the famine \emph{chowkidars} were not immune from starvation and disease and some of them died. [\dots] Many died by the road-side [\dots].'' A note adds that the \emph{chowkidar} or village watchman is usually illiterate and is paid about 6 or 7~rupees a month. % ledger: crf:ben-watch
+
+\medskip
+\textbf{Document 4. A test, and a judgement.} At the end of 1943 doctors and soldiers were sent to improve the registers. ``It is significant that there was a fall in January 1944, after registration had been improved. [\dots] If the figures recorded in 1943 were a gross under-estimate (\emph{e.g.}, half the actual number of deaths) one would expect that any real fall in the death-rate in January would be offset by the greater accuracy of registration, and that the result would have been a rise in recorded mortality.'' The commission concludes that ``the number of deaths in excess of the average in 1943 was of the order of one million --- that is, some 40~per cent in excess of the officially recorded mortality''. With 1944 it reaches about 1.5~million. % ledger: crf:ben-test, crf:ben-judge
+
+\medskip
+\textbf{Document 5. Others.} K.~P.~Chattopadhyaya of Calcutta University put all deaths of 1943 at 3.5~million. ``This was based on surveys of sample groups in the worst famine areas, in which the mortality rate was 10~per cent, and it was assumed that two-thirds of the population of the province were equally affected by the famine.'' Later writers on excess deaths: Arup Maharatna 2.1~million; Amartya Sen between 2 and 3~million; Madhusree Mukerjee about 3~million. % ledger: crf:ben-chatt, war:hu-be-dead
+
+\begin{enumerate}[nosep]
+  \item Compute the registered excess of 1943, in number and in per cent of the average.
+  \item What part of it falls in the first six months? What does this say about the date of the famine?
+  \item Add the excess of the first half of 1944. Why is even this sum not yet an estimate of the famine's dead?
+  \item In Document~2, work out for each month from September to January how many times the average was reached. When was it worst?
+  \item Deaths peak in December in ordinary years too. Why is it better to compare month with month than with the average of the whole year?
+  \item List from Document~3 four reasons why deaths went unregistered. Which of them grew stronger as the famine grew?
+  \item The number of deaths recorded in infants under one month fell from \num{138780} to \num{101406}. Give two explanations that point in opposite directions. % ledger: crf:ben-infant
+  \item Check the commission's ``40~per cent''. On which number has it been taken? By how many hundred thousand deaths was the register corrected?
+  \item Suppose that in December half of the deaths were registered and in January all. By how much must true deaths have fallen in one month? Compare with the normal fall, and say how strong the commission's test is.
+  \item What does the test assume about the speed at which registers were improved?
+  \item Work out 10~per cent of two thirds of the population of 1941. Compare with the 3.5~million, and say what you would ask the professor.
+  \item Why did the commission reject the step from the sample to the province? Is it right that the sample is worthless?
+  \item The birth rate fell from 28.0 to 18.8 in 1000. How many births were missing in 1943? In which column do they go? % ledger: crf:ben-infant
+  \item Write the entry for Bengal in the form of \cref{sec:crf:estimating-deaths:form}, with the weakest number.
+  \item Essay plan: ``A number of deaths is the end of an inquiry and the beginning of another.'' Three parts, with examples from at least four countries. % no-ledger: question
+\end{enumerate}
+\end{problem}

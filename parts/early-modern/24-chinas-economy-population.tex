@@ -1,0 +1,299 @@
+% Book 5C, main region EA, main theme E.
+% Outline: markets, New World crops, grain stores, the tripling of the population
+\chapter{China's economy and population}\label{ch:emo:chinas-economy-population}
+
+In 1793 the Chinese scholar Hong Liangji did a sum about an ordinary family. A great-grandfather had ten rooms and a hundred \emph{mu} of land for himself and his wife. His sons married, and their sons after them. Now more than twenty people lived in the ten rooms and ate from the hundred mu, and nobody had made a mistake: it was the result of peace. In the same years the Qianlong emperor read the returns of his provinces and wrote that he was ``deeply worried''. There were about 300~million Chinese, more people than in all of Europe. This chapter asks how the country fed them, whether they lived better or worse than their great-grandparents, and how far the figures that frightened the emperor can be trusted.
+% ledger: emo:hong-zhiping, emo:hong-1793, emo:qianlong-worry, emo:china-reg, emo:europe-1800
+
+\begin{recall}
+The conquest of China by the \omterm{def:emo:ming-qing:manchus}{Manchus} and the long reigns of the Kangxi and Qianlong emperors are told in \cref{ch:emo:ming-qing}, and the silver that came from Japan and America in \cref{ch:emo:silver-world-trade}. Maize, the potato and the sweet potato came from America (\cref{ch:emo:columbian-exchange}). A \emph{shi} was a measure of about 100~litres of grain, divided into 100~\emph{sheng}; a \emph{mu} was about a fifteenth of a hectare; a \emph{\omterm{def:emo:ming-china-voyages-zheng:tael}{tael}} was about 37~g of silver, and \emph{cash} were bronze coins, in theory \num{1000} to the \omterm{def:emo:ming-china-voyages-zheng:tael}{tael}.
+\end{recall}
+% ledger: emo:tael, emo:shi-units
+
+\begin{chronology}{A century and a half of growth}
+  \event{1593}{Sweet potato vines are brought to China from Luzon.}
+  \event{1641--1642}{Famine; cloth merchants stop coming to Songjiang.}
+  \event{1660}{Rules for the ever-normal granaries.}
+  \event{1684}{The ban on sea trade is lifted.}
+  \event{1712}{The \omterm{def:emo:russia-poland:polltax}{poll tax} is frozen.}
+  \event{1727}{Settlers in Sichuan receive waste land.}
+  \event{1740}{Provinces must report every person and all grain in store.}
+  \event{1742}{Floods in Jiangsu and Anhui; one of the largest reliefs of the century.}
+  \event{1757}{Western ships are confined to Canton.}
+  \event{1784}{Britain cuts its duties on tea.}
+  \event{1793}{Hong Liangji writes on population.}
+\end{chronology}
+% ledger: emo:new-crops-cn, emo:songjiang-1642, emo:granary-rule, emo:taiwan-1683, emo:tax-1712, emo:sichuan, emo:census-1740, emo:relief-1742, emo:canton-1757, emo:tea-head, emo:hong-1793
+
+\section{Counting the people}
+
+\begin{definition}[Baojia]\label{def:emo:chinas-economy-population:baojia}
+The \emph{baojia} was a system of mutual watch. Every ten households formed a \emph{pai}, ten pai a \emph{jia} and ten jia a \emph{bao}, each with a headman who reported thieves, sects and strangers. A placard on every door named the people of the house, and those who left or arrived.
+\end{definition}
+% ledger: emo:baojia
+
+The state of the Qing wanted to know its subjects for two reasons, tax and order. Until 1734 the registers counted only the men who owed the \omterm{def:emo:russia-poland:polltax}{poll tax}, and the last of these lists give 26~million of them. When the \omterm{def:emo:russia-poland:polltax}{poll tax} had been joined to the land tax, the lists served no purpose and were poorly kept. In 1740 the governors were ordered to report something else every eleventh month: all households, all persons, and the grain in store. The numbers now came from the placards of the \omterm{def:emo:chinas-economy-population:baojia}{baojia}. Fifteen articles of 1757 extended the watch to the houses of the gentry, to mines, fishing boats and the huts of migrants in the hills. The first figures of this kind are near 200~million, and the emperor's officials could follow the growth year by year.
+% ledger: emo:china-men, emo:census-1740, emo:baojia, emo:china-reg
+
+\begin{omchart}{The population of China, in millions. Red: men who owed the poll tax, as registered. Blue: all persons, as registered. Orange squares: estimates by modern historians, which disagree by a third for the years around 1700.}{\emph{Draft History of Qing}, ch.~120; Maddison Project Database 2023; Ge Jianxiong, quoted by C.~Shiue and W.~Keller, 2023}
+\begin{tikzpicture}
+\begin{axis}[omrecord, xmin=1595, xmax=1856, ymin=0, ymax=450, width=0.80\linewidth, height=0.36\linewidth, xlabel={year}, ylabel={million}, xtick={1600,1650,1700,1750,1800,1850}, x tick label style={/pgf/number format/1000 sep=}]
+\addplot[only marks, omProp, mark=square*, mark size=1.9pt] table[x=year, y=million] {figdata/early-modern/24-chinas-economy-population/out/estimates.csv};
+\addplot[thick, omThm, mark=triangle*, mark size=1.8pt] table[x=year, y=million] {figdata/early-modern/24-chinas-economy-population/out/men.csv};
+\addplot[thick, omDef, mark=*, mark size=1.5pt] table[x=year, y=million] {figdata/early-modern/24-chinas-economy-population/out/registers.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: emo:china-men, emo:china-reg, emo:china-est
+
+The chart shows what can be said. China had between 140 and 190~million people in 1700 and about 300~million in 1795. The population therefore grew by a half at least, and at most a little more than doubled, in a century without a great war in the inner provinces. It passed 400~million before 1850. Many books say that it tripled in the eighteenth century. It did so only if one starts from the lowest estimate and goes on to 1850.
+% ledger: emo:china-1700, emo:china-reg, emo:china-est
+
+\begin{measure}[Two totals with the same tail]
+The registered population was \num{296960545} in 1795 and \num{301260545} in 1819. The last five digits are the same, to the unit, after 24~years. Two true counts would do that once in a hundred thousand times. Somebody took an old total and added a round \num{4300000}. The Qianlong emperor had already noticed something of the kind in the returns of the provinces: the increase, an official told him, was the same every year. ``What sort of conduct is this?'' he asked, and gave the governors another year to count again. The growth between 1764 and 1795, 1.2~per cent a year, agrees with other evidence. The figures after 1795 have to be used with care.
+\end{measure}
+% ledger: emo:china-reg, emo:qianlong-same
+
+\section{Feeding twice as many}
+
+Part of the answer was land. The wars of the seventeenth century had emptied whole provinces. In Sichuan, it was said, hardly one or two in a hundred had survived the rebel Zhang Xianzhong and the wars that followed. The government gave settlers there 30 to 60~mu a family in 1727 and left them free of tax for some years. Others crossed to Taiwan, against the law at first, or went beyond the Great Wall, where more than \num{100000} people from Shandong were already farming in 1712. The emperor was glad of it: for the time being, he wrote, ``the small people can plough the lands beyond the frontier''.
+% ledger: emo:om-rebels, emo:sichuan, emo:migrants, emo:qianlong-worry, emo:reclaim-tax
+
+Another part was work. The yield of wheat hardly changed under the Qing and that of rice rose only a little. Farmers fed more people because more hands took a second crop from the same field, carried more manure and weeded more often. Each of these efforts brought in food, and less for every hour than the one before.
+% ledger: emo:rice-yields
+
+The hills were the third part. Sweet potatoes grow on dry slopes that no water reaches, and so does maize. Vines of the sweet potato had come from Luzon in 1593, and maize had been described by a Chinese physician in 1578. They spread slowly for a century, and then fast. People without land rented a hillside, burned it, put up a hut and planted. The officials called them \emph{shed people}. They also grew hemp and indigo and made iron, charcoal and paper. The authorities distrusted them, registered them from 1726, and from 1763 asked single men for a permit and a guarantor.
+% ledger: emo:new-crops-cn, emo:shed-people
+
+\omrecon{images/book5/ai/emo-chinas-economy-population-sweet-potato.jpg}{0.52\linewidth}{A family of ``shed people'' plants sweet potato vines on a cleared hillside in Fujian, about 1750. The new crop fed them; the bare slope would lose its soil within some years.}
+% ledger: emo:shed-people, emo:erosion
+
+How much did the American crops matter? No register gives the land under maize. Two economists compared the prefectures that adopted it early and late, and attributed to it nearly a fifth of the growth of population between 1776 and 1910. That is a great many people, and it leaves four fifths to be explained by rice, wheat, peace and work. Maize did not make those who grew it richer. It also had a price. Rain washed the loosened earth down into the valleys, and in 1851 the governor of Zhejiang reported that the shed people had opened too many hills: sand and earth blocked the rivers and buried the fields below.
+% ledger: emo:new-crops-cn, emo:maize-share, emo:erosion
+
+From 1796 to 1804 the hills between Hubei, Shaanxi and Sichuan, where many of the new settlers lived, were at war: followers of forbidden sects, the White Lotus among them, had risen, and putting them down cost the treasury 200~million \omterm{def:emo:ming-china-voyages-zheng:tael}{taels}.
+% ledger: emo:white-lotus
+
+\section{A country of markets}
+
+The largest market of the empire was Suzhou, west of the small town of Shanghai. Rice came down to it from Hubei and Sichuan, up to \num{2400}~kilometres along the Yangtze. Raw cotton came from the northern plain, timber from the mountains, and bean cake to manure the fields came by sea from Manchuria. Suzhou sent back silk, cotton cloth, books and fashions. In 1820 the three districts of the city and its surroundings had nearly three million inhabitants. The land there could have fed about a third of them.
+% ledger: emo:suzhou, emo:grain-flows
+
+\begin{ommap}{The chief flows of goods in eighteenth-century China, drawn schematically; approximate borders. Red: rice and beans. Blue: the tax grain for Beijing. Orange: copper. The lower Yellow River, which until 1855 reached the sea south of Shandong, is left out.}{Cliopatria; Natural Earth; routes after K.~Deng, 2023, and M.~Marmé, 2018}
+  \input{figdata/early-modern/24-chinas-economy-population/out/china1760.tex}
+  \route[omThm]{(106.3,30.1) (109.5,31.4) (111.8,30.8) (114,31.1) (116.8,30.7) (119.9,31.7)}
+  \route[omThm]{(122.2,40.4) (121.6,38.4) (123.2,36.5) (122.3,32.5) (121.3,31.6)}
+  \route[omDef]{(120.3,30.5) (120.1,31.3) (119.2,32.6) (118.6,34) (116.4,35.8) (116.6,38) (116.6,39.6)}
+  \route[omProp]{(103.2,26.4) (104.6,28.4) (106.1,29.5)}
+  \place{116.4}{39.9}{left}{Beijing}
+  \place{120.6}{31.3}{below right}{Suzhou}
+  \place{114.3}{30.6}{below right}{Hankou}
+  \place{106.55}{29.55}{below right}{Chongqing}
+  \place{113.26}{23.13}{left}{Canton}
+  \place{119.42}{32.4}{above right}{Yangzhou}
+  \region{103.5}{31.2}{Sichuan}
+  \region{102.6}{24.8}{Yunnan}
+  \region{124}{42}{Manchuria}
+  \region{118.4}{36.4}{Shandong}
+  \region{117.6}{26}{Fujian}
+  \region{112.3}{32.2}{Hubei}
+  \region{103}{36.8}{QING EMPIRE}
+\end{ommap}
+% ledger: emo:grain-flows, emo:suzhou, emo:tribute-grain, emo:coin-copper
+
+Around the city lived a population of spinners and weavers. In Songjiang, east of Suzhou, half of what the people had to live on came from the loom, worked at home. ``The husband tills and the wife weaves,'' said the proverb. The cloth went to a broker, from him to a merchant, and then to the frontier garrisons or down to Canton. Workshops in Suzhou dyed it, and strong men from the poor north pressed it smooth by rocking a great forked stone on it with their feet. Seven times between 1670 and 1795 their piece rates were agreed with the merchants and carved on stone tablets, which still exist.
+% ledger: emo:songjiang, emo:songjiang-1642, emo:calenderers, emo:songjiang-women
+
+\omphoto{images/book5/emo-chinas-economy-population-suzhou.jpg}{0.56\linewidth}{A street outside the Chang gate of Suzhou, from the scroll \emph{Prosperous Suzhou}, painted by the court artist Xu Yang in 1759 for the Qianlong emperor.}{Liaoning Provincial Museum; Wikimedia Commons, public domain.}
+
+All this needed money. Taxes and large sums were paid in silver, wages and bowls of rice in bronze cash. The state opened copper mines in the hills of Yunnan, where output rose from less than a million \emph{jin} a year in 1723 to 12 or 13~million, more than \num{7000}~tonnes. A single large mine employed sixty to seventy thousand men. Between 1740 and 1785 the mints put out bronze coins worth 125~tonnes of silver a year, two and a half times the silver that came in by sea. The economy of the eighteenth century ran on copper at least as much as on American silver.
+% ledger: emo:coin-copper, emo:coin-silver-tons, emo:jin
+
+\begin{omchart}{Prices in China in silver, averages of ten years, 1691--1700 = 100. Red: rice. Blue: farmland.}{R.~von Glahn, 2019, Table~3}
+\begin{tikzpicture}
+\begin{axis}[omrecord, xmin=1600, xmax=1800, ymin=0, ymax=300, width=0.80\linewidth, height=0.32\linewidth, xlabel={year}, ylabel={index}, xtick={1600,1650,1700,1750,1800}, x tick label style={/pgf/number format/1000 sep=}]
+\addplot[thick, omThm, mark=*, mark size=1.3pt] table[x=year, y=rice] {figdata/early-modern/24-chinas-economy-population/out/prices.csv};
+\addplot[thick, omDef, mark=square*, mark size=1.3pt] table[x=year, y=land] {figdata/early-modern/24-chinas-economy-population/out/prices.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: emo:price-cn-1641, emo:price-cn-1671, emo:price-cn-1691, emo:price-cn-1751, emo:price-cn-1791
+
+The two curves tell the story of the country. Rice was dear in the 1640s, when it was a time of war and hunger. Land was cheap in the 1670s and 1680s, when there were few people to work it. After 1700 both rose, and most of the rise came between 1740 and 1770. By the 1790s rice cost 2.7~times and land 2.4~times as much silver as a hundred years earlier. More people were bidding for food and fields. A landlord gained by it. A weaver who bought his rice lost, unless his wage rose as fast.
+% ledger: emo:price-cn-1641, emo:price-cn-1671, emo:price-cn-1741, emo:price-cn-1761, emo:price-cn-1791
+
+The state left most of this trade alone, and its duties were light. One trade it kept for a few families. The right to sell salt was farmed out to merchants, those of Yangzhou above all, who paid for it twice: by a yearly tax, and by ``gifts'' whenever there was a war. From the campaigns in Jinchuan to the first years of the nineteenth century the gifts came to at least 30~million \omterm{def:emo:ming-china-voyages-zheng:tael}{taels}. In return the salt merchants dined with the emperor and lived like ministers.
+% ledger: emo:salt-gifts, emo:light-duties
+
+\section{Granaries against famine}
+
+\begin{definition}[Ever-normal granary]\label{def:emo:chinas-economy-population:granary}
+An \emph{ever-normal granary} was a public store kept by a county. It sold grain cheaply in spring, when prices were high, bought again after the harvest, when they were low, and gave grain to the poor in a year of famine.
+\end{definition}
+% ledger: emo:granary-rule
+
+The idea was ancient, and no dynasty carried it out on such a scale. Every county had its store, and villages and market towns were encouraged to keep others of their own. Since 1740 the provinces reported their grain together with their people. In the middle of the eighteenth century the county granaries held 30 to 45~million~shi. A separate stream of tax grain, 4~million shi a year by law, went up the Grand Canal in thousands of boats to feed Beijing, the court and the banner troops. In an emergency it too could be sent to the hungry.
+% ledger: emo:granary-rule, emo:census-1740, emo:granary-tonnes, emo:tribute-grain
+
+When a harvest failed, the rules said what to do. Summer disasters had to be reported by the sixth month and autumn ones by the seventh. The governor went to see for himself, opened the granaries first and wrote to Beijing afterwards. The loss was measured in tenths, and the tax of the year was cut accordingly: by seven tenths where everything was lost, by one where six tenths were. In 1742 the rivers flooded Jiangsu and Anhui. The two provinces gave out 2.4~million shi of rice and 7.4~million \omterm{def:emo:ming-china-voyages-zheng:tael}{taels} of silver, a sixth of the yearly income of the whole state. The next summer, when the rains failed around Beijing, \num{400000}~shi came from the stores of Tongzhou.
+% ledger: emo:relief-rules, emo:relief-1742, emo:relief-1743, emo:income-1766
+
+\begin{measure}[What 2.4 million shi can do]
+Hong Liangji reckons that a person, old or young, eats one sheng of rice a day. There are 100~sheng in a shi, so the rice of 1742 was 240~million daily rations. It could keep 1.3~million people alive for six months, and the silver bought more. This was a great many, and still a small part of two provinces. Emergency grain could save the poorest and hold prices down; it could not replace a harvest. The county stores show the same limit. The 34~million shi of 1748 were about 2.5~million tonnes of unhusked grain, and there were at least 200~million Chinese. That makes 12~kg for each, less than two weeks' food.
+\end{measure}
+% ledger: emo:hong-shengji, emo:relief-1742, emo:granary-1748, emo:granary-tonnes, emo:china-reg
+
+The granaries also had faults, and Chinese officials knew them. If the rule was to keep seven tenths and sell three, wrote the scholar Fang Bao, then grain in the damp south would rot, and the magistrate, to save himself, would force the rotten grain on the villagers. When every province bought at the same time, prices rose. ``Of late the stocks of the ever-normal granaries increase daily, and this hurts the people's food,'' the emperor concluded in 1748. He cut the target by 14~million shi, to less than 34~million. The stores were still full in 1812, at least on paper. By 1835 they held 24~million, and many counties had only the price of the grain in a chest, or not even that. An economist who compared the provinces found another weakness: where the capital sent relief often, the local stores were low. Why fill a granary, if somebody else would pay?
+% ledger: emo:fang-bao, emo:granary-1748, emo:granary-hazard
+
+\section{One port for the West}
+
+\begin{definition}[Hang merchants]\label{def:emo:chinas-economy-population:hang}
+The \emph{hang merchants} (or ``hong'' merchants) were the licensed Chinese firms of Canton through which Europeans had to buy and sell. They answered to the officials for the foreigners' behaviour and duties, and they were liable together for the debts of any one of them.
+\end{definition}
+% ledger: emo:hang-merchants, emo:canton-share
+
+The ban on sea trade was lifted in 1684, after the conquest of Taiwan, and junks and foreign ships came to several ports. In 1755 ships of the English East India Company tried Ningbo, nearer to the tea and the silk. More of them came every year, and the court grew uneasy about foreigners so close to the richest provinces. In 1757 it forbade them to anchor in Zhejiang: they were to go to Canton and pay there. Two years later the company's interpreter, James Flint, sailed north to Tianjin to complain about the customs officers of Canton. The emperor sent a general to look into the complaint, and abolished some of the customary charges. He also had Flint put in prison for a time, and the Chinese merchant who had helped him was punished.
+% ledger: emo:taiwan-1683, emo:canton-1757, emo:flint
+
+\omphoto{images/book5/emo-chinas-economy-population-canton.jpg}{0.44\linewidth}{The European factories at Canton, painted by William Daniell in 1806. The companies rented these houses on the river bank during the trading season.}{Yale Center for British Art; Google Art Project, Wikimedia Commons, public domain.}
+
+At Canton business was brisk. The ships came in with the monsoon by October and left from January, with tea first of all. In 1782 they loaded \num{21000}~piculs of it, nearly \num{1300}~tonnes. In England a head of population drank little more than a pound of tea in a year about 1750, and two pounds after Parliament cut the duties in 1784. Until the middle of the century nine tenths of what the Europeans brought was silver, because little else that they had was wanted. Later they brought opium. The emperor had forbidden opium-smoking in 1729. The English company held the monopoly of growing it in Bengal after 1757 and sent a thousand chests to China in 1776, five thousand in 1790 (\cref{ch:emo:east-india-company-bengal}). The English company did about a quarter of the business. Dutch, Danes, Swedes and French did much of the rest, and the thirty junks of Canton that traded with Southeast Asia carried almost as much as the English ships.
+% ledger: emo:canton-season, emo:canton-1782, emo:tea-head, emo:canton-share, emo:opium-china
+
+The arrangement suited the court. It brought in duties, kept foreigners at the edge of the empire, and was easy to watch. It hampered merchants on both sides, who had no other market if the officials of Canton asked for more. In 1793 a British embassy under Lord Macartney asked for a resident in Beijing, for trade at Ningbo and Tianjin, and for lower duties. All three were refused. To a government that ruled a third of mankind the business of Canton was a small thing. The tea trade seemed small because the inner market was so large.
+% ledger: emo:macartney, emo:canton-1757, emo:china-third
+
+\section{Families}
+
+Most Chinese peasants lived in families of about five, and wished for sons. A son worked the land, looked after his old parents and made the offerings to the ancestors. A daughter left at marriage, with a dowry. The law fits the custom: a man without a son could adopt a kinsman of the same surname and of the right generation, so that the line went on, while a son-in-law or a foundling could not take that place.
+% ledger: emo:adoption, emo:five-persons, emo:girls-killed
+
+In a bad year, or when there were already daughters, some parents let a newborn girl die. The practice was condemned by officials and moralists, and it went on. From the registers of farming families in Liaoning, in Manchuria, James Lee and his colleagues have worked out that between a fifth and a quarter of the girls born between 1774 and 1873 were killed at birth or soon after. In the imperial clan, which did not lack food, it was up to a tenth. These are two well-documented groups. Nobody knows the share for the whole country. Where so many girls died, some men had to stay unmarried, and the poorest came last. The single man without land was the figure that worried the authorities. It was for him that they asked for a permit and a guarantor in the hills.
+% ledger: emo:girls-killed, emo:unmarried, emo:shed-people
+
+\begin{debate}[Did the Chinese grow poorer in the eighteenth century?]
+\textbf{Yes, on average.} Stephen Broadberry, Hanhui Guan and David Li have estimated China's output, sector by sector. In dollars of 1990, income per person fell from about \num{1100} in 1700 to 600 in 1800, while Britain's rose from \num{1560} to \num{2080}. Land per person shrank, yields hardly rose, and maize fed more people without making anyone richer.
+% ledger: emo:china-gdp, emo:rice-yields, emo:maize-share
+
+\textbf{No, or not much.} Richard von Glahn speaks of ``robust economic growth'': trade over long distances, more goods in the shops, markets in the Yangtze delta that worked as well as those of continental Europe. Robert Allen and his colleagues, who collected wages in Beijing, Canton and Suzhou, find that building workers lived about as well as those of the poorer parts of Europe, far below London or Amsterdam, and that their real wages stood still rather than fell.
+% ledger: emo:grain-market, emo:china-wages
+
+\textbf{What can be said.} Much hangs on one number. The first estimate starts from 138~million people in 1700. If there were 185~million, the same output is shared among more, and the fall from 1700 to 1800 is about a quarter instead of nearly a half. The averages also hide the difference between the delta and the hills. The studies of income and those of wages agree on two points: by 1800 an ordinary Chinese did not live better than in 1700, and the gap with north-western Europe had become wide. Why it opened is discussed in \cref{ch:emo:why-growth-began-north}.
+\end{debate}
+% ledger: emo:china-1700, emo:china-gdp, emo:china-wages
+
+\section{How do we know?}
+
+The figures of this chapter come from two kinds of paper. The officials wrote down people, grain, copper and boats, each for his own purpose and with his own career in mind. Private men wrote about their town. Ye Mengzhu lived near Shanghai under the last Ming emperors and the first Qing. In old age he put down what everything had cost in his lifetime, from rice to spectacles, because he thought that prices show ``whether the people live in ease or in sorrow''.
+% ledger: emo:songjiang, emo:qianlong-same, emo:ye-prices
+
+\begin{source}{Cotton cloth at Shanghai, before and after the conquest}{Ye Mengzhu, \emph{A Survey of the Age} (\emph{Yueshi bian}), ch.~7, late seventeenth century; our translation.}
+% rights: public domain (17th century); translation by us
+``Our county produces cotton. It goes to the prefectures of western Zhejiang; spun and woven into cloth, it clothes the empire, and the people also depend on it to pay their taxes and their public and private expenses. [\dots] The broad, fine kind is called standard cloth. [\dots] It all goes to Shaanxi, Shanxi and the frontier of the capital. [\dots] Under the former dynasty this cloth was in great demand. Rich merchants came to buy with great capital: the silver was counted in tens of thousands of \omterm{def:emo:ming-china-voyages-zheng:tael}{taels}, sometimes in hundreds of thousands, and ten thousand was the least. So the brokers waited on the cloth merchants as if they were princes, and fought over them as if they faced an enemy army. [\dots] Under the present dynasty the great merchants seldom come. Those who come now bring no more than ten thousand, or only two or three thousand, and the profit is small.''
+\end{source}
+% ledger: emo:songjiang
+
+This is a good witness for some things. He knew the trade of his own county, the places where the cloth went and the way in which it was sold: weavers did not meet the buyer, and brokers competed for him. His sums are impressions, and an old man remembers the great days of his youth. His complaint also has a cause that he half sees. He writes in the 1680s, when prices were at their lowest, and the north had begun to weave its own cloth. He could not know that the best century of the delta was about to begin.
+% ledger: emo:songjiang, emo:price-cn-1671, emo:north-cloth
+
+\begin{beforeafter}
+Before: the crops of America (\cref{ch:emo:columbian-exchange}) and the peace of the Qing (\cref{ch:emo:ming-qing}). After: the war over the opium of Bengal and the ports of 1842, then the Taiping war (Book~6). For the same questions in the families of Europe see \cref{ch:emo:families-epidemics-death}.
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:emo:chinas-economy-population:map}
+Use the map. (a)~By which river did rice from Sichuan reach Suzhou? (b)~Why was a canal needed to feed Beijing? (c)~What did Yunnan supply, and for what use?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:emo:chinas-economy-population:chart}
+Use the chart of the population. (a)~Why may the red and the blue line not be joined? (b)~Which two estimates disagree most about the same generation? (c)~By how many times did the registered population multiply between 1764 and 1849?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:emo:chinas-economy-population:terms}
+Explain in one sentence each: \omterm{def:emo:chinas-economy-population:baojia}{baojia}, ever-normal granary, hang merchant, shed people. Which of them did the state create?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:emo:chinas-economy-population:wages}
+The men who pressed cloth in Suzhou earned 0.099~\omterm{def:emo:ming-china-voyages-zheng:tael}{tael} a day in 1730 and 0.114 in 1772. The index of rice prices was 119 in the 1720s and 206 in the 1770s. (a)~By what percentage did each rise? (b)~What happened to the wage counted in rice? (c)~Why may one not conclude that all Chinese workers grew poorer?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:emo:chinas-economy-population:granary}
+The \emph{Draft History of Qing} says that in 1748 the granaries were to hold ``more than 33.7~million shi'', that the old target had been ``more than 44~million'', and that ``more than 14~million'' had to be cut. (a)~Check the subtraction. (b)~Which of the three figures is probably misprinted, and what should it be? (c)~What does this show about a printed official source?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:emo:chinas-economy-population:canton}
+In 1782 Canton exported \num{21176}~piculs of tea. A picul was 60.5~kg. (a)~How many tonnes is that? (b)~If a drinker used one kilogram a year, how many drinkers did it supply? (c)~Compare with the 300~million inhabitants of China. What does this tell you about the emperor's view of the trade?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:emo:chinas-economy-population:register}
+In a register index used by historians, China's population is 105 in the 1730s and 152 in the 1740s (1691--1700 = 100). (a)~What growth would that be, in per cent a year? (b)~Is it possible? (c)~Explain the jump from the text, and say how a careful author should treat these two numbers.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:emo:chinas-economy-population:essay}
+``China did not need the world in the eighteenth century.'' Discuss, using crops, silver and tea.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[The scholar, the emperor and the figures]\label{pb:emo:chinas-economy-population:hong}
+\textbf{Document 1. Hong Liangji on peace.} ``Good government and peace for more than a hundred years may be called lasting. Yet speak of the population: against thirty years ago it has grown fivefold, against sixty years ago tenfold, and against a hundred years ago and more it is no less than twentyfold. [\dots] Some will say: in the time of the great-grandfather the empty land was not all opened, nor the empty houses all lived in. True; but these have only doubled, or grown three or five times, while the population has grown ten or twenty times. [\dots] Do heaven and earth have a remedy? Flood, drought, sickness and plague are their remedy; but the people who perish in them are no more than one or two in ten. Do the ruler and his ministers have one? They can see to it that no field lies idle and no strength is left unused, move settlers to newly opened lands, lower taxes that are too heavy, forbid luxury and check those who swallow up their neighbours' land; and when flood, drought, sickness and plague come, open the granaries and empty the treasuries to relieve the people. That is all.''
+
+{\small Hong Liangji, \emph{Opinions}, essay~6, ``Good government and peace'', 1793; our translation.}
+% rights: public domain (1793); translation by us
+% ledger: emo:hong-zhiping, emo:hong-1793
+
+\medskip\textbf{Document 2. Hong Liangji on making a living.} ``A mu today, good and bad years together, yields no more than one shi in a year. A person today, old and weak included, eats no more than one sheng in a day. [\dots] Fifty years ago, in the time of my grandfather and my father, a sheng of rice cost no more than six or seven cash, and a \emph{zhang} of cloth no more than thirty or forty. [\dots] In a year a person who gets five zhang of cloth will not be cold, and one who gets four shi of rice will not be hungry. [\dots] Now a sheng costs thirty or forty, and a zhang one or two hundred. What comes in is less and less, and what goes out is more and more.''
+
+{\small The same, essay~7, ``Making a living''; our translation. The author puts the income of a small trader, craftsman or teacher at no more than \num{40000}~cash a year.}
+% rights: public domain (1793); translation by us
+% ledger: emo:hong-shengji
+
+\medskip\textbf{Document 3. The Qianlong emperor to his ministers.} ``We have examined the numbers of the people reported by the provinces last year, and compared them with those of the years of Kangxi. The increase is more than tenfold. Peace has lasted long and the population grows daily, so that stores of food cannot be as plentiful as before. The fields taken up by houses have also become many times more. Those who produce are few and those who eat are many. We are deeply worried by it.''
+
+{\small Edict of the last years of the reign, quoted in the \emph{Draft History of Qing}, ch.~120; our translation.}
+% rights: public domain (18th century); translation by us
+% ledger: emo:qianlong-worry
+
+\medskip\textbf{Document 4. The registers.}
+\begin{center}\small
+\begin{tabular}{lrlr}
+\toprule
+\multicolumn{2}{c}{Men who owed the \omterm{def:emo:russia-poland:polltax}{poll tax}} & \multicolumn{2}{c}{Men, women and children}\\
+\midrule
+1661 & \num{19203233} & 1764 & \num{205591017}\\
+1711 & \num{24621324} & 1795 & \num{296960545}\\
+1734 & \num{26417932} & 1849 & \num{412986649}\\
+\bottomrule
+\end{tabular}
+\end{center}
+{\small \emph{Draft History of Qing}, ch.~120.}
+% ledger: emo:china-men, emo:china-reg
+
+\medskip\textbf{Document 5. A professor in Scotland, 1776.} ``China has been long one of the richest, that is, one of the most fertile, best cultivated, most industrious, and most populous, countries in the world. It seems, however, to have been long stationary. [\dots] The poverty of the lower ranks of people in China far surpasses that of the most beggarly nations in Europe. [\dots] Marriage is encouraged in China, not by the profitableness of children, but by the liberty of destroying them. [\dots] China, however, though it may, perhaps, stand still, does not seem to go backwards. Its towns are nowhere deserted by their inhabitants.''
+
+{\small Adam Smith, \emph{The Wealth of Nations}, book~I, ch.~8. Smith had never been to Asia and used the accounts of travellers and missionaries.}
+% rights: public domain (1776)
+% ledger: emo:smith-china
+
+\medskip
+\begin{enumerate}
+  \item Present documents 1 and 3: author, date, addressee. What do they have in common?
+  \item According to document~1, how much has the population grown, and how much the land? What must follow?
+  \item What are the two ``remedies'' of document~1? Which one does the author think sufficient?
+  \item With document~4, calculate the growth from 1711 to 1795. Which statement of document~3 does it confirm?
+  \item Why is this comparison false? Give the true order of size of the growth, using the chart in the chapter.
+  \item Did Hong Liangji make the same mistake? Use his ``twentyfold'' in your answer.
+  \item With document~2, how many mu does one person need? And a family of five?
+  \item Fifty years ago, what did the food and the cloth of one person cost in a year, taking the higher prices? How many people could an income of \num{40000}~cash support?
+  \item Do the same sum for 1793, with the lower and then the higher prices.
+\end{enumerate}
+\begin{enumerate}[resume]
+  \item The historians' index gives, for rice in bronze coin, 147 in the 1740s and 442 in the 1790s. By how many times did the price rise? Compare with document~2, and explain why the witness may give more.
+  \item What does Smith say about the \emph{direction} in which China is moving? Do documents 1 to 3 agree with him?
+  \item Find in the chapter one fact that supports, and one that corrects, Smith's sentence about children.
+  \item If the figures of documents 1 and 3 are wrong, are their worries unfounded? Answer in five lines.
+  \item Essay plan: ``Peace was the cause of China's growth and of its difficulties in the eighteenth century.'' Discuss in three parts.
+\end{enumerate}
+\end{problem}

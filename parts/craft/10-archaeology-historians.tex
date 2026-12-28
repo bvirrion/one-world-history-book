@@ -1,0 +1,338 @@
+% Book 9B, chapter 10. Ledger: sources/ledger/book9B.md
+\chapter{Archaeology for historians}\label{ch:crf:archaeology-historians}
+
+In the early 1780s Thomas Jefferson had a question about a mound. It stood on low ground by the Rivanna River in Virginia, some forty feet across, and everyone agreed that dead Indians lay in it. Nobody agreed how they had come there. Some said that it covered the fallen of a battle, some that whole towns had buried their dead there, one by one. Jefferson did not collect more opinions. He first asked what each of them would have left in the soil, and then he cut a trench wide enough for a man to walk through, and looked at its sides. % ledger: crf:jefferson-notes, crf:jefferson-mound
+
+A historian seldom digs. But historians use what diggers find: a burnt layer, a coin under a floor, ``no sign of trade''. This chapter shows how such statements are made, step by step, so that you can take them apart. It ends with a quarrel of 1906 to 1909 between two men who had dug in the same enclosure and read it in opposite ways.
+
+\begin{recall}
+A date \emph{after which} something must have happened is a \emph{\omterm{def:crf:criticising-document:terminus}{terminus post quem}}, a date before which, a \emph{\omterm{def:crf:criticising-document:terminus}{terminus ante quem}} (\cref{ch:crf:criticising-document}). An archaeological culture is a set of objects that are found together again and again, not a people (Book~3). Slag, pots and bones have already served as evidence in every volume of this course. Here we ask how they get their place and their date.
+\end{recall}
+
+\begin{chronology}{How digging became a method}
+  \event{about 1782}{Jefferson cuts through a burial mound in Virginia.}
+  \event{1797}{John Frere reports flint tools from below several layers of soil at Hoxne in England.}
+  \event{1901}{Flinders Petrie prints an order of \num{900}~Egyptian graves, worked out from their pots alone.}
+  \event{1905}{David Randall-MacIver digs at Great Zimbabwe and Dhlo-Dhlo.}
+  \event{1929}{Gertrude Caton-Thompson digs in untouched ground at Great Zimbabwe.}
+  \event{1973}{Edward Harris draws the first \omterm{def:crf:archaeology-historians:matrix}{stratigraphic matrix}.}
+  \event{2000}{A Japanese newspaper exposes a man who had been burying ``finds'' for decades.}
+\end{chronology} % ledger: crf:jefferson-notes, anc:frere, crf:petrie-slips, med:gz-maciver, med:gz-caton, crf:harris, crf:fujimura
+
+\section{Layers and cuts}\label{sec:crf:archaeology-historians:layers}
+
+Soil piles up. Dust, rubbish, fallen walls and river mud come to rest on what is already there. So in ground that nobody has disturbed the lower layer is the older. People do disturb it, all the time: they dig pits, wells, graves and foundations. A hole is younger than everything it goes through, however deep it reaches.
+
+\begin{definition}[Stratigraphy, context]\label{def:crf:archaeology-historians:stratigraphy}
+\emph{Stratigraphy}\index{stratigraphy} is the study of the order in which layers and cuts were made. A \emph{context}\index{context (archaeology)} is the trace of one single action or event in the ground: one layer, one hole, one filling, one wall. Each gets its own number, and every find is bagged under the number of its context.
+\end{definition}
+
+The word matters more than it seems. Three things are recorded for a pit: the \emph{cut} (somebody dug), the \emph{filling} (somebody, or the rain, filled it up) and what lies above it. The cut has no thickness at all. It is an edge between two soils, and a digger in a hurry will miss it, mix the filling with the old layers around, and find a clay pipe in the Bronze Age.
+
+\begin{omfigure}
+\begin{tikzpicture}[x=0.96cm, y=1.35cm, font=\footnotesize]
+  % layers from the bottom up
+  \fill[black!12] (0,0) rectangle (12,0.6);
+  \fill[brown!30] (0,0.6) rectangle (12,1.2);
+  \fill[brown!60!black!45] (0,1.2) rectangle (12,1.7);
+  \fill[orange!35] (0,1.7) rectangle (5.7,1.95);
+  \fill[gray!40] (6.3,1.7) rectangle (12,1.95);
+  \fill[red!25!brown!30] (0,1.95) -- (5.7,1.95) -- (5.7,2.75) -- (6.3,2.75) -- (6.3,1.95) -- (12,1.95) -- (12,3.05) -- (0,3.05) -- cycle;
+  \fill[brown!45!black!30] (8,1.95) .. controls (8.7,2.6) and (10.2,2.65) .. (11,1.95) -- cycle;
+  \fill[brown!50!black!65] (0,3.05) rectangle (12,3.45);
+  % foundation trench and wall
+  \fill[brown!45!black!22] (5.35,1.7) -- (5.5,0.85) -- (6.5,0.85) -- (6.65,1.7) -- cycle;
+  \draw[thick] (5.35,1.7) -- (5.5,0.85) -- (6.5,0.85) -- (6.65,1.7);
+  \fill[white] (5.7,0.85) rectangle (6.3,2.75);
+  \foreach \y in {0.85,1.23,1.61,1.99,2.37} \draw (5.7,\y) rectangle (6.3,\y+0.38);
+  % pit
+  \fill[black!45] (1.5,1.95) .. controls (1.7,0.7) and (2.8,0.7) .. (3.1,1.95) -- cycle;
+  \draw[thick] (1.5,1.95) .. controls (1.7,0.7) and (2.8,0.7) .. (3.1,1.95);
+  \draw (0,0) rectangle (12,3.45);
+  % numbers
+  \tikzset{no/.style={circle, draw, fill=white, inner sep=1.1pt, font=\scriptsize\bfseries}}
+  \node[no] at (0.6,0.3) {1}; \node[no] at (0.6,0.9) {2}; \node[no] at (0.6,1.45) {3};
+  \node[no] at (4.75,0.45) {4}; \draw[thin] (4.98,0.6) -- (5.5,0.92);
+  \node[no] at (6,1.8) {5}; \node[no] at (4.3,1.82) {6};
+  \node[no] at (7.35,0.6) {13}; \draw[thin] (7.07,0.7) -- (6.42,1.2);
+  \node[no] at (3.75,0.9) {7}; \draw[thin] (3.55,1.0) -- (2.82,1.35);
+  \node[no] at (2.3,1.5) {8};
+  \node[no] at (7.3,1.82) {9}; \node[no] at (9.5,2.18) {10}; \node[no] at (4.3,2.5) {11}; \node[no] at (0.6,3.25) {12};
+  \node[anchor=north] at (6,-0.05) {the section, six metres long};
+\end{tikzpicture}\hfill
+\begin{tikzpicture}[x=0.8cm, y=0.55cm, font=\scriptsize]
+  \tikzset{bx/.style={draw, minimum width=5.5mm, minimum height=4mm, inner sep=0pt, fill=omDef!8}}
+  \node[bx] (a12) at (0,10) {12}; \node[bx] (a11) at (0,9) {11};
+  \node[bx] (a8) at (-1,8) {8}; \node[bx] (a7) at (-1,7) {7}; \node[bx] (a6) at (-1,6) {6};
+  \node[bx] (a10) at (1,7.5) {10}; \node[bx] (a9) at (1,6) {9}; \node[bx] (a13) at (0,5) {13};
+  \node[bx] (a5) at (0,4) {5}; \node[bx] (a4) at (0,3) {4}; \node[bx] (a3) at (0,2) {3}; \node[bx] (a2) at (0,1) {2}; \node[bx] (a1) at (0,0) {1};
+  \draw (a12)--(a11); \draw (a11.south) -- ++(0,-0.12) -| (a8.north); \draw (a11.south) -- ++(0,-0.12) -| (a10.north);
+  \draw (a8)--(a7)--(a6); \draw (a10)--(a9);
+  \draw (a6.south) |- ([yshift=1.3mm]a13.north) -- (a13.north); \draw (a9.south) |- ([yshift=1.3mm]a13.north);
+  \draw (a13)--(a5)--(a4)--(a3)--(a2)--(a1);
+  \node[anchor=north] at (0,-0.55) {the matrix};
+\end{tikzpicture}
+\par\smallskip{\small A \textbf{practice trench} (invented for this book). 1~gravel laid by a river. 2~old soil. 3~dark layer with charcoal. 4~cut for a foundation. 5~wall. 6~clay floor. 7~cut of a pit. 8~its filling. 9~gravel of a yard. 10~rubbish heap. 11~rubble of the fallen house. 12~topsoil. 13~earth packed into the foundation trench beside the wall.}
+\end{omfigure}
+
+\begin{method}[From a section to an order of events]\label{met:crf:archaeology-historians:matrix}
+\begin{enumerate}[nosep]
+  \item Give every layer, cut, filling and wall a number of its own.
+  \item For each pair that touches, ask: which one could not have been there without the other? A layer lies \emph{over} another; a cut goes \emph{through} it; a floor runs \emph{up to} a wall.
+  \item Write the younger above the older and join them with a line. Leave out a line if the order already follows from two others.
+  \item Two \omterm{def:crf:archaeology-historians:stratigraphy}{contexts} with no path between them, up or down, have \emph{no known order}. Say so.
+  \item Only now add the dated finds.
+\end{enumerate}
+\end{method}
+
+\begin{definition}[Stratigraphic matrix]\label{def:crf:archaeology-historians:matrix}
+A \emph{stratigraphic matrix}\index{stratigraphic matrix} (or Harris matrix) is a diagram of all the \omterm{def:crf:archaeology-historians:stratigraphy}{contexts} of an excavation in which every line leads from an older \omterm{def:crf:archaeology-historians:stratigraphy}{context} up to a younger one. Edward Harris, who drew the first one in February 1973, wanted a site to remain readable after the digging had destroyed it.
+\end{definition} % ledger: crf:harris
+
+\begin{example}[Reading the practice trench]\label{ex:crf:archaeology-historians:trench}
+The foundation trench~(4) goes through the dark layer~(3), so the house is younger than the charcoal. The clay floor~(6) runs up to the wall~(5) and stops there: wall first, then floor. The pit goes through the floor. So it is later than the floor. Whether people still lived there, the cut alone does not tell us: store pits and even graves have been dug through floors in use. The filling will say more than the hole. The rubble~(11) lies over everything.
+
+Now the question that a careless report would get wrong. Is the rubbish heap~(10) older than the pit~(8)? The heap lies higher in the drawing. But the two never touch, and the wall stands between them. In the matrix there is no path from one to the other. The order is \emph{unknown}, and depth has nothing to say about it.
+\end{example}
+
+\subsection*{Layers without earth}
+
+The churches of Lalibela in Ethiopia were cut downwards out of living rock, so there is nothing to pile up. The logic still works, turned round. Every cut removes what was there before. A doorway that opens on empty air was made when there was still a floor in front of it; the trench that took the floor away is younger. From stairs that lead nowhere and doors that open on a void, a French and Ethiopian team proposed in this way four phases of work where tradition knows one king. The rock gives the order. The years must come from the heaps of rubble that the masons threw out. % ledger: med:lalibela-digs
+
+\omphoto{images/book4/med-ethiopia-nubia-christian-africa-giyorgis.jpg}{0.52\linewidth}{Beta Giyorgis, Lalibela. The church is what the masons left standing. Each deeper trench destroyed a stretch of an older ground level: here the order of the cuts replaces the order of the layers.}{Armin Hamm, Wikimedia Commons, CC BY-SA 2.5}
+
+\section{What a find dates}\label{sec:crf:archaeology-historians:date}
+
+A coin struck in 1302 lies in layer~3 of our trench. What does it date? Not the coin's loss: it may have stayed in purses for eighty years. Not the layer: all we learn is that the layer was still open in 1302 \emph{or later}. But everything above layer~3 is later too. So one small coin tells us that the wall, the floor, the pit, the yard and the rubble all came after 1302. A find works upwards.
+
+It works only if it lies where it was dropped. Two things can go wrong.
+
+\begin{definition}[Residual and intrusive finds]\label{def:crf:archaeology-historians:residual}
+A \emph{residual}\index{residual find} find is older than its \omterm{def:crf:archaeology-historians:stratigraphy}{context}: it was dug up and dropped again, or kept for a long time. An \emph{intrusive}\index{intrusive find} find is younger than its \omterm{def:crf:archaeology-historians:stratigraphy}{context}: a burrow, a root, a post or a careless trowel carried it down.
+\end{definition}
+
+\omterm{def:crf:archaeology-historians:residual}{Residual finds} are everywhere, because every pit throws old rubbish up. They do no harm as long as you date a \omterm{def:crf:archaeology-historians:stratigraphy}{context} by its \emph{youngest} find. \omterm{def:crf:archaeology-historians:residual}{Intrusive finds} are dangerous, because the youngest find is exactly the one you rely on. That is why one modern button is a reason to look for a burrow, and why diggers love a \emph{sealed} \omterm{def:crf:archaeology-historians:stratigraphy}{context}: one closed by a floor or a fallen roof that nothing has pierced.
+
+\begin{example}[Three pieces of china, 1905]\label{ex:crf:archaeology-historians:china}
+At Dhlo-Dhlo, a stone-built town in what was then Rhodesia, Randall-MacIver found blue and white Chinese porcelain in three places. Its style was known to be no earlier than the sixteenth century. He graded the three finds himself.
+\begin{itemize}[nosep]
+  \item \emph{In earth thrown out of a hut platform.} Not conclusive ``taken by itself'': someone could have dropped it there later.
+  \item \emph{In the great rubbish heap.} Better. The heap has the same contents from top to bottom, so the sherd dates it roughly.
+  \item \emph{Under the unbroken cement floor of a hut} which is part of the oldest wall. Conclusive. When that floor was laid, the china was already in Africa.
+\end{itemize}
+The conclusion is a \emph{\omterm{def:crf:criticising-document:terminus}{terminus post quem}}: the hut was built in the sixteenth century or later. It is not the date at which the hut was built. % ledger: crf:maciver-dhlo
+\end{example}
+
+\textbf{Finds that were put there.} From at least 1976 an amateur named Shinichi Fujimura was famous in Japan for his luck. Wherever he dug, stone tools of an incredible age came out. That people had lived in Japan for more than half a million years was widely accepted. In November 2000 a newspaper exposed him: he had buried the tools himself, at more than 180~sites. The tools were real, and so were the layers. The link between them was false. It is always this link that has to be proved, and it can no longer be checked once the earth has been carried away. % ledger: crf:fujimura
+
+\omphoto{images/book9/crf-archaeology-historians-an-son.jpg}{0.45\linewidth}{A real section is less tidy than a drawing: the side of a trench at An Son, southern Vietnam. Try to draw the lines between the layers yourself.}{Carmen Sarjeant, Wikimedia Commons, CC BY-SA 4.0}
+
+\section{An order without layers}\label{sec:crf:archaeology-historians:seriation}
+
+Often there is no pile of layers, only holes side by side: a cemetery. In 1898 and 1899 Petrie's team opened graves by the hundred at Hu and Abadiyeh on the Nile. They were older than any king list. He added the graves of an earlier dig at Naqada. No coin, no name, no layer. All that he had was which pots stood together. % ledger: crf:petrie-slips
+
+He took a strip of card for each grave, seven inches long, and wrote on it the numbers of the types of pot in it. Then he pushed the strips about on a table. The rule was simple: a type of pot comes into use, is made for a time, and goes out. In the right order each type should therefore fill one unbroken stretch, and in a wrong order its appearances are scattered. ``The shortest range possible for each type is the most probable truth.'' He compared it with the alphabet: a scrap that reads K~L~M~N~O~P must fall between H~I~J~K~L and O~P~Q~R, though these two have nothing in common. % ledger: crf:petrie-slips, crf:petrie-letters
+
+\begin{definition}[Seriation]\label{def:crf:archaeology-historians:seriation}
+\emph{Seriation}\index{seriation} puts graves, pits or layers in order by the types of object they share, so that each type fills as short and unbroken a stretch as possible.
+\end{definition}
+
+\begin{omfigure}
+\begin{tikzpicture}[x=0.72cm, y=0.5cm, font=\footnotesize]
+  \begin{scope}
+    \foreach \t [count=\i] in {A,B,C,D,E} \node at (\i,0.9) {\t};
+    \foreach \g/\r in {K/0,L/1,M/2,N/3,O/4,P/5} \node[anchor=east] at (0.4,-\r) {grave \g};
+    \foreach \c/\r in {3/0,4/0,1/1,2/1,4/2,5/2,2/3,3/3,3/4,4/4,5/4,1/5,2/5,3/5} \fill[omThm!70] (\c-0.38,-\r-0.36) rectangle (\c+0.38,-\r+0.36);
+    \draw[step=1, black!25, shift={(0.5,-5.5)}] (0,0) grid (5,6);
+    \node at (3,-6.3) {as they were found};
+  \end{scope}
+  \draw[-{Stealth[length=2.5mm]}, thick] (6.4,-2.5) -- (7.9,-2.5);
+  \begin{scope}[xshift=7.6cm]
+    \foreach \t [count=\i] in {A,B,C,D,E} \node at (\i,0.9) {\t};
+    \foreach \g/\r in {L/0,P/1,N/2,K/3,O/4,M/5} \node[anchor=east] at (0.4,-\r) {grave \g};
+    \foreach \c/\r in {1/0,2/0,1/1,2/1,3/1,2/2,3/2,3/3,4/3,3/4,4/4,5/4,4/5,5/5} \fill[omMeth!75] (\c-0.38,-\r-0.36) rectangle (\c+0.38,-\r+0.36);
+    \draw[step=1, black!25, shift={(0.5,-5.5)}] (0,0) grid (5,6);
+    \node at (3,-6.3) {put in order};
+  \end{scope}
+\end{tikzpicture}
+\par\smallskip{\small \omterm{def:crf:archaeology-historians:seriation}{Seriation} by hand: six graves and five types of pot (practice numbers). In the order on the right no column has a gap. Only one other order does as well: the same one read from the bottom up.}
+\end{omfigure}
+
+The figure shows what the method cannot do. The order L--P--N--K--O--M is as good as its reverse, M--O--K--N--P--L. Pots alone do not say which end is the old one. Petrie needed an outside clue, and found one on a jar with wavy handles. At one end of his series the handles stand out and can be gripped. At the other they have shrunk to a wavy line on a plain cylinder. The contents change in step: a scented ointment, then ointment under a layer of clay, then plain clay. A useful thing had turned into a token of itself, and time does not run the other way. % ledger: crf:petrie-slips
+
+\omphoto{images/book9/crf-archaeology-historians-petrie-pottery.jpg}{0.56\linewidth,trim=0 0 850 0,clip}{Petrie's classes of early Egyptian pottery. The two numbers beside a pot are its first and last sequence date. In the row W the handles shrink from left to right. The red ring is a later addition.}{W.~M.~Flinders Petrie and A.~C.~Mace, 1901; Wikimedia Commons, public domain} % ledger: crf:petrie-slips, crf:petrie-plate
+
+He ended with \num{900} graves in fifty steps, numbered from 30 to 80. Only graves with at least five types of pot had been used for this; ``poorer instances do not give enough ground''. So the order is that of the well-furnished dead. The early numbers he left free, in case older graves should turn up. These ``sequence dates'' are not years. They say that grave~35 is older than grave~60, and not by how much. % ledger: crf:petrie-slips, crf:petrie-limits
+
+\begin{example}[Dating a new grave by its pots]\label{ex:crf:archaeology-historians:limits}
+A grave holds four types of pot. Petrie's list says that they were in use from 30 to~36, 32 to~68, 30 to~42 and 31 to~34. The grave must fall where all four overlap: after the latest beginning, 32, and before the earliest end, 34. So its sequence date is 32 to~34. The more types a grave holds, the narrower the overlap. If there is no overlap at all, one of the ranges is wrong, or an heirloom was buried. % ledger: crf:petrie-limits
+\end{example}
+
+\section{How many, and how much was dug?}\label{sec:crf:archaeology-historians:numbers}
+
+Archaeologists count things that have been broken, scattered and only partly collected. So every total needs its rule. At Repton in England some 264~people lay in a heap of loose bones under a low mound, most of them men between 18 and~45. Nobody had seen 264 bodies. How was the number made? % ledger: crf:repton-charnel
+
+\begin{definition}[Minimum number of individuals]\label{def:crf:archaeology-historians:mni}
+The \emph{minimum number of individuals}\index{minimum number of individuals} is the smallest number of people or animals that could have left the bones found. One takes the bone of which each body has just one, say the left thighbone, counts it, and chooses the bone that gives the highest count.
+\end{definition}
+
+Every body has one left thighbone and one right. If a heap holds 41~left and 37~right thighbones and 29~skulls, at least 41~people are in it. Adding left and right would count some people twice. The number is a floor, never an average: ``at least 264'' is right, ``264 dead'' is not. At Repton the heap had been disturbed twice before the archaeologists came, in the seventeenth and the nineteenth century, so some bones were surely gone. % ledger: crf:repton-charnel
+
+\begin{measure}[Could the mound hold a thousand?]
+Jefferson guessed that ``a thousand skeletons'' lay in his mound. Test it. He gives a diameter of about 40~feet and an old height of about 12. A cap of a sphere with radius $r=20$ at its base and height $h=12$ has the volume
+\[ V=\tfrac{\pi h}{6}\,(3r^2+h^2)=\tfrac{\pi\times 12}{6}\,(\num{1200}+144)\approx \num{8400}\text{ cubic feet}\approx 240\text{ m}^3 . \]
+That leaves about a quarter of a cubic metre for each skeleton, earth and stones included. For loose bones from which the flesh had gone, this is enough. For bodies buried whole it would be very tight. The number is possible, and it fits his other finding: the bones were brought there. It remains a guess. He counted no left thighbones. % ledger: crf:jefferson-mound
+\end{measure}
+
+\textbf{Absence.} ``No workshops were found at Zagora.'' Before one builds on such a sentence, one asks how much was dug. At Zagora, a Greek town of the eighth century BC on the island of Andros, it was about a tenth of 6.7~hectares. Suppose, for the sake of the sum, that the town had five potters' kilns at places that have nothing to do with one another. Each has a chance of 0.9 to lie outside the trenches. The chance that \emph{all five} were missed is $0.9^5\approx 0.59$. In six cases out of ten the diggers would have found no kiln in a town with five. % ledger: anc:zagora
+
+How many kilns would there have to be before finding none is good evidence that there were none? Ask for a chance of less than one in twenty: $0.9^n<0.05$ gives $n\geq 29$. A tenth of a town is enough to say what was common in it. It is not enough to say what it lacked. And real kilns stand together, near the clay or down the wind, which makes it still easier to miss them all.
+
+\begin{definition}[Archaeological sample]\label{def:crf:archaeology-historians:sample}
+The \emph{sample}\index{sample (archaeology)} of a site is the part that was dug, sieved and kept. A report should give its size, how it was chosen (by chance, by a grid, or because walls showed), and the width of the mesh of the sieve: fish bones and beads fall through a coarse one.
+\end{definition}
+
+\section{From the trench to the book}\label{sec:crf:archaeology-historians:publish}
+
+Digging is an experiment that can be done once. The layers are taken away one after another, and what was not written down is gone. ``Recording'', wrote Petrie in 1904, ``is the absolute dividing line between plundering and scientific work, between a dealer and a scholar.'' He added that to empty one's notebooks on the reader's head is not publishing either: somebody has to say what the facts mean. % ledger: crf:petrie-record
+
+\begin{definition}[Site archive]\label{def:crf:archaeology-historians:archive}
+The \emph{site archive}\index{site archive} is everything a dig leaves apart from the finds: \omterm{def:crf:archaeology-historians:stratigraphy}{context} sheets, plans, sections, photographs, lists of \omterm{def:crf:archaeology-historians:sample}{samples}, letters. The printed report is a choice from it.
+\end{definition}
+
+Many digs never reach print. An archivist's account of 2021 reckons that about 40~per cent of the excavations made in Israel are published. For the other 60~per cent the papers in the state's \omterm{def:crf:archives-libraries:archive}{archive} are the only record of the place. For the historian this is another kind of absence. A town may look poor in pottery only because the person who dug the kilns died before writing. % ledger: crf:israel-published
+
+\begin{method}[Reading an excavation report]\label{met:crf:archaeology-historians:report}
+\begin{enumerate}[nosep]
+  \item Who dug, when, for whom, and how much of the site? Why there?
+  \item Look for the section drawing before the conclusions. Does each statement about order have a cut or a layer behind it?
+  \item For each date: which object, in which \omterm{def:crf:archaeology-historians:stratigraphy}{context}, sealed by what? Is it a date \emph{after which}?
+  \item Separate three voices: what was seen (``ashes, 80~cm''), what it is called (``destruction layer''), what story is told (``the city fell to an enemy'').
+  \item Ask what would have been found if the story were false. A kitchen fire also leaves ashes.
+  \item Is there an \omterm{def:crf:archives-libraries:archive}{archive} in which the unpublished part can be seen?
+\end{enumerate}
+\end{method}
+
+\section{How do we know?}
+
+\begin{source}{Four strata of bones}{Thomas Jefferson, \work{Notes on the State of Virginia}, written in 1781 and 1782, answer to query~XI.}
+% rights: public domain (Jefferson died in 1826)
+``I proceeded then to make a perpendicular cut through the body of the barrow, that I might examine its internal structure. [\dots] At the bottom, that is, on the level of the circumjacent plain, I found bones; above these a few stones, brought from a cliff a quarter of a mile off, and from the river one-eighth of a mile off; then a large interval of earth, then a stratum of bones, and so on. At one end of the section were four strata of bones plainly distinguishable; at the other, three; the strata in one part not ranging with those in another. The bones nearest the surface were least decayed. No holes were discovered in any of them, as if made with bullets, arrows, or other weapons. I conjectured that in this barrow might have been a thousand skeletons.''
+\end{source} % ledger: crf:jefferson-mound, crf:jefferson-notes
+
+\textbf{What he does.} Three opinions were going round. Jefferson turns each into something that can be seen or not seen.
+
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.33\linewidth}>{\raggedright\arraybackslash}p{0.34\linewidth}@{}}
+\toprule
+\textbf{Opinion} & \textbf{Then one should find} & \textbf{He found} \\
+\midrule
+the dead of one battle & men only; wounds; one layer & bones of infants; no holes; three or four layers \\
+a town's cemetery, bodies placed upright and touching & skeletons in order & bones in confusion, a foot bone inside a skull \\
+bones gathered from elsewhere at certain times & loose bones; several layers; older ones more decayed & all three \\
+\bottomrule
+\end{tabular}
+\end{center} % ledger: crf:jefferson-mound
+
+\textbf{What he sees and what he infers.} ``Four strata'' is seen. ``Least decayed nearest the surface'' is seen, and is his check that the layers were made at different times. That the layers at one end do not line up with those at the other is the sharpest remark of all: each heap of bones had its own covering of earth, and the mound grew by patches. The ``thousand'' is called a conjecture by the man who made it.
+
+\textbf{What is missing.} There is no drawing and no measured depth of each layer. We do not know how many bones he took out or where they went. He did not ask the people whose dead they were. In another paragraph he reports that some thirty years earlier a party of Indians had left the high road and walked six miles through the woods, straight to the mound, without asking the way. They had stayed a while with expressions ``construed to be those of sorrow'', and gone. So somebody knew more about it than he did. The text is good evidence for the mound, and an accidental witness to that memory. % ledger: crf:jefferson-mound
+
+\begin{evidence}[What archaeology gives the historian]
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}p{0.30\linewidth}>{\raggedright\arraybackslash}p{0.33\linewidth}@{}}
+\toprule
+\textbf{It says well} & \textbf{It says badly} & \textbf{It does not say} \\
+\midrule
+the order of events in one place; what people ate, made, threw away; how things were built & years, unless something datable is sealed; numbers of people; how common a rare thing was & names, languages, motives, laws; who gave the order; whether a new style of pot came with new people \\
+\bottomrule
+\end{tabular}
+\end{center}
+At Great Zimbabwe the pots answered the question of who had lived there, and the imported china the question of when. Neither gives the name of a single king. % ledger: med:gz-caton, med:gz-maciver
+\end{evidence}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:crf:archaeology-historians:order}
+Use the practice trench. Answer ``older'', ``younger'' or ``no known order'', and give the reason in a few words: (a)~the pit~(7) and the clay floor~(6); (b)~the wall~(5) and the dark layer~(3); (c)~the yard~(9) and the floor~(6); (d)~the filling~(8) and the old soil~(2); (e)~the rubbish heap~(10) and the rubble~(11).
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:crf:archaeology-historians:termini}
+Finds from the practice trench (invented): layer~3, a coin struck in 1302; filling~8, grain that died between 1420 and 1450; heap~10, a coin struck in 1279 and a jar of a kind not made before 1400; topsoil~12, pipes of the seventeenth century. (a)~What is the earliest possible date of the wall, the pit's filling, the heap and the rubble? (b)~What do you call the coin of 1279? (c)~Do the pipes give a date \emph{before which} the house fell?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:crf:archaeology-historians:seen}
+Sort into ``seen'', ``named'' and ``told'': (a)~``a band of red burnt clay, 5~cm thick''; (b)~``a hearth''; (c)~``the family gathered here in the evening''; (d)~``a cut with straight sides, 1.8~m by 0.6~m''; (e)~``a grave''; (f)~``the poor were buried without gifts''. Then say what one would have to look for to test (f).
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:archaeology-historians:seriation}
+Seven graves hold these types of pot (practice numbers). Grave~1: T,~V. Grave~2: R,~S. Grave~3: S,~T,~V. Grave~4: V,~W. Grave~5: Q,~R. Grave~6: R,~S,~T. Grave~7: T,~V,~W. (a)~Write each on a strip of paper and put them in order. (b)~Is your order the only one? (c)~In grave~4 lies a bronze pin, in grave~5 an iron one. Does this settle the direction? What would settle it better?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:archaeology-historians:bones}
+A kitchen heap gives these bones (practice numbers). Sheep: 212 bones in all, among them 23~left and 19~right lower jaws, 14~left thighbones. Cattle: 88 bones, among them 6~left and 8~right lower jaws. Pigs: 60 bones, 11~left and 9~right lower jaws. (a)~Give the minimum number of animals of each kind. (b)~A sheep gave about 20~kg of meat, a pig 50, an ox 250. Which animal gave most meat? (c)~A report says: ``Three bones in five are of sheep, so these people lived mainly on mutton.'' What is wrong with it? (d)~Name two reasons why the numbers may mislead even so.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:archaeology-historians:limits}
+On Petrie's scale a second grave holds types with the ranges 35 to~68, 60 to~69, 68 to~78 and 68 to~78. (a)~Find its sequence date. (b)~A third grave holds types with the ranges 31 to~40, 38 to~52 and 45 to~60. What do you notice, and what are the possible explanations? (c)~Somebody writes: ``Grave one has the date 33, grave two 68, so 35~years passed between them.'' Correct the sentence. % ledger: crf:petrie-limits
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:crf:archaeology-historians:absence}
+A team has dug 5~per cent of a town and found no sign of writing. (a)~If the town had four houses with inscribed tablets, placed independently, what is the chance of missing all of them? (b)~How many such houses would be needed for that chance to fall below one in twenty? (c)~The tablets were of unbaked clay and the ground is wet. How does this change the argument? (d)~The team can dig another 5~per cent. Should it take one large square next to the old one, or many small ones all over the town? Argue for both.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:crf:archaeology-historians:plan}
+A chronicle says that a town was burnt by an enemy in 1402 and stood empty for thirty years. You may dig one trench of 4~m by 4~m and date six \omterm{def:crf:archaeology-historians:sample}{samples}. Write a plan of one page: where you dig and why; what you would expect to see if the chronicle is right; what you would see if there was only a fire in one house, or if people came back at once; which six \omterm{def:crf:archaeology-historians:sample}{samples} you date, from which \omterm{def:crf:archaeology-historians:stratigraphy}{contexts}; and which results would leave the question open.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Two men in Enclosure 15]\label{pb:crf:archaeology-historians:enclosure}
+In 1902 the journalist R.~N. Hall cleared the great ``Elliptical Temple'' of Great Zimbabwe, and held that it was built by foreigners in ancient times. In 1905 David Randall-MacIver, sent by the British Association and paid for by it and the Rhodes Trustees, dug a trench in one of its enclosures. His book came out in 1906, Hall's reply in 1909. ``Makalanga'' (Karanga) is a people of the region, ``Kafir'' the word of the settlers for Africans, a ``midden'' a rubbish heap. Radiocarbon has since put the great walls between about 1200 and 1500. % ledger: med:gz-hall, med:gz-maciver, med:gz-dates
+
+\begin{source}{Document A: the trench}{David Randall-MacIver, \work{Mediaeval Rhodesia}, 1906, pp.~62--64.}
+% rights: public domain (Randall-MacIver died in 1945)
+``Enumerating from the rock upwards there were three stratifications --- viz.\ 0.40~m.\ of natural sand, followed by 0.80~m.\ of sand mixed with ashes, on which was 0.60~m.\ of cement and rubble, finishing with a thin layer of cement. [\dots] As it was, [Mr.\ Hall] stopped at the cement and rubble and did not penetrate to bed-rock by nearly 2~metres. [\dots] But in the very bottom layer of the mixture of sand and ashes, and not only in one spot, but through the whole length of the section, numerous objects were found. And these were spindle-whorls, coils of copper wire for bracelets, and household pottery, both plain and decorated. That is to say, exactly the same objects which were found in the top surface 3.30~m.\ higher. [\dots] It is impossible, therefore, to resist the conclusion that the people who inhabited the `Elliptical Temple' when it was built belonged to tribes whose arts and manufactures were indistinguishable from those of the modern Makalanga. [\dots] [As to the layer of ashes] I must frankly confess that I am unable to decide whether this layer is older than the hut-foundation or contemporary with it. On the one hand, it might have been deliberately placed there as a bed for the foundation; on the other hand, it might have been the kitchen midden of an earlier settlement.''
+\end{source} % ledger: crf:maciver-temple
+
+\begin{omfigure}
+\begin{tikzpicture}[x=1cm, y=1.12cm, font=\footnotesize]
+  \fill[black!30] (0,-0.25) rectangle (7,0); \fill[yellow!25] (0,0) rectangle (7,0.40);
+  \fill[black!22] (0,0.40) rectangle (7,1.20); \fill[orange!25] (0,1.20) rectangle (7,1.80);
+  \fill[red!25] (3,1.80) rectangle (7,2.60); \fill[red!18] (3.4,2.60) rectangle (7,3.70);
+  \draw[thick] (0,1.80) -- (3,1.80) -- (3,2.60) -- (3.4,2.60) -- (3.4,3.70) -- (7,3.70);
+  \draw (0,0) -- (7,0) (0,0.40) -- (7,0.40) (0,1.20) -- (7,1.20) (3,1.80) -- (7,1.80);
+  \node[anchor=west] at (0.1,-0.125) {\scriptsize bed-rock}; \node[anchor=west] at (0.1,0.2) {natural sand, no objects}; \node[anchor=west] at (0.1,0.8) {sand and ashes: pots, whorls, copper wire}; \node[anchor=west] at (0.1,1.5) {cement and rubble}; \node[align=center] at (5.2,2.75) {hut platform of cement,\\ in two steps};
+  \foreach \y in {0,0.4,1.2,1.8,2.6,3.7} \draw (7.1,\y) -- (7.25,\y) node[right] {\y~m};
+\end{tikzpicture}
+\par\smallskip{\small Document B. The heights in Enclosure~15, drawn from Randall-MacIver's figures (not to scale from left to right). Hall had dug down to the top of the cement and rubble.}
+\end{omfigure} % ledger: crf:maciver-temple
+
+\begin{source}{Document C: the date}{\work{Mediaeval Rhodesia}, p.~63.}
+% rights: public domain (Randall-MacIver died in 1945)
+``Mr.\ Hall states that he found in Enclosure~15 (and therefore necessarily within the same cement mass that I dug, for its foundations can be traced even now, and occupy the entire enclosure) mediaeval Arabic glass and Nankin china. On his own evidence, therefore, the hut which stood in this enclosure [\dots] was built not a day before the later Middle Ages. Moreover, as this is the lowest corner of the Temple, and the foundations of all the other buildings in the Temple are above this cement and rubble foundation, it would be impossible to argue that any of them are earlier, even apart from the fact that I myself found two pieces of white porcelain in Enclosure~5, and that Mr.\ Hall, as I understand, found no less definitely mediaeval objects in various other parts of the Temple. The date of the Elliptical Temple, then, is not earlier than the fourteenth or fifteenth century.''
+\end{source} % ledger: crf:maciver-temple
+
+\begin{source}{Document D: the reply}{R.~N. Hall, \work{Pre-Historic Rhodesia}, 1909, pp.~237--239; his conversions into metres are left out.}
+% rights: public domain (Hall died in 1914)
+``[\dots] if the Nankin china were found in the Temple at any point below the level of the foundations of any main wall, it would be at some considerable distance from the main walls, and only at certain spots, described two years earlier in my \emph{Great Zimbabwe}, where illicit prospecting for ancient relics and gold had been carried on during 1892--4 [\dots]. [This is his answer to the two pieces from Enclosure~5.] These pieces [his own finds in Enclosure~15] were found almost at the very top of a layer about 3~ft.\ thick of old Kafir debris of the usual midden type, [\dots] at 2~ft.\ above the top of the opening of the drain [\dots]. The point where the `finds' were made is and was at least 8~ft.\ or 9~ft.\ from the nearest point of the `cement' [\dots] structure''.
+\end{source} % ledger: crf:hall-china
+
+\begin{enumerate}
+\item Who sent Randall-MacIver, and who paid? What did each of the two men hold about the builders? Why is it still not enough to know this?
+\item Give numbers to the \omterm{def:crf:archaeology-historians:stratigraphy}{contexts} of Document~B and draw the matrix.
+\item Check the depths: how far below the top of the platform is the rock? How far is the bottom of the layer with ashes below the top? Compare with ``3.30~m''.
+\item Hall had stopped at the cement and rubble. Which layers had he not seen? Randall-MacIver gives two readings of the layer with ashes. Does his argument about ``who lived here first'' survive both?
+\item What is the argument in Document~A for ``the same kind of people from the beginning''? State it in three steps: seen, compared, inferred.
+\item Which finds would have broken that argument?
+\item Does Document~A give a date? If the pots ``are like'' those of 1905, why can they not be used to say when the lowest layer was made?
+\item In Document~C the date of \emph{the hut} rests on Hall's own find. Which word shows that Randall-MacIver had not seen where it lay?
+\item According to Document~D, in what kind of deposit did Hall's china lie? Is it above, below or beside the cement platform? What, then, can it date?
+\item How does Hall explain the porcelain that Randall-MacIver himself found in Enclosure~5? What is the technical word for such finds, and what do they prove about the wall?
+\item So who is right about the china in Enclosure~15? Which conclusion of Randall-MacIver falls with it, and which does not?
+\item Compare the case with the third piece of china at Dhlo-Dhlo. Why is that one a much better witness?
+\item Later work puts the great walls between about 1200 and 1500. Judge both men's dates by this, and say why ``not earlier than'' was wrong by a century or two although his method was sound in principle.
+\item Randall-MacIver left his section open ``for archaeologists to study''; Hall had thrown out the upper floors. What did each act mean for those who came after?
+\item Write an essay plan (three parts, with an introduction and a conclusion): ``A good excavation can correct the excavator.'' Use the documents, Jefferson's mound, Petrie's cards and the affair of 2000.
+\end{enumerate}
+\end{problem}

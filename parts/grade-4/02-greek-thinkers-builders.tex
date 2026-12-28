@@ -1,0 +1,257 @@
+\chapter{Greek thinkers and builders}\label{ch:g4:greek-thinkers-builders}
+
+One summer day, more than \num{2200} years ago, a librarian measured the Earth with a shadow. His name was Eratosthenes, and he lived in Alexandria, in Egypt. In Syene, a town far to the south, the midday sun stood straight overhead, and upright things had no shadow. In
+Alexandria, at the same moment, they had a small one. From this he worked out how big the whole Earth is. He never left Egypt to do it. % ledger: anc:eratosthenes-method, anc:science-lives
+
+This chapter is about people who asked: how do you know? Some of them measured the sky. Some built temples. Some wrote plays. One was put to death.
+
+\begin{ommap}{Places in this chapter, with the people who lived or worked there.}{Natural Earth}
+  \input{figdata/grade-4/02-greek-thinkers-builders/out/thinkers.tex}
+  \place{27.28}{37.53}{below right}{Miletos: Thales}
+  \place{26.95}{37.7}{above right}{Samos: Pythagoras}
+  \place{23.72}{37.97}{above}{Athens: Socrates}
+  \place{23.08}{37.6}{left}{Epidauros}
+  \place{17.12}{39.08}{above}{Kroton}
+  \place{15.29}{37.06}{below right}{Syracuse: Archimedes}
+  \place{27.1}{36.8}{below}{Kos: Hippocrates}
+  \place{23.3}{35.87}{below}{Antikythera}
+  \place{29.9}{31.2}{above}{Alexandria: Euclid, Eratosthenes}
+  \place{32.9}{24.09}{left}{Syene}
+  \sea{19.5}{33.6}{Mediterranean Sea}
+  \region{27.5}{28}{Egypt}
+\end{ommap}
+% ledger: anc:birthplaces, anc:science-lives, g4:pythagoras, anc:antikythera
+
+\begin{timebars}{-600}{-100}{100}{Lives of some people in this chapter, and the building of the Parthenon. Most dates are estimates.}
+  \timebar[omMeth]{-570}{-490}{Pythagoras}
+  \timebar[omThm]{-469}{-399}{Socrates}
+  \timebar{-460}{-370}{Hippocrates}
+  \timebar[omMeth]{-325}{-265}{Euclid}
+  \timebar[omMeth]{-287}{-212}{Archimedes}
+  \timebar{-276}{-195}{Eratosthenes}
+  \timemark{-447}{Work on the Parthenon begins}
+\end{timebars}
+% ledger: anc:science-lives, anc:lives, g4:pythagoras, g4:parthenon-dates
+
+\section{What is the world made of?}\label{sec:g4:greek-thinkers-builders:world}
+
+What is everything made of? Poets told of gods who had made this and that. About 600~BC some men in the port of Miletos looked for another kind of answer. Thales said that everything comes from water. His neighbour Anaximander did not agree. % ledger: anc:thales, anc:anaximander
+Neither of them was right. But they did something important: they gave reasons. When a man gives reasons, the next man can say where they are weak.
+
+\begin{definition}[Philosophy]\label{def:g4:greek-thinkers-builders:philosophy}
+\emph{Philosophy}\index{philosophy} is a Greek word for ``love of wisdom''. It is the search for the truth about the world and about how to live, by asking questions and giving reasons.
+\end{definition}
+
+Later Leukippos and Demokritos said that all things are made of tiny bits, too small to see, that move about and stick together. They called them \emph{atoms}, ``things that cannot be cut''. Nobody could test this idea at the time. % ledger: anc:atoms
+
+\section{Numbers, shapes and proof}\label{sec:g4:greek-thinkers-builders:proof}
+
+Take a triangle with sides of 3, 4 and 5. It has a perfect square corner. \omterm{def:g3:writing-counting:scribe}{Scribes} in Babylon knew the rule behind this a thousand years before any Greek did. We call it the rule of Pythagoras. % ledger: anc:ybc7289, g4:pythagoras
+Pythagoras came from the island of Samos and lived in southern Italy, with followers who thought that everything in the world is numbers. No word that he wrote has come down to us. % ledger: g4:pythagoras
+
+So what was new? The \omterm{def:g3:writing-counting:scribe}{scribes} of Babylon wrote: do this, then this, and you get the answer. Greeks asked: will it \emph{always} work, and how can you be sure?
+
+\begin{definition}[Proof]\label{def:g4:greek-thinkers-builders:proof}
+A \emph{proof}\index{proof} is a chain of reasons that shows that something must be true, every time, not only in the cases we have tried.
+\end{definition}
+
+\begin{example}[An odd number plus an odd number]\label{ex:g4:greek-thinkers-builders:odd}
+$3+5=8$ and $7+9=16$. Do two odd numbers always make an even one? We cannot try them all: numbers never end. Put each number in pairs of dots. An odd number always leaves one dot without a partner. Put two odd numbers together, and the two single dots make a pair. Now nothing is left over. So the answer is always even.
+\end{example}
+
+\begin{omfigure}
+\begin{tikzpicture}[scale=0.62, font=\footnotesize]
+\foreach \x in {0,1} {\fill[omDef] (\x,0) circle[radius=0.16] (\x,0.7) circle[radius=0.16];}
+\fill[omThm] (2,0) circle[radius=0.16]; \node at (1,-0.8) {5};
+\node at (3.2,0.35) {$+$};
+\fill[omThm] (4.4,0.7) circle[radius=0.16];
+\foreach \x in {5.4,6.4,7.4} {\fill[omDef] (\x,0) circle[radius=0.16] (\x,0.7) circle[radius=0.16];} \node at (5.9,-0.8) {7};
+\node at (8.6,0.35) {$=$};
+\foreach \x in {9.8,10.8,12.8,13.8,14.8} {\fill[omDef] (\x,0) circle[radius=0.16] (\x,0.7) circle[radius=0.16];}
+\fill[omThm] (11.8,0) circle[radius=0.16] (11.8,0.7) circle[radius=0.16]; \node at (12.3,-0.8) {12: six pairs, nothing left over};
+\end{tikzpicture}
+\par\smallskip{\small Two odd numbers make an even one. The two single dots find each other.}
+\end{omfigure}
+
+About 300~BC Euclid, in Alexandria, put hundreds of \omterm{def:g4:greek-thinkers-builders:proof}{proofs} in order in one work, the \work{Elements}. It starts with a few simple statements and builds everything else on them, step by step. % ledger: anc:euclid
+
+Archimedes of Syracuse used \omterm{def:g4:greek-thinkers-builders:proof}{proofs} to find the volume of a ball. He also built machines. King Hieron did not believe that a small force can move a great weight. So, says Plutarch, Archimedes sat down on the shore, pulled gently on a rope that ran through a pulley, and drew a loaded ship along by himself. % ledger: anc:archimedes-results, g4:archimedes-ship
+When the Romans attacked his city, his machines threw rocks at them and lifted their ships out of the water. The Romans got in all the same, in 212~BC. A soldier killed the old man. One story says that he was busy with a drawing and asked for a moment to finish it. % ledger: g4:archimedes-ship, anc:archimedes-death
+
+\section{Measuring the Earth}\label{sec:g4:greek-thinkers-builders:earth}
+
+Now back to the shadow. Greek scholars knew already that the Earth is a ball. In an eclipse its shadow falls on the moon, wrote Aristotle, and the edge of that shadow is always round. Eratosthenes wanted to know how big the ball is. Look at the figure. The sun is so far away that its rays reach the Earth side by side. If the Earth were flat, a stick would have the same shadow in both towns. The shadows were different, because the ground between the towns is curved. % ledger: g4:earth-ball, anc:eratosthenes-method
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\footnotesize, >=stealth, scale=0.92]
+\draw[thick, omDef, fill=omDef!8] (55:4) arc[start angle=55, end angle=125, radius=4] -- (0,0) -- cycle;
+\draw (0,0) -- (90:4.0); \draw (0,0) -- (112:4.0);
+\fill (0,0) circle[radius=0.05] node[below] {centre of the Earth};
+\draw[line width=1.6pt] (112:4.0) -- (112:4.75); \node[left] at (112:4.55) {stick at Alexandria\,};
+\fill (90:4) circle[radius=0.06]; \node[below right] at (90:3.98) {Syene};
+\foreach \x in {-2.6,-1.779,-1.0,0,1.0,2.0} \draw[->, omProp] (\x,6.1) -- (\x,{\x==0?4.06:(\x==-1.779?4.45:4.7)});
+\draw[omProp, dashed] (-1.779,4.45) -- (-1.779,3.58);
+\draw[thick, omThm] (0,1.1) arc[start angle=90, end angle=112, radius=1.1]; \draw[omThm] (101:1.1) -- (-1.75,0.7) node[left] {same angle};
+\draw[thick, omThm] (-1.779,3.86) arc[start angle=270, end angle=292, radius=0.544];
+\draw[line width=1.8pt, black!60] (112:4.0) arc[start angle=112, end angle=116.4, radius=4.0];
+\draw (-1.66,3.64) -- (-2.55,3.62) node[left] {its shadow};
+\node[right, align=left] at (2.6,5.6) {rays of the sun,\\side by side};
+\node[right, align=left] at (2.6,2.2) {The slice between the towns\\is one fiftieth of the circle.};
+\end{tikzpicture}
+\par\smallskip{\small How Eratosthenes measured the Earth. The two red angles are the same. The slice is drawn three times too wide.}
+\end{omfigure}
+
+At Alexandria the angle of the shadow was one fiftieth of a full circle. So the way from one town to the other is one fiftieth of the way round the Earth. That way was thought to be \num{5000} \emph{stades} long. A stade was a Greek measure, the length of a running track, and the tracks were not all equally long. The way round the Earth is then
+\[ 50\times \num{5000} = \num{250000}\ \text{stades}. \]
+% ledger: anc:eratosthenes-method
+Was he right? His stade may have been about 157 or about 185~metres long; nobody is sure. With the short one he is almost exactly right. With the long one his Earth is about one sixth too large. His idea was good in both cases. % ledger: anc:stade-157, anc:stade-185, anc:eratosthenes-252
+
+\section{A temple of stone}\label{sec:g4:greek-thinkers-builders:temple}
+
+The Persians had burned the temples of Athens in 480~BC. In 447~BC the Athenians began a new one for their goddess Athena, on the high rock above the town. It is called the Parthenon. Nine years later it stood, and the painters and sculptors were finishing it. % ledger: anc:per-xerxesaim, g4:parthenon-dates
+
+\begin{omfigure}
+\begin{tikzpicture}[scale=0.55, font=\footnotesize, >=stealth]
+\foreach \k/\w in {0/8.4,1/8.0,2/7.6} \draw[fill=omRecall!10] (-\w,{0.3*\k}) rectangle (\w,{0.3*\k+0.3});
+\foreach \i in {-3.5,-2.5,...,3.5} {
+  \draw[fill=white] ({\i*2-0.42},0.9) -- ({\i*2-0.34},5.4) -- ({\i*2+0.34},5.4) -- ({\i*2+0.42},0.9) -- cycle;
+  \foreach \d in {-0.2,0,0.2} \draw[black!35, very thin] ({\i*2+\d},0.95) -- ({\i*2+0.85*\d},5.35);
+  \draw[fill=white] ({\i*2-0.6},5.4) rectangle ({\i*2+0.6},5.75);}
+\draw[fill=omDef!12] (-7.7,5.75) rectangle (7.7,6.4);
+\draw[fill=omThm!14] (-7.7,6.4) rectangle (7.7,7.1);
+\foreach \i in {-7,...,7} \draw (\i,6.4) -- (\i,7.1);
+\draw[fill=omDef!12] (-8,7.1) -- (0,9.5) -- (8,7.1) -- cycle;
+\draw[->] (10,8.8) node[right, align=left] {gable, with\\large statues} -- (3.0,8.1);
+\draw[->] (10,6.75) node[right] {carved pictures} -- (7.75,6.75);
+\draw[->] (10,3.4) node[right, align=left] {column, built of round\\blocks of marble} -- (7.45,3.4);
+\draw[->] (10,0.5) node[right] {three steps} -- (8.1,0.45);
+\end{tikzpicture}
+\par\smallskip{\small The front of the Parthenon, simplified. It has eight columns on the short sides.}
+\end{omfigure}
+
+The marble came from a mountain near the city. Workers cut the blocks, set them on wheels, and oxen pulled them. On one gable stood statues of the birth of Athena. On the other she quarrelled with Poseidon: both gods wanted the land of Athens. Inside was a tall Athena of gold and ivory. % ledger: g4:parthenon-account, g4:parthenon-gable, g4:parthenon-trades
+
+\omphoto{images/book1/g4-greek-thinkers-builders-parthenon.jpg}{0.6\linewidth}{The Parthenon in 2020, from the west. It is being repaired, and so there is scaffolding around the columns. It has been a temple, a church and a mosque. In 1687 gunpowder that was stored in it exploded when a Venetian shell hit it.}{George E. Koronaios, Wikimedia Commons, CC BY-SA 4.0.}
+% ledger: g4:parthenon-later
+
+Who paid? Most of the money came from the treasury of Athena. A sixtieth of the silver that the allied cities paid each year for the fleet went into it. Some Athenians were against this. The Greeks had given that silver for the war, they said, and Athens was using it to dress itself up. Perikles, who led the city, answered: we protect the
+allies, so we owe them no account of the money; and the work gives wages to people of every trade. % ledger: g4:parthenon-account, anc:plut-building
+
+And who did the work? For the next temple on the same rock the names can still be read on stone. In 408~BC seven men cut the grooves into one column. Simias was a foreigner who lived in Athens. Four of the others were his \omterm{def:g3:mesopotamia:slave}{slaves}, and one was the \omterm{def:g3:mesopotamia:slave}{slave} of another man. For the same work each received the same pay, about 13~drachmas. But the pay of a \omterm{def:g3:mesopotamia:slave}{slave} went to
+his master. % ledger: g4:erechtheion-column
+
+\omrecon{images/book1/ai/g4-greek-thinkers-builders-marble.jpg}{0.72\linewidth}{oxen pull a block of marble up to the building site on the Acropolis, about 440~BC.}
+
+\section{A day at the theatre}\label{sec:g4:greek-thinkers-builders:theatre}
+
+\begin{definition}[Tragedy and comedy]\label{def:g4:greek-thinkers-builders:tragedy} % prose-ok: the literary form
+A \emph{tragedy}\index{tragedy} was a serious play about gods and heroes that often ended in death. A \emph{comedy}\index{comedy} was a funny play that could laugh at living people. % prose-ok: the literary form
+\end{definition}
+
+In spring the people of Athens sat down on the slope below the Acropolis and watched plays from morning on. The plays were a contest. Three poets each showed three tragedies. The actors wore masks, and a choir sang and danced. A rich citizen was ordered to pay for each choir. Judges, drawn by lot, chose the winner. % prose-ok: the literary form
+% ledger: anc:festival-rules, anc:choregos-cost, anc:festival-judges, anc:theatre-size
+
+\omphoto{images/book3/anc-greek-thought-theatre-history-epidaurus.jpg}{0.55\linewidth}{The theatre at Epidauros. The choir danced on the round floor in the middle.}{Zde, Wikimedia Commons, CC BY-SA 4.0.}
+% ledger: anc:theatre-plan
+
+Eight years after Salamis, Aeschylus wrote a play about the lost battle, and set it in the palace of the enemy, where the king's mother waits for news and hears that the army is lost. The Athenians watched their enemies mourn, and Aeschylus won the first prize. % ledger: anc:persians-play, g4:aeschylus
+Hundreds of plays were written. Only 33 of the serious ones are left whole. % ledger: anc:33-tragedies, anc:plays-sophocles
+
+\section{A doctor writes things down, and Socrates asks}\label{sec:g4:greek-thinkers-builders:socrates}
+
+Some people fall down and shake, and do not know afterwards what happened. Today we call this illness epilepsy. Greeks called it the sacred disease and thought that a god sent it. A doctor of the school of Hippocrates did not believe it. It has a natural cause like any other illness, he wrote. Those who call it holy do so because they do not know how to
+help. % ledger: anc:sacred-disease
+Other doctors of that school wrote down, day by day, what happened to 42 sick people. They did not hide that 25 of them died. % ledger: anc:epidemics-42
+
+In Athens a man named Socrates walked about and asked questions. What is courage? What is fair? People thought that they knew. After some more questions they were no longer sure. Young men loved it. Others were angry. He took no money, and he wrote nothing. % ledger: anc:socrates-charges
+In 399~BC, when he was about seventy, he was accused in court. He did not honour the gods of the city, the accusers said, and he spoiled the young. The citizens on the jury voted, and found him guilty. He had to drink poison. % ledger: anc:socrates-charges, anc:lives
+Why? Some historians think that it was about religion. Others point to his friends: one of them had led the thirty men who had ruled Athens by terror a few years before. The speeches of his accusers are lost, so nobody can be certain. % ledger: anc:brickhouse-smith, anc:hansen-trial, anc:thirty
+
+\section{How do we know?}\label{sec:g4:greek-thinkers-builders:how}
+
+\begin{source}{How I found it}{Archimedes, letter to Eratosthenes, \work{The Method}, third century BC; translated by T.~L. Heath, 1912}
+% rights: public domain (translator d. 1940)
+``Certain things first became clear to me by a mechanical method, although they had to be demonstrated by geometry afterwards.''
+\end{source}
+% ledger: anc:method-letter
+
+Two people of this chapter are writing to each other. Archimedes tells his friend a secret. First he guessed: he imagined his shapes hanging on a pair of scales. ``Demonstrated'' means proved. The \omterm{def:g4:greek-thinkers-builders:proof}{proof} came later. % ledger: anc:method-letter
+
+How did this letter reach us? It nearly did not. In 1229 a \omterm{def:g3:writing-counting:scribe}{scribe} in need of parchment took an old book of Archimedes, washed the writing off, and wrote prayers on the pages. In 1906 a scholar saw faint Greek letters under the prayers. Later, special light made more of them show. One old prayer book had saved the letter. % ledger: anc:palimpsest
+Other things are lost. Sometimes one find tells us that we knew too little. In 1901 divers brought up a lump of \omterm{def:g3:copper-bronze-iron:bronze}{bronze} from a shipwreck near Antikythera. It was a box with at least thirty gear wheels, which showed the moon and the days of eclipses. Nobody had known that Greeks could make such a thing. % ledger: anc:antikythera, anc:antikythera-cycles
+
+\omphoto{images/book3/anc-greek-science-mathematics-antikythera.jpg}{0.36\linewidth}{The largest piece of the Antikythera machine, with its main wheel.}{Marsyas, Wikimedia Commons, CC BY-SA 3.0.}
+% ledger: anc:antikythera
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:g4:greek-thinkers-builders:who}
+Match each person with what he did. People: Euclid, Thales, Eratosthenes, Aeschylus, Socrates. Deeds: asked people questions in the street; wrote a play about the Persians; said that everything comes from water; measured the Earth; put hundreds of \omterm{def:g4:greek-thinkers-builders:proof}{proofs} in order.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g4:greek-thinkers-builders:map}
+Use the map. (a) Name three places that lie on islands. Near which one was a sunken ship found? (b) Which two places are in Egypt? (c) Which place on the map is farthest south?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g4:greek-thinkers-builders:bars}
+Use the timeline. (a) Who was born first, Socrates or Hippocrates? (b) Could Archimedes have written letters to Eratosthenes? (c) Could Euclid have met Socrates? Say how you see it.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g4:greek-thinkers-builders:earth}
+Imagine that the way between two towns is one fortieth of the way round a planet, and that it is \num{700}~km long. (a) How long is the way round the planet? (b) What did Eratosthenes have to know, besides the distance?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g4:greek-thinkers-builders:proof}
+(a) Use pairs of dots to show that an even number plus an even number is always even. (b) A friend says: ``I tried six examples, and it worked each time. That is a \omterm{def:g4:greek-thinkers-builders:proof}{proof}.'' What do you answer?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g4:greek-thinkers-builders:lost}
+Which facts of this chapter do we know from (a) a book that was nearly destroyed, (b) a thing found under the sea, (c) a building that still stands? Give one fact for each.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g4:greek-thinkers-builders:play}
+Aeschylus showed the enemy's queen in fear for her son, and the people of the enemy in mourning. What does this tell us about what an Athenian poet could do, eight years after the war? Does the play tell us what a real Persian queen said?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:g4:greek-thinkers-builders:socrates}
+``Socrates was killed because of his friends.'' Which fact in the chapter speaks for this? Which other reason do historians give? What would we need to find to be more certain?
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Who paid for the Parthenon?]\label{pb:g4:greek-thinkers-builders:parthenon}
+Read the two documents, then answer the questions.
+
+\begin{source}{Document 1. Work for everyone}{Plutarch, \work{Life of Perikles} 12, written about five hundred years after the building; translation revised by A.~H. Clough}
+% rights: public domain (translator d. 1861)
+``The materials were stone, brass, ivory, gold, ebony cypress-wood; and the arts or trades that wrought and fashioned them were smiths and carpenters \dots, stone-cutters, dyers, goldsmiths, ivory-workers, painters \dots; those again that conveyed them to the town for use, merchants and mariners and ship-masters by sea, and by land,
+cartwrights, cattle-breeders, waggoners, rope-makers \dots, roadmakers, miners.''
+\end{source}
+% ledger: g4:parthenon-trades
+
+\textbf{Document 2.} The account for the year 434~BC, cut in marble and set up on the Acropolis. The table gives only a part: it leaves out a small sum from ivory that was sold, and some lines of the stone are broken off. A drachma was a silver coin. A sailor on a big expedition of that time received one drachma a day.
+\begin{center}\small
+\begin{tabular}{@{}lr@{}}
+\toprule
+Money that came in & drachmas\\
+\midrule
+left over from the year before & \num{1470}\\
+from the treasury of the goddess Athena & \num{25000}\\
+gold that was not needed, sold & \num{1372}\\
+\midrule
+\multicolumn{2}{@{}p{0.62\linewidth}@{}}{\emph{Money was spent on:} things bought; wages for the men at the quarry, who also put the stones on wheels; wages for the sculptors of the gable statues; wages paid by the month.}\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: g4:parthenon-account, anc:sailor-pay
+
+\begin{enumerate}
+\item From document~1, name two trades that worked the materials and two that carried them.
+\item Which trades on Plutarch's list can you also find in document~2?
+\item Which document was made while the temple was being built? Which one was written centuries later?
+\item Add the three sums in document~2.
+\item Where did most of the money come from? Look in the chapter: where did that treasury get a part of its silver?
+\item For how many days could \num{25000} drachmas pay one man at one drachma a day? About how many years is that? (A year has 365 days.)
+\item The account was cut in stone and shown to everybody. What could an Athenian do with it?
+\end{enumerate}
+\end{problem}

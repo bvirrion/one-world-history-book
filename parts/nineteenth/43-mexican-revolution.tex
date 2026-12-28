@@ -1,0 +1,286 @@
+% Book 6C, main region AM, main theme P.
+% Outline: the Porfiriato, land, civil war, the constitution of 1917
+\chapter{The Mexican Revolution}\label{ch:nin:mexican-revolution}
+
+Few revolutions have been announced with an hour. ``On the 20th of November, from six in the evening'', wrote Francisco Madero from his exile in Texas in 1910, all citizens were to take up arms. He wanted a fair vote and no more re-elections. % ledger: nin:mx-fair, nin:mx-1910
+Six months later the old president sailed for France. Then the winners fought one another for ten years. This chapter asks how a quarrel over an election became a civil war, what the people in the armies wanted, and what stood in the constitution with which the victors closed it in 1917. % ledger: nin:mx-juarez, nin:mx-1920, nin:mx-arts
+
+\begin{recall}
+Mexico had been independent since 1821 (\cref{ch:nin:independence-spanish-america-brazil}). A \emph{\omterm{def:nin:independence-spanish-america-brazil:caudillo}{caudillo}} was a leader who ruled through armed followers, a \emph{hacienda} a large estate with its own workers. The liberal laws of 1856--1857 forbade the Church and other bodies to own land, and the commons of the villages fell under the ban too. The authors hoped that a nation of small owners would come of it. A civil war followed, then a French invasion and an emperor, Maximilian, who was shot in 1867. The liberal president Benito Juárez won.
+\end{recall}
+% ledger: nin:mx-reform
+
+\section{The Porfiriato, 1876--1911}
+
+\begin{definition}[Porfiriato]\label{def:nin:mexican-revolution:porfiriato}
+The \emph{Porfiriato}\index{Porfiriato} is the time during which General Porfirio Díaz governed Mexico: 1876--1880 and 1884--1911, with General Manuel González in between.
+\end{definition}
+
+Díaz, born in Oaxaca in 1830, was a hero of the war against the French. He had come to power by revolt, under the slogan of no re-election. The American journalist James Creelman described the country he took over: robbers on every road, kidnappings in the capital, no credit abroad. What followed was peace, and money came in. In 1854 there had been four kilometres of railway; in 1909 there were \num{23900}. Foreign companies opened mines, cotton mills and the first oil wells. The debts were paid. Income per person grew by more than two fifths between 1890 and 1910. % ledger: nin:mx-diaz, nin:mx-creelcase, nin:mx-rail, nin:mx-economy, nin:mx-gdp
+
+Peace had its methods. Elections were arranged. ``Bread and Rod'' was the rule for critics: a post for those who could be bought, prison or death for others. A rural police, the \emph{rurales}, and the army kept order. Francisco Madero, his later opponent, cited writers who reckoned that five people in six could not read. In June 1906 the workers of an American copper mine at Cananea in Sonora struck. It ended with shooting, Mexican troops, and armed volunteers whom the owner had brought from Arizona. % ledger: nin:mx-economy, nin:mx-panpalo, nin:mx-rurales, nin:mx-illiterate, nin:mx-cananea
+
+Land changed hands on a great scale. A law of 1883 paid companies for measuring the empty lands of the state with one third of what they measured. In some ten years they went over 50~million hectares, a quarter of the country, and kept about 16~million. A law of 1894 let anyone claim a field whose owner had no registered title. Many villages had none, or only old papers. In Morelos, south of the capital, sugar estates grew at their expense. In the northern state of Chihuahua one family, the Terrazas, held 2.8~million hectares. % ledger: nin:mx-survey, nin:mx-area, nin:mx-law94, nin:mx-zapata, nin:mx-terrazas
+
+\begin{center}\small
+\begin{tabular}{lrr}
+\toprule
+State, 1910 & Heads of rural families & Without land of their own\\
+\midrule
+Oaxaca & \num{180288} & 99.8~\%\\
+Morelos & \num{27893} & 99.5~\%\\
+Veracruz & \num{177474} & 98.9~\%\\
+Sonora & \num{43913} & 95.8~\%\\
+Chihuahua & \num{63066} & 95.5~\%\\
+Nuevo León & \num{52721} & 94.6~\%\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: nin:mx-landtable
+
+The table comes from the American geographer George McBride, who divided the estates and farms in the census of 1910 by the number of families. A family with a share in a village common counts here as landless. Among the Indian villages of the centre and south, he warned, the true share was a good deal lower. Even so, he wrote, most country people had no field to call their own. % ledger: nin:mx-landless, nin:mx-oaxaca
+
+Wages in the fields had stood at about 36~centavos a day in 1891 and hardly moved while the silver peso lost half its value. Around 1900 a day's work brought 20~centavos in parts of the centre, and between 65~centavos and 1.50~pesos where hands were scarce, as in Morelos and Sonora. In Sonora the army fought the Yaquis for their valley and shipped prisoners to the plantations of Yucatán. An officer told the American reporter John Kenneth Turner that \num{15700} had been delivered in three and a half years, at 65~dollars each. % ledger: nin:mx-wages, nin:mx-yaqui
+
+\begin{omchart}{Income per person in Mexico, 1890--1929, in dollars of 2011. Hollow marks: 1911--1920, years for which even the population is a straight line drawn between two dates.}{Maddison Project 2023}
+\begin{tikzpicture}
+\begin{axis}[omrecord, ymin=0, ymax=3000, xmin=1889, xmax=1930, width=0.76\linewidth, height=0.37\linewidth, ylabel={dollars of 2011}, xtick={1890,1900,1910,1920,1930}, xticklabel style={/pgf/number format/1000 sep={}}]
+\addplot[mark=*, mark size=1.2pt, mapA] table[x=year, y=gdppc] {figdata/nineteenth/43-mexican-revolution/out/gdp-before.csv};
+\addplot[only marks, mark=o, mark size=1.4pt, mapA] table[x=year, y=gdppc] {figdata/nineteenth/43-mexican-revolution/out/gdp-war.csv};
+\addplot[mark=*, mark size=1.2pt, mapA] table[x=year, y=gdppc] {figdata/nineteenth/43-mexican-revolution/out/gdp-after.csv};
+\draw[dashed, omDef] (axis cs:1910.9,0) -- (axis cs:1910.9,3000);
+\node[font=\scriptsize, anchor=west, omDef] at (axis cs:1911.1,400) {revolution};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: nin:mx-gdp, nin:mx-gdpwar
+
+\section{Madero, 1909--1913}
+
+In March 1908 Díaz, aged 77, told Creelman that Mexico was ready for democracy and that he might not stand again. The words were meant for American readers. Within days a newspaper of the capital printed them in Spanish. % ledger: nin:mx-creelman, nin:mx-diaz
+
+Francisco Madero took them at their word. He came from one of the richest families of the north and believed that every ill of the country came from the lack of a free vote. He wrote a book and founded a party, with men from almost every state. Then Díaz stood after all. In June 1910, before the vote, Madero was arrested; in October he fled to Texas and sent out his call. The plan also promised that small owners, ``most of them Indians'', would have back the fields that had been taken from them by abuse of the law. % ledger: nin:mx-madero, nin:mx-1910, nin:mx-sanluisland
+
+\omrecon{images/book6/ai/nin-mexican-revolution-roof.jpg}{0.6\linewidth}{Families of the soldiers cook on the roof of a troop train, northern Mexico, 1914.}
+
+Bands rose in the mountains of Chihuahua under Pascual Orozco, who had been a muleteer, and Francisco Villa, who had been a bandit. On 10~May 1911 they took the border town of Ciudad Juárez. On 25~May Díaz resigned. % ledger: nin:mx-juarez, nin:mx-orozco, nin:mx-banditvilla
+
+The same month showed another side. At Torreón soldiers of the revolution and townspeople killed 303~Chinese, shopkeepers and gardeners, and robbed the dead. Some Mexican families hid their neighbours. The Chinese were said to have fired first; two lawyers sent to look into it for the Chinese government found no witness to it. % ledger: nin:mx-torreon
+
+Madero was elected in October 1911, probably, a Catholic critic of the revolution wrote, ``the first President really elected by the people themselves''. But many of the offices of Díaz went on as before, and he thought that land should wait for calm study and proper courts. Within three weeks of his oath the villages of Morelos were in revolt against him. In March 1912 so was Orozco. % ledger: nin:mx-maderopres, nin:mx-maderoprog, nin:mx-kelleymadero, nin:mx-ayala
+
+\omphoto{images/book6/nin-mexican-revolution-zapata.jpg}{0.55\linewidth}{Emiliano Zapata, seated in the middle, with his staff, about 1911.}{Bain News Service, Library of Congress, Wikimedia Commons, public domain}
+% ledger: nin:photo-zapata
+
+The leader in Morelos was Emiliano Zapata, a villager who could read and write and had been chosen head of his village council in 1909. The conservative writer Francisco Bulnes, no friend of his, thought that a deal could have been had: the planters of Morelos farmed only a fifth of their arable land and could have spared a third. No deal was made. The army could not beat the rebels, who wrecked its trains, and the war in Morelos went on after Madero was gone. In 1913 Huerta's general there, Juvencio Robles, massacred people in towns thought to help the rebels, had prisoners tortured in public and moved villagers into camps. Zapata answered with a campaign of terror against the federal troops. Many people simply fled to other states. % ledger: nin:mx-zapata, nin:mx-bulnesayala, nin:mx-train, nin:mx-robles
+
+The end came from the barracks. On 9~February 1913 two generals rose in the middle of Mexico City. For ten days cannon fired across the streets. Several thousand people who took no part were shot, most of them by the badly aimed fire of the president's own commander, Victoriano Huerta. He then changed sides. He arrested Madero. The bargain among the generals was signed in the office of the American ambassador, Henry Lane Wilson. On 22~February Madero and his vice-president were shot. Huerta probably had it done; his defenders said that this was never proved. % ledger: nin:mx-tenday, nin:mx-kelleyhuerta
+
+\section{The war of the factions, 1913--1917}
+
+
+\begin{definition}[Constitutionalist]\label{def:nin:mexican-revolution:constitutionalist}
+The \emph{Constitutionalists}\index{Constitutionalists (Mexico)} were the followers of Venustiano Carranza, governor of Coahuila, who from March 1913 fought to restore the lawful constitution against Huerta. Their enemies of 1914--1915 were called \emph{Conventionists}\index{Conventionists (Mexico)}, after a congress of the generals.
+\end{definition}
+
+Embassies recognised Huerta. The new American president, Woodrow Wilson, refused to, since the people had not chosen him. When members of parliament asked what had become of a colleague who had vanished, Huerta locked up 110 of them. Against him stood Carranza, a landowner; Álvaro Obregón, who had a small farm in Sonora; Villa, whose Division of the North grew to \num{50000}~men; and Zapata, who obeyed nobody. In April 1914 American troops took the port of Veracruz, after an incident over some sailors. A newspaper counted 4~Americans and 150~Mexicans dead. In June Villa stormed Zacatecas, and in July Huerta left. Not everyone was glad. Francis Kelley, a Catholic priest at Chicago, called his rule a dictatorship like that of Díaz, but one that ``could have brought peace to Mexico'', had it not been for a new revolution helped from the United States. % ledger: nin:mx-huerta, nin:mx-kelleyhuerta, nin:mx-carranza, nin:mx-obregon, nin:mx-division, nin:mx-veracruz, nin:mx-zacatecas
+
+\begin{center}\small
+\begin{tabular}{llp{0.24\linewidth}p{0.37\linewidth}}
+\toprule
+Chief & Born & Base & What he wanted\\
+\midrule
+Carranza & 1859 & Coahuila, landowner & Huerta out, the constitution back; from 1915 also land for villages\\
+Villa & 1872 & Chihuahua, outlaw & the great families out; schools; land for his soldiers, later\\
+Zapata & 1879 & Morelos, villager & the Plan of Ayala, all of it and at once\\
+Obregón & 1880 & Sonora, small farmer & a new government for all Mexico, with reforms\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: nin:mx-carranza, nin:mx-decree, nin:mx-villa, nin:mx-villaborn, nin:mx-terrazas, nin:mx-zapata, nin:mx-obregon, nin:mx-obregonborn
+
+\begin{ommap}{Mexico, approximate borders of 1910, with places named in the chapter.}{Natural Earth; Cliopatria}
+  \input{figdata/nineteenth/43-mexican-revolution/out/mexico.tex}
+  \place{-99.13}{19.43}{left}{Mexico City}
+  \battle{-106.48}{31.74}{right}{Ciudad Juárez 1911}
+  \battle{-103.45}{25.54}{left}{Torreón}
+  \battle{-102.57}{22.77}{left}{Zacatecas 1914}
+  \battle{-100.81}{20.52}{left}{Celaya 1915}
+  \battle{-96.13}{19.2}{right}{Veracruz 1914}
+  \battle{-107.64}{31.83}{left}{Columbus 1916}
+  \place{-100.39}{20.59}{above right}{Querétaro 1917}
+  \place{-97.86}{22.23}{right}{Tampico}
+  \place{-98.49}{29.42}{right}{San Antonio}
+  \region{-106.3}{28.6}{Chihuahua}
+  \region{-110.7}{29.6}{Sonora}
+  \region{-99}{17.9}{Morelos}
+  \region{-89}{20.3}{Yucatán}
+  \region{-101.6}{27.3}{Coahuila}
+\end{ommap}
+% ledger: nin:mx-juarez, nin:mx-zacatecas, nin:mx-celaya, nin:mx-veracruz, nin:mx-recognised, nin:mx-queretaro, nin:mx-1910
+
+Once Huerta had gone nothing held the rest together. A convention at Aguascalientes in the autumn of 1914 ended in a split. Villa and Zapata met near the capital in December and rode in together. Neither had a plan for governing the whole country, and Zapata soon went home to divide the land of Morelos. While they were there over 100~people were shot without trial, some of them officers of the old army. % ledger: nin:mx-aguas
+
+The war was decided at Celaya in April 1915. Obregón had learned from the war in Europe. He dug trenches, strung barbed wire and set up machine guns. Villa sent in his horsemen again and again, and in the second battle alone lost some \num{10000}~men, dead, wounded, captured or gone. In October the United States recognised Carranza. Villa answered on 9~March 1916 by raiding Columbus in New Mexico, where 18~Americans died. General Pershing's column looked for him in the hills for months and did not find him. % ledger: nin:mx-celaya, nin:mx-recognised
+
+Villa shows how hard it is to give one portrait of these leaders. As governor of Chihuahua he had a hundred schools begun within a month. His men shot prisoners by the dozen, and Spaniards who would not hand over their money. In 1917 he had some ninety women shot at Camargo, after an attack on him; accounts differ about who they were. At Namiquipa, a village that had helped him before, he ordered his men to rape the women and burn the houses. % ledger: nin:mx-camargo, nin:mx-namiquipa
+ % ledger: nin:mx-villa, nin:mx-spaniards
+
+Armies moved by train, with the horses inside and people on the roofs. ``What are you fighting for?'' the American reporter John Reed asked a colour-bearer of Villa's troops in 1914. ``Why, it is good, fighting. You don't have to work in the mines.'' Another said that it was to make Madero president. He had been dead for a year. A third looked at the fields: ``They used to belong to the rich, but now they belong to me.'' On the other side, men were taken from the street by the press-gang and put into Huerta's army. Women cooked, nursed, carried and found the food, on their men's pay; some fought, and some had been seized on the way. % ledger: nin:mx-reedwhy, nin:mx-reedtrain, nin:mx-press, nin:mx-soldadera
+
+\omphoto{images/book6/nin-mexican-revolution-train.jpg}{0.7\linewidth}{Soldiers on the roof of a train, between 1911 and 1914.}{Wikimedia Commons, public domain}
+% ledger: nin:photo-mxtrain
+
+Each army printed money. By 1916 there were some 650~million pesos of paper in the country. Bulnes reckoned that a farm hand who had earned the worth of 18~American cents a day before the war now earned six, and a skilled workman eleven instead of 112. Constitutionalist officers closed churches, held priests for ransom and drove the bishops abroad. Obregón demanded half a million pesos from the clergy of the capital and jailed many who could not pay. Kelley, who wrote to accuse the revolution, collected the stories of the refugees. They named priests and teaching brothers who had been taken out and shot after the fall of Zacatecas, and spoke of nuns raped. He also noted that in Zapata's country the churches were open and a bishop went about his work in peace. % ledger: nin:mx-paper, nin:mx-church, nin:mx-kelley, nin:mx-priestsdead
+
+\begin{measure}[How many died?]
+Without a war, the demographer Robert McCaa reckons, Mexico would have had 17.3~million people in 1921. The census of that year counted 14.3~million. It missed so many that he leaves it out, starts from the better census of 1930 and works backwards. The loss then comes to 2.1~million. Two thirds of these, some 1.4~million, are deaths above the usual number. A quarter are children who were not born; under a tenth had left for good, mostly to the United States. Other scholars have put the extra deaths anywhere between 0.5 and 2~million. Hunger and disease were what killed most of them, he finds, and the war was the root of both. In Mexico City almost \num{25000}~people, one in twenty, died in 1915, a year of hunger and typhus, more than in 1918, the year of the great influenza. One earlier writer laid most of the loss to the influenza. McCaa answers that it killed most where war had left people weak. % ledger: nin:mx-census, nin:mx-census21, nin:mx-deaths, nin:mx-rootcause, nin:mx-1915, nin:mx-loyo, nin:mx-return
+\end{measure}
+
+\begin{debate}[Hungry for land, or for power?]
+\textbf{For land.} In the 1930s the historian Frank Tannenbaum called the movement ``essentially agrarian''; the rest was accident. The economist Melissa Dell gives this a modern form. Where a severe drought had struck just before 1910, a municipality was far more likely to rise. One may object that by McBride's table nine families in ten or more had no land in every state named above, and yet two municipalities in five stayed quiet. The armies that won came from the richer north. % ledger: nin:mx-tannen, nin:mx-dell, nin:mx-landless, nin:mx-landtable
+
+\textbf{For power.} John Womack, who had made his name with a book on Zapata, saw in 1986 a quarrel between members of the upper classes who had been left out and others who had been favoured, with the masses joining now and then under middle-class leaders. Bulnes, who lived through it, was blunter: the chiefs of 1910 were moved by ``injured interests or wounded self love''. One may object that Zapata fought four governments in a row over the same fields. Alan Knight finds that such accounts put a scheming state in the place of the many local wars that people really fought. % ledger: nin:mx-tannen, nin:mx-dell, nin:mx-landless, nin:mx-landtable, nin:mx-womack, nin:mx-bulneswar, nin:mx-knight, nin:mx-zapatawar
+\end{debate}
+
+\section{The constitution of 1917 and after}
+
+At the end of 1916 Carranza called a convention to Querétaro. He had in mind the old constitution of 1857 with a few repairs. The delegates, most of them young men of the middle class, went further. One in two had been to university, and three in ten had fought. % ledger: nin:mx-queretaro
+
+The text of 5~February 1917 kept the parliament, the free press and the ban on re-electing a president. Four articles were new in kind. Article~3 made public schools free and secular, and forbade priests to run primary schools. Article~123 set an eight-hour day and a day of rest each week, and allowed workers to strike and employers to lock them out. Article~130 took from the churches their standing in law and from the clergy the vote. Article~27 declared that land and water belonged in the first place to the nation, which could make them over to private owners, take them back for public use against payment, and give land to villages that had none. What lay under the ground stayed the nation's. Foreigners could own land only if they promised not to call on their governments for help. The State Department asked in October whether this meant giving up American citizenship. % ledger: nin:mx-arts, nin:mx-foreign
+
+\begin{definition}[Ejido]\label{def:nin:mexican-revolution:ejido}
+An \emph{ejido}\index{ejido} was at first the common of a Mexican village. After 1917 it was the land given to a village by the state: plots for the families, which they could not sell, with pasture and wood in common.
+\end{definition}
+
+Giving took longer than promising. By July 1920 243~villages had received their \omterm{def:nin:mexican-revolution:ejido}{ejido}. President Obregón added 225 in his first year, for about \num{249000}~people. That was some nine hectares a family. The great estates went on beside them. In time over half the area of Mexico was given out in this way. For a family that had owned nothing this was a field. Dell looks at what came of it a century later. She compares places that rose with neighbours that did not. The first received more land, and are about 30~per cent poorer today. She sees one reason in the rules, for a plot that cannot be sold or rented ties a family to the farm. % ledger: nin:mx-ejidos, nin:mx-ejido, nin:mx-dell, nin:mx-dellhalf
+
+The killing did not stop with the text. Zapata was lured into an ambush on 10~April 1919 by an officer of Carranza's army. Carranza tried to choose his own successor, was driven from the capital by Obregón's friends and was shot in the mountains of Puebla in May 1920. Villa made peace, received a ranch and was murdered in 1923. Obregón, president from December 1920, opened a thousand village schools in a year and had walls painted with the story of the revolution. The articles on the Church brought on another war, that of the \emph{Cristeros}, in 1926. % ledger: nin:mx-zapatadead, nin:mx-1920, nin:mx-cristero
+
+\begin{chronology}{From the Porfiriato to Obregón, 1876--1920}
+  \event{1876}{Díaz takes Mexico City}
+  \event{1908}{Interview with Creelman}
+  \event{1910}{Madero calls for a rising on 20~November}
+  \event{1911}{Díaz resigns; Madero president; Plan of Ayala}
+  \event{1913}{Ten days of fighting in the capital; Madero killed}
+  \event{1914}{Americans at Veracruz; Huerta leaves; the victors split}
+  \event{1915}{Obregón beats Villa at Celaya; the year of hunger}
+  \event{1917}{Constitution of Querétaro, 5~February}
+  \event{1919}{Zapata killed}
+  \event{1920}{Carranza killed; Obregón president}
+\end{chronology}
+% ledger: nin:mx-diaz, nin:mx-creelman, nin:mx-fair, nin:mx-juarez, nin:mx-maderopres, nin:mx-ayala, nin:mx-tenday, nin:mx-veracruz, nin:mx-huerta, nin:mx-aguas, nin:mx-celaya, nin:mx-1915, nin:mx-arts, nin:mx-zapatadead, nin:mx-1920
+
+\section{How do we know?}
+
+\begin{source}{The land of the villages}{Plan of Ayala, November 1911, articles 6 and 7; \omourtranslation}
+% rights: public domain (Zapata d. 1919, Montano d. 1917); own translation from the Spanish
+``6. \dots\ The lands, woods and waters which the hacienda owners, the \emph{científicos} or the local bosses have seized in the shadow of tyranny and bought justice, the villages or citizens who hold the titles to these properties \dots\ shall at once take into their possession, and keep that possession at all costs with arms in their hands; and the usurpers who think that they have a right to them shall argue it before special courts, to be set up when the revolution has won.
+
+7. As the immense majority of Mexican villages and citizens own no more than the ground on which they tread \dots\ because the lands, woods and waters are monopolised in a few hands, for this reason one third of these monopolies shall be taken from their powerful owners, against payment beforehand, so that the villages and citizens of Mexico may obtain \omterm{def:nin:mexican-revolution:ejido}{ejidos}, colonies \dots\ or fields for sowing and for work \dots''
+\end{source}
+% ledger: nin:mx-ayala
+
+Who speaks? Zapata signed the plan, and a village schoolteacher, Otilio Montaño, helped him to write it. The \emph{científicos} were the men round Díaz who wanted to govern by science. % ledger: nin:mx-ayala, nin:mx-cientificos
+
+The two articles ask for different things. Article~6 is about the past. Those who hold a title are to have back what was theirs. This is an appeal to the law, and yet it turns the law round. The village takes the field first, and it is the landowner who must go to court. This was the one clause to which Bulnes objected; the rest he found ``worthy of study and approbation''. Article~7 is about need. It covers villages with no title at all, and here the owners keep two thirds and are paid for the rest. The constitution of 1917 went further. It set no limit of a third. % ledger: nin:mx-bulnesayala, nin:mx-arts
+
+What can the plan not tell? It says ``the immense majority'' and gives no number. It speaks for Mexico and was written in Morelos, where the estates and villages lay close together. In the north men also spoke of the mines and of the power of the Terrazas. Nor does it show who took part. For that one must go from place to place and ask which of them rose, as Dell did. % ledger: nin:mx-dell, nin:mx-terrazas, nin:mx-reedwhy
+
+\begin{beforeafter}
+\textbf{Before.} \Cref{ch:nin:chinese-revolution-1911} tells of an older empire that fell in the same year as Díaz. \textbf{After.} The volume on the world wars tells how a president gave out far more land in the 1930s and took over the foreign oil companies in the name of article~27.
+\end{beforeafter}
+% ledger: nin:mx-cardenas
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:nin:mexican-revolution:order}
+Put in order, with the year: the battles of Celaya; the Plan of Ayala; the constitution of Querétaro; the fall of Díaz; the murder of Madero; the raid on Columbus.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:nin:mexican-revolution:who}
+Who was it? (a)~A landowner's son who asked for free elections. (b)~A village head who wrote a plan for the land. (c)~A general who arrested his own president. (d)~A governor who called himself First Chief. (e)~A farmer from Sonora who won with trenches and wire.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:nin:mexican-revolution:chart}
+Use the chart of income per person. (a)~Income was \num{1568}~dollars in 1890 and \num{2240} in 1910. By how much per cent had it grown? (b)~Why are some marks hollow? (c)~In 1921 it was \num{2542}~dollars. Does this show that the war did no harm?
+\end{exercise}
+% ledger: nin:mx-gdp
+
+\begin{exercise}[$\star\star$]\label{exo:nin:mexican-revolution:wages}
+According to Bulnes a farm hand earned 18.5~cents a day in gold before the revolution and 6.3 in March 1916; a skilled workman 112.5 and 11.4. (a)~What share of the old wage was left to each? (b)~Who lost more, and why might that be? (c)~Bulnes was an opponent of Carranza. How could you check him?
+\end{exercise}
+% ledger: nin:mx-paper
+
+\begin{exercise}[$\star\star$]\label{exo:nin:mexican-revolution:table}
+Use the table of landless families. (a)~How many families in Morelos owned land in 1910? (b)~In Oaxaca 937~villages still held land in common. How does the table count such families? What does this mean for the 99.8~per cent? (c)~What other facts would you want about a state before saying that land made it rise?
+\end{exercise}
+% ledger: nin:mx-landtable, nin:mx-landless, nin:mx-oaxaca
+
+\begin{exercise}[$\star\star$]\label{exo:nin:mexican-revolution:deaths}
+From the box: (a)~By how much did the census of 1921 fall short of the number expected without a war? (b)~Why is this not the number of the dead? Name three other things that are mixed in it. (c)~Divide 2.1~million into McCaa's three parts.
+\end{exercise}
+% ledger: nin:mx-census, nin:mx-deaths
+
+\begin{exercise}[$\star\star\star$]\label{exo:nin:mexican-revolution:drought}
+A severe drought before 1910 made a rising more likely. In ten lines: does this support ``for land'', ``for power'', both, or neither? Say what you would expect to see in the villages if each side were right.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:nin:mexican-revolution:compare}
+Compare Mexico and China (\cref{ch:nin:chinese-revolution-1911}) between 1910 and 1917. In ten to twelve lines: who asked for a parliament, who had the guns, and what happened to land?
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[What was it all for? Five voices]\label{pb:nin:mexican-revolution:papers}
+A dictator, a candidate, a soldier, a priest and a lawmaking assembly, between 1908 and 1917.
+
+\begin{source}{A. The president}{Porfirio Díaz to James Creelman, printed in Creelman, \work{Diaz, Master of Mexico}, 1911}
+% rights: public domain (Creelman d. 1915, Diaz d. 1915)
+``Mexico was once without a middle class, but she has one now. \dots\ The very poor, as a rule, are too ignorant to exert power. A democracy must be worked out by the middle class, drawn largely from the poor, but somewhat from the rich, the energetic, striving, self-improving middle class, which sincerely takes an interest in politics and the general welfare. It is a great comfort to me in my old age to feel that the future of Mexico is secure at last.''
+\end{source}
+% ledger: nin:mx-creelquote, nin:mx-creelpub
+
+\begin{source}{B. The candidate}{Francisco Madero, \work{The Presidential Succession in 1910}, 1909; \omourtranslation}
+% rights: public domain (author d. 1913); own translation from the Spanish
+``These, then, shall be the principles which we propose as the programme of the Anti-Re-election Party: freedom of the vote; no re-election. Once the first of these has triumphed and the second stands in our constitution, it will be time to study, in full calm and by the light of experience, what reforms should be made in the electoral law.''
+\end{source}
+% ledger: nin:mx-maderoprog
+
+\begin{source}{C. A soldier, once a schoolteacher, 1914}{Reported by John Reed, \work{Insurgent Mexico}, 1914}
+% rights: public domain (author d. 1920)
+``After a Revolucion is done it wants no more soldiers. It is the pacificos who will get the land --- those who did not fight. And the next generation. \dots\ I have fought three years. At the end of the first Revolucion that great man, Father Madero, invited his soldiers to the Capital. He gave us clothes, and food, and bull-fights. We returned to our homes and found the greedy again in power. \dots\ I have two little sons. \dots\ And they will get their land.''
+\end{source}
+% ledger: nin:mx-reedteacher
+
+\begin{source}{D. A priest in Chicago, 1915}{Francis C.~Kelley, \work{The Book of Red and Yellow}}
+% rights: public domain (author d. 1948)
+``These same men drove out of Mexico, imprisoned or sent into hiding in fear of their lives, practically all the Catholic bishops in the Republic. Of those who remain, one alone is exercising his ministry unimpeded, because he is in the territory held by General Zapata \dots\ Proclaiming their desire for a free government under a constitution, they destroyed absolutely the liberty of the press \dots''
+\end{source}
+% ledger: nin:mx-kelley, nin:mx-church
+
+\begin{source}{E. The constitution, 1917}{Articles 27, 123 and 130, translated by H.~N. Branch, 1917}
+% rights: public domain (official text; translation printed 1917)
+``Private property shall not be expropriated except for reasons of public utility and by means of indemnification. \dots\ Eight hours shall be the maximum limit of a day's work. \dots\ The law shall recognize the right of workmen and employers to strike and to lockout. \dots\ The State legislatures shall have the exclusive power of determining the maximum number of ministers of religious creeds, according to the needs of each locality.''
+\end{source}
+% ledger: nin:mx-arts
+
+\begin{enumerate}
+  \item In document~A, who is fit to carry a democracy, and who is not?
+  \item Díaz speaks of a middle class that had come into being under him. Which facts in the chapter support this claim?
+  \item The book with document~A came out in February 1911. What was happening in Mexico that month? How does the last sentence sound now?
+  \item What are the two points of Madero's programme? Which word that mattered to Zapata does not occur?
+  \item ``In full calm'': why could this phrase please a landowner and anger a villager?
+  \item In document~C, what did Madero give his soldiers, and what had they expected?
+  \item Who, according to the schoolteacher, gains from the revolution? Why does he fight on?
+  \item Reed travelled with Villa's troops and liked them. How does this affect the use of document~C? Does the speaker flatter Villa's cause?
+  \item What does Kelley charge the \omterm{def:nin:mexican-revolution:constitutionalist}{Constitutionalists} with? Which part of it does the chapter confirm from another source?
+  \item His witnesses were refugees. What can such witnesses know well, and what not?
+  \item Why is his remark about Zapata's territory good evidence, coming from him?
+  \item Which phrases of document~E protect owners and employers? Which bind them?
+  \item Which sentence of document~E would Kelley have quoted against the revolution? Could a supporter have defended it?
+  \item What did A, B, C and D each want most? Which of these wishes were met by 1920?
+  \item Plan an essay in three parts: ``The Mexican Revolution, 1910--1920: for the vote, for the land, or for power?''
+\end{enumerate}
+\end{problem}
+% ledger: nin:mx-creelpub, nin:mx-reedwhy

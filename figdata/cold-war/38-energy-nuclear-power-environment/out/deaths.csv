@@ -1,0 +1,7 @@
+source,rate,pos
+coal,25,6
+oil,18,5
+gas,3,4
+hydropower,1.3,3
+wind,0.04,2
+nuclear,0.03,1

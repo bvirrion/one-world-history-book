@@ -1,0 +1,368 @@
+% Book 9C, chapter 17. Ledger: sources/ledger/book9C.md
+\chapter{Counting populations}\label{ch:crf:counting-populations}
+
+In the summer of 1880 the census of the United States brought in an embarrassing number. South Carolina had \num{995577} people. Ten years before it had counted \num{705606}. Few strangers had come, and no people grows by 41 in 100 in ten years by its own births. The head of the census, Francis Walker, saw two ways out: either the old count was ``grossly defective'', or the new one was a fraud. He sent men with the lists of names into the townships to find out. % ledger: crf:sc-totals, crf:sc-walker
+
+A census that names every inhabitant can miss one person in six, and in some places one in three. For most of the past there is no census at all, only a tax list, a register of baptisms or the number of hearths. This chapter shows how people are made out of such records, step by step, and how to tell where the result is soft. % ledger: crf:sc-totals
+
+\begin{recall}
+A \emph{census} is a count of people or households by the state; Rome held one from early times (Book~3). A \emph{parish register} records baptisms, marriages and burials; \emph{civil registration} records births, marriages and deaths. The birth rate and the death rate are births and deaths a year for every 1000 people (Books~5 and~7). In \cref{ch:crf:account-books-tax-rolls} we compared two rolls of the English poll tax.
+\end{recall} % ledger: anc:census-livy, emo:dth-registers
+
+\begin{chronology}{People counted}
+  \event{\ad{2}}{The Han registers: \num{59594978} people in \num{12233062} households}
+  \event{1086}{Domesday Book: landholders and peasants of most of England}
+  \event{1377}{A poll tax on everyone over fourteen in England}
+  \event{1538}{English parishes are ordered to keep registers}
+  \event{1662}{John Graunt reckons the people of London from its burials}
+  \event{1801}{First census of England and Wales; ages are asked from 1821}
+  \event{1880}{Walker's census of the United States}
+\end{chronology} % ledger: anc:han-pop2, med:domesday-total, crf:poll-total, emo:dth-registers, crf:graunt-guess, crf:campop-more, crf:sc-totals
+
+\omphoto{images/book3/anc-roman-republic-census.jpg}{0.86\linewidth}{A Roman citizen declares himself to a seated official, who writes it down; a soldier stands on the right. End of the second century~BC. The relief shows a declaration by a man who came forward. Nobody in it goes to look for those who stayed at home.}{Louvre, Paris; Wikimedia Commons, public domain.} % ledger: anc:census-livy
+
+\section{Who is counted?}\label{sec:crf:counting-populations:who}
+
+No list was made to tell us how many people there were. The Roman census ranked citizens for war, taxes and votes. The Han and Tang registers showed whom an office could tax or call to work. So the first question is always: who had to be on it? % ledger: anc:census-war, anc:han-pop2
+
+In 28~BC the emperor Augustus counted \num{4063000} Roman citizens, against a few hundred thousand in the censuses of the Republic. If the new number is men only, Italy held more than fifteen million people; if it is everybody, about five. The word that would decide between the two is not in the text. A factor of three hangs on one definition (Book~3). % ledger: anc:census-28, anc:deligt, anc:census-livy
+
+\begin{example}[A test inside the list]\label{ex:crf:counting-populations:tang}
+The Tang registers of China give people and households. Divide one by the other.
+
+\begin{center}\small
+\begin{tabular}{lrrr}
+\toprule
+ & people & households & people a household\\
+\midrule
+\ad{2} (Han) & \num{59594978} & \num{12233062} & 4.9\\
+755 (Tang) & \num{52919309} & \num{8914709} & 5.9\\
+760 & \num{16990386} & \num{1933174} & 8.8\\
+820 & \num{15760000} & \num{2375400} & 6.6\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: anc:han-pop2, med:tang-registered
+
+Between 755 and 760 lies the great rebellion of An~Lushan. The registers lose 36~million people. They also lose their inner balance: a household of 8.8 in place of 5.9 is no longer the same kind of household. In 780 inspectors were sent out, and found \num{3855076} households, twice as many as in 760. Families had not doubled in twenty years. The office had begun to look again. Whole provinces sent no lists. How many people the war killed, the registers cannot say (Book~4). % ledger: med:tang-registered, med:tang-hh-780, med:lushan-deaths
+\end{example}
+
+\begin{definition}[Under-registration]\label{def:crf:counting-populations:under}
+\emph{Under-registration}\index{under-registration} is the share of the people or events that should be in a record by its own rules and are not. It is never read off the record itself. It has to be estimated from something else.
+\end{definition}
+
+Rates of growth give the next test. The Han registers show \num{21007820} people in \ad{57} and \num{34125021} in \ad{75}: 2.7~per cent more every year for eighteen years. The population of the British colonies in North America doubled in twenty to twenty-five years, that is, by 2.8 to 3.5~per cent a year, with free land, early marriage and ships full of newcomers. For an old farming country 2.7 is out of reach. After the civil wars of the first century the officials were finding people again. A rising register may show a growing people or a recovering state. % ledger: anc:han-pop57, anc:han-pop75, emo:cna-wages
+
+\section{From hearths to heads}\label{sec:crf:counting-populations:hearths}
+
+Most lists count households, or the men who paid for them. To reach people we need a second number.
+
+\begin{definition}[Household multiplier]\label{def:crf:counting-populations:multiplier}
+A \emph{household multiplier}\index{household multiplier} is the average number of people assumed for each household, hearth or taxpayer in a list.
+\end{definition}
+
+The multiplier is seldom in the document. It is borrowed from another place or time where whole families were listed. That is why the same Domesday Book has given four different Englands. % ledger: crf:dom-steps
+
+\begin{center}\small
+\begin{tabular}{lrrrr}
+\toprule
+England in 1086, in thousands & Russell & Darby (1) & Darby (2) & after Harvey\\
+\midrule
+recorded rural households & 268.3 & 268.3 & 268.3 & 268.3\\
+left out by the clerks & 0 & 13.4 & 13.4 & 67.1\\
+lords, their tenants, northern counties & 13.9 & 13.9 & 13.9 & 13.9\\
+people a household & 3.5 & 4.5 & 5.0 & 5.0\\
+townspeople & 117.4 & 120.0 & 120.0 & 120.0\\
+\midrule
+people & 1105 & 1450 & 1598 & 1867\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: crf:dom-steps
+
+Check one column: $(268.3+67.1+13.9)\times 5.0=1746.5$, and with the towns 1866.5. The last column was worked out by Broadberry and others in the spirit of Harvey, who herself thought of nearly two million. From lowest to highest the total rises by 69~per cent, and not one figure of the document itself has changed. % ledger: crf:dom-steps, crf:dom-harvey
+
+\begin{example}[Three Englands in 1377]\label{ex:crf:counting-populations:poll}
+A poll tax counts people, but only those over fourteen. With the clergy and some missing places the returns of 1377 come to \num{1417380} adults. Two unknowns remain: the share of children, and the share of adults who were missed. % ledger: crf:poll-steps
+
+\begin{center}\small
+\begin{tabular}{lrrr}
+\toprule
+ & Russell & Postan & Broadberry and others\\
+\midrule
+adults on the returns & \num{1417380} & \num{1417380} & \num{1417380}\\
+children among all people & 33.3\,\% & 45\,\% & 37.5\,\%\\
+adults and children & \num{2126070} & \num{2577055} & \num{2267808}\\
+added for the missing & 5\,\% & 25\,\% & 10\,\%\\
+\midrule
+people & \num{2232373} & \num{3221319} & \num{2494589}\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: crf:poll-steps, crf:poll-steps2
+
+If 37.5 people in 100 are children, the adults are 62.5 in 100, so we divide: $\num{1417380}/0.625=\num{2267808}$. (To multiply the adults by 1.375 is a common slip. It gives \num{1948898}, some \num{319000} people too few.) Then a tenth is added. % ledger: crf:poll-steps
+
+Broadberry and his colleagues give reasons for their middle values. When registers begin to tell us, from 1541, children under fifteen are never more than 40 in 100, and the share is high when a population grows fast. In the 1370s it was not growing. The evasion of 10 in 100 is a middle value. Lists of 1522 and 1524--1525 of the same men differ by 5 to 20 in 100, and in some Essex villages Larry Poos found support for Russell's~5. % ledger: crf:poll-why, crf:poll-steps, crf:poll-evasion
+\end{example}
+
+One benchmark carries a whole curve. The authors know how numbers of tenants rose and fell on many manors, and hang this movement on the year 1377. If we take Postan's 3.22~million there in place of 2.50, each point goes up with it, and the peak before the Black Death moves from 4.81 to 6.2~million. Postan did hold that there had been more than six million. The authors answer with a check from another side: by their reckoning the fields of the time could not have fed many more than 4.81~million. % ledger: crf:poll-steps, crf:poll-why, crf:engpop
+
+\begin{omchart}{People of England, 1086--1450, in millions. The line is the best estimate of Broadberry, Campbell and van Leeuwen. The bars show the lowest and the highest totals obtained from the same two documents.}{Broadberry, Campbell and van Leeuwen, 2011, tables 1, 2 and series}
+\begin{tikzpicture}
+\begin{axis}[omrecord, xmin=1070, xmax=1465, ymin=0, ymax=5.6, width=0.9\linewidth, height=0.42\linewidth, ylabel={millions}, xticklabel style={/pgf/number format/1000 sep=}, xtick={1100,1150,1200,1250,1300,1350,1400,1450}]
+\addplot[omThm, line width=1.1pt, mark=*, mark size=1.6pt] table[x=year, y=million] {figdata/craft/17-counting-populations/out/england.csv};
+\addplot[only marks, mark=-, mark size=3pt, omProp, line width=1.1pt, error bars/.cd, y dir=both, y explicit, error bar style={line width=1.6pt, omProp}] table[x=year, y=mid, y error=half] {figdata/craft/17-counting-populations/out/range.csv};
+\node[font=\footnotesize, anchor=west] at (axis cs:1092,0.75) {Domesday Book};
+\node[font=\footnotesize, anchor=west] at (axis cs:1382,3.35) {poll tax of 1377};
+\node[font=\footnotesize, anchor=west] at (axis cs:1354,4.85) {before the Black Death};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: crf:engpop, crf:engpop-lo
+
+\begin{method}[From a list to a population]\label{met:crf:counting-populations:list}
+\begin{enumerate}[nosep]
+  \item Say in one sentence who was to be listed: which sex, age, status and places.
+  \item Write one line for each step: recorded, left out by rule, left out in fact, multiplier.
+  \item Beside each number, note whether it comes from the document, from another document or from a guess.
+  \item Work the chain three times, with the lowest, the likeliest and the highest values that you can defend.
+  \item Test the result: people a household, men against women, growth a year, food for so many mouths.
+\end{enumerate}
+\end{method}
+
+\section{From baptisms to people}\label{sec:crf:counting-populations:registers}
+
+From 1538 every English parish was to write down its baptisms, marriages and burials. A few hundred did so with hardly a gap. Their books record events. They never say how many people there are. Two methods get a population out of them. % ledger: emo:dth-registers, emo:dth-404
+
+\begin{definition}[Aggregative analysis]\label{def:crf:counting-populations:aggregative}
+\emph{Aggregative analysis}\index{aggregative analysis} counts the baptisms, marriages and burials in each month or year of a register, without asking who the people were.
+\end{definition}
+
+\begin{definition}[Family reconstitution]\label{def:crf:counting-populations:reconstitution}
+\emph{Family reconstitution}\index{family reconstitution} links the entries that concern the same people, so as to follow each couple from marriage to death with all its children.
+\end{definition}
+
+The first is quick, and shows the bad years: burials that shoot above baptisms, weddings that stop. The second is slow and gives what no total can: age at marriage, children in a family, deaths in the first year.
+
+\begin{example}[One family card (invented)]\label{ex:crf:counting-populations:card}
+From an invented register we take every entry about one couple, with the years counted from 1~January. Anne Hale, baptised 12~April 1618. Married Thomas Webb 8~October 1643. Children baptised: John 2~September 1644 (buried 20~September), Anne 10~October 1645, Thomas 3~March 1648, Mary 14~July 1650, John 1~February 1653, William 20~November 1657. Anne Webb buried 1671. % no-ledger: invented
+\begin{itemize}[nosep]
+  \item Age at marriage 25; age at the last child 39; one child in six dead within the year.
+  \item Months between baptisms: 13, 29, 28, 31, 58. The short gap follows the death of a baby. A mother who no longer breast-feeds conceives sooner, so 13~months is what we expect. % ledger: emo:dth-breast
+  \item The gap of 58~months is the interesting one. A miscarriage? A child who died before baptism? A year in another parish? A lost page? One family cannot tell. In 200 families such gaps can be counted.
+  \item The name John comes twice. The second John makes it nearly certain that the first was dead, even if his burial had been lost.
+\end{itemize}
+\end{example}
+
+Reconstitution has a price. A couple can be used only from its wedding to the death of one of the two, both in the same parish. Those who moved away drop out: servants, labourers in search of work, the unlucky. In England about six in ten people aged 15 to 24 were servants in other people's houses. We learn most about those who stayed. % ledger: emo:dth-service
+
+\section{Going backwards}\label{sec:crf:counting-populations:back}
+
+Registers give what comes in and goes out. If we know the number of people at one date, we can walk to any other date.
+
+\begin{definition}[Balancing equation]\label{def:crf:counting-populations:balance}
+The \emph{balancing equation}\index{balancing equation} says that the population at the end of a period is the population at the start, plus births, minus deaths, plus those who came, minus those who left.
+\end{definition}
+
+\begin{definition}[Back projection]\label{def:crf:counting-populations:back}
+\emph{Back projection}\index{back projection} starts from a counted population and works backwards in time with the births, the deaths and an estimate of migration, period by period.
+\end{definition}
+
+\begin{example}[Fifty years backwards (invented)]\label{ex:crf:counting-populations:back}
+A village has 640 people in 1800. Its register gives baptisms and burials by decades. Working backwards, the baptisms come off and the burials go back on: $640-212+139=567$ in 1790. % no-ledger: invented
+
+\begin{center}\small
+\begin{tabular}{lrrrrr}
+\toprule
+ & 1791--1800 & 1781--90 & 1771--80 & 1761--70 & 1751--60\\
+\midrule
+baptisms & 212 & 190 & 171 & 158 & 150\\
+burials & 139 & 141 & 148 & 150 & 146\\
+\midrule
+\multicolumn{6}{l}{\emph{people at the start of the decade}}\\
+A. as the register stands & 567 & 518 & 495 & 487 & 483\\
+B. with 10\,\% more births, 5\,\% more deaths & 553 & 492 & 459 & 443 & 431\\
+C. as B, and 20 people leave in each decade & 573 & 532 & 519 & 523 & 531\\
+D. as B, and 40 people leave in each decade & 593 & 572 & 579 & 603 & 631\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+All four begin at 640. In 1750 they stand at 483, 431, 531 and 631. Children who died before baptism and families who prayed elsewhere are missing from the register (B). Those who walked away to the town left no entry at all (C and D). A small error of the same sign, repeated, grows with the distance. After fifty years we do not even know whether the village had been growing.
+\end{example}
+
+The Cambridge Group for the History of Population did this for all England. Volunteers counted, month by month, \num{3.7}~million baptisms, marriages and burials in 404 parishes, about 4 in 100. These were places with good books and willing helpers, so not a random sample. There was no London parish among them. The totals were raised for babies who died unbaptised, for dissenters and for London, then weighted, because large parishes were too many. From the censuses of the nineteenth century the group worked back to 1541. The method also looks for ages and migration which fit the births and deaths together; it finds one or two people in 1000 leaving each year, on balance. % ledger: emo:dth-404, crf:campop-more, crf:campop-count
+
+How can such a chain of corrections be trusted? It was tried where the answer is known. Sweden has counted its people since 1751. The group took the Swedish births and deaths, hid all the old censuses, worked backwards from 1901, and then compared. The results matched. This is the best thing to do with any method: \emph{run it on a case where the truth is on record.} % ledger: emo:dth-404, crf:campop-more
+
+\section{Ages that end in 0}\label{sec:crf:counting-populations:ages}
+
+A census asks people things that they may not know. The answers carry marks of this.
+
+\begin{definition}[Age heaping]\label{def:crf:counting-populations:heaping}
+\emph{Age heaping}\index{age heaping} is the piling up of reported ages on round numbers, above all those that end in 0 or 5.
+\end{definition}
+
+\begin{omchart}{Ages reported in the census of 1880: people of each age, for every 1000 aged 23 to 62.}{United States, Compendium of the Tenth Census, 1883, table XLII; our shares}
+\begin{tikzpicture}
+\begin{axis}[omrecord, xmin=22, xmax=63, ymin=0, ymax=79, width=0.92\linewidth, height=0.42\linewidth, xlabel={age reported}, ylabel={per 1000}, xtick={25,30,35,40,45,50,55,60}, legend style={at={(0.98,0.97)}, anchor=north east, draw=none, font=\footnotesize}]
+\addplot[omProp, line width=1.1pt, mark=*, mark size=1.4pt] table[x=age, y=la_share] {figdata/craft/17-counting-populations/out/ages.csv};
+\addplot[omThm, dashed, line width=1.1pt, mark=none] table[x=age, y=ma_share] {figdata/craft/17-counting-populations/out/ages.csv};
+\legend{Louisiana, Massachusetts}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: crf:heap-table, crf:heap-la-ma
+
+In Louisiana \num{23818} people said that they were 40, \num{6858} that they were 39, and \num{3736} that they were 41. No epidemic strikes people of 39 and 41 and spares those of 40. The census office built a measure for it. % ledger: crf:heap-la-ma
+
+\begin{measure}[Heaping in one number]
+Take everyone aged 23 to 62: forty years of age, eight of which are multiples of five (25, 30, up to 60). If nobody rounded, those eight would hold about a fifth of the people. Divide the real number by this fifth. 100 means no heaping; 500 would mean that everybody gave a multiple of five. For Louisiana in 1880: % ledger: crf:heap-measure
+\[ \frac{\num{142185}}{\num{366832}/5}\times 100 = 194,\qquad\text{for Massachusetts}\quad \frac{\num{258988}}{\num{878265}/5}\times 100=147. \] % ledger: crf:heap-la-ma
+
+For the whole country the office found 145 in 1880, 131 in 1890 and 120 in 1900, when the date of birth was asked as well. Demographers now call this Whipple's index. % ledger: crf:heap-measure, crf:heap-words
+\end{measure}
+
+What does it measure? The office noticed that errors of age go together with illiteracy. Its own table for 1880 gives 124 for white people born in the country, 162 for white immigrants and 224 for black people. Slavery had ended fifteen years before. Henry Gannett, sent to South Carolina that year, wrote that few black people knew their own age or their children's, and that among poor whites there was some of the same ignorance. Economic historians have therefore used heaping as a trace of schooling and skill with numbers in centuries without school statistics. The step is a long one. The number also depends on who answered (the person, the husband, the landlord), on how the question was put, and on how patient the clerk was. In 1890 enumerators got sharper instructions, and heaping fell. % ledger: crf:heap-words, crf:heap-measure, crf:heap-who, crf:sc-ages
+
+\begin{method}[When ages are heaped]\label{met:crf:counting-populations:ages}
+\begin{enumerate}[nosep]
+  \item Plot single years of age before anything else.
+  \item Use groups with the round number in the middle (38 to 42), so that most of the rounding stays inside.
+  \item Do not build a birth year on a round age. ``Aged~60'' in 1851 means born somewhere around 1791.
+  \item Compare two places only if the question and the way of asking were the same.
+\end{enumerate}
+\end{method}
+
+\section{How do we know?}\label{sec:crf:counting-populations:know}
+
+\begin{source}{London without a census}{John Graunt, \emph{Natural and Political Observations \dots\ upon the Bills of Mortality}, London, 1662, chapter XI, shortened; spelling modernised}
+% rights: public domain (1662; edition by C. H. Hull, 1899)
+I have been several times in company with men of great experience in this City, and have heard them talk seldom under millions of people to be in London [\dots] I imagined that [\dots] there must needs be about six or seven millions of people in London now; but, repairing to my Bills, I found that not above \num{15000} per annum were buried, and consequently, that not above one in four hundred must die per annum, if the total were but six millions.
+
+The number of births I found, by those years wherein the registries were well kept, to have been somewhat less than the burials. The burials in these late years at a medium are about \num{13000}, and consequently the christenings not above \num{12000}. I considered that the number of child-bearing women might be about double to the births: forasmuch as such women, one with another, have scarce more than one child in two years. [\dots] I therefore esteemed the number of teeming women to be \num{24000}: then I imagined that there might be twice as many families as of such women [\dots] and that there were about eight persons in a family, one with another, viz.\ the man and his wife, three children and three servants or lodgers: now 8 times \num{48000} makes \num{384000}.
+
+Secondly, I find, by telling the number of families in some parishes within the walls, that 3 out of 11 families per annum have died: wherefore, \num{13000} having died in the whole, it should follow, there were \num{48000} families according to the last-mentioned account. [\dots]
+
+We have (though perhaps too much at random) determined the number of the inhabitants of London to be about \num{384000}.
+\end{source} % ledger: crf:graunt-guess, crf:graunt-births, crf:graunt-deaths, crf:graunt-random
+
+Graunt was a dealer in cloth. The Bills were the printed weekly lists of christenings and burials in the parishes of London. He had held back at first, he says, frightened by the Bible story of King David, who was punished for counting his people. Then he does what every historian since has done: he turns the flow he knows into the stock he wants. % ledger: crf:graunt-guess
+
+First he \emph{refutes}. Six millions with \num{15000} burials would mean one death a year in 400 people. No town is so healthy. This needs no exact figure, and it is the strongest part of the text. % ledger: crf:graunt-guess
+
+Then he \emph{estimates}, and more than once. A further way uses a map of 1658: 54~families in a square of 100~yards, 220~squares within the walls, so \num{11880}~families there. As \num{3200} of the \num{13000} deaths fell within the walls, the whole city had \num{47520}. Three roads lead to \num{48000}. Are they independent? % ledger: crf:graunt-map, crf:graunt-deaths
+
+\begin{center}\small
+\begin{tabular}{llll}
+\toprule
+ & from the Bills & from his own count & guessed\\
+\midrule
+births & \num{12000}, from \num{13000} burials & --- & births to women; women to families\\
+deaths & \num{13000} burials & 3 in 11 families & that these parishes are typical\\
+map & \num{3200} of \num{13000} & a map, house widths & that a square is full of houses\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: crf:graunt-births, crf:graunt-deaths, crf:graunt-map
+
+No. All three hang on the \num{13000} burials. Even the christenings are not counted for these years: he puts them a little below the burials, where they had been when the registers were well kept. If burials are missing, all three are too low together. What they do test is his guesses about women, families and houses. The step from \num{48000} \emph{families} to \num{384000} \emph{people} rests on the eight persons in a family, for which he gives no count at all. He says himself that he reckoned ``perhaps too much at random''. Modern estimates for the city around 1650 stand near \num{400000}, so he was not far off; but we know this from other work, not from his three ways. % ledger: crf:graunt-births, crf:graunt-random, emo:nl-urban
+
+\begin{definition}[Capture and recapture]\label{def:crf:counting-populations:capture}
+\emph{Capture and recapture}\index{capture and recapture} estimates a population from two lists made separately. If the first has $a$ names, the second $b$, and $m$ names stand on both, the population is about $a\times b/m$.
+\end{definition}
+
+The idea is simple. The second list shows how good the first was. If 90 in 100 names of the second are also on the first, the first caught about 90~per cent of the people. Biologists use it for fish in a lake: catch, mark, let go, and catch again. It asks for four things. Nobody enters or leaves between the lists; the same person can be recognised on both; being on one does not make it likelier to be on the other; and all have a similar chance to be caught. People who hide from one clerk hide from the next, so with human beings the result is often too low. In the weekend problem you will use it on South Carolina. % no-ledger: method
+
+\begin{method}[Checking a count]\label{met:crf:counting-populations:check}
+\begin{enumerate}[nosep]
+  \item \textbf{Inside.} Men against women, people a household, ages, round numbers, sums.
+  \item \textbf{Before and after.} Put two counts and the births and deaths between them into the \omterm{def:crf:counting-populations:balance}{balancing equation}. What is left over is migration plus error.
+  \item \textbf{Beside.} A second list for the same place, matched name by name.
+  \item \textbf{On the ground.} Fields, houses, graves, bread: could they have held or fed so many?
+  \item \textbf{Say the direction.} Too low or too high, and why. Evasion of a tax and lost pages lower a count. Pay by the head, grants by the head and seats by the head can raise one.
+\end{enumerate}
+\end{method}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:crf:counting-populations:domesday}
+Using the table for 1086, redo the column ``Darby (1)'' and say how many thousand people one more person in each household would add.
+\end{exercise} % ledger: crf:dom-steps
+
+\begin{exercise}[$\star$]\label{exo:crf:counting-populations:maine}
+In the census of 1880 the state of Maine reported \num{296179} people aged 23 to 62. At the round ages 25, 30, 35, 40, 45, 50, 55 and 60 there were \num{11579}, \num{11405}, \num{9527}, \num{10473}, \num{8512}, \num{8417}, \num{5790} and \num{6266}. Compute the measure of \omterm{def:crf:counting-populations:heaping}{age heaping}. Compare it with Louisiana and Massachusetts.
+\end{exercise} % ledger: crf:heap-maine
+
+\begin{exercise}[$\star$]\label{exo:crf:counting-populations:lists}
+For each list say who is missing by rule, and give one group likely to be missing in fact: (a)~a Roman census of citizens; (b)~the English poll tax of 1377; (c)~a parish register of baptisms; (d)~a roll of owners of houses.
+\end{exercise} % ledger: crf:poll-total
+
+\begin{exercise}[$\star\star$]\label{exo:crf:counting-populations:han}
+The Han registers give \num{43356367} people in \ad{88}, \num{53256229} in 105 and \num{49150220} in 140. (a)~Find the yearly growth from 88 to 105 and from 105 to 140. (b)~For each period give one explanation by births and deaths and one by the work of the officials. (c)~Which other column of the registers would you ask for to choose between them?
+\end{exercise} % ledger: anc:han-pop88, anc:han-pop105, anc:han-pop140
+
+\begin{exercise}[$\star\star$]\label{exo:crf:counting-populations:card}
+An invented family card, with the years counted from 1~January: Joan Reed, baptised 3~May 1660, married Peter Moss 20~June 1682. Children baptised: Peter 15~January 1683, Joan 9~June 1685, Alice 2~August 1687 (buried 30~August 1687), Alice 25~September 1688, Hugh 4~March 1691. No further entry for either parent. (a)~Work out what you can: age at marriage, intervals, deaths under one year. (b)~What does the date of the first baptism tell? (c)~Up to which date can this family be used, and why? (d)~In English registers of that time the year began on 25~March. Suppose that the card kept their years. What changes?
+\end{exercise} % no-ledger: invented
+
+\begin{exercise}[$\star\star$]\label{exo:crf:counting-populations:graunt}
+Graunt's households. (a)~Redo his total with 4.5 people in a family in place of eight. (b)~With \num{13000} burials, what death rate does each total give? (c)~Many of the burials were of young servants who had come from the country. How does this affect the use of a village's death rate for London?
+\end{exercise} % ledger: crf:graunt-births, crf:graunt-deaths
+
+\begin{exercise}[$\star\star\star$]\label{exo:crf:counting-populations:order}
+Look again at the three Englands of 1377. (a)~The table adds 10~per cent to the counted people. If instead 10 in 100 of all people were \emph{missing}, what would the total be? Do the same for Postan's 25~per cent. (b)~Start from Russell's figures and change first only the share of children to Postan's, then only the evasion. Which matters more? (c)~Write two sentences for a reader who wants ``the population of England in 1377''.
+\end{exercise} % ledger: crf:poll-steps
+
+\begin{exercise}[$\star\star\star$]\label{exo:crf:counting-populations:hispaniola}
+For the people of Hispaniola in 1492 scholars have proposed from \num{100000} to 8~million; Bartolom\'e de Las~Casas wrote three million, and put the number left in 1508 at \num{60000}. (a)~Start from \num{60000} in 1508 and work back sixteen years with a yearly loss of 5, 10, 20 and 25~per cent. (b)~Which of the published numbers can you reach? What does this show about them? (c)~In a study of ancient DNA from 174~people, the kinship between them pointed to low tens of thousands. What kind of argument is this, and on what does it depend?
+\end{exercise} % ledger: emo:hisp-pop, emo:hisp-1508
+
+\section*{Weekend problem}
+
+\begin{problem}[Too many people in South Carolina]\label{pb:crf:counting-populations:carolina}
+The Compendium of the Tenth Census of the United States (1883) prints the file on which this chapter opened. Four extracts follow, given in our words and figures, with quotations marked.
+
+{\small\setlength{\parskip}{4pt plus 1pt}
+\textbf{Document 1. The totals.} People of South Carolina: \num{502741} in 1820, \num{703708} in 1860, \num{705606} in 1870, \num{995577} in 1880. A census by the state itself, never officially published, gave \num{925145} in 1875. % ledger: crf:sc-totals
+
+\textbf{Document 2. Walker's argument, 1880.} The state had gained little from immigration. Either the census of 1870 was ``grossly defective'', perhaps ``without fraudulent intention, through the incompetence or negligence of the enumerators'', or that of 1880 was ``fraudulent''. In 1880 the law asked for the name of every person, with ``a score of particulars as regards age, sex, nativity, occupation'', so that a false addition must be ``a conscious and purposed crime''. In 1870 he had run a census under an older law, which he had called ``clumsy, antiquated, and barbarous''. South Carolina then had 121~districts, of 280~square miles each; in 1880 there were 487, of 69~square miles. In 1870 the counters in the South had all been taken from the Republicans, the party in power; in 1880 from citizens of any party. A state's seats in Congress follow the count. Now it was Republicans who suspected that people had been invented. % ledger: crf:sc-walker, crf:sc-walker2, crf:sc-party
+
+\textbf{Document 3. Henry Gannett's journey, September 1880.} He went to eighteen districts with the largest gains and read the names out to people who knew the place. They were not shown the lists, and now and then he called names that were not on them; these ``were never recognized''. In Oaklawn, 995 people in 1870 and \num{1681} in 1880, all but 19 were accounted for. In Grove, \num{1089} and \num{2361}, all but 46. He chose helpers from the Republican party wherever he could. He found them ``at first thoroughly convinced of the fraudulency of the census'' and left them ``convinced to the contrary''. One helper ``had no intention to deceive me'', but ``his complaisance was leading him away from the truth''; Gannett did without him. Of 1870 he was told that names had been ``obtained at court sessions, at musters, and other like occasions'', and not from house to house. % ledger: crf:sc-gannett, crf:sc-1870how
+
+\textbf{Document 4. A second count.} From November 1880 to January 1881 special agents counted eight other townships again and compared names. % ledger: crf:sc-twolists
+
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule
+ & 1870 & June 1880 & second count & on both lists\\
+\midrule
+eight townships together & \num{10015} & \num{21011} & \num{21608} & \num{19086}\\
+of which Johnson & 1218 & 2397 & 2463 & 2152\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: crf:sc-twolists, crf:sc-johnson, crf:sc-johnson70
+
+Since June 436 children had been born. The report names reasons for the names not found: the cotton harvest, which moves labourers about; the turpentine works with their ``floating population''; students; frequent changes of name among black families. In Johnson the agents went back to the 245~names of June that were missing from the second list. Sworn witnesses knew 151 of them as real people of the place; the report takes them as proof of the changes of name. Another 80 had moved away and 13 had died since June. One name had been entered twice. So every name of June was accounted for.\par} % ledger: crf:sc-twolists, crf:sc-johnson, crf:sc-causes, crf:sc-johnson-all
+
+\begin{enumerate}[nosep]
+  \item Compute the growth in per cent from 1860 to 1870 and from 1870 to 1880.
+  \item Express the growth of 1870--1880 as a rate a year. Compare it with the 2.8~per cent of a people that doubles in twenty-five years.
+  \item Suppose the count of 1870 had never been held. What rate a year links 1860 with 1880? Compare it with the rate from 1820 to 1860. Critics made the same comparison; what might Walker answer?
+  \item With that rate, estimate the true population of 1870. How many people did the census miss, and what share?
+  \item What does the state census of 1875 add? Why might it be worth less than it looks?
+  \item Why does Walker say that inflation by mistake was impossible in 1880? Do you accept this?
+  \item Walker was in charge of both censuses. How does this bear on his argument? Which part of it does not depend on trusting him?
+  \item Explain the use of the false names in Gannett's test. Why did he send one helper away?
+  \item Why did he choose helpers from the side that suspected a fraud? Is this enough?
+  \item Gannett visited the districts with the largest gains. What can his result show, and what can it not show about the whole state?
+  \item In the eight townships, what share of the names of June was found again?
+  \item Estimate the true population by \omterm{def:crf:counting-populations:capture}{capture and recapture}. How many did the June count miss, by this estimate?
+  \item Take the 436 babies out of the second list, and repeat. What are you left to assume about them?
+  \item Do the calculation for Johnson with 2152 matches. The 151 people established later were real in June. What does this show about the matching, and in which direction has it pushed your estimates? What do the other 94 names show? How many people can the June count have missed in Johnson?
+  \item Give the four conditions of the method and say which are met here.
+  \item Essay plan: ``A census is a source like any other.'' Three parts, with examples from this chapter and from \cref{ch:crf:account-books-tax-rolls}. % no-ledger: question
+\end{enumerate}
+\end{problem}

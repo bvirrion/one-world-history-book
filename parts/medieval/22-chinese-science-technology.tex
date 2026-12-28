@@ -1,0 +1,377 @@
+% Book 4C, main region EA, main theme S.
+\chapter{Chinese science and technology}\label{ch:med:chinese-science-technology}
+
+In the summer of 1005 the Song emperor visited the library of the Directorate of Education in Kaifeng and asked how many printing blocks it had. ``At the beginning of the dynasty
+fewer than four thousand,'' the director, Xing Bing, answered, ``now more than a hundred thousand. When I was young and studied, not one or two scholars in a hundred had the classics
+with the commentaries: it was too much to copy by hand. Now scholars and common families all have them.'' % ledger: med:xing-bing
+This chapter is about such changes: printing, the magnetic needle, gunpowder, clocks and calendars, mathematics, medicine, canals and ships. For each one it asks the same four things. What is the oldest dated evidence? Who
+did the work? Who paid? And what was it used for?
+
+\begin{recall}
+Paper was in use in China from the time of the Han, and iron was cast there more than a thousand years before the Song (the volume on the ancient world). The Song state bought weapons, coin and books on a large scale (\cref{ch:med:song-china-economic-revolution}).
+\end{recall}
+
+\begin{ommap}{Places of the chapter, on the borders of 1100; approximate borders. Dunhuang was a border oasis, Xanadu a later palace of the Mongols.}{Cliopatria; Natural Earth}
+  \input{figdata/medieval/22-chinese-science-technology/out/places1100.tex}
+  \place{114.35}{34.8}{above left}{Kaifeng}
+  \place{94.7}{40.1}{below}{Dunhuang}
+  \place{116.2}{42.35}{above}{Xanadu}
+  \place{113.75}{31.25}{left}{De'an}
+  \place{116.8}{32.6}{right}{Shouchun}
+  \place{120.2}{30.25}{right}{Hangzhou}
+  \place{104.07}{30.67}{below}{Chengdu}
+  \place{118.6}{24.9}{right}{Quanzhou}
+  \place{113.3}{23.1}{below}{Guangzhou}
+  \region{109}{27}{Northern Song}
+  \region{122}{43.4}{Liao}
+  \region{103}{39.2}{Western Xia}
+\end{ommap}
+
+\begin{chronology}{Techniques and books, 868--1303}
+  \event{868}{The Diamond Sutra found at Dunhuang is printed.}
+  \event{932--953}{The state prints the Confucian classics.}
+  \event{about 984}{A canal lock with two gates near the Huai.}
+  \event{1040s}{Bi Sheng's movable type; the powder recipes of the \work{Wujing zongyao}.}
+  \event{about 1088}{Shen Gua describes the needle and its error.}
+  \event{1092}{Su Song's water clock and armillary sphere is ready.}
+  \event{1119}{A book mentions the needle on ships.}
+  \event{1132}{Fire lances at the siege of De'an.}
+  \event{1232}{Iron bombs at the siege of Kaifeng.}
+  \event{1247}{Song Ci's manual for inquests; Qin Jiushao's mathematics.}
+  \event{1280}{Guo Shoujing's calendar.}
+  \event{1298}{A bronze hand gun with a date.}
+\end{chronology}
+% ledger: med:diamond-sutra, med:classics-932, med:pound-lock, med:bi-sheng, med:powder-1044, med:needle, med:su-song, med:needle-ship, med:dean-1132, med:kaifeng-1232, med:song-ci, med:qin-zhu, med:guo-shoujing, med:gun-1298
+
+\section{Printing: from charms to a book trade}
+
+\begin{definition}[Woodblock printing]
+In \emph{woodblock printing}\index{woodblock printing} a whole page is cut in relief, in reverse, on one wooden block. The block is inked, paper is laid on it and rubbed with a brush. Each page needs its own block, which can be used many times and stored.
+\end{definition}
+
+Buddhists had a reason to print before anyone needed cheap books: to repeat a sacred text was a good deed, whether or not it was read. A printed charm was found in a stone pagoda in Korea finished in 751, but the paper carries no date. Charms printed in Japan
+between 764 and 770 are dated by the records of the court that ordered them. % ledger: med:print-charms
+The oldest complete printed book known that states its own date comes from a cave at Dunhuang: a scroll of the Diamond Sutra, about five metres long, with a picture of the Buddha teaching. At the end stands: ``Reverently made for general free distribution by Wang Jie on behalf of his two parents'', and
+the day, 11 May 868. % ledger: med:diamond-sutra
+The sure, even cutting suggests that the craft was already old. The date belongs to the object, not to the invention.
+
+The state came later, and with another aim: a correct text. In 932 the ministers of one of the short northern dynasties proposed that the Nine Classics be cut from the version carved on stone at Chang'an, checked by scholars, five pages a day, and that all other copies give way to it. Twenty-one years and three dynasties
+later the blocks were finished. % ledger: med:classics-932
+Under the Song three kinds of printers worked side by side: state offices, private families and temples, and shops that lived from sales. % ledger: med:song-printers
+The \omterm{def:med:tang-china:examination}{examinations} made customers: every candidate needed the same books.
+
+\omphoto{images/book4/med-chinese-science-diamond-sutra.jpg}{0.42\linewidth}{Opening picture of the Diamond Sutra of 868, a block print on paper from Dunhuang: the Buddha answers the questions of his disciple Subhuti, kneeling at lower left.}{British Library, Or.8210/P.2; Wikimedia Commons, public domain}
+
+\omrecon{images/book4/ai/med-chinese-science-print-shop.jpg}{0.72\linewidth}{a printer's workshop in a Song town: cutting a block, brushing the paper, folding the sheets.}
+
+\begin{definition}[Movable type]
+\emph{Movable type}\index{movable type} is a set of single characters that are put together to print a page and then taken apart and used again.
+\end{definition}
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\footnotesize, >=stealth]
+  \foreach \x/\n in {0/1,3.7/2,7.4/3,11.1/4} \node[anchor=west, omDef] at (\x-0.1,2.0) {\textbf{\n}};
+  % 1 stamps
+  \foreach \x in {0.2,0.9,1.6,2.3} { \draw[fill=omProp!25] (\x,0.45) rectangle (\x+0.42,1.3); \draw[thick] (\x+0.08,1.3) -- (\x+0.34,1.3); \draw[fill=black!60] (\x+0.06,1.3) rectangle (\x+0.36,1.38); }
+  \node[align=center, text width=3.1cm] at (1.4,-0.5) {clay stamps, one for each character, baked};
+  % 2 plate
+  \draw[fill=gray!50] (3.8,0.45) rectangle (6.6,0.6); \draw[fill=omMeth!30] (3.95,0.6) rectangle (6.45,0.78);
+  \draw[fill=gray!50] (3.8,0.6) rectangle (3.95,1.1); \draw[fill=gray!50] (6.45,0.6) rectangle (6.6,1.1);
+  \node[align=center, text width=3.1cm] at (5.2,-0.5) {iron plate and frame; resin, wax and paper ash};
+  % 3 press
+  \draw[fill=gray!50] (7.5,0.45) rectangle (10.3,0.6); \draw[fill=omMeth!30] (7.65,0.6) rectangle (10.15,0.78);
+  \draw[fill=gray!50] (7.5,0.6) rectangle (7.65,1.1); \draw[fill=gray!50] (10.15,0.6) rectangle (10.3,1.1);
+  \foreach \x in {7.75,8.23,8.71,9.19,9.67} { \draw[fill=omProp!25] (\x,0.7) rectangle (\x+0.38,1.35); }
+  \draw[fill=brown!40] (7.4,1.4) rectangle (10.4,1.55); \draw[->, thick] (8.9,2.05) -- (8.9,1.6);
+  \foreach \x in {8.0,8.9,9.8} \draw[omThm, thick] (\x,0.05) .. controls (\x-0.18,0.2) .. (\x,0.38) .. controls (\x+0.18,0.2) .. (\x,0.05);
+  \node[align=center, text width=3.1cm] at (8.9,-0.5) {warmed over a fire, pressed level with a board};
+  % 4 print
+  \draw[fill=gray!50] (11.2,0.45) rectangle (14.0,0.6);
+  \foreach \x in {11.45,11.93,12.41,12.89,13.37} { \draw[fill=omProp!25] (\x,0.6) rectangle (\x+0.38,1.25); \draw[fill=black] (\x,1.25) rectangle (\x+0.38,1.31); }
+  \draw[thick] (11.3,1.36) .. controls (12.5,1.36) and (13.2,1.4) .. (13.9,1.9);
+  \node[align=center, text width=3.1cm] at (12.6,-0.5) {inked, paper laid on and rubbed};
+\end{tikzpicture}
+
+\smallskip{\small Bi Sheng's method, drawn from Shen Gua's description. Sizes are not to scale.}
+\end{omfigure}
+
+A commoner named Bi Sheng made it of baked clay in the 1040s. All that is known of it stands on one page, written by Shen Gua about 1088 and read at the end of the chapter. % ledger: med:bi-sheng
+The method worked, but it did not replace blocks. A Chinese printer needed several thousand different characters; blocks could be kept and used
+again whenever twenty more copies were wanted; and a block-cutter did not have to read. In Korea it was cast in bronze (\cref{ch:med:korea-silla-goryeo}).
+
+\section{The needle that points south}
+
+``Those who practise the arts rub the point of a needle on a lodestone; then it can point south. Yet it always leans slightly to the east and is not due south.'' % ledger: med:needle
+So Shen Gua wrote about 1088. The ``arts'' are those of geomancers, who chose sites for graves and houses. Shen tried four ways of mounting the needle: floating on water, where it rocks; balanced on a fingernail or on the rim of a bowl, where it turns fast but falls off; and, best, hung in a windless place on a single thread of new
+silk, stuck to the middle of the needle with a drop of wax. Some needles, he adds, point north. ``Its principle cannot be found out.''
+
+\begin{definition}[Magnetic declination]
+\emph{Magnetic declination}\index{magnetic declination} is the angle between the direction of a magnetic needle and true north or south. It differs from place to place and changes slowly with time.
+\end{definition}
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\footnotesize, >=stealth]
+  % left: the hanging needle
+  \draw[thick] (-2.2,3) -- (2.2,3);
+  \draw[gray] (0,3) -- (0,1.15);
+  \fill[omMeth!70] (0,1.1) circle (0.07);
+  \draw[line width=1.6pt, omDef] (-1.5,1.0) -- (1.5,1.2);
+  \node[anchor=west] at (0.1,2.2) {silk thread};
+  \node[anchor=north] at (0,0.95) {drop of wax};
+  \node at (0,0.0) {the needle seen from the side};
+  % right: seen from above
+  \begin{scope}[shift={(6.2,1.6)}]
+    \draw[gray!60] (0,0) circle (1.45);
+    \draw[->, thick] (0,1.3) -- (0,-1.75) node[below] {due south};
+    \draw[->, line width=1.4pt, omDef] (-0.21,1.18) -- (0.25,-1.42);
+    \node[omDef, anchor=west] at (0.55,-1.6) {needle};
+    \draw[omThm, thick] (0,-0.95) arc (-90:-80:0.95);
+    \draw[omThm] (0.1,-0.92) -- (1.6,-0.6) node[right, align=left] {declination\\(drawn too large)};
+    \node[anchor=east] at (-1.55,0) {west};
+    \node[anchor=west] at (1.5,0.55) {east};
+  \end{scope}
+\end{tikzpicture}
+
+\smallskip{\small Shen Gua's best mounting, and what he saw: the needle settles a little to the east of due south.}
+\end{omfigure}
+
+Shen says nothing of ships. The oldest dated text that does is a book of 1119 by Zhu Yu, whose father had been an official in Guangzhou: ``The pilots know the shape of the land; at night they watch the stars, by day the sun; when it is dark and cloudy they watch the needle that points south''; or they
+let down a hook on a long line and smell the mud of the bottom. In 1123 a Chinese embassy sailed to Korea; when the sky was covered, its ships too used ``the south-pointing floating needle''. % ledger: med:needle-ship
+The needle was a help for bad weather, added to older knowledge. The same book shows who did the dangerous work on board. Rich men in Guangzhou owned ``devil slaves'', dark-skinned people bought from the islands overseas, and when a ship leaked at sea
+these were sent down with a knife and wadding to stop the hole from outside. Some of them, Zhu writes, died of the change of food after their capture. % ledger: med:ship-slaves
+
+\section{Fire medicine}
+
+The Chinese word for gunpowder means ``fire medicine''. Shortly before the Song, alchemists who heated minerals in search of drugs had learned that saltpetre, sulphur and charcoal together burn violently. % ledger: med:gun-1298
+In 1000 a naval officer named Tang Fu presented
+the emperor with fire arrows, fire balls and fire caltrops and was paid for them. % ledger: med:tang-fu
+In 1044 a military handbook made on the emperor's order, the \work{Wujing zongyao}, printed three recipes, to the ounce. % ledger: med:powder-1044
+
+\begin{omchart}{Saltpetre, sulphur and charcoal in six powders, as shares of the three together. The Chinese mixtures also held resin, oil, lacquer or poisons. They burned fiercely; more charcoal and purer saltpetre make a powder that drives a shot.}{\work{Wujing zongyao}, chapters 11 and 12; England after \work{Encyclopaedia Britannica} (1911); our shares}
+\begin{tikzpicture}
+\begin{axis}[omrecord, xbar stacked, width=0.72\linewidth, height=6.2cm, xmin=0, xmax=100, ymin=-0.6, ymax=5.6, y dir=reverse,
+  xlabel={per cent}, ytick={0,1,2,3,4,5}, yticklabels={fire bomb 1044, thorn bomb 1044, smoke bomb 1044, England c.~1250, England c.~1350, England 1781},
+  bar width=12pt, legend style={at={(0.5,1.04)}, anchor=south, legend columns=3}, grid=none]
+\addplot[fill=omDef!35, draw=omDef] table[y=row, x=saltpetre] {figdata/medieval/22-chinese-science-technology/out/powder.csv};
+\addlegendentry{saltpetre}
+\addplot[fill=omProp!45, draw=omProp] table[y=row, x=sulphur] {figdata/medieval/22-chinese-science-technology/out/powder.csv};
+\addlegendentry{sulphur}
+\addplot[fill=black!60, draw=black] table[y=row, x=charcoal] {figdata/medieval/22-chinese-science-technology/out/powder.csv};
+\addlegendentry{charcoal}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+\begin{definition}[Fire lance]
+A \emph{fire lance}\index{fire lance} was a tube of bamboo, paper or metal, filled with powder and fixed to a pole, that threw a jet of flame at an enemy a few steps away.
+\end{definition}
+
+The wars of the twelfth and thirteenth centuries were wars of sieges, between states that copied each other's weapons within years. The weekend problem follows the steps through the texts: long fire lances at De'an in 1132, iron bombs at Kaifeng in 1232, a bamboo tube that threw a wad of pellets in 1259. % ledger: med:dean-1132, med:kaifeng-1232, med:tuhuoqiang
+The end of the series is an object. A bronze hand gun, 35~centimetres long, was found at Xanadu, the summer palace of the Mongols. It carries a serial number and a date that answers to 1298. % ledger: med:gun-1298
+By then the powder, the workmen and the weapon could travel along the roads of the Mongol empire (\cref{ch:med:trade-travel-mongols}).
+
+\section{Heaven on a timetable}
+
+In China the calendar was the emperor's business. He gave it out each year; it told farmers, tax offices and temples what day it was, and an eclipse that came unannounced cast doubt on his rule. So the state kept observatories and paid calculators. This gave
+astronomers instruments and salaries, and set the question they had to answer: prediction.
+
+In the 1080s the minister Su Song was put in charge of making new instruments. He found a clerk in the ministry, Han Gonglian, who was good at reckoning and full of ingenious ideas. Together they built first a wooden model, approved in 1089, then the thing itself in bronze. On the top of the tower stood an armillary sphere for observing, inside it
+turned a globe of the sky, and in the front small figures came out with bells, drums and tablets to report the hours. One water wheel moved all three. % ledger: med:su-song
+
+\begin{definition}[Escapement]
+An \emph{escapement}\index{escapement} is the part of a clock that stops the driving wheel and lets it go again at equal intervals, so that the power runs out in steps of equal length.
+\end{definition}
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\footnotesize, >=stealth]
+  \begin{scope}
+    \draw[thick] (0,0) circle (1.9); \draw (0,0) circle (1.45); \fill (0,0) circle (0.09);
+    \foreach \a in {0,15,...,345} { \draw (\a:1.45) -- (\a:1.9); }
+    \fill[omDef!55] (0:1.47) -- (0:1.88) arc (0:-15:1.88) -- (-15:1.47) arc (-15:0:1.47);
+    \fill[omDef!55] (-15:1.47) -- (-15:1.88) arc (-15:-30:1.88) -- (-30:1.47) arc (-30:-15:1.47);
+    \fill[omDef!55] (-30:1.47) -- (-30:1.88) arc (-30:-45:1.88) -- (-45:1.47) arc (-45:-30:1.47);
+    \draw[->, thick] (120:2.15) arc (120:85:2.15);
+  \end{scope}
+  % tank
+  \draw[thick] (2.9,0.55) rectangle (4.3,1.5); \fill[omDef!25] (2.95,0.6) rectangle (4.25,1.2);
+  \draw[omDef, line width=1.3pt] (2.9,0.75) -- (2.05,0.35) -- (1.98,0.1);
+  \node[anchor=west, align=left] at (4.4,1.05) {\textbf{1}\; tank kept at\\ a constant level};
+  % lower balance
+  \draw[very thick] (1.75,-0.75) -- (4.4,-0.75); \fill (3.1,-0.75) circle (0.07);
+  \draw (4.25,-0.75) -- (4.25,-1.15); \draw[fill=gray!40] (4.0,-1.55) rectangle (4.5,-1.15);
+  \node[anchor=west, align=left] at (4.7,-1.0) {\textbf{2}\; lower balance\\ with a weight};
+  % upper balance
+  \draw[very thick] (-1.6,2.75) -- (2.5,2.75); \fill (1.0,2.75) circle (0.07);
+  \draw[densely dashed, thick] (2.3,2.75) -- (2.3,-0.75);
+  \node[anchor=west] at (2.45,2.1) {\textbf{3}\; link};
+  \node[anchor=west] at (2.6,2.75) {\textbf{4}\; upper balance};
+  % lock
+  \draw[thick] (-1.2,2.75) -- (-1.2,1.95); \draw[line width=2pt, omThm] (-1.45,1.95) -- (-0.95,1.62);
+  \node[anchor=east, omThm] at (-1.55,1.95) {\textbf{5}\; lock};
+\end{tikzpicture}
+
+\smallskip{\small The control of Su Song's wheel, simplified from his own description. A scoop fills (1) until it is heavier than the weight (2). It sinks and pulls the link (3); the upper balance (4) lifts the lock (5); the wheel moves on by one scoop, and the lock falls back.}
+\end{omfigure}
+
+Su Song left a book with drawings and the names of all the parts. The wheel had 36 scoops; one copy of the book says 48, so the design may have changed. % ledger: med:su-song-wheel
+In 1127 the Jin emptied Kaifeng and carried its instruments to what is now Beijing. The \work{Jin History} says that only the bronze sphere was set up there; ``wheels, bells, drums, figures, tank and vessels were thrown away as the years went by''. Even the sphere no longer fitted: the city lies
+farther north, and the sighting tube had to be moved by four degrees before the pole star came into view. % ledger: med:su-song-1127
+
+Under the Mongols the engineer Guo Shoujing tried another way to be exact: more and larger instruments. In 1279 he had observers sent to 27 stations, from Korea to Lake Dian in Yunnan and from Hainan to the far north. Then he compared his own winter solstices with those recorded up to 810 years earlier. The year came out at 365.2425 days, the length that a Song calendar of 1199 had already used. % ledger: med:guo-shoujing, med:tongtian-1199
+The calendar of Pope Gregory has the same length in 1582, reached independently and by the same method, a long interval divided by the number of years.
+
+\section{Numbers, medicines, locks}
+
+Most of what was written was meant for people with a task. Qin Jiushao's book of 1247 poses problems on rain gauges, field areas, building sites and interest, and solves in passing equations of high degree and puzzles on remainders. In 1303 Zhu Shijie printed the triangular table of numbers that is now named after Pascal, and called it ``the table of the ancient
+method''. % ledger: med:qin-zhu
+Qin was a soldier and official; Zhu travelled and taught.
+
+In 1247 a judge, Song Ci, printed a manual for the \omterm{def:med:tang-china:examination}{examination} of the dead. Wrongful sentences, he wrote, mostly go back to the first inquest, held by inexperienced officials who hold their noses and trust their clerks. He had compared older handbooks and added what he had seen: how a drowned person differs from one thrown into the water dead, what a real
+wound looks like. He asked colleagues to send him corrections. % ledger: med:song-ci
+The state also ran offices that made up tested prescriptions and sold them. % ledger: med:song-pharmacy
+
+Some knowledge was chemical, without the name. In Xinzhou, in the south-east, Shen Gua describes a bitter spring: boiled down, its water gave blue vitriol, and an iron pan in which vitriol was cooked ``after a long time also turns to copper''. % ledger: med:vitriol
+In the terms of modern chemistry, iron takes the place of copper in the solution. The state mints did it on purpose. Sheets of iron were laid in the blue water and copper mud was scraped off, up to \num{380000}~jin a year, with about 2.4~jin of iron for one of copper. % ledger: med:wet-copper
+Shen looked for the reason in the old doctrine of the five phases: earth can bring forth metal, so why not moisture? The process was controlled by weights and prices, the theory by quotations.
+
+On the canals a transport official, Qiao Weiyue, faced a practical loss around 984. Grain boats had to be hauled over five dams near the Huai, unloaded and loaded each time; boats broke, and the crews used the disorder to steal. He built two gates, more than fifty paces apart, with a covered basin between them, and let the water even out before opening the second.
+``From then on the abuse was ended.'' % ledger: med:pound-lock
+
+\begin{definition}[Pound lock]
+A \emph{pound lock}\index{pound lock} is a basin in a canal closed by a gate at each end. A boat is raised or lowered in it by letting water in or out.
+\end{definition}
+
+A ship found in the mud near Quanzhou in 1973 and dated to about 1277 shows the builders' side. Walls of planks divided her hull into thirteen holds, with scented wood, medicines and wooden labels for the cargo still in them. The joints of the walls were carefully sealed. Marco Polo says that such holds kept a leak in one place. The wrecks found so far have openings at the foot of the walls, for bilge water to run through;
+perhaps the crew could plug them. % ledger: med:quanzhou-ship
+The writers of the time say what such ships carried and what they cost, not how a carpenter drew the lines of a hull.
+
+\section{How do we know?}
+
+Printed books survive as books, and they are the richest source. But look who speaks in them. Officials wrote; potters, founders and shipwrights did not. Names of craftsmen reach us by chance, when a curious official noted one. Objects correct the texts: guns are dated by their marks, ships by the coins in them. For an instrument that has disappeared, like Su Song's tower, modern
+engineers build models, and each model needs some guesses.
+
+\begin{source}{A commoner's type}{Shen Gua, \work{Brush Talks from Dream Brook}, chapter 18 (about 1088); \omourtranslation.}
+% rights: public domain (author d. 1095), our translation. ledger: med:bi-sheng
+``In the Qingli years [1041--1048] a commoner, Bi Sheng, also made movable plates. His method was to cut characters in sticky clay, thin as the rim of a coin; each character was one stamp, and he baked them in the fire to harden them. He first set up an iron plate and covered it with a mix of pine resin, wax and paper ash. When he wanted to print, he put an iron frame on the plate and
+set the stamps in it close together. A full frame made one plate; he held it to the fire to warm it, and when the mixture melted a little he pressed the surface with a flat board, so that the characters were even as a whetstone. To print two or three copies this is not simple; to print tens, hundreds or thousands it is extremely fast. Usually he had two iron plates: while one was printing, the second was being
+set. [\dots] For each character there were several stamps; for common ones such as \emph{zhi} and \emph{ye} more than twenty. [\dots] He did not use wood, because its grain is uneven and it swells when wet [\dots] After Sheng's death his stamps came to my relatives, and they are kept to this day.''
+\end{source}
+
+This is a good witness. Shen describes steps in the order of work, gives reasons, mentions what failed, and says where the stamps can be seen. He was a boy when Bi Sheng worked, so someone told him; but he had the objects in the family. He does not tell us who Bi Sheng was, what he printed, or whether anyone paid him. No page is known that was certainly printed with his type. The strength of the text is the technique; its silence is the business.
+
+\begin{evidence}[What does ``the oldest'' mean?]
+Three statements are often mixed. \emph{The oldest known object}: the Diamond Sutra of 868 is the oldest complete printed book with a date in it. \emph{The oldest known text}: Zhu Yu's book of 1119 is the oldest to put a needle on a ship. \emph{The first use}: this we almost never know. A find can move the first two dates backwards at any time. A sentence such as ``the Chinese invented the compass in 1119'' turns a date of evidence into a date of invention. % ledger: med:diamond-sutra, med:needle-ship
+\end{evidence}
+
+\begin{debate}[Why no scientific revolution here?]
+Joseph Needham, who spent his life collecting such facts, asked why modern science, with its mathematical laws and planned experiments, grew up in Europe and not in China. \emph{Officials and merchants}: his own answer, as R.~Bin Wong sums it up, was that a state of scholar-officials stifled the merchants, while in Europe a commercial class grew up among competing states. \emph{Markets and property}: David Landes answers that in China there was no free market and no secure property, and that the state ``was always stepping in''. % ledger: med:needham-answer, med:landes
+Against both one can hold the print shops, shipowners and ironmasters of the Song; for both, the state mint, arsenal and monopolies.
+
+\emph{Careers}: the \omterm{def:med:tang-china:examination}{examinations}, writes Xiangyu Shi (2025), drew the best minds away from science and technology. Against this one can hold that Shen Gua and Su Song had both passed them. % ledger: med:keju-shi, med:shen-su-jinshi
+\emph{A wrong question}: for Nathan Sivin, historians cannot explain why something did not happen. China, he says, ``had sciences but no science'': astronomers, doctors and alchemists did not
+think of themselves as working on one subject. % ledger: med:sivin
+He grants that such a question helps at the start of an inquiry; and one can ask what Europe had without expecting it elsewhere.
+
+Evidence can test parts of all this, such as what inventors earned and what the state forbade. The European side of the question belongs to the volume on the early modern world.
+\end{debate}
+
+\begin{beforeafter}
+\textbf{Printing.} Before: paper, and rubbings taken from inscribed stones. After: metal type in Korea; Gutenberg's press in Mainz about 1450, with another ink, another metal and an alphabet.\\
+\textbf{Gunpowder.} Before: incendiaries of oil and pitch. After: cannon in Europe and the Near East from the fourteenth century.
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:med:chinese-science-technology:evidence}
+For each item say whether the oldest dated evidence named in the chapter is an object or a text, and give the date: a complete printed book; the needle on board ship; a recipe for gunpowder; a metal gun; a canal lock with two gates.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:med:chinese-science-technology:type}
+From the source text, list in order the steps by which Bi Sheng printed a page. Why did he use two iron plates, and why so many copies of some characters?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:med:chinese-science-technology:needle}
+(a) What does Shen Gua find wrong with a needle floating on water, and with one balanced on a bowl? (b) What is the modern name of the error he notices? (c) At night, by day and in fog, what did the pilots of Zhu Yu's book use?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:med:chinese-science-technology:blocks}
+Cutting one block takes a day; setting one page of movable type takes a quarter of a day, but the type must be set again for every new printing. A book has 100 pages. (a) How many days of work are needed for the first printing by each method? (b) After how many printings does the block become the cheaper way? (c) What else had a Chinese printer to consider?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:med:chinese-science-technology:year}
+Guo Shoujing's year has 365.2425 days; the modern value is 365.2422. (a) What is the difference in seconds per year? (b) After how many years does it add up to one day? (c) He knew a solstice observed 810 years before. If that old date was wrong by half a day, what error did it bring into the length of the year? What does this show about his method?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:med:chinese-science-technology:work}
+Find in the chapter one technique for which we know a craftsman's name, one for which we know only an official's, and one for which we know no one's. Explain the difference by the way the sources were made. Who among the workers mentioned was not free?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:med:chinese-science-technology:clock}
+Explain with the drawing how the wheel of Su Song's clock is stopped and released. What happens to the speed (a) if the level in the tank falls; (b) if someone makes the weight of the lower balance heavier? Why was such a machine built for the court and not for a market town?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:med:chinese-science-technology:state}
+Plan an answer to: ``In Song China the state was the best customer of technique, but not its best friend.'' Use printing, powder, clocks, locks and ships.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[From recipe to gun, 1044--1298]\label{pb:med:chinese-science-technology:powder}
+Five documents follow gunpowder weapons over two and a half centuries of war between the Song, the Jin and the Mongols.
+
+\medskip\noindent\textbf{Document A. Three fillings}, from the \work{Wujing zongyao}, 1044 (in liang, 16~liang to the jin).
+% ledger: med:powder-1044
+\begin{center}\footnotesize
+\begin{tabular}{@{}lrrrp{0.4\linewidth}@{}}
+\toprule
+ & Saltpetre & Sulphur & Charcoal & Also in the filling \\
+\midrule
+fire bomb & 40 & 21 & 0 & resin, hemp, lacquer, wax, oils, arsenic, lead compounds \\
+thorn bomb & 40 & 20 & 5 & pitch, lacquer, bamboo and hemp fibre, oils, wax \\
+smoke bomb & 30 & 15 & 5 & aconite, croton, arsenic, pitch, oils, wax \\
+\bottomrule
+\end{tabular}
+\end{center}
+All three were wrapped in paper and hemp, lit with a hot iron and thrown by a catapult worked by men pulling ropes.
+
+\medskip\noindent\textbf{Document B. De'an, 1132}, from the account of the town's defence; \omourtranslation.
+% rights: public domain (12th century), our translation. ledger: med:dean-1132
+\begin{quote}
+``With the powder for fire bombs we made more than twenty long bamboo fire lances, and several striking lances and hooked sickles, each held by two men, to be used from the fighting platforms when the sky bridge came close to the wall.''
+\end{quote}
+
+\noindent\textbf{Document C. Kaifeng, 1232}, from the \work{Jin History}, chapter 113; \omourtranslation.
+% rights: public domain (compiled 1344), our translation. ledger: med:kaifeng-1232
+\begin{quote}
+``Among the means of defence was a fire bomb called `thunder that shakes heaven': an iron pot filled with powder and lit; when the bomb went up and the fire broke out, the sound was like thunder and was heard over a hundred li; it burned more than half a mu of ground, and where the fire touched iron armour it went through. The Mongols made tunnels covered with ox hides, came up to the wall
+and dug niches in it, each large enough for a man, against which those on the wall could do nothing. Someone proposed to let down the thunder bomb along the wall on an iron chain; when it reached the hole and went off, men and hides were blown to pieces without a trace. There were also lances of flying fire: powder was put in and lit, and it burned forward more than ten paces; no one dared come near. The
+Mongols feared these two things only.''
+\end{quote}
+
+\noindent\textbf{Document D. Shouchun, 1259}, from the \work{Song History}, chapter 197; \omourtranslation.
+% rights: public domain (compiled 1345), our translation. ledger: med:tuhuoqiang
+\begin{quote}
+``They also made a lance of rushing fire: a tube of thick bamboo with a nest of pellets inside. When it is lit and the flame is at its end, the nest of pellets flies out with a noise like a bomb, heard more than a hundred and fifty paces away.''
+\end{quote}
+
+\noindent\textbf{Document E. An object.} Bronze hand gun found at Xanadu: length 34.7~cm; weight 6.2~kg; the muzzle widens like a bowl; engraved serial number and a date that answers to 1298.
+% ledger: med:gun-1298
+
+\begin{enumerate}
+  \item Of what kind is each document: manual, eyewitness account, dynastic history, object? Give its distance in time from what it describes.
+  \item From document A, work out the share of saltpetre in the three ingredients for each filling.
+  \item Which filling is hardly gunpowder in the modern sense? Why?
+  \item What could the remaining substances in document A be meant to do?
+  \item Compare with the English powder of 1781 in the chart. Which way would the recipes have to change to give a powder that drives a shot?
+  \item In document B, what powder is used, and for what purpose? Why are two men needed for each lance?
+  \item Against what kind of attack are the lances of document B prepared?
+  \item In document C, which details are measured, and which are figures of speech? Can a sound be heard over a hundred li, some fifty kilometres?
+  \item How does the iron pot differ in its effect from the bombs of document A?
+  % ledger: med:kaifeng-1233
+  \item Kaifeng fell in 1233 all the same. What does this say about the sentence ``the Mongols feared these two things only''?
+  \item Documents B and C describe flames, document D something new. What is it? Why is the word ``then'' (after the flame) important?
+  \item Which features of the object in document E make it a gun and not a fire lance? What does the serial number tell you about its making?
+  \item A museum label reads: ``Gun, China, 1298. The first gun in the world.'' Rewrite it so that it says only what is known.
+  \item Plan an essay in three parts: ``War and invention in China from 1044 to 1298.'' Say what moved the weapon forward: needs, states, craftsmen, materials; and what the documents do not tell.
+\end{enumerate}
+\end{problem}

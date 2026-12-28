@@ -1,0 +1,4 @@
+mode,east,west,ledger
+motor,349834,215690,cwd:partition-evacuation
+rail,849500,943720,cwd:partition-evacuation
+foot,1014000,2385165,cwd:partition-evacuation

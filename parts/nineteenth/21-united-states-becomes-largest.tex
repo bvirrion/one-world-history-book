@@ -1,0 +1,346 @@
+% Book 6A, chapter 21.
+\chapter{The United States becomes the largest economy}\label{ch:nin:united-states-becomes-largest}
+\chaptermark{The largest economy}
+
+In 1870 a ton of steel rails cost 107~dollars in the United States. In 1898 it cost less than~18. % ledger: nin:ue-rail-price
+Over the same years the pay of the average worker outside farming hardly moved in dollars, and yet it bought almost half as much again, because nearly everything he bought had become cheaper. % ledger: nin:ue-wages, nin:ue-cpi
+By 1913 the United States produced as much as Britain, Germany and France together. % ledger: nin:ue-gdp-four
+This chapter asks how large the change was and when it came, how it was organised, how the people who did the work lived, who objected, and what happened to the nations whose land lay in its way.
+
+\begin{recall}
+The war of 1861--1865 ended slavery and kept the states in one country (\cref{ch:nin:american-civil-war-reconstruction}). That country was already a single market without customs barriers, with \num{49000}~km of railway in 1860, English-speaking law and banks, and land far beyond its settled edge. % ledger: nin:rail-us
+Cheap steel, electricity and oil refining came out of workshops in Europe and America after 1856 (\cref{ch:nin:electricity-steel-chemicals-oil}).
+\end{recall}
+
+\begin{chronology}{From the Homestead Act to the Federal Reserve} % ledger: nin:ue-homestead-act, nin:ue-first-line, nin:ue-standard-trust, nin:ue-dawes, nin:ue-sherman-text, nin:ue-wounded-knee, nin:ue-homestead-fight, nin:ue-pullman, nin:ue-1896, nin:ue-us-steel, nin:ue-court-1911, nin:ue-fed
+  \event{1862}{\omterm{def:nin:united-states-becomes-largest:homestead}{Homestead} Act; charter of the Pacific railway.}
+  \event{1869}{The rails meet at Promontory, Utah.}
+  \event{1882}{The Standard Oil \omterm{def:nin:united-states-becomes-largest:trust}{trust}.}
+  \event{1887}{Dawes Act; Interstate Commerce Act.}
+  \event{1890}{Sherman Antitrust Act; Wounded Knee.}
+  \event{1892--1894}{Strikes at \omterm{def:nin:united-states-becomes-largest:homestead}{Homestead} and Pullman.}
+  \event{1896}{McKinley defeats Bryan.}
+  \event{1901}{United States Steel \omterm{def:nin:united-states-becomes-largest:corporation}{Corporation}.}
+  \event{1911}{The Supreme Court breaks up Standard Oil.}
+  \event{1913}{Income tax; Federal Reserve Act.}
+\end{chronology}
+
+\section{How large, and when}\label{sec:nin:united-states-becomes-largest:size}
+
+\begin{omchart}{Real output of the United States, Britain and Germany, 1865--1913, in thousand million dollars of~2011: income per head multiplied by population. The United States was ahead of Britain from the start of the series; it left both countries far behind after~1880.}{Maddison Project Database 2023; author's calculation}
+\begin{tikzpicture}
+\begin{axis}[omtime, width=0.86\linewidth, height=0.38\linewidth, ymin=0, ymax=1050, xmin=1865, xmax=1913, ylabel={thousand million dollars}, legend pos=north west]
+\addplot[omThm, thick] table[x=year, y=usa] {figdata/nineteenth/21-united-states-becomes-largest/out/output.csv}; % ledger: nin:ue-gdp
+\addlegendentry{United States}
+\addplot[mapB!80!black, thick, dashed] table[x=year, y=britain] {figdata/nineteenth/21-united-states-becomes-largest/out/output.csv}; % ledger: nin:ue-gdp
+\addlegendentry{Britain}
+\addplot[mapC!70!black, thick, dash dot] table[x=year, y=germany] {figdata/nineteenth/21-united-states-becomes-largest/out/output.csv}; % ledger: nin:ue-gdp
+\addlegendentry{Germany}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+There are two questions here, and they have different answers. The \emph{whole} output of the country was already a little larger than Britain's when the civil war ended. By 1913 it was two and a half times as large. % ledger: nin:ue-gdp
+Output \emph{per person} is the better guide to how people lived, and there the lead came later. In 1870 an average American had about four fifths of an average Briton's income; the two were close for a generation; from about 1900 the American was ahead for good. % ledger: nin:ue-gdp-head
+
+The difference between the two answers is people. The country had 40~million inhabitants in 1870 and 92~million in 1910. % ledger: nin:ue-population
+Large families account for part of that, and immigrants for much of the rest: in 1910 between thirteen and fourteen million residents, one in seven, had been born abroad. % ledger: nin:ue-population
+Who they were and why they came is the subject of \cref{ch:nin:great-migrations}. For the economy they were mostly grown men and women of working age, whom another country had fed and schooled.
+
+\begin{measure}[Which year did America overtake Britain?]
+The estimates of output before 1913 are built backwards by scholars from censuses, harvests, customs books and tax returns, and then turned into the dollars of one year, here~2011, so that prices do not mislead. Each step can be done in more than one way. In this series the lines of \emph{total} output cross before~1870; other price bases put the crossing later, in the 1870s or~1880s. The lines per person touch several times before 1900, because the American economy swung more: it raced ahead about 1880 and fell back after the bank panic of 1893. % ledger: nin:ue-gdp, nin:ue-gdp-head
+A date such as ``1872'' in a textbook is therefore more exact than the evidence. The order of events is firm: total output first, output per person a generation later.
+\end{measure}
+
+\section{Land, rails and one market}\label{sec:nin:united-states-becomes-largest:land}
+
+In May 1862, in the middle of the war, Congress passed the \omterm{def:nin:united-states-becomes-largest:homestead}{Homestead} Act. % ledger: nin:ue-homestead-act
+The old idea of selling public land to raise money gave way to another: land would go to the people who worked it.
+
+\begin{definition}[Homestead]\label{def:nin:united-states-becomes-largest:homestead}
+A \emph{homestead}\index{homestead} was a farm of up to 160~acres (65~hectares) of public land, given to a settler who paid a fee of ten dollars, lived on it or farmed it for five years, and could prove it by two witnesses.
+\end{definition}
+
+The offer was wide. It was open to the head of a family, man or woman, and to any single person of twenty-one, to citizens and to immigrants who had declared that they meant to become citizens; only those who had borne arms against the United States were shut out. % ledger: nin:ue-homestead-act
+How much did it matter? In the end about 287~million acres passed to homesteaders, 1.16~million square kilometres. % ledger: nin:ue-homestead-share
+Yet of the 500~million acres that the land office disposed of between 1862 and 1904, only some 80~million went to them. Railways, states, cattle owners, miners, loggers and speculators took the rest, by purchase, by grant and sometimes by false claims. % ledger: nin:ue-homestead-share
+
+Railways joined that land to its buyers. In 1862 Congress chartered two companies to build a line to the Pacific, and backed them with government loans and land along the track. They met at Promontory, Utah, on 10~May 1869, and a journey of several months became one of about a week. % ledger: nin:ue-first-line
+Over the years Washington gave railway companies 94~million acres. % ledger: nin:ue-rail-grants
+The builders and owners were private companies, as in Britain. The network grew from \num{49000}~km in 1860 to \num{320000} in~1900. % ledger: nin:rail-us, nin:rail-owners
+
+\omphoto{images/book6/nin-united-states-becomes-largest-golden-spike.jpg}{0.46\linewidth}{The two lines meet at Promontory, Utah, on 10~May 1869. The engine on the left had come from California, the one on the right from the east, and between them the two chief engineers shake hands. More than ten thousand labourers from China had built the western line.}{Andrew J. Russell, 1869 (public domain)} % ledger: nin:ue-builders
+
+\begin{ommap}{The United States about 1890, with the main railways between the Atlantic and the Pacific. Only trunk lines are drawn, and their course is simplified; several competing routes ran between New York and Chicago. Borders are approximate.}{Cliopatria; Natural Earth; railway routes drawn by the author}
+  \input{figdata/nineteenth/21-united-states-becomes-largest/out/railways-1890.tex}
+  \place{-74.0}{40.7}{right}{New York}
+  \place{-80.0}{40.45}{below}{Pittsburgh}
+  \place{-87.65}{41.85}{above left}{Chicago}
+  \place{-95.95}{41.25}{below}{Omaha}
+  \place{-112.5}{41.6}{above}{Promontory}
+  \place{-122.3}{37.8}{below right}{San Francisco}
+  \place{-118.25}{34.05}{below left}{Los Angeles}
+  \place{-90.1}{29.95}{below}{New Orleans}
+  \battle{-102.37}{43.14}{above}{Wounded Knee}
+\end{ommap}
+
+What the rails made was one market. In November 1883 the companies divided the continent into zones of one hour each, because a timetable cannot work with a different noon in every town. % ledger: nin:american-time
+Cattle that had grown up on the plains were killed and packed in Chicago and eaten in Boston. Chicago was the hinge of it all. It had 1.7~million people in 1900, and about a seventh of the world's railway mileage was run by companies whose lines met there. % ledger: nin:ue-chicago
+A maker who was a little cheaper than his rivals could now sell to seventy-six million people without meeting a customs officer. % ledger: nin:ue-population
+That rewarded size, and size needed a new way of owning things.
+
+\section{Corporations and trusts}\label{sec:nin:united-states-becomes-largest:corporations}
+
+\begin{definition}[Corporation]\label{def:nin:united-states-becomes-largest:corporation}
+A \emph{corporation}\index{corporation} is a business that the law treats as a person of its own. It can own, borrow, sue and be sued. Its owners hold shares, which they may sell; if it fails they lose what they paid for the shares and nothing more; and it does not end when they die.
+\end{definition}
+
+The railways had needed this form first, since no family could pay for a thousand miles of track. Manufacturers followed. Many of them were not \omterm{def:nin:united-states-becomes-largest:corporation}{corporations} but partnerships for a long time, and the best known of these made steel.
+
+Andrew Carnegie had come from Scotland as a boy and had risen in the office of a railway. What surprised him in the iron trade was that nobody knew his own costs: ``I felt as if we were moles burrowing in the dark.'' % ledger: nin:ue-carn-cost
+He had everything weighed and booked, so that the firm knew what each process cost, ``who saved material, who wasted it''. % ledger: nin:ue-carn-cost
+Then the firm went after pennies: a better mould for the ingots, for example, cut that part of the cost from sixty cents a ton to fifteen. It acquired its own coke ovens and fields of ore on Lake Superior. % ledger: nin:ue-coke-ore
+In the last twelve years of the century the firm's output rose from a third of a million to three million tons a year. % ledger: nin:ue-carn-size
+American mills made 1.2~million tons of steel in 1880 and 23~million in 1907, three and a half times as much as Britain's. % ledger: nin:steel-output
+
+John D.~Rockefeller of Cleveland went into oil refining in the 1860s, when many small refineries made lamp oil and its price swung wildly. He built larger works, made his own barrels, sold what others poured away, and borrowed to grow. % ledger: nin:ue-rockefeller
+As the largest shipper he asked the railways for a discount, the \emph{rebate}, and got it. % ledger: nin:ue-rebates
+By about 1880 his group refined some nine tenths of the country's oil. % ledger: nin:ue-standard-share
+
+\begin{definition}[Trust]\label{def:nin:united-states-becomes-largest:trust}
+A \emph{trust}\index{trust (business)} was an arrangement by which the owners of several companies handed their shares to a few trustees and received certificates in return, so that the companies kept their names and were run as one. The word soon meant any very large combination.
+\end{definition}
+
+Standard Oil made the first, in 1882, with nine trustees. % ledger: nin:ue-standard-trust
+Sugar, lead and others followed. % ledger: nin:ue-defence, nin:ue-sherman-use
+In 1899, after a court in Ohio had ruled against it, the oil \omterm{def:nin:united-states-becomes-largest:trust}{trust} took another form: a single \omterm{def:nin:united-states-becomes-largest:corporation}{corporation} of New Jersey held the shares of all the rest, and was called a holding company. % ledger: nin:ue-holding
+The greatest of the mergers came in 1901. The banker J.~P.~Morgan joined Carnegie's company with its main competitors in the United States Steel \omterm{def:nin:united-states-becomes-largest:corporation}{Corporation}, and paid Carnegie and his partners bonds and shares worth 447~million dollars. % ledger: nin:ue-us-steel
+
+\begin{omchart}{Prices of steel rails, of refined oil (for export, at New York) and of the goods that families bought, 1870--1900, as index numbers with 1870 as~100.}{\emph{Historical Statistics of the United States} (1975); I.~Tarbell (1904), appendix}
+\begin{tikzpicture}
+\begin{axis}[omtime, width=0.86\linewidth, height=0.36\linewidth, ymin=0, ymax=130, xmin=1870, xmax=1900, ylabel={1870 = 100}, legend pos=north east]
+\addplot[omThm, thick] table[x=year, y=rails] {figdata/nineteenth/21-united-states-becomes-largest/out/prices.csv}; % ledger: nin:ue-rail-price
+\addlegendentry{steel rails}
+\addplot[mapB!80!black, thick, dashed] table[x=year, y=oil] {figdata/nineteenth/21-united-states-becomes-largest/out/prices.csv}; % ledger: nin:ue-oil-price
+\addlegendentry{refined oil}
+\addplot[mapC!70!black, thick, dash dot] table[x=year, y=living] {figdata/nineteenth/21-united-states-becomes-largest/out/prices.csv}; % ledger: nin:ue-cpi
+\addlegendentry{cost of living}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+Farmers, small refiners and shopkeepers feared what such a company could do once its rivals were gone. In 1890 Congress answered with a law named after Senator John Sherman. % ledger: nin:ue-sherman-text
+
+\begin{definition}[Antitrust law]\label{def:nin:united-states-becomes-largest:antitrust}
+\emph{Antitrust law}\index{antitrust law} forbids firms to agree among themselves to restrain trade, and forbids one firm to take over a trade by certain means. The first one for all the United States was the Sherman Act of 1890.
+\end{definition}
+
+For ten years it was used little. In 1895 the Supreme Court let a company keep 98~per cent of the country's sugar refining, on the ground that to make sugar is not to trade in it. % ledger: nin:ue-sherman-use
+Under Theodore Roosevelt and William Taft the government went to court more often. In May 1911 the judges ordered Standard Oil to be divided into its 37~companies, and the American Tobacco Company fell in the same year. % ledger: nin:ue-court-1911, nin:ue-sherman-use
+
+\begin{debate}[Were the great combinations good for buyers?]
+\textbf{Yes: they won by being cheaper.} From 1880 to 1890 the output of petroleum products grew almost fivefold and their price fell by three fifths. The oil \omterm{def:nin:united-states-becomes-largest:trust}{trust}, writes the economist Lester Telser, did not charge high prices because it had 90~per cent of the market; ``It got 90~percent of the refined oil market by charging low prices.'' % ledger: nin:ue-defence
+The economist Thomas DiLorenzo found in 1985 that output in the industries accused of monopoly grew about seven times as fast as the economy in those ten years, which is not what a monopolist does. % ledger: nin:ue-defence
+Rebates, adds the historian Burton Folsom, were what any railway gives a customer who fills whole trains at regular hours. % ledger: nin:ue-rebates
+And selling at a loss to ruin a rival, John McGee argued in the 1950s, is a costly and rarely successful way to a monopoly. % ledger: nin:ue-mcgee
+
+\textbf{No: they won by unfair means, and the buyer paid.} Ida Tarbell, whose father had been an oil producer, praised the ``legitimate greatness'' of the company's organisation, and then wrote that Rockefeller had ``systematically played with loaded dice''. % ledger: nin:ue-tarbell-text
+He took rebates that others were refused, and for a time was even paid on oil that his competitors shipped. % ledger: nin:ue-rebates
+Prices fell, said the critics whose case Gilbert Montague reported in 1903, because crude oil and refining both became cheaper, and refining more than the price showed. % ledger: nin:ue-margin
+The Court of 1911 saw a will to keep control of the trade ``not as a result of normal methods of industrial development''. % ledger: nin:ue-court-1911
+
+\textbf{What the chart can show.} Most of the fall in the price of oil came before 1880, while the combination was being built; after that the price moved up and down with little trend, and at the end it rose. That fits both stories in part. What nobody can observe is the price that would have ruled without the combination. % ledger: nin:ue-oil-price
+\end{debate}
+
+\section{Immigrants, wages and strikes}\label{sec:nin:united-states-becomes-largest:work}
+
+An average worker outside farming earned 489~dollars in 1870 and 483 in~1900. Prices fell by a third meanwhile, so the same dollars bought half as much again. % ledger: nin:ue-wages, nin:ue-cpi
+Between 1900 and 1913 prices rose, but pay rose faster, and gained almost 30~per cent more. % ledger: nin:ue-wages, nin:ue-cpi-1913
+These are averages of people who had work. In the slumps after 1873 and 1893 many had none. The working week in manufacturing was sixty hours in 1890, ten a day for six days, and 55 and a half in~1913. % ledger: nin:ue-hours
+At the blast furnaces men worked twelve hours, seven days a week, for 1.65~dollars a day. % ledger: nin:ue-eastman
+
+Millions crossed the ocean for that pay, because it was above what they earned at home. One group was refused. In 1882 Congress shut out labourers from China for ten years, and in 1902 it made the ban permanent. % ledger: nin:ue-chinese
+
+\begin{evidence}[A year of deaths in one county]
+In 1907 Crystal Eastman went through the coroner's records of Allegheny County, which is Pittsburgh and its mill towns. In twelve months 526~people had been killed at work, 195 of them in steel and 125 on the railways. % ledger: nin:ue-eastman
+Then she visited the families. She found 235 widows' households. Of these, 59 had received nothing from the employer and 65 had received a hundred dollars or less, about the price of a funeral. % ledger: nin:ue-eastman
+The law explained it. A worker was taken to have accepted the usual risks of the job, and even the carelessness of the man beside him. % ledger: nin:ue-eastman-law
+Her study was printed in 1910. Between 1909 and 1916 one state after another passed laws of compensation, which paid the injured without asking whose fault it was. % ledger: nin:ue-compensation
+Coal was worse than steel: \num{3242}~miners died in 1907. % ledger: nin:ue-coal-deaths
+\end{evidence}
+
+\omphoto{images/book6/nin-united-states-becomes-largest-breaker-boys.jpg}{0.48\linewidth}{Boys who picked stones out of the coal at a mine in Pennsylvania, January 1911. Lewis Hine photographed working children for a committee that wanted their work forbidden.}{Lewis Hine, 1911, Library of Congress (public domain)}
+
+\begin{definition}[Collective bargaining]\label{def:nin:united-states-becomes-largest:collective}
+\emph{Collective bargaining}\index{collective bargaining} is the settling of wages and hours for a whole group of workers at once, between their union and the employer, instead of man by man.
+\end{definition}
+
+Whether an employer had to bargain with a union was the point at issue in the two best known strikes of the century. At Carnegie's mill in \textbf{\omterm{def:nin:united-states-becomes-largest:homestead}{Homestead}}, near Pittsburgh, a union of skilled men had a contract that tied pay to the price of steel. In 1892 the price had fallen, new machines had doubled what a crew could roll, and the company wanted a lower scale. The two sides came within a dollar of each other on the main rate. % ledger: nin:ue-homestead-terms
+Then Henry Clay Frick, who ran the firm while Carnegie was in Scotland, closed the mill and said that he would deal with no union at all. % ledger: nin:ue-homestead-terms, nin:ue-carnegie-abroad
+The men took over the works and the town. On 6~July some 300~guards hired from the Pinkerton agency came up the river in two barges. Workers with guns and two cannon, behind walls of steel, kept them from landing; both sides fired all day, and the guards surrendered. Many were beaten on their way through the town. Seven guards and eleven workmen and onlookers were dead by one account, nearly a dozen people in all by another. % ledger: nin:ue-homestead-fight, nin:ue-homestead-dead, nin:ue-homestead-pbs
+The governor sent \num{8000}~militia. The mill opened again with new men, and the strike was lost, and the union with it. An anarchist who was no steelworker shot Frick in his office; he lived. % ledger: nin:ue-homestead-fight
+
+At \textbf{Pullman}, outside Chicago, sleeping cars were built in a model town that the company owned, down to the houses. In the slump of 1893--1894 it cut wages, and families fell behind with the rent. % ledger: nin:ue-pullman
+The workers struck in May 1894, and the American Railway Union refused to move any train with a Pullman car. Twenty-four lines came to a halt around Chicago. A federal court forbade the boycott, on the ground that it stopped the mail and trade between states, and President Cleveland sent troops against the wish of the governor of Illinois. Crowds looted and burnt railway property, and dozens of people died when soldiers and workers fought in the rail yards. The union's leader, Eugene Debs, went to prison. % ledger: nin:ue-pullman, nin:ue-pullman-riot
+One of the laws used against him was the Sherman Act. % ledger: nin:ue-sherman-use
+
+To employers, a strike meant that men who refused the job also stopped others from taking it, by force if need be; economists who share that view describe a union as a \omterm{def:nin:electricity-steel-chemicals-oil:cartel}{cartel}, which raises its members' pay at the cost of buyers and of workers outside it. % ledger: nin:ue-union-view
+To the strikers, one man had no bargaining power against a company that was the only employer in town. Union membership, below half a million in 1897, stood at 2.7~million in~1913. % ledger: nin:ue-unions
+
+\section{Farmers and money}\label{sec:nin:united-states-becomes-largest:farmers}
+
+Falling prices were good news for a worker with a steady wage. They were bad news for a farmer with a debt. A bushel of wheat brought 1.37~dollars in 1870 and 56~cents in~1894. % ledger: nin:ue-wheat
+A man who had borrowed a thousand dollars when wheat was dear had to grow more than twice as much to pay it back. New land on the plains, in Canada, Russia and Argentina, and cheap freight explain much of the fall (\cref{ch:nin:farming-world-food-market}).
+
+The farmers had two answers. The first was aimed at the railways, which charged more for a short haul where they had no rival than for a long one where they had. State laws of the 1870s fixed fares, and in 1887 the Interstate Commerce Act set up a federal commission to see that rates were ``just and reasonable''. It had little power at first. % ledger: nin:ue-icc
+The second was about money. In 1873 the silver dollar had been dropped from the coinage, and from 1879 paper dollars could be changed into gold (\cref{ch:nin:free-trade-gold-finance}). % ledger: nin:ue-silver
+Gold was scarce and silver, from new mines in Nevada, was plentiful. If silver were coined again without limit, there would be more money, prices would rise, and debts would weigh less. Creditors saw the same thing from the other side: they would be paid back in worse coin than they had lent.
+
+In 1892 a new People's Party, the \emph{Populists}\index{Populists (United States)}, met at Omaha. It called for free silver, an income tax, and state ownership of the railways and the telegraph, and won 22~electoral votes. % ledger: nin:ue-omaha, nin:ue-populist-vote
+In 1896 the Democrats took over its main demand. Their candidate was William Jennings Bryan of Nebraska. ``Burn down your cities and leave our farms,'' he told the convention, ``and your cities will spring up again as if by magic''; and he ended: ``you shall not crucify mankind upon a cross of gold.'' % ledger: nin:ue-bryan
+William McKinley, for the Republicans, stood for gold and high \omterm{def:nin:free-trade-gold-finance:tariff}{tariffs}. He carried every state of the industrial north-east and won by 271~votes to~176. % ledger: nin:ue-1896
+Workers paid in dollars had no wish for dearer bread. Then new gold, above all from South Africa, did what silver had been meant to do: from 1900 prices rose slowly, and the quarrel faded. % ledger: nin:rand, nin:ue-cpi-1913
+
+\section{The plains and the last Indian wars}\label{sec:nin:united-states-becomes-largest:plains}
+
+The land that homesteaders and railways received had owners. The wars for it struck civilians on both sides. In Minnesota in 1862, with the payments for their land late and food short, some of the Dakota killed more than 600~settlers in six weeks, women and children among them; other Dakota saved settlers' lives. The government hanged 38~men and moved the nation out of the state. % ledger: nin:ue-dakota-1862
+In November 1864, at Sand Creek in Colorado, volunteers attacked a camp of Cheyenne and Arapaho whom officers had told to stay there while peace was discussed. They killed about 230, most of them women, children and old people. Two officers held their companies back. % ledger: nin:ue-sand-creek
+
+By treaty the nations of the plains kept large reservations, and most of these were cut down when somebody wanted the land. The Sioux, whose western division are the Lakota, are the best recorded case. Gold was found in the Black Hills, inside their reservation, and miners poured in. The Lakota refused to sell. Those who did not report to a reservation by 31~January 1876 were declared hostile, and the army went after them. In June Sitting Bull's warriors destroyed a column under George Custer at the Little Bighorn; the same year, in a new agreement, the Sioux lost the hills and a third of their reservation. % ledger: nin:ue-sioux-land, nin:ue-little-bighorn, nin:ue-ultimatum-1876
+By 1884 commercial hunters had killed nearly all the buffalo, on which their food, tents and trade depended. % ledger: nin:ue-sioux-land
+
+What was to become of the survivors? Reformers wanted to turn them into farmers with property of their own. The Dawes Act of 1887 divided reservations into family plots of 160~acres, held in \omterm{def:nin:united-states-becomes-largest:trust}{trust} for 25~years, made the owners citizens, and let the government buy the rest for sale to settlers. % ledger: nin:ue-dawes
+Supporters said that private land would protect a family better than any treaty had. It also opened the reservations, as separate agreements did. The land of the Indian peoples shrank from 156~million acres in 1881 to 78~million in~1900. % ledger: nin:ue-indian-land
+
+In 1889 the Sioux gave up half of what they still had. The next year the harvest failed, and Washington cut their beef ration, which the land had paid for. % ledger: nin:ue-sioux-land
+A new religion spread on the reservations: if the people danced and lived in peace, the dead and the buffalo would return and the whites would vanish. Agents took the ``ghost dance'' for the start of a rising and called for troops. On 29~December 1890, at \textbf{Wounded Knee} Creek in South Dakota, about 470~soldiers with four light guns surrounded a band of some 350~Lakota who had surrendered the day before, and began to search it for rifles. A shot was fired, by a young Lakota according to Mooney and to two Lakota witnesses. % ledger: nin:ue-wounded-knee
+The troops shot into the crowd at a few metres, and the guns were turned on the tents, where the women and children were. Women who ran with their children were shot down far from the camp. % ledger: nin:ue-wounded-knee, nin:ue-mooney-text
+
+\begin{measure}[The dead of Wounded Knee]
+James Mooney, an official of the Bureau of Ethnology, went to the place a year later, walked over it with an army interpreter, and spoke to survivors and soldiers. He sets the reports side by side. The adjutant-general of the army counted 128~Indians killed. The Commissioner of Indian Affairs wrote 146, the number that the burial party put into one grave. General Miles wrote about~200. % ledger: nin:ue-wounded-knee, nin:ue-carter-wk
+Mooney found the first two ``evidently too low'', because the dead were buried only after three days, when families had carried off some, and because many of the wounded died later; his own figure is ``very nearly 300''. % ledger: nin:ue-wounded-knee
+Modern accounts say 250 to~300. % ledger: nin:ue-carter-wk
+Thirty-one soldiers died. % ledger: nin:ue-wounded-knee
+Mooney's judgement was that an Indian fired first and the soldiers' first volley was lawful, and that ``the wholesale slaughter of women and children was unnecessary and inexcusable''. % ledger: nin:ue-mooney-text
+\end{measure}
+
+\section{What the state did}\label{sec:nin:united-states-becomes-largest:state}
+
+The federal government left most things alone, but three of its choices shaped the economy.
+
+The first was the \omterm{def:nin:free-trade-gold-finance:tariff}{tariff}. Duties went up during the war and stayed up. About 1880 a ton of rails cost Carnegie less than 39~dollars to make and sold for~56, since British rails paid a heavy duty; the firm's old secretary admitted that ``but for the \omterm{def:nin:free-trade-gold-finance:tariff}{tariff} these enormous gains would have been impossible''. % ledger: nin:ue-tariff-rails
+Did the \omterm{def:nin:free-trade-gold-finance:tariff}{tariff} also make the country rich? Its friends pointed to the mills that had grown up behind it. The economic historian Douglas Irwin doubts it: growth came mostly from more people and more capital, the \omterm{def:nin:free-trade-gold-finance:tariff}{tariff} made imported machines dearer, and productivity rose fastest in services and utilities, which no \omterm{def:nin:free-trade-gold-finance:tariff}{tariff} touched. % ledger: nin:ue-irwin
+
+The second was the land, given or sold cheaply. The third was what it left alone: hours, safety and pensions were for the states or for nobody, and until 1913 there was no lasting income tax and no central bank. In October 1907 depositors ran on a large New York \omterm{def:nin:united-states-becomes-largest:trust}{trust} company. It asked J.~P.~Morgan for help, and he refused; other lenders he and his fellow bankers did save, with loans of their own. % ledger: nin:ue-panic-1907
+A country that size, it now seemed even to bankers, could not go on depending on a few rich men. In 1913 Congress created the \emph{Federal Reserve}\index{Federal Reserve}, a set of regional reserve banks under a board in Washington. % ledger: nin:ue-fed
+In the same year a change in the constitution allowed an income tax. Its rate was one per cent, and fewer than one person in a hundred paid it. % ledger: nin:ue-income-tax
+
+\section{How do we know?}\label{sec:nin:united-states-becomes-largest:sources}
+
+\begin{source}{Two sections of the Sherman Act, 2 July 1890}{Congress of the United States, \emph{An act to protect trade and commerce against unlawful restraints and monopolies}} % ledger: nin:ue-sherman-text
+% rights: text of a law of the United States, public domain.
+\textsc{Sec.}~1. Every contract, combination in the form of \omterm{def:nin:united-states-becomes-largest:trust}{trust} or otherwise, or conspiracy, in restraint of trade or commerce among the several States, or with foreign nations, is hereby declared to be illegal.~\dots
+
+\textsc{Sec.}~2. Every person who shall monopolize, or attempt to monopolize, or combine or conspire with any other person or persons, to monopolize any part of the trade or commerce among the several States, or with foreign nations, shall be deemed guilty of a misdemeanor, and, on conviction thereof, shall be punished by fine not exceeding five thousand dollars, or by imprisonment not exceeding one year, or by both said punishments, in the discretion of the court.
+\end{source}
+
+Read the law as a judge has to. It is short, and nearly every noun is a question. \emph{Every} contract that restrains trade is illegal; but two farmers who agree to share a cart and not to compete have made such a contract. Did Congress mean them? The law does not define ``\omterm{def:nin:united-states-becomes-largest:trust}{trust}'', ``conspiracy'' or ``monopolize''. % ledger: nin:ue-sherman-text
+It speaks of trade ``among the several States'', since the constitution gave Congress no power over business inside one state. That was the gap through which the sugar company escaped in~1895. % ledger: nin:ue-sherman-use
+
+So the meaning was made in court, one case at a time. In 1894 judges held that a union's boycott was a conspiracy in restraint of trade. In 1911 they held that only \emph{unreasonable} restraints were forbidden, and called this ``the rule of reason''. % ledger: nin:ue-sherman-use, nin:ue-court-1911
+A law is thus a poor source for what happened after it was passed. It is a good one for what lawmakers wanted to be seen to do; to learn what it did, a historian reads the cases, and counts them.
+
+\begin{beforeafter}
+\textbf{Before (1862).} Thirty-one million people and a civil war. No railway across the continent; rails made of iron; nations that live by the buffalo on the high plains; no law on monopoly; no central bank. \textbf{After (1913).} Ninety-odd million people, and the output of Britain, Germany and France together. A national market held together by steel rails; companies larger than any before, and a law against some of what they do; an income tax and a central bank. The plains fenced and farmed, and their first owners on what is left of the reservations. % ledger: nin:us-population, nin:ue-population, nin:ue-gdp-four, nin:ue-first-line, nin:ue-sherman-text, nin:ue-fed, nin:ue-indian-land
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:nin:united-states-becomes-largest:map}
+Use the map of the railways about 1890. (a) Through which city do most of the lines between the two oceans pass? (b) Follow the first line to the Pacific, from Omaha. Where did its two halves meet? (c) How long is the direct line from New York to San Francisco, roughly, on the scale of the map?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:nin:united-states-becomes-largest:words}
+Give the word: (a) a business that the law treats as a person of its own; (b) a public farm plot earned by five years' residence; (c) the settling of wages for a whole group of workers at once; (d) a discount that a railway gives back to a large shipper.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:nin:united-states-becomes-largest:wages}
+Average yearly earnings outside farming were 489~dollars in 1870, 386 in 1880 and 483 in~1900. The cost of living, with 1914 as~100, was 130.4, 97.8 and~84.3. % ledger: nin:ue-wages, nin:ue-cpi
+(a) For each year, divide the pay by the index and multiply by~100. (b) By how much did what a worker could buy rise from 1870 to~1900? (c) What would a worker who looked only at his pay packet have thought?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:nin:united-states-becomes-largest:output}
+In 1870 income per head was \num{4803}~dollars in the United States and \num{5829} in Britain; in 1913 it was \num{10108} and \num{8212}. American output as a whole was 193 thousand million in 1870 and 987 in~1913, and British output 183 and~375. % ledger: nin:ue-gdp-head, nin:ue-gdp
+(a) By what factor did each country's income per head grow? (b) By what factor did each country's whole output grow? (c) What explains the difference between the two answers for the United States? (d) A newspaper writes: ``America became richer than Britain in 1870.'' Correct it.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:nin:united-states-becomes-largest:prices}
+Use the chart of prices. (a) Which of the three prices fell least? (b) In which ten years did the price of refined oil fall most? (c) A defender of Standard Oil says: ``It cut the price by two thirds.'' An opponent says: ``It took control about 1880, and prices then stopped falling.'' What in the chart supports each? What third thing would you need to know?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:nin:united-states-becomes-largest:dawes}
+The Dawes Act gave each family a farm of its own and made it a citizen. (a) What did its authors expect from private property? (b) The act let the government buy what was left over after the plots had been shared out. What happened to the area of Indian land between 1881 and~1900? (c) Compare with the \omterm{def:nin:united-states-becomes-largest:homestead}{Homestead} Act: who gained from each?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:nin:united-states-becomes-largest:election}
+It is the autumn of 1896. Write, in half a page each, the reasons for the vote of (a) a wheat farmer in Kansas with a mortgage of a thousand dollars; (b) a skilled steelworker in Pittsburgh; (c) a widow in Boston who lives on the interest of railway bonds. Use the words \emph{gold}, \emph{prices} and \emph{\omterm{def:nin:free-trade-gold-finance:tariff}{tariff}}. Who of the three could not vote for president in 1896, whatever she thought?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:nin:united-states-becomes-largest:barons}
+Some historians have called the great businessmen of the age ``robber barons'', others ``captains of industry''. Choose Carnegie or Rockefeller. Sort the facts of this chapter into those that support the first name, those that support the second, and those that both sides accept but explain in different ways. Then say which fact, if you could find it out, would settle most.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[What made the wealth, and who may keep it?]\label{pb:nin:united-states-becomes-largest:documents}
+\textbf{Document 1.} \emph{The \omterm{def:nin:united-states-becomes-largest:homestead}{Homestead} Act, 20~May 1862.}
+``[A]ny person who is the head of a family, or who has arrived at the age of twenty-one years, and is a citizen of the United States, or who shall have filed his declaration of intention to become such \dots\ and who has never borne arms against the United States Government or given aid and comfort to its enemies, shall, from and after the first January, eighteen hundred and sixty-three, be entitled to enter one quarter section or a less quantity of unappropriated public lands \dots'' The applicant must swear that ``said entry is made for the purpose of actual settlement and cultivation, and not either directly or indirectly for the use or benefit of any other person''. % ledger: nin:ue-homestead-act
+
+\textbf{Document 2.} \emph{Andrew Carnegie, ``Wealth'', June 1889.}
+``The price which society pays for the law of competition, like the price it pays for cheap comforts and luxuries, is also great; but the advantages of this law are also greater still than its cost -- for it is to this law that we owe our wonderful material development, which brings improved conditions in its train. \dots\ [W]hile the law may be sometimes hard for the individual, it is best for the race, because it insures the survival of the fittest in every department. We accept and welcome, therefore, \dots\ great inequality of environment; the concentration of business, industrial and commercial, in the hands of a few \dots'' The rich man, he goes on, must give his fortune away for public uses while he lives: ``The man who dies thus rich dies disgraced.'' % ledger: nin:ue-carnegie-text
+
+\textbf{Document 3.} \emph{Platform of the People's Party, Omaha, July 1892.}
+``The fruits of the toil of millions are boldly stolen to build up colossal fortunes for a few, unprecedented in the history of mankind \dots\ From the same prolific womb of governmental injustice we breed the two great classes -- tramps and millionaires. \dots\ We demand a graduated income tax. \dots\ Transportation being a means of exchange and a public necessity, the government should own and operate the railroads in the interest of the people.'' The same text complains that ``imported pauperized labor beats down'' the wages of the workmen. % ledger: nin:ue-omaha
+
+\textbf{Document 4.} \emph{Refined oil for export at New York, yearly average, cents a gallon, from the appendix of Ida Tarbell's history of Standard Oil (1904).} % ledger: nin:ue-oil-price
+\begin{center}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Year & 1865 & 1870 & 1875 & 1880 & 1885 & 1890 & 1895 & 1900\\
+\midrule
+Price & 58.8 & 26.4 & 13.0 & 9.1 & 8.1 & 7.4 & 7.4 & 8.5\\
+\bottomrule
+\end{tabular}
+\end{center}
+About 1900 John Archbold, a director of the company, told a public inquiry that size did give it a little power over prices, that this power was very slight, and that high prices would at once call in new rivals. His critics answered that the \emph{margin} between crude and refined oil had fallen less than the cost of refining. % ledger: nin:ue-margin
+
+Use Document~1.
+\begin{enumerate}
+  \item Who may claim land? Who may not, and why in 1862?
+  \item Why does the law make the applicant swear that the claim is not for somebody else?
+  \item Of the 500~million acres disposed of between 1862 and 1904, 80~million went to homesteaders. Give the share in per cent. Does it show that the law failed? % ledger: nin:ue-homestead-share
+\end{enumerate}
+Now use Document~2.
+\begin{enumerate}[resume]
+  \item What, according to Carnegie, does competition cost, and what does it bring?
+  \item Where does the phrase ``survival of the fittest'' come from? Is a firm that fails like an animal that dies?
+  \item Why does he want the rich to give their money away in their lifetime? What does he leave for the state to do?
+\end{enumerate}
+Now use Document~3.
+\begin{enumerate}[resume]
+  \item According to the platform, where do the great fortunes come from? Compare with Document~2.
+  \item Which two demands would enlarge the state? Which of them had become law by 1913?
+  \item The platform says that it speaks for all who work. Whom does it leave out?
+\end{enumerate}
+Now use Document~4.
+\begin{enumerate}[resume]
+  \item By how many per cent did the price fall from 1865 to 1880, and from 1880 to 1900?
+  \item Explain what the critics mean by the margin. Why is it a better test than the price?
+  \item Tarbell was hostile to the company. Does that make her table worthless?
+\end{enumerate}
+Now use all four.
+\begin{enumerate}[resume]
+  \item For each document, say what its author thinks the government is for.
+  \item Plan an essay in three parts: ``Did the growth of the American economy between 1865 and 1913 benefit those who did the work?''
+\end{enumerate}
+\end{problem}

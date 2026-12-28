@@ -1,0 +1,418 @@
+% Book 5, chapter 38. Written by 5A, fourth stint (lent by 5B).
+\chapter{Money, banks and public debt}\label{ch:emo:money-banks-public-debt}
+
+On the morning of 17~July 1720 a crowd stood in the streets around the royal bank in Paris. The people had banknotes, and they wanted coins to buy food with. Ten or twelve of them were crushed to death. The others carried three bodies to the palace of the regent. A few months earlier the notes had been preferred to silver, and the banker who issued them, a Scot named John Law, had become minister of finance.
+% ledger: emo:mon-crush, emo:mon-law-company, emo:mon-ss-simon
+
+Law had wanted to do away with the debts of the king of France. In London, in the same summer, a trading company tried something of the same kind. Both plans failed. Yet by then the states of western Europe could not have fought a war without bankers, paper and lenders. This chapter explains how that came about, and why some states borrowed at 3~per~cent and others at 14.
+% ledger: emo:mon-asiento, emo:mon-interest, emo:mon-law-company
+
+\begin{recall}
+Book~4 described the first bills of exchange and what happened to the Florentine bankers who lent to a king of England. In this book, Chapter~\ref{ch:emo:silver-world-trade} followed American silver, Chapter~\ref{ch:emo:dutch-republic} the \omterm{def:emo:dutch-republic:exchange-bank}{exchange bank}, the share trade and the debt of Holland, and Chapter~\ref{ch:emo:absolutism-limits} the \emph{\omterm{def:emo:absolutism-limits:taxfarm}{tax farm}}, a tax whose collection is leased to private persons.
+\end{recall}
+
+\begin{chronology}{Money, banks and debt, 1557--1776}
+  \event{1557}{Philip II stops paying his bankers for the first time.}
+  \event{1587}{Venice opens a public bank.}
+  \event{1609}{The city of Amsterdam opens its \omterm{def:emo:dutch-republic:exchange-bank}{exchange bank}.}
+  \event{1661}{A bank in Stockholm issues the first banknotes in Europe.}
+  \event{1693}{England raises a million pounds in annuities paid from a tax on beer.}
+  \event{1694}{The Bank of England is founded.}
+  \event{1696}{England calls in its worn silver coins.}
+  \event{1717}{The guinea is fixed at 21 shillings.}
+  \event{1720}{Law's System falls in Paris, the South Sea shares in London.}
+  \event{1751}{Nine British annuities are joined into one stock at 3 per cent.}
+  \event{1776}{Adam Smith warns against the growth of public debts.}
+\end{chronology}
+% ledger: emo:mon-asiento, emo:mon-venice, emo:mon-amsterdam, emo:mon-stockholm, emo:mon-tontine1693, emo:mon-boe1694, emo:mon-recoinage, emo:mon-guinea, emo:mon-law-fall, emo:mon-ss-prices, emo:mon-interest, emo:mon-debt-smith
+
+\section{Coins and bills}
+
+\subsection{What a coin was worth}
+
+A French coin of 1700 bore no number of livres. The livre was only a unit for counting. The king said by decree how many livres each coin stood for, and he could change his mind. A debt of 100~livres could then be paid with less silver than before. From 1641 to 1689 the kings left this alone. From 1689 to 1726, in years of war and debt, the silver content of the livre changed 64~times, eight times in 1720 alone. After 1726 it stood still until the Revolution.
+% ledger: emo:mon-coin-france
+
+\begin{definition}[Seigniorage]\label{def:emo:money-banks-public-debt:seigniorage}
+\emph{Seigniorage}\index{seigniorage} is the part that a ruler keeps when his mint turns metal into coin.
+\end{definition}
+
+The changes served to raise this charge. The king declared the old coins no longer valid. Their owners had to bring them to the mint, which gave back new coins of the same face value and kept some of the silver, from 6 to 25~per~cent. In 1716 this brought the treasury 63~million livres. It worked like a tax on everyone who had money in the house, and it needed no assembly to vote it.
+% ledger: emo:mon-coin-france, emo:mon-seign
+
+In England the coins grew lighter without the king. For generations people had cut thin strips from the edges of the old hammered silver. In 1695 the officers of the Exchequer weighed \num{57200}~pounds in old coins that had just come in as taxes. They held about half the silver that the law prescribed. New coins with a lettered edge, struck by a machine, could not be clipped. But a tax could be paid just as well with a light coin, so people spent the light ones and melted or exported the heavy ones. ``It was a mere chance whether what was called a shilling was really tenpence, sixpence or a groat'', wrote the historian Macaulay, that is, fourpence. On one morning seven men were hanged and a woman was burned for clipping. Juries disliked convicting them all the same.
+% ledger: emo:mon-clipped
+
+In May 1696 the state stopped taking clipped coins, melted them and struck new ones at full weight. For some months there was almost no silver to pay wages with. Isaac Newton, whom a friend in the government had made warden of the mint that year, helped to finish the work in about two years. The new silver did not stay. The gold guinea was fixed at 21~shillings in 1717. At that rate gold was worth a little more as coin than as metal, and silver a little less. Whoever had both paid in gold, and melted the silver or sent it abroad. Nobody had decided to give Britain a gold currency, but this was the effect.
+% ledger: emo:mon-recoinage, emo:mon-newton, emo:mon-guinea, emo:mon-gold-value
+
+\subsection{A debt that travels}
+
+Merchants had long avoided sending coin at all. A \emph{bill of exchange} is a written order to pay a named sum, in another town, on a fixed day. In the Middle Ages such a bill tied four people together and ended with them. Now it could be passed on. The holder signed it on the back and gave it to someone else in payment. If the man who had to pay did not pay, the holder could claim the money from those who had signed. A bill with good names on it was as useful as money, and it cost nothing to carry.
+% ledger: emo:mon-bill, med:bill1399
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\footnotesize, x=1cm, y=1cm, >=stealth, box/.style={draw, rounded corners=2pt, align=center, minimum width=3.7cm, minimum height=0.95cm, fill=white}]
+  \fill[omDef!7] (-2.3,-2.85) rectangle (2.3,1.25);
+  \fill[omMeth!10] (6.1,-2.85) rectangle (11.9,1.25);
+  \node[font=\footnotesize\bfseries] at (0,0.95) {London};
+  \node[font=\footnotesize\bfseries] at (9,0.95) {Amsterdam};
+  \node[box] (a) at (0,0.1) {Allen sold cloth\\ to de Wit; draws the bill};
+  \node[box] (b) at (0,-2.1) {Brown owes Cats\\ for spices; buys the bill};
+  \node[box] (c) at (9,-2.1) {Cats sold spices\\ to Brown; signs it over};
+  \node[box] (d) at (9,0.1) {de Wit owes for the cloth;\\ accepts and pays};
+  \draw[->, thick] ([xshift=-8mm]b.north) -- node[left]{pounds} ([xshift=-8mm]a.south);
+  \draw[->, thick, densely dashed] ([xshift=8mm]a.south) -- node[right]{bill} ([xshift=8mm]b.north);
+  \draw[->, thick, densely dashed] (b.east) -- node[above]{the bill, by post} (c.west);
+  \draw[->, thick, densely dashed] ([xshift=-8mm]c.north) -- node[left]{bill} ([xshift=-8mm]d.south);
+  \draw[->, thick] ([xshift=8mm]d.south) -- node[right]{guilders} ([xshift=8mm]c.north);
+\end{tikzpicture}\par\smallskip
+{\small An invented example. Two debts cross the sea in opposite directions, and one sheet of paper settles both. Solid arrows are money, dashed arrows paper. Cats need not wait for the day of payment: he can sign the bill over to a fifth person.}
+\end{omfigure}
+% ledger: emo:mon-bill
+
+Rulers used the same men and the same paper. Jakob Fugger of Augsburg lent to the Habsburgs against silver and copper mines. His florins helped to buy the votes that made Charles~V emperor in 1519. Under Philip~II merchants of Genoa took over. The king had revenue in Castile and an army in the Netherlands. A Genoese firm paid out coin in Flanders at once, and was repaid in Spain, with interest and with leave to export silver. Half of these contracts brought the lender more than 14~per~cent.
+% ledger: emo:mon-fugger, emo:mon-asiento
+
+Four times between 1557 and 1596 Philip stopped paying them. This was no ruin in the modern sense. The king had two kinds of debt. He never broke his promise on the long loans, whose interest came from a named tax. He stopped the short ones, called in his bankers, and bargained. After the stop of 1575 they got back 62~per~cent of their money on average, and they lent again. Two economists, Mauricio Drelichman and Hans-Joachim Voth, have worked through 416 of the contracts. The king's debts, they find, never outgrew what his taxes could bear, though serving them took between 44 and 60~per~cent of his revenue.
+% ledger: emo:mon-asiento
+
+\section{Banks and the state}
+
+\begin{ommap}{Banks and money markets, 1557--1783, on the approximate borders of 1720. The year is that in which a public bank opened. Blue: Great Britain. Orange: France. Green: the Dutch Republic. Yellow: Spain. Violet: Sweden. Teal: Genoa.}{Natural Earth; Cliopatria; places and dates after the sources of the chapter}
+  \input{figdata/early-modern/38-money-banks-public-debt/out/markets.tex}
+  \place{4.9}{52.37}{above left}{Amsterdam 1609}
+  \place{4.48}{51.92}{left}{Rotterdam 1635}
+  \place{-0.12}{51.51}{left}{London 1694}
+  \place{10}{53.55}{right}{Hamburg 1619}
+  \place{18.07}{59.33}{left}{Stockholm 1668}
+  \place{2.35}{48.86}{below}{Paris 1716--1720}
+  \place{8.93}{44.41}{below}{Genoa}
+  \place{10.9}{48.37}{right}{Augsburg}
+  \place{12.33}{45.44}{right}{Venice 1587}
+  \place{-3.7}{40.42}{right}{Madrid}
+  \place{-3.19}{55.95}{right}{Edinburgh}
+\end{ommap}
+% ledger: emo:mon-amsterdam, emo:mon-ams-loans, emo:mon-stockholm, emo:mon-boe1694, emo:mon-law-life, emo:mon-law-fall, emo:mon-fugger, emo:mon-asiento, emo:mon-boe-act
+
+Venice had opened a public bank in 1587. The \omterm{def:emo:dutch-republic:exchange-bank}{exchange bank} of Amsterdam, founded in 1609, became the model of the north. It made payments and, by its rules, no loans. A merchant who had to pay a bill of 600~guilders or more did so by a line in the bank's books. The bank's money was safe from thieves, and it stood for coins of full weight, so it was worth a few per cent more than the coins in the street. Hamburg, Rotterdam and other trading towns copied it.
+% ledger: emo:mon-amsterdam, emo:mon-ams-loans, emo:mon-venice
+
+A bank in Stockholm went a step further. Swedish money was made of copper and was heavy to carry. In 1661 the bank's founder, Johan Palmstruch, began to lend notes. Each promised coins to whoever brought it in. China had known paper money for centuries; in Europe it was new. The notes were liked, and he printed more and more. Their value fell, and people came for their coins. In 1664 the government had the notes withdrawn. Palmstruch was sentenced to death, then reprieved and kept in prison. In 1668 the Swedish parliament opened a bank of its own, which still exists.
+% ledger: emo:mon-stockholm, emo:mon-china-notes
+
+\begin{definition}[Central bank]\label{def:emo:money-banks-public-debt:central}
+A \emph{central bank}\index{central bank} is the bank of a state. It keeps the state's accounts, issues the country's notes, and other banks keep money with it.
+\end{definition}
+
+The banks in this chapter did only a part of this. Those of Stockholm and London, which later became \omterm{def:emo:money-banks-public-debt:central}{central banks}, each began as the answer to one pressing need. In England that need was a war.
+% ledger: emo:mon-boe-staff, emo:mon-stockholm
+
+It was also a need for trust. London's goldsmith bankers had lent to the crown before. In 1672 Charles~II, out of money, closed the Exchequer with \num{1328526}~pounds of theirs in it. Edward Backwell, to whom he owed \num{295995}, was sued by his own creditors and gave up banking.
+% ledger: g10:stop-1672
+
+In the spring of 1694 William~III had been at war with France for five years, and no more money could be found. A Scot, William Paterson, had drawn up a plan which the minister Charles Montague now took up. The public would lend the government \num{1200000}~pounds. The state would pay \num{100000} a year for it, 8~per~cent and the costs, out of new taxes, one of them on ships by their tonnage. In return the lenders would form a company, ``the Governor and Company of the Banke of England'', which could take deposits, deal in bills and issue notes. Goldsmiths, who had done this business until then, were furious. Some Tories said that banks were made for republics. Some Whigs feared that a king with a bank would no longer need parliament. So the law forbade the Bank to lend to the king unless parliament agreed, on pain of three times the sum. The Lords passed it by 43~votes to 31. The whole loan was subscribed within a fortnight.
+% ledger: emo:mon-boe1694, emo:mon-paterson, emo:mon-boe-act, emo:mon-boe-staff
+
+\omphoto{images/book5/emo-money-banks-public-debt-note1699.jpg}{0.55\linewidth}{Note of the Bank of England for 555 pounds, 19 December 1699, as reproduced in a magazine of 1894. The sum was written in by hand.}{\emph{The Strand Magazine}, 1894, Wikimedia Commons, public domain}
+% ledger: emo:mon-note1699, emo:mon-boe-staff
+
+Two years later the Bank nearly closed. The clipped coins had been called in and the new ones were not ready. Rival goldsmiths collected its notes and presented them all at once. It paid other holders 15~per~cent in coin and wrote on the note what was still owed. The notes went on passing from hand to hand, some days at 6~per~cent below their value, on others at 24. It survived because the government, which owed it so much, needed it.
+% ledger: emo:mon-recoinage
+
+\section{How states paid for war}
+
+\begin{definition}[Annuity]\label{def:emo:money-banks-public-debt:annuity}
+An \emph{annuity}\index{annuity} is a yearly payment sold for a sum of money. It may last for the buyer's life, for a number of years, or for ever.
+\end{definition}
+
+Long debts were often annuities. The Church condemned loans at interest, and an \omterm{def:emo:money-banks-public-debt:annuity}{annuity} was a sale. The buyer could never ask for his money back; the seller could end the payments by repaying the price. Italian states had borrowed for generations, and so had the French crown and the province of Holland. In 1692 England had not yet done so. In December of that year the House of Commons voted to raise a million pounds from the public. The interest would come from new taxes on beer and other drinks. They were kept apart from all other money and could be used for nothing else. When a lender died, the others shared his part, until only seven were left alive.
+% ledger: emo:mon-tontine1693, emo:mon-annuity
+
+\begin{definition}[Funded debt]\label{def:emo:money-banks-public-debt:funded}
+A \emph{funded debt}\index{funded debt} is a long-term public debt whose interest is secured on a named tax. A debt that has to be repaid soon, from money still to be found, is a \emph{floating debt}\index{floating debt}.
+\end{definition}
+
+A government that borrows for ever never has to repay on a bad day. It has to pay the interest. And lenders who want their money sooner can sell their \omterm{def:emo:money-banks-public-debt:annuity}{annuity} to somebody else, if there is a market for it. In 1694 a second loan was sold as a lottery. A hundred thousand tickets at ten pounds paid 10~per~cent for sixteen years, and one in forty paid much more. The groom porter of the palace, whose usual work was to supply dice, organised the draw.
+% ledger: emo:mon-lottery1694, emo:mon-french-debt, emo:mon-lenders
+
+\begin{omchart}{The public debt of Great Britain, 1697--1775, at the dates that Adam Smith gives. Between two points the line only joins them. Smith copied the figures from older books on the revenue; a modern table has 38~million for 1716, so the first part of the curve is uncertain. The point of 1755 leaves out the floating debt.}{Smith, \emph{The Wealth of Nations}, V, 3; Velde for 1716}
+\begin{tikzpicture}\begin{axis}[omtime, width=0.94\linewidth, height=0.44\linewidth, xmin=1688, xmax=1782, ymin=0, ymax=160, ytick={0,20,40,60,80,100,120,140,160}, xtick={1690,1700,1710,1720,1730,1740,1750,1760,1770,1780}, ylabel={million pounds}]
+\fill[mapH!25] (axis cs:1689,0) rectangle (axis cs:1697,160);
+\fill[mapH!25] (axis cs:1702,0) rectangle (axis cs:1713,160);
+\fill[mapH!25] (axis cs:1739,0) rectangle (axis cs:1748,160);
+\fill[mapH!25] (axis cs:1756,0) rectangle (axis cs:1763,160);
+\addplot[thick, omDef, mark=*] table[x=year, y=debt] {figdata/early-modern/38-money-banks-public-debt/out/debt.csv};
+\node[font=\footnotesize, align=center, anchor=north] at (axis cs:1693.3,158) {Nine\\ Years'\\ War};
+\node[font=\footnotesize, align=center, anchor=north] at (axis cs:1707.5,158) {war of the\\ Spanish\\ Succession};
+\node[font=\footnotesize, align=center, anchor=north] at (axis cs:1743.5,158) {wars\\ 1739--1748};
+\node[font=\footnotesize, align=center, anchor=north] at (axis cs:1759.5,158) {Seven\\ Years'\\ War};
+\end{axis}\end{tikzpicture}
+\end{omchart}
+% ledger: emo:mon-d1697, emo:mon-d1701, emo:mon-d1714, emo:mon-d1722, emo:mon-d1739, emo:mon-d1748, emo:mon-d1755, emo:mon-d1764, emo:mon-d1775, emo:mon-debt1716
+
+The curve has a simple shape. War drives the debt up in steps, and peace brings it down by very little. Up to 85~per~cent of what Britain borrowed between 1688 and 1815 went to war. Most of the new taxes went to the lenders of the last war, as interest.
+% ledger: emo:mon-obrien, emo:mon-debt-smith
+
+France borrowed in other ways. The king sold annuities, many of them for life, and he sold offices: a man bought a post, and his salary was in truth the interest on its price. Between 1689 and 1712 more than \num{3000} new posts were created for the markets of Paris alone, among them inspectors of pigs' tongues. When money ran out, the king cut what he owed. He did so in 1715, 1716 and 1717. The next table sets three borrowers side by side.
+% ledger: emo:mon-french-debt
+
+\begin{center}\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{3.7cm}>{\raggedright\arraybackslash}p{3.7cm}>{\raggedright\arraybackslash}p{3.7cm}@{}}
+\toprule
+ & Province of Holland & Great Britain & France\\
+\midrule
+Who agreed to the tax? & the towns, whose rich men also lent & parliament, where many lenders sat & the king, and in some provinces the estates (\cref{ch:emo:absolutism-limits})\\
+What was sold? & annuities & annuities, lottery tickets, shares of companies that lent to the state & life annuities, offices, advances from tax farmers\\
+Interest & 8.3 per cent in 1597, about 4 around 1670 & 8 per cent in 1694, 6 in 1708, 3 in 1757 & 4.5 per cent on average in 1719, after the cuts\\
+Debt, about 1715 & almost 300 million guilders & 38 million pounds; two thirds of a year's output & \num{2800} million livres; about a year's output\\
+\bottomrule
+\end{tabular}
+\end{center}
+{\small Table 1. Three public debts.}
+% ledger: emo:nl-debt, emo:mon-tontine1693, emo:mon-interest, emo:mon-debt1716, emo:mon-french-debt, emo:mon-annuity, emo:mon-obrien, emo:mon-boe1694
+
+\begin{measure}[Years' purchase]
+People at the time did not say ``5~per~cent''. They said that land or an \omterm{def:emo:money-banks-public-debt:annuity}{annuity} sold ``at twenty years' purchase'': its price was twenty times what it brought in each year. To turn one into the other, divide 100 by the number. The million of 1694 at 8~per~cent stood at $100/8=12.5$ years' purchase. A stock at 3~per~cent stands at 33. The higher the number, the more the lender trusts the borrower, or the less he can earn elsewhere. The number alone does not say which.
+\end{measure}
+% ledger: emo:mon-boe1694, emo:mon-interest, emo:mon-lenders
+
+\section{1720}
+
+\subsection{Paris: a company takes over the debt}
+
+John Law was a goldsmith's son from Edinburgh. He was good at arithmetic and at cards, and in 1694 he killed a man in a duel in London, was condemned to death, and escaped. On his travels he studied the banks of Holland. In 1715 he offered his ideas to the duke of Orleans, who governed France for a five-year-old king. The late king had left a debt of about \num{2800}~million livres, as much as the whole country produced in a year.
+% ledger: emo:mon-law-life, emo:mon-debt1716, emo:mon-ss-simon
+
+He began with a small private bank, and it worked. Its notes promised silver of a fixed weight, so that no decree about the coins could touch them, and the tax offices took them. The next steps came quickly. In 1717 he was given a company to settle Louisiana, a vast country with about 500~colonists. In 1718 the king bought the bank. In 1719 the company took over the East India trade, the mints, the tobacco monopoly and the collection of nearly all taxes. Then it offered to lend the king enough to repay his whole debt, at only 3~per~cent. The king's old creditors would get notes, and with the notes they could buy shares.
+% ledger: emo:mon-law-life, emo:mon-law-bank, emo:mon-law-company
+
+\begin{definition}[Bubble]\label{def:emo:money-banks-public-debt:bubble}
+A \emph{bubble}\index{bubble} is a rise in price that feeds on itself: people buy because the price has risen and they expect to sell for more, until buyers fail. The word was used of companies in London in 1720.
+\end{definition}
+% ledger: emo:mon-bubbles
+
+\begin{omchart}{Two companies in 1719 and 1720. Left: a share of Law's company, in livres, at the days for which the text of a modern study gives a price. The prices of 1720 are partly the company's own, for it bought back shares at a rate that it fixed. Right: 100 pounds of South Sea stock, one price for each month found.}{Velde; \emph{Encyclopaedia Britannica}, 1911}
+\begin{tikzpicture}\begin{axis}[omtime, width=0.47\linewidth, height=0.4\linewidth, xmin=1718.2, xmax=1720.6, ymin=0, ymax=11000, ytick={0,2000,4000,6000,8000,10000}, xtick={1719,1720}, ylabel={livres a share}, yticklabel style={/pgf/number format/fixed}, title={Paris}, title style={font=\footnotesize\bfseries}]
+\addplot[thick, omThm, mark=*, mark size=1.4pt] table[x=time, y=price] {figdata/early-modern/38-money-banks-public-debt/out/company.csv};
+\end{axis}\end{tikzpicture}\hfill
+\begin{tikzpicture}\begin{axis}[omrecord, width=0.47\linewidth, height=0.4\linewidth, xmin=0.5, xmax=12, ymin=0, ymax=1100, ytick={0,200,400,600,800,1000}, xtick={1,3,5,7,9,11}, xticklabels={Jan, Mar, May, Jul, Sep, Nov}, ylabel={pounds}, title={London, 1720}, title style={font=\footnotesize\bfseries}]
+\addplot[thick, omDef, mark=*, mark size=1.4pt] table[x=month, y=price] {figdata/early-modern/38-money-banks-public-debt/out/southsea.csv};
+\end{axis}\end{tikzpicture}
+\end{omchart}
+% ledger: emo:mon-law-prices, emo:mon-ss-prices
+
+The plan needed a high share price. Creditors would only give up a safe income for something that seemed better. In May 1718 a share had cost 250~livres; at the start of 1720 it stood near ten thousand. To keep it there, the company bought its own shares, and paid with notes that it printed itself. There had been 40~million livres in notes at the end of 1718. A year later there were a thousand million, and in the end \num{2800}~million. Prices in the shops rose, and foreigners gave less and less for French money. In spring people were forbidden to keep more than 500~livres in coin.
+% ledger: emo:mon-law-prices, emo:mon-law-bank, emo:mon-law-fall, emo:mon-dear
+
+\omphoto{images/book5/emo-money-banks-public-debt-billet.jpg}{0.58\linewidth}{Note of the royal bank of France for ten livres, 1720. It is about 14 centimetres long.}{Siren-Com, Wikimedia Commons, public domain}
+% ledger: emo:mon-billet
+
+On 21~May 1720 a decree announced that shares and notes would lose about half their value by December, month by month. Law meant to bring paper back into proportion with silver. The public read that the state was breaking its word. The decree was withdrawn six days later, but nobody trusted the notes any more. In December Law left France. Officials then examined every claim. Small ones, of 500~livres or less, were not cut. The others were reduced and turned into annuities at 2~per~cent, or at 4 for life. The king's debt was about as large as before. The interest on it was lower, and that much had been taken from the lenders.
+% ledger: emo:mon-law-fall, emo:mon-law-visa, emo:mon-ss-simon
+
+\subsection{London: annuities into shares}
+
+The South Sea Company had been founded in 1711. It took over nearly ten million pounds of public debt, received 6~per~cent on it from the state, and got a monopoly of the trade with Spanish America, slaves included. In 1720 the company offered to take over almost all the rest. Holders of annuities, which were hard to sell, would exchange them for shares, which were easy to sell. The state would pay less interest, and the company promised it more than seven million pounds for the privilege.
+% ledger: emo:mon-ss-company
+
+Here too everything hung on the price. The higher a share stood, the fewer of them the company had to give for each \omterm{def:emo:money-banks-public-debt:annuity}{annuity}, and the more it could sell. It lent buyers the money to buy. It also gave ministers shares for which they had not paid. In a few months the price went from 128~pounds to \num{1000}. More than half of the holders of annuities exchanged them.
+% ledger: emo:mon-ss-company, emo:mon-ss-prices, emo:mon-ss-fraud, emo:mon-ss-converts
+
+Other promoters used the moment. In July the government dissolved 86~unlicensed companies. Many of them had ordinary aims, such as paving the streets of London or insuring horses. One wanted a million pounds for a wheel of perpetual motion. In the autumn the price fell to 175, then to 135. A parliamentary committee found false entries in the books. The chancellor of the exchequer went to prison, and the directors lost most of their fortunes by a special law.
+% ledger: emo:mon-bubbles, emo:mon-ss-prices, emo:mon-ss-fraud
+
+\subsection{Madness or reasons?}
+
+For a long time this was told as a story of folly. Charles Mackay, whose book of 1841 formed the picture, wrote of a whole nation turned into gamblers. Economists have looked again. Peter Garber asks that ordinary reasons be tried first: good news, a new and convincing theory, or fraud. Law's plan was not absurd in itself, finds François Velde, but at the top the shares cost two to five times what the company could have earned for them. Three others studied the prices of many companies. The rise was strongest where something was really new, in Atlantic trade and insurance. Julian Hoppit suspects that the disaster grew as it was retold. He puts it in a sentence: the \omterm{def:emo:money-banks-public-debt:bubble}{Bubble} has itself been bubbled.
+% ledger: emo:mon-bubble-debate, emo:mon-law-judge
+
+The books of the Bank of England allow a count. Its shares changed hands about \num{7000} times in 1720. Most owners bought or sold no more than twice. People of all ranks took part, and a good number were women. As a group the men lost money on these sales, and the women gained.
+% ledger: emo:mon-carlos
+
+\section{Sharing out a risk}
+
+A merchant whose only ship sinks is ruined. If a hundred merchants each pay a small sum into a common fund, none is. Insurance of ships was known in Italy in the fourteenth century, and by the sixteenth there were laws on it in most large ports. In London shipowners met the men who took such risks in Edward Lloyd's coffee-house, which is first mentioned in 1688. Each signed for the part of the loss that he would bear. After the Great Fire of 1666 the same was done for houses. An office of 1680 asked twice as much for a wooden house as for one of brick. In 1720 two companies received charters for marine insurance.
+% ledger: emo:mon-insurance, emo:mon-ins-laws
+
+To insure a life one must know how long people live. The first company to set its prices by a table of ages opened in London in 1762. The government's lawyers had refused it a charter, because such a table was ``a mere speculation, never tried in practice''. States had made that mistake in the other direction. They had sold life annuities at the same price to the young and to the old, and lost. \Cref{ch:emo:families-epidemics-death} tells how the first tables were made.
+% ledger: emo:mon-ins-laws, emo:mon-insurance, emo:mon-life-loss
+
+\section{What the debt did}
+
+A public debt moves money every year from those who pay the tax to those who hold the stock. In Britain the tax fell on beer, malt and salt, which everyone bought. The stock belonged to merchants, to companies, to women and men of many ranks, and to foreigners. In 1758 a Scottish writer, Robert Wallace, put the share of British subjects at 60~million pounds and that of foreigners at 20. These people had an interest in the government that paid them. In 1745, when Charles Stuart landed to win back the throne and there was a run on the Bank, a list was published of the merchants who stood by its notes.
+% ledger: emo:mon-tontine1693, emo:mon-lottery1694, emo:mon-hume, emo:mon-allegiance, emo:mon-list1745, emo:mon-carlos
+
+People were uneasy about this. The debt let a small country fight a large one. It also let ministers begin wars without asking for the price at once. David Hume thought that it must end in bankruptcy: ``either the nation must destroy public credit, or public credit will destroy the nation''. Adam Smith was a little calmer. Britain had borne its burden better than anyone had thought possible, but the practice ``has gradually enfeebled every state which has adopted it''. Isaac de Pinto, writing in French in 1771, held on the contrary that credit made a country richer, since it added to the money in use.
+% ledger: emo:mon-hume, emo:mon-debt-smith, emo:mon-allegiance
+
+\begin{debate}[Why did British interest fall?]
+\textbf{A king who could not break his word.} Douglass North and Barry Weingast argued in 1989 that the settlement of 1688 made the difference. Taxes and courts were now outside the king's reach, property was safe, and lenders could believe his promises. \textbf{Politics, but another kind.} Steven Pincus and James Robinson agree that 1688 changed much. They see the cause in a new balance of power: policy was now made by ministers who led a party in parliament. \textbf{Time, peace and the Dutch.} Nathan Sussman and Yishay Yafeh compared interest rates. For four decades after 1688 British rates stayed high. They rose with each war and moved together with those of Holland. States that protected property less well borrowed as cheaply. The dates in Table~1 fit both the first view and the third: the rate fell from 8 to 6~per~cent within fourteen years, and to 3 only after more than sixty.
+% ledger: emo:mon-debate, emo:mon-interest
+\end{debate}
+
+Other states borrowed from within. The Ottoman treasury sold \omterm{def:emo:absolutism-limits:taxfarm}{tax farms} for life from 1695, against a large payment at once; Chapter~\ref{ch:emo:ottoman-empire-height} describes these contracts. The French crown went on with life annuities, sold offices and advances from tax farmers. The Estates General, which might have voted taxes, had not met since 1614. By 1788 interest and repayments took more than half of its revenue. How this led to the calling of the Estates General is told in Book~6.
+% ledger: emo:taxfarm, emo:mon-lenders, nin:debt-1788, emo:abs-estates-general
+
+\section{How do we know?}
+
+Prices, laws and accounts can be read directly. It is harder to know what people believed about a bank, and whether they were right. Adam Smith described the bank of Amsterdam from outside, in 1776.
+% ledger: emo:mon-ams-faith
+
+\begin{source}{A guilder for every guilder}{Adam Smith, \emph{The Wealth of Nations}, book IV, chapter 3, 1776, shortened}
+% rights: public domain
+``At Amsterdam, however, no point of faith is better established than that, for every guilder circulated as bank money, there is a correspondent guilder in gold or silver to be found in the treasures of the bank. The city is guarantee that it should be so. The bank is under the direction of the four reigning burgomasters who are changed every year. Each new set of burgomasters visits the treasure, compares it with the books, receives it upon oath, and delivers it over, with the same awful solemnity to the set which succeeds; and in that sober and religious country, oaths are not yet disregarded. \dots\ What may be the amount of the treasure in the bank, is a question which has long employed the speculations of the curious. Nothing but conjecture can be offered concerning it.''
+\end{source}
+% ledger: emo:mon-ams-faith
+
+Smith chooses his words with care. He reports a ``point of faith'', that is, something believed. He gives reasons to believe it: the oath, the yearly change of burgomasters, and the year 1672, when French troops stood at Utrecht and the bank paid everyone who asked. Then he admits that no one outside knows how much is there. He was right to be careful. At various times the bank had in fact lent to the East India Company, against its rules. A report of 1795 showed that the city itself owed it a great deal. Trust left, and the bank closed in 1820.
+% ledger: emo:mon-ams-faith, emo:mon-ams-loans, emo:mon-amsterdam
+
+The page is therefore a good source for one thing and a poor one for another. It shows what an informed foreigner heard in the 1770s, and that this belief made bank money worth more than coin. It cannot tell what lay in the vault. For that, historians use the bank's own ledgers.
+% ledger: emo:mon-ams-faith, emo:nl-bank
+
+\begin{beforeafter}
+\textbf{Before (about 1500):} kings borrow from a few great merchants, for a short time and at a high rate, and often do not repay. Large payments are made in coin or by bills between merchants.\par
+\textbf{After (about 1776):} in the Dutch Republic and Great Britain thousands of people lend to the state and sell their claims to one another. Banks issue notes. War is paid for by later taxes. France borrows too, much of it for the lifetime of the lenders.\par
+\textbf{What had not changed:} war was still the reason for most loans, and a ruler could still break his word.
+\end{beforeafter}
+% ledger: emo:mon-asiento, emo:mon-obrien, emo:mon-carlos, emo:mon-boe-staff, emo:mon-lenders, emo:mon-debt-smith
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:emo:money-banks-public-debt:words}
+Explain in one or two sentences each: \emph{\omterm{def:emo:money-banks-public-debt:seigniorage}{seigniorage}}, \emph{\omterm{def:emo:money-banks-public-debt:annuity}{annuity}}, \emph{\omterm{def:emo:money-banks-public-debt:funded}{funded debt}}, \emph{\omterm{def:emo:money-banks-public-debt:funded}{floating debt}}, \emph{\omterm{def:emo:money-banks-public-debt:bubble}{bubble}}, \emph{\omterm{def:emo:money-banks-public-debt:central}{central bank}}.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:emo:money-banks-public-debt:bill}
+Look at the diagram of the bill of exchange.
+\begin{enumerate}
+\item Who owed money to whom before the bill was drawn?
+\item Who has paid whom at the end?
+\item How many coins crossed the North Sea?
+\item Cats signs the bill over to a fifth person before the day of payment. Who can that person turn to if de Wit does not pay?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:emo:money-banks-public-debt:who}
+Match each person with a sentence: Jakob Fugger, Johan Palmstruch, William Paterson, Isaac Newton, John Law. (a)~His plan became the Bank of England. (b)~He printed more notes than his bank could meet, in Stockholm. (c)~He lent on the security of mines. (d)~He looked after the new coins of England. (e)~His company took over the debt of France.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:emo:money-banks-public-debt:chart}
+Use the chart of the British debt.
+\begin{enumerate}
+\item By how much did the debt grow from 1701 to 1714, from 1739 to 1748, and from 1755 to 1764?
+\item By how much did it fall from 1722 to 1739, and from 1764 to 1775? How much was that a year?
+\item Smith writes that in peace the debt never fell in proportion to its growth in war. Do the numbers bear him out?
+\item The point of 1755 leaves out the \omterm{def:emo:money-banks-public-debt:funded}{floating debt}. Does the growth up to 1764 then come out too large or too small?
+\end{enumerate}
+\end{exercise}
+% ledger: emo:mon-debt-smith
+
+\begin{exercise}[$\star\star$]\label{exo:emo:money-banks-public-debt:clipping}
+In 1695 a tax of one pound could be paid in clipped or in new coins.
+\begin{enumerate}
+\item Which coins did people use, and what became of the others?
+\item The \num{57200}~pounds weighed at the Exchequer contained fewer than \num{114000}~ounces of silver instead of \num{220000}. What share was missing?
+\item Who loses if the state calls in clipped coins and gives new ones only for their weight? And who loses if it gives new ones for their face value?
+\end{enumerate}
+\end{exercise}
+% ledger: emo:mon-clipped
+
+\begin{exercise}[$\star\star$]\label{exo:emo:money-banks-public-debt:southsea}
+An invented example. The state owes a widow 100~pounds a year for a long time. This \omterm{def:emo:money-banks-public-debt:annuity}{annuity} is valued at \num{2000}~pounds. She may exchange it for South Sea stock at the market price.
+\begin{enumerate}
+\item How much stock does she get when 100~pounds of stock cost 100~pounds? When they cost 800?
+\item The company may create \num{2000}~pounds of stock for her \omterm{def:emo:money-banks-public-debt:annuity}{annuity} in either case. What does it keep in each case, and for how much can it sell it?
+\item Why did the directors want the price to be high? Whom did it harm later?
+\item She exchanged when 100~pounds of stock cost 800, and the price is now 135. What is her stock worth?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:emo:money-banks-public-debt:law}
+Compare Law's plan with that of the South Sea Company. Make a table: whose debt, who issued the notes, what the company earned money from, how the price was kept up, what the lenders had at the end. Then answer: was the difference between them one of degree or of kind?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:emo:money-banks-public-debt:interest}
+Use the debate and Table~1.
+\begin{enumerate}
+\item What would you expect to see in the interest rate soon after 1688 if North and Weingast are right?
+\item What would you expect if war and peace decided the rate?
+\item Which observations about Holland would help to choose between them?
+\item Why is a comparison with one other country not enough?
+\end{enumerate}
+\end{exercise}
+% ledger: emo:mon-debate
+
+\section*{Weekend problem}
+
+\begin{problem}[Five voices on banks and debts]\label{pb:emo:money-banks-public-debt:voices}
+A law, a memoir, a list, a poem and an essay.
+
+\begin{source}{Document 1. The Bank's charter in the law}{Act of Parliament, 1694, sections 19 and 26, shortened, spelling modernised}
+% rights: public domain
+``And that it shall and may be lawful to and for their Majesties [\dots] to incorporate all and every such subscribers and contributors [\dots] to be one body corporate and politic by the name of The Governor and Company of the Bank of England. [\dots] And to the intent that their Majesties' subjects may not be oppressed by the said corporation by their monopolising or engrossing any sort of goods, wares or merchandises, the said corporation [\dots] shall not at any time [\dots] deal or trade [\dots] in the buying or selling of any goods, wares or merchandises whatsoever.''
+\end{source}
+% ledger: emo:mon-boe-act
+
+\begin{source}{Document 2. A duke advises against a bank}{The duke of Saint-Simon on the council of 1716, in his \emph{Memoirs}, translated by Bayle St.~John}
+% rights: public domain
+``But along with this advantage I found two inconveniences, the first, how to govern the bank with sufficient foresight and wisdom, so as not to issue more notes than could be paid whenever presented: the second, that what is excellent in a republic, or in a monarchy where the finance is entirely popular, as in England, is of pernicious use in an absolute monarchy, such as France, where the necessities of a war badly undertaken and ill sustained, the avarice of a first minister, favourite, or mistress, the luxury, the wild expenses, the prodigality of a King, might soon exhaust a bank, and ruin all the holders of notes.''
+\end{source}
+% ledger: emo:mon-ss-simon
+
+\begin{source}{Document 3. Companies dissolved}{From the list annexed to an order of the Lords Justices of Great Britain, 12 July 1720, as printed by Charles Mackay}
+% rights: public domain
+``1. For the importation of Swedish iron. [\dots] 7. For supplying the town of Deal with fresh water. [\dots] 14. For trading in hair. [\dots] 17. For carrying on an undertaking of great advantage; but nobody to know what it is. 18. For paving the streets of London. Capital, two millions. 19. For furnishing funerals to any part of Great Britain. [\dots] 28. For insuring of horses. Capital, two millions. [\dots] 36. For a wheel for perpetual motion. Capital, one million. 37. For improving of gardens. [\dots] 41. For importing walnut-trees from Virginia. Capital, two millions.''
+\end{source}
+% ledger: emo:mon-bubbles
+
+\begin{source}{Document 4. Change Alley}{Jonathan Swift, \emph{The South-Sea Project}, 1721, four stanzas}
+% rights: public domain
+\begin{minipage}[t]{0.49\linewidth}
+``There is a gulf, where thousands fell,\\
+Here all the bold adventurers came,\\
+A narrow sound, though deep as Hell---\\
+'Change Alley is the dreadful name. [\dots]\\[2pt]
+Subscribers here by thousands float,\\
+And jostle one another down;\\
+Each paddling in his leaky boat,\\
+And here they fish for gold, and drown. [\dots]
+\end{minipage}\hfill\begin{minipage}[t]{0.49\linewidth}
+Meantime, secure on Garway cliffs,\\
+A savage race, by shipwrecks fed,\\
+Lie waiting for the founder'd skiffs,\\
+And strip the bodies of the dead. [\dots]\\[2pt]
+While some build castles in the air,\\
+Directors build them in the seas;\\
+Subscribers plainly see them there,\\
+For fools will see as wise men please.''
+\end{minipage}\par\medskip
+{\small 'Change Alley: the lane in London where shares were sold. Garway: a coffee-house there.}
+\end{source}
+% ledger: emo:mon-swift, emo:mon-alley
+
+\begin{source}{Document 5. A minister's temptation}{David Hume, ``Of Public Credit'', 1752, shortened}
+% rights: public domain
+``It is very tempting to a minister to employ such an expedient, as enables him to make a great figure during his administration, without overburthening the people with taxes, or exciting any immediate clamours against himself. [\dots] It would scarcely be more imprudent to give a prodigal son a credit in every banker's shop in London, than to impower a statesman to draw bills, in this manner, upon posterity. [\dots] Public securities are with us become a kind of money, and pass as readily at the current price as gold or silver.''
+\end{source}
+% ledger: emo:mon-hume
+
+\begin{enumerate}
+\item What does Document~1 create, and out of whom?
+\item What was the Bank forbidden to do, and what reason does the law give?
+\item What would the state have lost if the Bank had been free to trade in corn or wine? What would merchants have lost?
+\item Name the two dangers that Saint-Simon sees. Which of them would exist in a republic as well?
+\item Which rule in the English act answers his second danger? Use the chapter.
+\item Saint-Simon wrote his memoirs after 1720. Why does this matter when he reports what he said in 1716?
+\item Sort the companies of Document~3 into three groups: ordinary business, bold but possible, impossible or a trick.
+\item Company 17 made this list famous. Mackay adds that its founder collected \num{2000}~pounds in one day and disappeared. What would you need in order to believe it?
+\item Does the list prove that investors were mad? What does it not tell us?
+\item What are the sea, the boats and the cliffs in Swift's poem? Who are the ``savage race''?
+\item Whom does Swift blame: the directors, the buyers, or both? Quote.
+\item What does Hume mean by drawing bills upon posterity? Who has not been asked?
+\item Which advantage of the debt does Hume grant in Document~5?
+\item Which of the five documents describes and which judges? Is there one that does only the first?
+\item Plan an essay in three parts: ``Was public credit a strength or a danger to the states of the eighteenth century?'' Use at least three documents, Table~1 and the chart of the debt.
+\end{enumerate}
+\end{problem}

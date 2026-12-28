@@ -1,0 +1,314 @@
+% Book 6B, main region EU, main theme E.
+% Outline: Belgium, France, Germany, the United States, Japan; tariffs, banks, technology transfer
+\chapter{Industry spreads}\label{ch:nin:industry-spreads}
+
+In December 1790 a cotton machine began to turn in the village of Pawtucket, in Rhode Island. The young man who had built it, Samuel Slater, had learned the trade for more than six years with a partner of Arkwright. British law forbade him to carry drawings out of the country, so he carried them in his memory. % ledger: nin:slater
+Eighty-two years later, at Tomioka in the hills north-west of Tokyo, three hundred French machines for silk stood in a new brick hall, bought by a government that had decided to learn. Industry spread in both ways: by people who left without permission, and by states that paid for lessons. This
+chapter asks who caught up with Britain by 1913, how, and what the followers had in common.
+
+\begin{recall}
+From the 1760s cotton spinning, coal, iron and steam grew together in Britain (\cref{ch:nin:britains-industrial-revolution}). Railways carried the new methods abroad from the 1830s (\cref{ch:nin:steam-railways-telegraph}). A joint-stock company belongs to many holders of shares, who can sell them; the volume on the early modern
+world describes the first ones.
+\end{recall}
+
+\begin{chronology}{Followers, 1790--1913}
+\event{1790}{Slater spins cotton by machine at Pawtucket}
+\event{1799}{Cockerill builds wool machines at Verviers}
+\event{1823}{First cotton factory at Lowell, Massachusetts}
+\event{1834}{The German customs union begins}
+\event{1843}{Britain frees the export of machines}
+\event{1852--1853}{Crédit Mobilier in Paris, Bank of Darmstadt in Hesse}
+\event{1872}{Silk mill at Tomioka}
+\event{1883}{Osaka cotton mill starts work}
+\event{1897}{Japan exports more cotton yarn than it buys}
+\event{1913}{Germany and the United States have passed Britain in several branches}
+\end{chronology}
+
+\begin{ommap}{The German Customs Union in 1842, with Belgium, France and the Austrian Empire; approximate borders. Prussia and its partners stand in one colour. The squares mark coalfields that fed early industry.}{Natural Earth; Cliopatria; members after Encyclop\ae dia Britannica (1911)}
+  \input{figdata/nineteenth/08-industry-spreads/out/europe-1842.tex}
+  \foreach \x/\y in {7.0/51.45, 7.0/49.25, 18.9/50.3, 3.9/50.45, 5.55/50.6, 4.4/45.45, 3.1/50.4, 12.5/50.7} {\fill[black!75] (\x,\y) +(-1.6pt,-1.6pt) rectangle +(1.6pt,1.6pt);}
+  \node[font=\scriptsize, right] at (7.05,51.55) {Ruhr};
+  \node[font=\scriptsize, right] at (7.05,49.25) {Saar};
+  \node[font=\scriptsize, above, align=center] at (18.4,50.4) {Upper Silesia};
+  \place{4.4}{50.85}{above}{Brussels}
+  \place{13.4}{52.5}{above}{Berlin}
+  \place{2.35}{48.85}{above left}{Paris}
+  \place{4.85}{45.75}{right}{Lyon}
+  \place{7.3}{47.75}{left}{Mulhouse}
+  \place{8.65}{49.87}{right}{Darmstadt}
+  \place{16.4}{48.2}{above}{Vienna}
+  \place{10}{53.55}{above right}{Hamburg}
+  \place{-0.1}{51.5}{above}{London}
+  \place{-2.25}{53.5}{above}{Manchester}
+  \region{2.4}{46.6}{FRANCE}
+  \region{16.6}{52.0}{PRUSSIA}
+  \region{17.3}{47.0}{AUSTRIAN EMPIRE}
+\end{ommap}
+
+\section{Carrying the machines away}\label{sec:nin:industry-spreads:transfer}
+
+\begin{definition}[Technology transfer]\label{def:nin:industry-spreads:transfer}
+\emph{Technology transfer}\index{technology transfer} is the passage of a way of making things from one country or firm to another, by means of machines, drawings, books or, most of all, people who know the work.
+\end{definition}
+
+Britain tried to prevent it. Skilled workers were forbidden to emigrate until 1824, and many machines could not leave the country until 1843. % ledger: nin:machine-export
+The customs officers had said since 1824 that the law could not be carried out. Machines went abroad in parts, with the parts mixed among other goods. In the debate of 10~August 1843 a member of Parliament put the machines exported openly in the past year at \gbp{500000}, and assumed ``that twice as much was smuggled out of the country''. William Gladstone, for the
+government, told of an Italian who had wished to buy in England. He had finally ordered in Belgium, ``in consequence of our prohibitory law''. % ledger: nin:machine-export
+
+The Belgian rival was itself of British origin. William Cockerill, a mechanic, built machines for carding and spinning wool at Verviers in 1799 and opened a workshop at Liège in 1807. His son John received a site at Seraing from King William~I of the Netherlands, and put coal, blast furnaces, foundry and engine works in one place. The firm sold machines from France to Poland. In 1839,
+after a panic among its lenders, it owed 26~million francs and possessed 18~million; it was reorganised and went on. % ledger: nin:cockerill
+British foremen, puddlers and engine drivers taught their trades in France, the German lands and Russia, at high wages, and usually for a few years only. After that the pupils taught.
+
+A machine alone was not enough. Followers had to fit it to their own coal, ores, wages and customers. Where labour was scarce they sought machines that saved hands; where coal was dear they went on using water. And they had to choose which products to begin with.
+
+\section{Belgium and France}\label{sec:nin:industry-spreads:belgium-france}
+
+Belgium came first. It had coal along the rivers Meuse and Sambre, old skills in wool, iron and linen, and dense towns. Around 1840 its mines raised about 4~million tonnes of coal a year, more than those of France and nearly as much as those of all the German states. % ledger: nin:coal-output
+From 1834 the new kingdom built main railways itself, and they carried the goods of its neighbours too.
+
+France changed more slowly, and in another way. Its coal was scattered and often dear. It possessed land, skilled hands and a market for fine goods. Alsace printed and spun cotton, Lyon wove silk, Paris made furniture, instruments and fashions. Many workers kept a plot of land, and many firms stayed small. Older books called this a delay. Income
+per person, however, grew somewhat faster in France than in Britain between 1820 and 1913, from a lower start. % ledger: nin:gdp-followers
+
+\begin{omchart}{Income per person in six countries, 1820--1913, in dollars of 2011 and corrected for differences in prices. Early points are estimates, few for Japan and Belgium.}{Maddison Project Database (2023)}
+\begin{tikzpicture}
+\begin{axis}[omrecord, omtime, xmin=1818, xmax=1915, ymin=0, ymax=11000, width=0.9\linewidth, height=0.46\linewidth, ylabel={dollars of 2011},
+  xtick={1820,1840,1860,1880,1900}, xticklabel style={/pgf/number format/1000 sep={}}, legend style={at={(0.02,0.98)}, anchor=north west}, legend columns=2]
+\addplot[omDef, thick] table[x=year, y=gdppc] {figdata/nineteenth/08-industry-spreads/out/gdp_gbr.csv};
+\addplot[omThm, thick] table[x=year, y=gdppc] {figdata/nineteenth/08-industry-spreads/out/gdp_usa.csv};
+\addplot[omProp, thick, dotted] table[x=year, y=gdppc] {figdata/nineteenth/08-industry-spreads/out/gdp_bel.csv};
+\addplot[omMeth, thick, dashed] table[x=year, y=gdppc] {figdata/nineteenth/08-industry-spreads/out/gdp_deu.csv};
+\addplot[omEvidence, thick, dash dot] table[x=year, y=gdppc] {figdata/nineteenth/08-industry-spreads/out/gdp_fra.csv};
+\addplot[omExo, only marks, mark=*, mark size=1.1pt] table[x=year, y=gdppc] {figdata/nineteenth/08-industry-spreads/out/gdp_jpn.csv};
+\legend{United Kingdom, United States, Belgium, Germany, France, Japan}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+\section{The German lands}\label{sec:nin:industry-spreads:germany}
+
+After 1815 there were 39~German states, and a cart from Hamburg to Bavaria paid at one border after another. Prussia, whose own lands lay in two blocks, gave itself a single and moderate tariff in 1818. Its small neighbours, surrounded, joined; the southern states formed a union of their own; in 1833 the two agreed. % ledger: nin:zollverein
+
+\begin{definition}[Zollverein]\label{def:nin:industry-spreads:zollverein}
+The \emph{Zollverein}\index{Zollverein} was the customs union of German states that began on 1~January 1834 under Prussian leadership. Goods moved freely inside it, one tariff applied at its outer border, and the income was shared according to population.
+\end{definition}
+
+Governments joined for the revenue as much as for trade, since one long border cost less to guard than many short ones. Hanover came in only in 1854, Austria never. Did the union create German industry? It widened the market, and railways then made the wider market usable. But growth before 1850 was modest. Coal output rose
+fifteenfold between the early 1840s and the early 1880s, when the deep mines of the Ruhr were opened with steam pumps and private capital. % ledger: nin:coal-output
+
+\begin{omchart}{Coal and lignite raised in a year, averages of five years, in millions of tonnes. Each step of the scale is ten times the one below. Lignite, a soft brown coal with less heat in it, raises the German figures.}{Modern History Sourcebook, Fordham University}
+\begin{tikzpicture}
+\begin{axis}[omrecord, omtimesten, ymode=log, xmin=1818, xmax=1906, ymin=0.8, ymax=400, width=0.84\linewidth, height=0.38\linewidth, ylabel={million tonnes (log scale)},
+  xtick={1822,1842,1862,1882,1902}, xticklabels={1820--24,1840--44,1860--64,1880--84,1900--04}, legend pos=south east]
+\addplot[omDef, thick, mark=square*] table[x=year, y=mt] {figdata/nineteenth/08-industry-spreads/out/coal_uk.csv};
+\addplot[omMeth, thick, dashed, mark=triangle*] table[x=year, y=mt] {figdata/nineteenth/08-industry-spreads/out/coal_de.csv};
+\addplot[omEvidence, thick, dash dot, mark=o] table[x=year, y=mt] {figdata/nineteenth/08-industry-spreads/out/coal_fr.csv};
+\addplot[omProp, thick, dotted, mark=diamond*] table[x=year, y=mt] {figdata/nineteenth/08-industry-spreads/out/coal_be.csv};
+\legend{United Kingdom, Germany, France, Belgium}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+Two institutions stood out. The first was the school. About 1850 some 20~per cent of adults in Prussia could not read, against 30 to 33 in England and 75 to 80 in Italy. % ledger: nin:illiteracy
+A study of 334 Prussian counties finds that places with more schooling in 1816 later had more industry, except in textiles. % ledger: nin:prussia-schools
+Above the village school stood technical high schools for engineers. The one in Berlin, finished in 1884, cost about \gbp{450000}, and it could give the degree of doctor. % ledger: nin:charlottenburg
+The second was the bank.
+
+\begin{definition}[Universal bank]\label{def:nin:industry-spreads:universal-bank}
+A \emph{universal bank}\index{bank!universal} takes deposits and lends for short terms, as other banks do, and also founds companies, sells their shares and keeps some of them for itself.
+\end{definition}
+
+The brothers Pereire opened such a bank in Paris, the Crédit Mobilier, in November 1852. The Bank of Darmstadt followed in 1853. Its first report promised to receive the funds of manufacturers who had money to spare and ``supply them to other manufacturers who may require them''. % ledger: nin:darmstadt
+The French bank failed in 1867. In Germany the form lasted. Bankers sat on the supervisory boards of mines and steel works, knew their accounts, and could carry them through a bad year; they could also push them to agree on prices. British firms relied more on their own profits, on trade credit and on the stock exchange. Whether banks led German industry or
+followed it is still argued.
+
+\section{The United States}\label{sec:nin:industry-spreads:united-states}
+
+Slater's yarn mills employed families. The men who built Lowell, on the falls of the Merrimack, wanted another system: every step from raw cotton to cloth under one roof, and a workforce of farmers' daughters who would stay some years. They lived in company boarding houses with a curfew, paid \$1.25 to \$1.50 a week for board, and worked twelve to fourteen hours a
+day; many saved money, and twice in the 1830s they struck against cuts in pay. In 1853 eight cotton companies there employed about \num{7000}~women and \num{2000}~men. % ledger: nin:lowell
+
+The more original American contribution came from the government's armouries. Soldiers wanted guns that could be mended in the field with spare parts.
+
+\begin{definition}[Interchangeable parts]\label{def:nin:industry-spreads:interchangeable}
+\emph{Interchangeable parts}\index{interchangeable parts} are pieces made so exactly alike that any one fits any product of the same model, without filing by hand.
+\end{definition}
+
+\begin{omfigure}
+\begin{tikzpicture}[x=1cm, y=1cm, font=\small]
+  \draw[thick] (-0.6,0) -- (0.3,0) (4.2,0) -- (5.6,0) (9.5,0) -- (10.3,0);
+  \draw[thick, fill=black!30] plot[smooth cycle, tension=0.6] coordinates {(0.3,0.25) (1.4,0.35) (2.6,0.62) (4.2,0.8) (4.2,-0.8) (2.6,-0.62) (1.4,-0.35) (0.3,-0.25)};
+  \node[text=black] at (2.7,0) {iron model};
+  \draw[densely dashed, omMeth] (5.6,0.95) rectangle (9.5,-0.95);
+  \draw[thick, fill=omMeth!25] plot[smooth cycle, tension=0.6] coordinates {(5.6,0.25) (6.7,0.35) (7.9,0.62) (9.5,0.8) (9.5,-0.8) (7.9,-0.62) (6.7,-0.35) (5.6,-0.25)};
+  \node at (8.0,0) {wooden stock};
+  \draw[thick, fill=omDef!30] (1.4,0.85) circle[radius=0.45];
+  \draw[thick, fill=omThm!40] (6.7,0.85) circle[radius=0.45];
+  \foreach \a in {0,45,...,315} {\draw[thick, omThm!80!black] (6.7,0.85) ++(\a:0.45) -- ++(\a+40:0.16);}
+  \draw[line width=2.2pt] (1.4,0.85) -- (1.4,2.0) -- (6.7,2.0) -- (6.7,0.85);
+  \draw[<->, thick, omDef] (3.95,2.3) -- (4.65,2.3);
+  \node[above] at (4.2,2.35) {the carriage moves slowly along};
+  \node[left, align=right] at (0.85,1.35) {smooth wheel\\feels the model};
+  \node[right, align=left] at (7.3,1.55) {toothed wheel\\cuts the wood};
+  \draw[->, thick] (-0.45,-0.3) arc[start angle=-80, end angle=80, x radius=0.13, y radius=0.3];
+  \node[below] at (0.1,-0.75) {both turn together};
+\end{tikzpicture}
+\par\smallskip{\small Thomas Blanchard's lathe for gun stocks (diagram). Model and wood turn on the same axis; the two wheels are fixed to one frame, so the cutter repeats every movement of the wheel that follows the model.}
+\end{omfigure}
+
+The British engineer Joseph Whitworth visited the armoury at Springfield in 1853. Sixteen machines, each for one operation, shaped a gun stock; it took 22~minutes of a man's time. ``The complete musket is made (by putting together the separate parts) in 3~minutes'', and any part would fit any musket. % ledger: nin:springfield
+Gun makers and their mechanics took the method to sewing machines, locks, clocks and later bicycles. Why there? Whitworth's answer was the ``condition of the labour market'': workers were few and dear, so employers bought machines and workers welcomed them. % ledger: nin:whitworth-words
+American income per person passed the British level between 1880 and 1900. The great growth after 1865 is told in \cref{ch:nin:united-states-becomes-largest}.
+
+\section{Japan}\label{sec:nin:industry-spreads:japan}
+
+Japan opened its ports in 1859 under treaties that kept its import duties low. It had something the world wanted, silk, but the quality varied from one village to the next. The new Meiji government (\cref{ch:nin:meiji-transformation-japan}) hired Paul Brunat, a French silk inspector at Yokohama, and built a model mill at Tomioka in sixteen months. % ledger: nin:tomioka
+
+\omphoto{images/book6/nin-industry-spreads-tomioka.jpg}{0.6\linewidth}{A main building of the Tomioka silk mill, finished in 1872, in a modern photograph. The grey posts are the timber frame; brick fills the spaces between them. Local tile makers learned to fire the bricks, and set them in plaster used for Japanese houses.}{Photograph: C1815, Wikimedia Commons, CC0}
+
+At first no women came: people said that the French drank blood, having seen them with red wine. The manager sent his own daughter Yū, aged fourteen, as the first worker, and later more than four hundred women from many provinces learned there. Night work was not allowed, and Sundays were free. % ledger: nin:tomioka
+They were trained to teach, and they carried the method home, where smaller mills built copies in wood with local iron. The model mill itself rarely made money. In 1893 the state sold it.
+
+\omrecon{images/book6/ai/nin-industry-spreads-reeling.jpg}{0.72\linewidth}{young women at Tomioka in the 1870s draw silk from cocoons that float in basins of hot water. Several threads, each finer than a hair, are joined into one and wound on reels behind them.}
+
+In cotton the state's first attempts failed. It helped to found some twenty small mills with \num{2000}~spindles each, placed near the cotton fields and driven by water that did not always flow. Private merchants of Osaka, advised by the banker Shibusawa Eiichi, looked at the matter as a business. They sent Yamanobe Takeo, a student in London, to work eight months in a mill in
+Blackburn. Their mill of 1883 had \num{10000}~spindles and steam, bought cheaper cotton abroad, and ran day and night with two shifts. It gave its shareholders 18 to 20~per cent a year. In 1886 the government ended its support for the small mills. Others copied Osaka, and in 1897 Japan sold more cotton yarn abroad than it bought. % ledger: nin:osaka
+
+Here was the pattern of the late follower: a state that opened schools, sent students and paid for models, and private firms that found out what could be sold.
+
+\section{What did the followers share?}\label{sec:nin:industry-spreads:common}
+
+By 1913 the order of the world's workshops had changed. The British share fell by more than half, and yet British output went on growing; others grew faster.
+
+\begin{omchart}{Share of six countries in the world's manufacturing output, 1870 and 1913, in per cent.}{Modern History Sourcebook, Fordham University}
+\begin{tikzpicture}
+\begin{axis}[omrecord, ybar=3pt, bar width=15pt, ymin=0, ymax=42, xmin=-0.6, xmax=5.6, width=0.95\linewidth, height=0.36\linewidth, ylabel={per cent},
+  xtick={0,1,2,3,4,5}, xticklabels={United Kingdom, United States, Germany, India, France, Russia}, xticklabel style={font=\scriptsize}, legend pos=north east,
+  nodes near coords, every node near coord/.append style={font=\tiny, /pgf/number format/.cd, fixed, fixed zerofill, precision=1}]
+\addplot[fill=omDef!35, draw=omDef] table[x=pos, y=y1870] {figdata/nineteenth/08-industry-spreads/out/shares.csv};
+\addplot[fill=omThm!65, draw=omThm] table[x=pos, y=y1913] {figdata/nineteenth/08-industry-spreads/out/shares.csv};
+\legend{1870, 1913}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: nin:world-shares
+
+Other places tried and did not go far. Muhammad Ali of Egypt set up spinning mills and state monopolies in the 1820s; the factories closed when his army and his treasury shrank (\cref{ch:nin:iran-egypt-arab-lands}). % ledger: nin:egypt-factories
+Catalonia spun cotton for a Spanish market that stayed poor. India had steam cotton mills from the 1850s, owned by Indians, while its hand spinners lost their trade (\cref{ch:nin:indias-economy-british-rule}). Northern Italy grew after 1890 with electric power from the Alps; the south did not.
+
+Most of the followers that caught up had railways, a large market without inner tolls and, by the end of the century, schooling for most children. Belgium, the first of them, had only a small market of its own. They did not share one kind of state, one kind of bank, or cheap coal. Did they share protection against British goods? Here historians disagree.
+
+\begin{definition}[Infant industry]\label{def:nin:industry-spreads:infant}
+An \emph{infant industry}\index{infant industry} is a young branch of production that cannot yet compete with established foreign firms, but might do so after a time of learning. The argument for protecting it says that a duty or a payment today can be worth its cost later.
+\end{definition}
+
+\begin{debate}[Did tariffs speed up the followers' industry?]
+\textbf{Yes, often.} The United States and, after 1879, Germany grew fast behind duties. Ha-Joon Chang holds that nearly all rich countries, Britain included, protected their industries first and praised free trade afterwards. Réka Juhász uses an accident of war: when Napoleon closed the Continent to British goods, some French regions were better shielded from smugglers than others. They
+built more mechanical spinning, and kept it for decades. Their industry produced more per head until after the middle of the century, but not later. Sibylle Lehmann and Kevin O'Rourke find that duties on industrial goods went with faster growth in richer countries between 1875 and 1913, while duties on food did not. Michael Clemens and Jeffrey Williamson find the same link ``powerful and positive'' in the rich countries before 1914, and weak or negative in the poor ones. % ledger: nin:tariff-studies
+
+\textbf{Mostly no.} Douglas Irwin answers that growing together is not the same as causing. Canada and Argentina had high duties for revenue and grew by exporting food. American growth came more from people and capital than from productivity, and productivity rose fastest in trades that no tariff touched. In the best American example, tinplate, the duty of 1890 brought the
+industry about ten years earlier than it would have come, at a cost above the gain. By Friedrich List's argument, a sum for one trade does not count what the others learned from it. % ledger: nin:tariff-studies
+
+\textbf{What is agreed:} the \omterm{def:nin:industry-spreads:zollverein}{Zollverein} and the American Union removed duties inside large areas, Japan had almost no tariff of its own before 1899, and protection never replaced coal, skill or schools. Duties also moved income from buyers to makers, whatever they did for growth. % ledger: nin:tariff-studies
+\end{debate}
+
+\section{How do we know?}\label{sec:nin:industry-spreads:sources}
+
+\begin{source}{The ladder}{Friedrich List, \work{National System of Political Economy}, 1841, in the translation of G.-A. Matile, Philadelphia, 1856}
+% rights: public domain (author died 1846, translation of 1856)
+``It is a vulgar rule of prudence for him who has reached the pinnacle of power to cast down the ladder by which he mounted, that others may not follow. In this lies the secret of Adam Smith's theory \dots\ A nation which by protective duties and maritime restrictions has built up a manufacturing industry and a merchant marine to such a point of strength and power as not to
+fear the competition of any other, can pursue no safer policy than to thrust aside the means of elevation, to preach to other nations the advantages of free trade \dots'' % ledger: nin:list-ladder
+\end{source}
+
+Friedrich List was no neutral observer. Expelled from the parliament of Württemberg and sentenced to prison, he had gone to America, where he read Alexander Hamilton and wrote for the protectionists of Pennsylvania. Back in Germany he worked for railways and for the customs union, and he wrote this book, at a time when Prussia preferred low duties, to change its policy. % ledger: nin:list-life
+The passage makes two claims that need separate tests. The first is a fact about the past: Britain grew behind duties and navigation laws. Statute books confirm that it had them; they do not show that it grew because of them. The second is about motives: Smith and the ministers wished to keep others down. For this List quotes, in another chapter, two members of Parliament. Henry Brougham said in 1815 that England could afford to sell at a loss ``for the purpose of destroying foreign manufactures in their cradle''. Joseph Hume used the same image ten years later. The bans on emigrating workers and on machines point the same way. Against List stands the year 1843, when British ministers freed
+the export of the machines themselves, against the wishes of some manufacturers. Two speeches show what two members thought, not what Smith or every minister wanted. % ledger: nin:list-brougham, nin:machine-export
+List himself wanted protection only for a time, and only for large countries with a temperate climate.
+
+\begin{beforeafter}
+\textbf{Before:} industry by machine had begun in a few counties of one island. \textbf{After:} new branches grew out of laboratories and were led by Germany and the United States from the start (\cref{ch:nin:electricity-steel-chemicals-oil}); the followers became rivals for markets, and some of their factories became arms works (\cref{ch:nin:weapons-navies-arms-industry}).
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:nin:industry-spreads:persons}
+Say in one sentence each what these people did for the spread of industry: Samuel Slater, John Cockerill, Friedrich List, Thomas Blanchard, Paul Brunat, Yamanobe Takeo.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:nin:industry-spreads:map}
+Look at the map of 1842. (a) Why did Prussia have a special reason to want a customs union? (b) Which German port was outside it, and what would its merchants fear if it joined? (c) Name three coalfields and the state that each lay in.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:nin:industry-spreads:terms}
+Give an example from the chapter for each term: \omterm{def:nin:industry-spreads:transfer}{technology transfer}; \omterm{def:nin:industry-spreads:universal-bank}{universal bank}; \omterm{def:nin:industry-spreads:interchangeable}{interchangeable parts}; \omterm{def:nin:industry-spreads:infant}{infant industry}. Say why your example fits.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:nin:industry-spreads:spindles}
+Cotton spindles, in thousands, were in 1834, 1877 and 1913: United Kingdom \num{10000}, \num{39500}, \num{55700}; Germany 626, \num{4700}, \num{11186}; Russia 700, \num{2500}, \num{9212}. (a) By what factor did each grow between 1834 and 1877, and between 1877 and 1913? (b) In which period did the United Kingdom add more spindles, in number? (c) ``Britain lost
+its cotton industry before 1913.'' Correct this sentence with the figures. % ledger: nin:spindles
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:nin:industry-spreads:tables}
+On one page of a well-known collection of sources a first table gives Germany 15.7~per cent of the world's manufacturing in 1913. A second table on the same page gives 17.7. (a) Name two honest reasons why such figures can differ. (b) How would you find out which is a copying error, if one is? (c) Does the choice change the order of the three largest countries (United States 35.8, United
+Kingdom 14.0)? % ledger: nin:world-shares
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:nin:industry-spreads:japan}
+Compare the twenty state-aided cotton mills with the Osaka mill of 1883 for size, place, power, cotton and hours. Which differences come from knowledge, and which from the aim of the founders? Who gained by the success of Osaka, and who paid for it?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:nin:industry-spreads:infant-sum}
+A duty makes buyers pay \gbp{100000} more each year for tinplate during ten years. After that the home industry sells it \gbp{60000} a year cheaper than imports would be. (a) After how many years from the start has the country recovered the sum paid, without interest? (b) Suppose that the industry would have come ten years later even without the duty, with the same saving
+from then on. How long does the gain last, and is it larger than the cost? (c) What does Irwin's result on American tinplate add to List's argument?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:nin:industry-spreads:france}
+``France failed to industrialise like Britain.'' Use the chart of income, the coal figures and the section on France to discuss this sentence. State first what ``failed'' would have to mean.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[How should a country catch up?]\label{pb:nin:industry-spreads:documents}
+\textbf{Document 1.} Alexander Hamilton, Secretary of the Treasury, \work{Report on Manufactures}, 1791: ``The superiority antecedently enjoyed by nations who have preoccupied and perfected a branch of industry constitutes a more formidable obstacle \dots\ To maintain between the recent establishments of one country and the long-matured establishments of another country a competition upon equal
+terms, both as to quality and price, is in most cases impracticable.'' And later: ``The continuance of bounties on manufactures long established must almost always be of questionable policy \dots\ But, in new undertakings, they are as justifiable as they are oftentimes necessary.'' (A bounty is a payment by the state to a producer.) % ledger: nin:hamilton-words
+
+\textbf{Document 2.} Richard Cobden, manufacturer and member of Parliament, speech at Manchester, 15~January 1846: ``I believe that if you abolish the Corn-law honestly, and adopt Free Trade in its simplicity, there will not be a tariff in Europe that will not be changed in less than five years to follow your example.'' % ledger: nin:cobden-words
+
+\textbf{Document 3.} Joseph Whitworth, report on American industry, 1854: ``The workmen hail with satisfaction all mechanical improvements, the importance and value of which, as releasing them from the drudgery of unskilled labour, they are enabled by education to understand and appreciate. With the comparatively superabundant supply of hands in this country, and therefore a proportionate difficulty in
+obtaining remunerative employment, the working classes have less sympathy with the progress of invention.'' % ledger: nin:whitworth-words
+
+\textbf{Document 4.} William Gladstone, House of Commons, 10~August 1843, on an Italian buyer of machines: ``he informed him that he had sent his orders for machinery to Belgium, instead of to this country, in consequence of our prohibitory law.'' Belgium had exported machines for \gbp{146000} a year on average in the last five years. % ledger: nin:machine-export
+
+\textbf{Document 5.} Adults who could not read about 1850 (per cent), and coal raised in 1860--1864 (million tonnes a year). % ledger: nin:illiteracy, nin:coal-output
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+ & could not read & coal\\
+\midrule
+Prussia (coal: all Germany) & 20 & 20.8\\
+England (coal: United Kingdom) & 30--33 & 86.3\\
+France & 40--45 & 10.0\\
+Belgium & 45--50 & 10.2\\
+Russia & 90--95 & ---\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{enumerate}
+\item Put Document~1 in one sentence of modern English. Which kinds of industry does Hamilton want to help, and which not?
+\item What limit does Hamilton himself set? Why is it hard to respect in practice?
+\item Who pays a bounty, and who pays a duty? Why might a finance minister in 1791 prefer one of the two?
+\item What does Cobden predict in Document~2? Use \cref{ch:nin:free-trade-gold-finance} to say what happened by 1879.
+\item Cobden was a cotton manufacturer from Manchester. How does this matter for reading him, and how does it not settle the question?
+\item Would List have been surprised by Document~2? Quote the words of his that answer it.
+\end{enumerate}
+Now use Documents~3 to 5.
+\begin{enumerate}[resume]
+\item Give the two reasons by which Whitworth explains the welcome for machines in America.
+\item Whitworth visited workshops for some weeks as an official guest. Whom had he probably not asked? Which fact about Lowell in the chapter does not quite fit his picture?
+\item What is Gladstone's argument in Document~4? For which side of the debate on trade does it speak?
+\item From the table, is there a clear link between reading and coal? Name one country that does not fit.
+\item Why is ``coal: all Germany'' beside ``Prussia'' a weakness of this table? Name another one.
+\item Which document would best support a government that wishes to spend on schools rather than on duties? Explain.
+\item Which documents speak about what causes growth, and which only show that two things existed together?
+\item Plan an essay in three parts: ``Could a follower copy Britain?'' For each part give a title, two facts and one doubt.
+\end{enumerate}
+\end{problem}

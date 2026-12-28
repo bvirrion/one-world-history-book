@@ -1,0 +1,364 @@
+% Book 9B, chapter 11. Ledger: sources/ledger/book9B.md
+\chapter{Scientific dating}\label{ch:crf:scientific-dating}
+
+In 2021 a laboratory in Groningen gave the year in which somebody in Newfoundland cut down three trees with a metal blade: 1021. Not ``about 1000'', not ``between 990 and 1050''. The same site had already yielded more than 150 radiocarbon dates, 55 of them of the Norse, and these were spread over the whole Viking Age and beyond. The older laboratories had measured what they were given: charcoal and old wood, one lump at a time, with errors that were usual in the 1960s and 1970s. % ledger: crf:lam-old, crf:lam-1021
+
+The machines have become better since. But most of the gain came from a better question. A date from a laboratory always has the form: \emph{this} material stopped doing \emph{that}, some time between \emph{these} years, with \emph{this} chance of being wrong. In this chapter you will calibrate dates by hand, count tree rings, correct the age of people who ate fish, and see what a historian may add to a measurement.
+
+\begin{recall}
+Living things take up carbon-14; after death half of it decays every \num{5730}~years. The amount in the air has changed over time, so a radiocarbon age has to be turned into calendar years with a curve made from samples of known age: this is calibration (Book~3). A twig or a seed is a better sample than the heart of a log (Book~4). A date \emph{after which} is a \emph{\omterm{def:crf:criticising-document:terminus}{terminus post quem}} (\cref{ch:crf:criticising-document}); a context is a single layer, cut or filling (\cref{ch:crf:archaeology-historians}).
+\end{recall} % ledger: anc:half-life
+
+\begin{chronology}{Dates about dates}
+  \event{1960}{Willard Libby explains radiocarbon dating in his Nobel lecture.}
+  \event{1984}{First dates from the Egyptian pyramids: 374~years older than the king lists allow.}
+  \event{1995}{Bones at Repton in England fall into two groups of different age.}
+  \event{2010}{211~plants from Egyptian graves and the lengths of reigns are combined in one model.}
+  \event{2018}{Tree rings measured year by year shift the date of the Thera eruption. The bones of Repton turn out to be of one age.}
+  \event{2020}{The curve now in use, IntCal20, is published.}
+  \event{2021}{Three trees at L'Anse aux Meadows are dated to one year.}
+\end{chronology} % ledger: crf:libby-counts, anc:djoser-c14, crf:repton-1995, crf:thera-c14, crf:lam-1021
+
+\section{What starts the clock?}\label{sec:crf:scientific-dating:clock}
+
+Every method times one event, and that is seldom the event the historian asks about. A beam is dated, but the question was the house. A parchment is dated, but the question was the text.
+
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.17\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.21\linewidth}>{\raggedright\arraybackslash}p{0.27\linewidth}@{}}
+\toprule
+\textbf{Method} & \textbf{It times} & \textbf{Example} & \textbf{The gap to be closed} \\
+\midrule
+radiocarbon & the moment when tissue stopped growing & parchment of a Quran, 1456 ± 21~BP & from the death of the animal to the writing \\
+tree rings & the growth of one ring & ship of Oseberg: grave of 834 & from felling to use; rings lost in trimming \\
+uranium and thorium & the growth of a coral & a coral file in Tonga, 2838 ± 8~years before 1950 & from the living reef to the tool \\
+luminescence & the last heat or sunlight & sand of Madjedbebe, Australia & from the sand to the stone tools beside it \\
+\bottomrule
+\end{tabular}
+\end{center} % ledger: med:birmingham-bp, med:oseberg, anc:sea-tonga, anc:madjedbebe
+
+At Madjedbebe the critics do not attack the clock. They answer that termites and creeping soil can move a stone tool downwards in sand, so that it comes to lie beside grains it never saw. The dispute is about the last column of the table. % ledger: anc:madjedbebe-reply
+
+\begin{definition}[Inbuilt age]\label{def:crf:scientific-dating:inbuilt}
+The \emph{inbuilt age}\index{inbuilt age} of a sample is the time between the event the laboratory measures and the event one wants to date. For charcoal from the heart of a big tree it can be centuries.
+\end{definition}
+
+An \omterm{def:crf:scientific-dating:inbuilt}{inbuilt age} makes things look too old, never too young. In 1984 charcoal from the mortar of the Egyptian pyramids came out on average 374~years older than the kings to whom they belong; in a second round the gap was one or two centuries. The team at first thought it unlikely that the builders had burnt old wood day after day. Later it changed its mind: wood was scarce, used again and again, and burnt last of all. In 2010 other researchers left the wood alone. They measured 211~samples of short-lived plants, and the great disagreement was gone. % ledger: anc:djoser-c14, crf:pyramid-mortar
+
+\section{From counts to years}\label{sec:crf:scientific-dating:years}
+
+\begin{source}{The first shock}{Willard Libby, Nobel lecture, 1960; the counts are taken from the same lecture.}
+% rights: short quotation from a work in copyright
+``The first shock Dr.\ Arnold and I had was when our advisors informed us that history extended back only to \num{5000}~years. We had thought initially that we would be able to get samples all along the curve back to \num{30000}~years, put the points in, and then our work would be finished.''
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Age of the carbon in years & 0 & \num{5600} & \num{11200} & \num{56000} \\
+Counts a minute & 75 & 37.5 & 18.7 & 0.07 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{source} % ledger: crf:libby-counts
+
+Read the table first. Each \num{5600}~years halve the count. Ten halvings lead to \num{56000}~years, and to one count in a quarter of an hour, while the counter itself, however well shielded, still ticked 1 to 6~times a minute from other causes. So here is the limit of the method, visible as a number. (Libby's half-life was a little short. Laboratories still use an old value, \num{5568}, by agreement, so that all printed ages are comparable; the curve puts it right.) % ledger: crf:libby-counts, anc:radiocarbon
+
+Then read the quotation. A chemist needs samples of \emph{known} age to test a clock, and the known ages came from historians. Beyond the first dynasty of Egypt there were none. Libby also assumed that the rays from space which make carbon-14 had always been equally strong. Today we know that they were not. The tree rings that show it have become the curve. % ledger: crf:libby-counts, anc:radiocarbon
+
+\begin{definition}[Radiocarbon age BP]\label{def:crf:scientific-dating:bp}
+A \emph{radiocarbon age BP}\index{BP (before present)} is what the laboratory reports: an age ``before present'', where ``present'' means 1950, worked out with the old half-life as if the air had never changed. It is a measurement and not yet a date.
+\end{definition}
+
+\begin{definition}[Standard error]\label{def:crf:scientific-dating:error}
+The \emph{standard error}\index{standard error} is the number after ``±''. If the laboratory measured the same sample again and again, about 68~results in 100 would lie within one standard error of the true value and about 95 within two.
+\end{definition}
+
+Where does the ± come from? Mostly from counting. If you count $N$ ticks, chance alone makes the result wobble by about $\sqrt N$. A counter that ticks 37.5~times a minute for 100~minutes gives \num{3750}~counts, with a wobble of 61, or 1.6~per cent. One per cent of the count is worth about 80~years, so the error is 130~years. To halve it, one has to count four times as long.
+
+\begin{method}[Calibrating by hand]\label{met:crf:scientific-dating:calibrate}
+\begin{enumerate}[nosep]
+  \item Write the age with \emph{two} \omterm{def:crf:scientific-dating:error}{standard errors}: from $a-2s$ to $a+2s$.
+  \item Take a table of the curve: for each calendar year, the radiocarbon age that a tree ring of that year has today.
+  \item Mark every year whose age lies in your band. They need not be neighbours.
+  \item Report them all, rounded to five or ten years. This is the range in which the true date lies with about 95~per cent probability.
+\end{enumerate}
+\end{method}
+
+\begin{example}[The Birmingham parchment]\label{ex:crf:scientific-dating:birmingham}
+Two leaves of a Quran in Birmingham have the radiocarbon age 1456 ± 21~BP. The band is $1456\pm 42$, from 1414 to 1498. The curve says:
+\begin{center}\small
+\begin{tabular}{@{}l*{13}{r}@{}}
+\toprule
+AD & 560 & 570 & 580 & 590 & 600 & 610 & 620 & 630 & 640 & 650 & 660 & 670 & 680 \\
+BP & 1528 & 1509 & 1496 & 1490 & 1470 & 1436 & 1439 & 1453 & 1436 & 1396 & 1353 & 1318 & 1295 \\
+\bottomrule
+\end{tabular}
+\end{center}
+The first year inside is 580, the last 640. So: about 580 to 645. The computer, which also reckons with the error of the curve, gives 578 to 646. You have lost nothing essential. And what is dated is the death of the animal whose skin was used. % ledger: med:birmingham-bp, crf:curve-values
+\end{example}
+
+\omphoto{images/book4/med-arabia-beginnings-islam-birmingham.jpg}{0.38\linewidth}{A leaf of the Birmingham Quran. The laboratory measured a sliver of the skin and not the ink.}{Wikimedia Commons, public domain}
+
+\section{Flat stretches and sudden steps}\label{sec:crf:scientific-dating:plateau}
+
+\begin{definition}[Plateau]\label{def:crf:scientific-dating:plateau}
+A \emph{plateau}\index{plateau (radiocarbon)} is a stretch of the calibration curve in which the radiocarbon age hardly changes for decades or centuries. Things that died at its beginning and at its end have the same age in the laboratory.
+\end{definition}
+
+One such stretch lies in the sixteenth century BC, another between about 750 and 400~BC. There an ordinary measurement, with an error of 30~years, cannot tell the time of Homer from that of Socrates, and even a much better one leaves a century or more open. What helps is a different kind of information. % ledger: anc:iron-curve, crf:curve-values
+
+\begin{omchart}{The curve between 1700 and 1500~BC, and the samples under the ash of Thera. Top: the blue band is the curve with twice its error, the grey one a radiocarbon age of 3310 ± 35~BP. Bottom: the probability of each year. Where the curve runs flat inside the grey band, one year is as good as the next.}{IntCal20 (Reimer and others, 2020); age from Pearson and others, 2018}
+\begin{tikzpicture}
+\begin{axis}[omrecord, name=top, width=0.84\linewidth, height=0.36\linewidth, xmin=1480, xmax=1720, x dir=reverse, ymin=3160, ymax=3460,
+  xtick={1700,1650,1600,1550,1500}, xticklabels={}, ylabel={radiocarbon age, BP}, yticklabel style={/pgf/number format/1000 sep={}}]
+  \fill[black!60, opacity=0.22] (axis cs:1480,3275) rectangle (axis cs:1720,3345);
+  \addplot[draw=none, forget plot, name path=lo] table[x=bc, y=lo, col sep=comma] {figdata/craft/11-scientific-dating/out/plateau.csv};
+  \addplot[draw=none, forget plot, name path=hi] table[x=bc, y=hi, col sep=comma] {figdata/craft/11-scientific-dating/out/plateau.csv};
+  \addplot[omDef!25] fill between[of=lo and hi];
+  \addplot[omDef, thick] table[x=bc, y=age, col sep=comma] {figdata/craft/11-scientific-dating/out/plateau.csv};
+\end{axis}
+\begin{axis}[omrecord, at={(top.below south west)}, anchor=north west, yshift=-2mm, width=0.84\linewidth, height=0.23\linewidth, xmin=1480, xmax=1720, x dir=reverse, ymin=0, ymax=1.3,
+  xtick={1700,1650,1600,1550,1500}, xticklabel style={/pgf/number format/1000 sep={}}, xlabel={year BC}, ylabel={per cent}]
+  \addplot[omThm, fill=omThm!30] table[x=bc, y=percent, col sep=comma] {figdata/craft/11-scientific-dating/out/thera.csv} \closedcycle;
+\end{axis}
+\end{tikzpicture}
+\end{omchart} % ledger: crf:thera-c14, crf:curve-values
+
+The volcano of Thera (Santorini) buried a town of the Bronze Age. The youngest living things under its ash gather around 3310 ± 35~BP. Go along the grey band: the curve comes in at about 1620~BC and goes out at about 1530. In between it wanders up and down by less than the error of the measurement. With the errors doubled, the result is wider still: nine chances in ten for the years 1640 to 1500~BC. A single date can do no more. % ledger: crf:thera-c14, crf:curve-values
+
+\begin{debate}[When did Thera erupt?]
+The question matters because the ash lies over sites all round the Aegean. Whoever dates it dates the links between Crete and Egypt.
+
+\textbf{After about 1550~BC: from objects.} Malcolm Wiener (2010) and Manfred Bietak (2013) trust the chain of finds. Pottery made on Crete soon after the eruption can be linked with the reign of Thutmose~III of Egypt, which began in 1504 or 1479. So the eruption falls into the New Kingdom, by the conventional view between 1530 and 1500. Where radiocarbon contradicts the chain, the fault has often been sought in the samples, for instance in volcanic gas poor in carbon-14.
+
+\textbf{Before the New Kingdom: from a model.} Sturt Manning (2022) combined many dates with the order of the layers on Thera and other islands. His result is 1609 to 1560~BC, and most probably 1606 to 1589. Volcanic gas he rules out, because samples from far away give the same ages.
+
+\textbf{The sixteenth century, not closer: from the curve.} Charlotte Pearson and others (2018) measured tree rings one by one instead of in blocks of ten or twenty. The curve moved, and the olive branch found in the ash moved with it: to 1610--1567~BC if its rings are taken as years, to 1614--1538 if nothing is assumed about their number. A date after about 1510 they call very unlikely, one in the late seventeenth century not excluded.
+
+\textbf{Where they part.} Nobody here says that the laboratories made an error in counting. They disagree about whether the samples are sound, how flat the curve is, how much the layers may be allowed to say, and how firmly a pot is tied to a king.
+\end{debate} % ledger: crf:thera-low, crf:thera-manning, crf:thera-c14
+
+A \omterm{def:crf:scientific-dating:plateau}{plateau} is a misfortune. A sudden step is a gift. In 775 and again in 993 a burst of radiation from space made much new carbon-14 within a year, and trees all over the earth took it up. In 993 the radiocarbon age of the air fell by about 70~years at one blow. % ledger: crf:lam-1021
+
+\begin{definition}[Waney edge, wiggle-matching]\label{def:crf:scientific-dating:wiggle}
+The \emph{waney edge}\index{waney edge} is the outermost ring of a tree, just under the bark, grown in the year when it was felled. \emph{Wiggle-matching}\index{wiggle-matching} fits the ages of several rings, whose distance in years is known by counting, to the ups and downs of the curve.
+\end{definition}
+
+\begin{example}[Three trees at L'Anse aux Meadows]\label{ex:crf:scientific-dating:lanse}
+The outermost ring alone would tell little. Take an age of 1030 ± 25~BP: it fits every year from 977 to 1039. So the team measured 83~single rings of four pieces of wood. Matching each series to the curve put the outer edge of three of them between 1019 and 1024. That is as far as the wiggles lead.
+
+Now the step. Number the outermost ring~0 and count inwards: $-1$, $-2$ and so on. The age drops between ring~$-29$ and ring~$-28$. The step of the curve lies between 992 and 993. So ring~$-28$ grew in 993, and ring~0 in $993+28=1021$. Three different trees gave the same year. Each series alone would also allow a neighbouring one, such as 1022; that all three meet in 1021, at the same step, is the argument. Their cuts are the clean cuts of a metal blade. In one the wood of spring had just begun, another fell in summer or autumn. % ledger: crf:lam-1021, crf:curve-values
+\end{example}
+
+\begin{omchart}{The step of 993. Each year's ring as the laboratory would measure it today. The band is the curve with twice its error. IntCal20 smooths the step a little; single rings show it more sharply.}{IntCal20 (Reimer and others, 2020)}
+\begin{tikzpicture}
+\begin{axis}[omrecord, width=0.84\linewidth, height=0.32\linewidth, xmin=970, xmax=1040, ymin=960, ymax=1150,
+  xticklabel style={/pgf/number format/1000 sep={}}, yticklabel style={/pgf/number format/1000 sep={}}, xlabel={year AD}, ylabel={radiocarbon age, BP}]
+  \addplot[draw=none, forget plot, name path=lo] table[x=ad, y=lo, col sep=comma] {figdata/craft/11-scientific-dating/out/spike.csv};
+  \addplot[draw=none, forget plot, name path=hi] table[x=ad, y=hi, col sep=comma] {figdata/craft/11-scientific-dating/out/spike.csv};
+  \addplot[omDef!25] fill between[of=lo and hi];
+  \addplot[omDef, thick] table[x=ad, y=age, col sep=comma] {figdata/craft/11-scientific-dating/out/spike.csv};
+  \draw[omThm, thick, densely dashed] (axis cs:993,960) -- (axis cs:993,1150) node[pos=0.12, right, font=\footnotesize] {993};
+  \draw[omMeth, thick, densely dashed] (axis cs:1021,960) -- (axis cs:1021,1150) node[pos=0.88, right, font=\footnotesize] {1021: felled};
+\end{axis}
+\end{tikzpicture}
+\end{omchart} % ledger: crf:lam-1021, crf:curve-values
+
+\section{Counting rings}\label{sec:crf:scientific-dating:rings}
+
+A tree puts on one ring a year, wide in a good summer and narrow in a dry or cold one. All trees of a region have the same bad years.
+
+\begin{definition}[Dendrochronology]\label{def:crf:scientific-dating:dendro}
+\emph{Dendrochronology}\index{dendrochronology} dates wood by its rings. In \emph{cross-dating}\index{cross-dating} the pattern of wide and narrow rings of a sample is slid along a master series of known years until it fits.
+\end{definition}
+
+\begin{omfigure}
+\begin{tikzpicture}[x=0.36cm, y=0.62cm, font=\footnotesize]
+  \draw[thick] (0.3,2) -- (35.7,2);
+  \foreach \y in {1,...,35} \draw (\y,2) -- (\y,2.15);
+  \foreach \y in {3,7,8,15,22,26,27,34} \draw[omDef, line width=1.6pt] (\y,2) -- (\y,3);
+  \foreach \y/\t in {5/1305,10/1310,15/1315,20/1320,25/1325,30/1330,35/1335} \node[anchor=north, font=\scriptsize] at (\y,1.95) {\t};
+  \node[anchor=west] at (0,3.4) {master series: very narrow rings, by year};
+  \draw[thick] (5.3,0) -- (33.7,0);
+  \foreach \y in {6,...,33} \draw (\y,0) -- (\y,0.15);
+  \foreach \y in {7,8,15,22,26,27} \draw[omThm, line width=1.6pt] (\y,0) -- (\y,1);
+  \foreach \y/\t in {6/1,10/5,15/10,20/15,25/20,30/25,33/28} \node[anchor=north, font=\scriptsize] at (\y,-0.05) {\t};
+  \node[anchor=west, align=left] at (5,-1.1) {beam: very narrow rings, by number from the centre; ring 28 has bark};
+\end{tikzpicture}
+\par\smallskip{\small \omterm{def:crf:scientific-dating:dendro}{Cross-dating} with an invented series. The beam's narrow rings 2, 3, 10, 17, 21 and 22 fit only one place on the master series: ring~3 is 1308, so ring~28 is 1333. The tree fell in the winter after that summer, or before growth began in the spring of 1334.}
+\end{omfigure}
+
+A beam with its bark gives a year. Without the \omterm{def:crf:scientific-dating:wiggle}{waney edge} it gives only a year \emph{after which}, because nobody can tell how many rings the carpenter cut away. And the date is that of the felling. Beams were used again, traded and repaired.
+
+What tree rings can do when there are thousands of them is shown by the dry country in the south-west of today's United States: \num{29311}~dated pieces from \num{1002}~sites between 500 and 1400. There one sees building stop and start again within decades, and whole districts fall silent at the end of the thirteenth century. The curve for radiocarbon itself rests on such series. The two methods are one family. % ledger: med:na-treering, anc:radiocarbon
+
+\section{Fish, coins and prior knowledge}\label{sec:crf:scientific-dating:prior}
+
+At Repton in England, grave~529 held a skeleton with five silver pennies, none of them older than 873. The bone was dated to 1281 ± 27~BP, that is 670 to 770. Nobody can be buried with coins struck a century after their death. % ledger: crf:repton-g529
+
+\begin{definition}[Reservoir effect]\label{def:crf:scientific-dating:reservoir}
+Sea water mixes slowly, and carbon in it is on average about 400~radiocarbon years older than that of the air. Whoever lives on food from the sea takes over a part of this age. This is the \emph{reservoir effect}\index{reservoir effect}; lakes and rivers can have one too.
+\end{definition}
+
+\begin{example}[How much fish?]\label{ex:crf:scientific-dating:fish}
+Bone also holds carbon-13, which does not decay. The sea is richer in it. On the scale of the laboratory, people who eat from the land alone have about $-21.0$, people who eat from the sea alone about $-12.5$. The span is 8.5. For grave~529 the share works out at 15.3~per cent, give or take~10.
+
+A rough correction: $400\times 0.153\approx 61$~years. So the bone is 61~years ``too old'', and its age becomes $1281-61=1220$. The uncertain diet is worth another 40~years, so the error rises from 27 to $\sqrt{27^2+40^2}\approx 48$. Calibrated, that gives about 670 to 895, with a small chance for the years up to 950. The authors, with a full curve for the sea, publish 690 to 939. The coins are now possible. % ledger: crf:repton-g529, crf:repton-marine, crf:curve-values
+\end{example}
+
+The correction has a price: the range became longer. An honest correction usually costs precision. One gets it back by using what one knows besides the measurement.
+
+\begin{definition}[Prior information]\label{def:crf:scientific-dating:prior}
+\emph{Prior information}\index{prior information} is what is known about a date before the measurement is looked at: the order of the layers, a coin, a written year. A \emph{Bayesian model}\index{Bayesian model} multiplies the probability from the measurement with the probability from this knowledge.
+\end{definition}
+
+The simplest case is a cut. Grave~387 at Repton was dug into the finished mound, and under the mound lay pennies of 872 to 874. The laboratory says 778 to 990. The spade says after 872. Both together: 872 to 990. With many samples in a known order the computer does the same for all pairs at once, and the ranges push one another into place. % ledger: crf:repton-g387
+
+\begin{example}[Two floors, one above the other]\label{ex:crf:scientific-dating:floors}
+A practice case. The lower floor belongs with a chance of 0.6 to the eighth century BC and of 0.4 to the seventh. The upper floor: 0.5 eighth, 0.5 seventh. Suppose that we also know they are of different centuries. Four pairs are possible:
+\begin{center}\small
+\begin{tabular}{@{}llrl@{}}
+\toprule
+Lower & Upper & Product & \\
+\midrule
+8th & 8th & $0.6\times 0.5=0.30$ & ruled out: same century \\
+8th & 7th & $0.6\times 0.5=0.30$ & possible \\
+7th & 8th & $0.4\times 0.5=0.20$ & ruled out: upside down \\
+7th & 7th & $0.4\times 0.5=0.20$ & ruled out: same century \\
+\bottomrule
+\end{tabular}
+\end{center}
+Only one pair is left, and it is certain: the lower floor is of the eighth century, the upper of the seventh. Two poor dates and one good observation have given two good dates. But look where the certainty comes from. If the floors were in truth of the same century, the model would still print this answer, and look just as sure.
+\end{example}
+
+So a modelled date is only as good as its assumptions, and it should be printed with them. A reader who finds ``1609--1560~BC (modelled)'' asks for the model, as one asks a witness how they know.
+
+\section{How do we know?}
+
+\textbf{One manuscript, many dates.} The Bakhshali manuscript, seventy leaves of birch bark from near Peshawar, is full of zeros. In 2017 three leaves were dated: one to 224--383, one to 680--868, one to 885--993. The library announced the oldest zero known. Historians of mathematics answered that the leaves hold \emph{one} work in \emph{one} kind of writing, so that the latest leaf dates them all. Who was right? % ledger: anc:im-bakhshali, anc:im-bak17, anc:im-bak-reply
+
+\begin{evidence}[The second round, published in 2024]
+\begin{center}\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+\textbf{Leaf} & \textbf{First round (2017)} & \textbf{Second round (2018)} \\
+\midrule
+15 & --- & 773--986 \\
+16 & 224--383 & 901--1032 \\
+17 & 680--868 & left out of the model as an outlier \\
+23 & --- & 890--1014 \\
+33 & 885--993 & 885--995 \\
+55 & --- & 774--991 \\
+\bottomrule
+\end{tabular}
+\end{center}
+Leaf~16 was measured again, from a new sample: the first result had been wrong. Leaf~33 came out the same twice. All together the model gives 799 to 1102. % ledger: anc:im-bak24-15, anc:im-bak24-16, anc:im-bak24-23, anc:im-bak24-33, anc:im-bak24-55, anc:im-bak24
+\end{evidence}
+
+Three things made the difference. \emph{A repeat}: no single measurement, however small its error, protects against a contaminated sample, for the ± covers the counting and not the dirt. \emph{\omterm{def:crf:scientific-dating:prior}{Prior information}}: one hand and one text. It came from people who read the leaves. \emph{The right event}: even the new dates are those of the bark, not of the writing, and still less of the idea of zero.
+
+\begin{method}[Reading a laboratory date]\label{met:crf:scientific-dating:read}
+\begin{enumerate}[nosep]
+  \item What was the sample, and which event stopped its clock? How large may the \omterm{def:crf:scientific-dating:inbuilt}{inbuilt age} be?
+  \item What ties that event to the one in the text?
+  \item Is the printed figure an age~BP or a calibrated range? With 68 or 95~per cent? Which curve?
+  \item Did the person or the animal eat fish?
+  \item One date or several? Does the outlier have an explanation, or was it only removed?
+  \item Is the date modelled? With which assumptions? What comes out without them?
+\end{enumerate}
+\end{method}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:crf:scientific-dating:clock}
+For each sample say which event the laboratory times, and what may lie between it and the event in brackets: (a)~charcoal from a hearth (the last meal cooked on it); (b)~burnt grain on the floor of a store (the fire); (c)~the outermost ring, with bark, of a roof beam (the building of the roof); (d)~the wool of a carpet (its weaving); (e)~a coral block in the wall of a tomb (the building of the tomb).
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:crf:scientific-dating:words}
+True or false? Give the reason. (a)~``2450 ± 30~BP'' means that the thing is of 500~BC, give or take 30~years. (b)~In a list of twenty calibrated ranges with 95~per cent, one is likely to miss the true date. (c)~If the error is halved, the calibrated range is always halved too. (d)~A date that agrees with the written sources is more trustworthy than one that does not.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:crf:scientific-dating:counts}
+Use Libby's counter: 75~counts a minute for living carbon, halved every \num{5568}~years. (a)~What is the age~BP of a sample with 37.5~counts, with 18.75, with 9.375? (b)~A sample gives 50~counts a minute. Between which two of the ages 0, \num{5568} and \num{11136} does it lie? Check with the formula $t=\num{8033}\,\ln(75/n)$. (c)~A second counter has a background of 5~counts a minute that is known only to within half a count. From which age on is this doubt as large as the signal itself?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:scientific-dating:calibrate}
+The curve between 820 and 400~BC:
+\begin{center}\small
+\begin{tabular}{@{}l*{11}{r}@{}}
+\toprule
+BC & 820 & 800 & 780 & 760 & 740 & 720 & 700 & 680 & 660 & 640 & 620 \\
+BP & 2690 & 2618 & 2572 & 2516 & 2473 & 2458 & 2461 & 2507 & 2445 & 2489 & 2494 \\
+\midrule
+BC & 600 & 580 & 560 & 540 & 520 & 500 & 480 & 460 & 440 & 420 & 400 \\
+BP & 2512 & 2491 & 2480 & 2442 & 2440 & 2429 & 2425 & 2416 & 2415 & 2417 & 2346 \\
+\bottomrule
+\end{tabular}
+\end{center}
+(a)~Calibrate 2620 ± 30~BP by hand. (b)~Calibrate 2450 ± 30~BP. (c)~The two measurements are equally precise. Why are the results so different? (d)~For the second sample the laboratory offers to reduce the error to ±~15 for a much higher price. Is it worth it? % ledger: crf:curve-values
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:scientific-dating:rings}
+Use the invented master series in the figure (very narrow rings in 1303, 1307, 1308, 1315, 1322, 1326, 1327 and 1334). A plank has 30~rings, numbered from the inside, and very narrow ones at 2, 9, 13, 14 and~21. It has no bark. (a)~Find its place. (b)~In which year did ring~30 grow? (c)~What can you say about the felling? (d)~Someone puts ring~2 on 1303 and points out that three of the five narrow rings fit. Why is this not enough? (e)~Plank and beam come from the same roof. When was it built, if it was built at one time?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:scientific-dating:pyramid}
+In 1984 charcoal in the mortar of the pyramids of Egypt gave dates 374~years older than the king lists. A newspaper writes: ``Science proves that the pyramids are centuries older than the scholars say.'' (a)~Give the explanation from the text and say what \omterm{def:crf:scientific-dating:inbuilt}{inbuilt age} does to a date. (b)~What would you expect to find if the pyramids really were older? Name two observations that would tell the two explanations apart. (c)~What did the study of 2010 do differently? (d)~It gave the beginning of the reign of Djoser as 2691 to 2625~BC; the historical date is 2667. Has the king list been ``confirmed''? % ledger: anc:djoser-c14, anc:djoser-date
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:crf:scientific-dating:order}
+Two burnt layers lie one above the other on the \omterm{def:crf:scientific-dating:plateau}{plateau} of the first millennium BC. For the lower one the laboratory gives the chances: seventh century 0.5, sixth 0.2, fifth 0.3; for the upper one: seventh 0.2, sixth 0.3, fifth 0.5. (a)~Assume that the upper layer belongs to a later century than the lower. List the possible pairs with their products, add them, and divide by the sum. What are the chances of each century for each layer now? (b)~Now allow both layers to be of the same century. Do the sum again. (c)~Compare the results. What should a report state, so that a reader can judge?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:crf:scientific-dating:programme}
+A wooden shrine is said to have been built in 1150, burnt in 1282, and rebuilt at once. It has 40~posts, some of them charred, and stands on an old floor with seeds and animal bones. You have money for eight radiocarbon dates, or for the measuring of all tree rings and two radiocarbon dates. Write a plan of one page: which you choose; which samples, from which contexts; what each could prove or exclude; and what results would make you say ``not known''.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[The dead under the mound]\label{pb:crf:scientific-dating:repton}
+In a garden at Repton, on the River Trent, lay the bones of at least 264~people in half of an old chapel cut down to its lower walls, with a mound over them. Most were men between 18 and~45. When the archaeologists opened it in 1982, some of the long bones still lay stacked in piles. Are they the dead of the Viking army that wintered there in 873--874? % ledger: crf:repton-charnel
+
+\begin{source}{Document A: the annal}{\work{Anglo-Saxon Chronicle}, years 874 and 875, translated by James Ingram, 1823. Historians today place this winter in 873--874.}
+% rights: public domain (Ingram died in 1850)
+``This year went the army from Lindsey to Repton, and there took up their winter-quarters, drove the king, Burhred, over sea, when he had reigned about two and twenty winters, and subdued all that land. [\dots] A.D.~875. This year went the army from Repton''.
+\end{source} % ledger: crf:asc-repton
+
+\begin{source}{Document B: the find}{C.~L. Jarman, M. Biddle, T. Higham and C. Bronk Ramsey, in \work{Antiquity}, 2018.}
+% rights: Creative Commons Attribution 4.0
+``A layer of clean red marl had been placed beneath the bones in preparation, demonstrating that deposition occurred as a single event. Artefacts found among the bones included an iron axe, two fighting knives and five silver pennies datable to AD 872--874''.
+\end{source} % ledger: crf:repton-charnel
+
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.10\linewidth}rr>{\raggedright\arraybackslash}p{0.13\linewidth}>{\raggedright\arraybackslash}p{0.13\linewidth}>{\raggedright\arraybackslash}p{0.27\linewidth}@{}}
+\toprule
+\textbf{Sample} & \textbf{BP} & \textbf{Sea, \%} & \textbf{As land food} & \textbf{Corrected} & \textbf{Also known} \\
+\midrule
+grave 529 & 1281 ± 27 & 15.3 & 670--770 & 690--939 & five pennies, none before 873 \\
+grave 387 & 1233 ± 25 & 31.8 & 689--879 & 778--990 & dug into the finished mound \\
+grave 511 & --- & 28.2 & 677--866 & 772--975 & sword, silver Thor's hammer \\
+grave 295 & --- & 23.1 & 715--890 & 773--972 & same grave as 511 \\
+boar's tusk & --- & 0 & 695--889 & --- & same grave as 511 \\
+\bottomrule
+\end{tabular}
+\par\smallskip Document C. Dates from the laboratory in Oxford (years AD, 95~per cent). The shares of food from the sea have an error of ±~10. % ledger: crf:repton-g529, crf:repton-g387, crf:repton-double
+\end{center}
+
+\textbf{Document D.} In 1995 a laboratory in Utrecht dated 22~samples and calibrated them as if everyone had lived on bread and meat. The bones under the mound fell into two groups, one of the seventh or eighth century and one of the ninth. In 2004 Julian Richards and others drew a conclusion: the soldiers had dug their ditch through the old monks' cemetery and put those bones under the mound together with others. In 2018 the bones measured again in Oxford had carbon-13 values between $-19.2$ and $-18.2$. For most of the bones of 1995 nobody had measured them, so those dates cannot be corrected. The new ones, corrected and taken together as one event, they gave 779 to~887. % ledger: crf:repton-1995, crf:repton-marine
+
+\begin{enumerate}
+\item Which event does Document~A prove, and what does it not say about the dead?
+\item What does the layer of clean marl show, according to Document~B? Which other observation might speak for bones brought from elsewhere?
+\item The pennies: what do they date, and in which direction?
+\item Compute the share of food from the sea for the carbon-13 values $-19.2$ and $-18.2$ with the formula $(\delta+21.0)/8.5$.
+\item By roughly how many years were these bones ``too old'', if the sea is 400~years older than the air?
+\item Correct grave~387 by the same rough rule. What age~BP remains? Will the calibrated date move earlier or later?
+\item Why is the corrected range of grave~387 longer than the uncorrected one? Name the two sources of the additional doubt.
+\item Which lines of Document~C contradict what is otherwise known, \emph{before} the correction? And after it?
+\item Use the position of grave~387 to shorten its range.
+\item Two people and a boar's tusk from one grave: which of the three ranges needs no correction? What do you gain by combining them? On what assumption?
+\item Explain how the two groups of 1995 could arise although all died at the same time. Which observation of 2018 supports this?
+\item Was the conclusion of 2004 a mistake in reasoning? Which of its premises has fallen?
+\item Does the date 779--887 prove that these are the dead of the Great Army? List what fits, what is only possible, and one test you would still like to see.
+\item ``At least 264'' in one winter: suggest two explanations for so many dead that need no battle, and say what the bones could show for or against each.
+\item Write an essay plan: ``What can a laboratory tell a historian that a chronicle cannot, and the reverse?'' Use Repton, L'Anse aux Meadows, Thera and the Bakhshali manuscript.
+\end{enumerate}
+\end{problem}

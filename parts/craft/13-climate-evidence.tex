@@ -1,0 +1,319 @@
+% Book 9B, chapter 13. Ledger: sources/ledger/book9B.md
+\chapter{Climate evidence}\label{ch:crf:climate-evidence}
+
+On 3~September 1540 the people of Dijon began to pick their grapes. It had been a year of heat without rain, and the day stands in the \omterm{def:crf:archives-libraries:archive}{archive} of the town. A later table of harvest dates gave 4~October. The table was put on the internet, a famous study of past summers used it, and one of the hottest years of five centuries came out as nothing special. The mistake was found in 2011 by two people who went back to the paper. % ledger: crf:beaune-1540
+
+Nobody measured the weather of 1540 with a thermometer. All we know of it comes from things that felt it: vines, trees, ice, mud, and people who prayed for rain. This chapter follows the way from such a thing to a temperature, and from a temperature to a sentence about history. The first half is arithmetic. The second half needs more care, for a drought can be found near almost any fallen state, if one looks for it.
+
+\begin{recall}
+A proxy is something measured in place of what we want to know (Book~3). Tree rings are dated to the year by matching their patterns, and a calibration curve turns one scale into another (\cref{ch:crf:scientific-dating}). Two witnesses who depend on the same source count as one (\cref{ch:crf:criticising-document}).
+\end{recall}
+
+\begin{chronology}{Weather that left a mark}
+  \event{43 BC}{Okmok in Alaska erupts. Its sulphur falls on the ice of Greenland.}
+  \event{AD 536}{The sun grows dim. A second eruption follows in 540.}
+  \event{929--942}{Thirteen dry summers in northern Yucat\'an.}
+  \event{1315}{One of the wettest summers in Europe since 1300.}
+  \event{1403}{The driest year in 759~years of tree rings from southern Vietnam.}
+  \event{1540}{Heat and drought in Europe. Beaune holds eight processions for rain.}
+  \event{1627--1643}{Droughts in northern China in the last years of the Ming.}
+  \event{1815}{Tambora erupts.}
+  \event{1988}{From this year on, the grapes of Beaune ripen about two weeks earlier.}
+\end{chronology} % ledger: crf:okmok-ice, crf:dust-536, med:mt-cave, med:rain1315, med:angkor-droughts, crf:beaune-1540, emo:ming-military, crf:rogations, crf:beaune-series
+
+\section{Nature's archives}\label{sec:crf:climate-evidence:archives}
+
+A good \omterm{def:crf:archives-libraries:archive}{archive} of weather does two things. It answers to the weather, and it keeps the years apart. Few do both well.
+
+\begin{center}\small
+\begin{tabular}{@{}p{0.15\linewidth}>{\raggedright}p{0.25\linewidth}>{\raggedright}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.26\linewidth}@{}}
+\toprule
+\textbf{\omterm{def:crf:archives-libraries:archive}{Archive}} & \textbf{Answers to} & \textbf{Finest step} & \textbf{Is silent about}\\
+\midrule
+tree ring & warmth in cold places, rain in dry ones & a year & winter, mostly; slow changes over centuries\\
+\addlinespace
+stalagmite & rain over the cave & a year or a season, if it has layers & places far from the cave\\
+\addlinespace
+\omterm{def:crf:climate-evidence:ice-core}{ice core} & snow, dust, sulphur of volcanoes & a year or a season & what the weather was like elsewhere\\
+\addlinespace
+mud of a lake & plants, fields, fires, floods & often decades & single bad years\\
+\addlinespace
+written record & whatever people needed or feared & a day & ordinary weather\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The last column matters most. A tree in the high Alps knows how warm July was and nothing about January. The cypresses of southern Vietnam know the monsoon in their own hills. When a book says that ``the climate'' changed, ask which season, which place, and whether warmth or rain is meant.
+
+\section{From a ring to a rainfall}\label{sec:crf:climate-evidence:calibration}
+
+How does a harvest date become a temperature? By comparing the two in years for which both are known.
+
+\begin{definition}[Climate reconstruction]\label{def:crf:climate-evidence:reconstruction}
+A \emph{climate reconstruction}\index{climate reconstruction} is a series of estimated temperatures or rainfall for years without instruments. A rule is found in the \emph{calibration period}\index{calibration period}, for which proxy and instruments overlap, tested in a \emph{verification period}\index{verification period} that was not used to find it, and then applied to older years.
+\end{definition}
+
+\begin{example}[A rule by hand]\label{ex:crf:climate-evidence:rule}
+Practice numbers. In five years the harvest began on day 260, 265, 270, 275 and 280 of the year. The thermometer gave, for April to July, 16.0, 15.6, 15.4, 14.8 and 14.7~degrees.
+
+\emph{Means}: day 270, temperature 15.3. \emph{Distances from the mean}: $-10,-5,0,5,10$ days, and $0.7, 0.3, 0.1, -0.5, -0.6$ degrees. \emph{Slope}: multiply in pairs and add, $-7.0-1.5+0-2.5-6.0=-17$; add the squares of the days, 250; divide: $-17/250=-0.068$~degrees a day. So
+\[ T = 15.3-0.068\,(\text{day}-270). \]
+In the five years this rule is never wrong by more than 0.2~degrees. Now the test. In a sixth year the harvest began on day~262. The rule says 15.8. The thermometer had said 15.2. The error is four times as large as any before.
+\end{example}
+
+The rule had been fitted to its five years, and so it fitted them. Only the sixth year shows what it is worth. This is why a serious study always reports two errors, that of the years used and that of the years kept back.
+
+\textbf{The real thing.} Thomas Labb\'e and his colleagues (2019) collected the harvest dates of Beaune in Burgundy from 1354 to 2018, out of account books, minutes of the church and the town, and newspapers. For Paris there are temperatures since 1658. They fitted their rule on the years 1659 to 1850 and tested it on 1851 to~2018:
+\[ T = 31.59-0.061\times\text{day of the year}. \]
+From 1354 to 1987 the harvest began on average on 28~September, day~271: about 15.1~degrees from April to July. Since 1988 it has begun thirteen days earlier, which makes 0.8~degrees more. % ledger: crf:beaune-series, crf:beaune-rule
+
+\begin{omchart}{From a harvest date to a temperature: the rule for Beaune. The band holds about two years in three. An error of copying (4~October for 3~September 1540, at near-by Dijon) moves the result by 1.9~degrees, more than three times the ordinary error}{Rule: Labb\'e and others, 2019. Width of the band: our calculation from their correlation (0.76) and the spread of the Paris temperatures (0.87~degrees)}
+\begin{tikzpicture}
+\begin{axis}[omrecord, width=0.82\linewidth, height=0.42\linewidth, xmin=220, xmax=295, ymin=13, ymax=19,
+  xtick={220,230,240,250,260,270,280,290},
+  xlabel={first day of the harvest (day of the year)}, ylabel={degrees, April to July}]
+  \addplot[draw=none, forget plot, name path=lo] table[x=day, y=lo, col sep=comma] {figdata/craft/13-climate-evidence/out/rule.csv};
+  \addplot[draw=none, forget plot, name path=hi] table[x=day, y=hi, col sep=comma] {figdata/craft/13-climate-evidence/out/rule.csv};
+  \addplot[omDef!22] fill between[of=lo and hi];
+  \addplot[omDef, thick] table[x=day, y=t, col sep=comma] {figdata/craft/13-climate-evidence/out/rule.csv};
+  \addplot[only marks, mark=*, omThm] table[x=day, y=t, col sep=comma] {figdata/craft/13-climate-evidence/out/dijon.csv};
+  \node[font=\footnotesize, anchor=south west, omThm] at (axis cs:247,17.1) {3 September 1540: the archive};
+  \node[font=\footnotesize, anchor=south, omThm] at (axis cs:281,15.4) {4 October: the table};
+  \addplot[only marks, mark=o, omMeth, thick] table[x=day, y=t, col sep=comma] {figdata/craft/13-climate-evidence/out/beaune1556.csv};
+  \node[font=\footnotesize, anchor=west, omMeth] at (axis cs:230,18.4) {Beaune, 16 August 1556};
+\end{axis}
+\end{tikzpicture}
+\end{omchart} % ledger: crf:beaune-rule, crf:beaune-1540, crf:beaune-1556
+
+\textbf{How large is the error?} Harvest and temperature go together with a correlation of 0.76. The square, 0.58, is the share of the ups and downs of temperature that the dates explain. The rest is something else: rain, disease of the vines, a war, too few pickers. For one year the rule is uncertain by about 0.6~degrees, for the mean of thirty years by much less. A date can hide an error of its own: whether 3~September 1540 is a day of the old calendar or of ours, ten days apart, the article does not say. Ten days are worth 0.6~degrees. % ledger: crf:beaune-rule
+
+The tree rings of Vietnam explain about 35~per cent of the changes in dryness measured near by. This is a normal figure and still useful. But it means that the driest year of the \emph{rings} need not have been the driest year of the \emph{fields}. % ledger: med:angkor-droughts
+
+\textbf{Rules flatten.} Real temperatures in Paris spread by 0.87~degrees around their mean, those computed from the harvests by only 0.58. The rule pulls every year towards the middle, because it takes what it cannot explain for chance. So a reconstruction shows the \emph{order} of good and bad years better than the size of the worst. And a proxy can fail just when it matters: in the extreme drought of 1540 the vines stopped growing, the grapes ripened late, and the year ranks only nineteenth in the dates of Beaune. % ledger: crf:beaune-rule, crf:beaune-1540
+
+\textbf{Rules drift.} Wine-growers change their minds about when a grape is ripe. Labb\'e and his colleagues saw that before 1718 Beaune picked seven days earlier than afterwards. Four series from regions near by showed no such step, and the thermometers of Paris no warming to explain it. So they added seven days to all the older dates.
+
+\begin{definition}[Homogenised series]\label{def:crf:climate-evidence:homogenised}
+A \emph{homogenised series}\index{homogenised series} has been corrected for changes that have nothing to do with what it should measure: a new place, a new observer, a new habit.
+\end{definition}
+
+The correction is reasonable, and it is a decision. (It also makes the harvests agree a little better with the same thermometers from which the rule is then made.) A reader must be able to find it, and to see what would follow without it. % ledger: crf:beaune-homog
+
+\section{Ice, sulphur and a dim sun}\label{sec:crf:climate-evidence:ice}
+
+\begin{definition}[Ice core]\label{def:crf:climate-evidence:ice-core}
+An \emph{ice core}\index{ice core} is a long thin cylinder drilled out of a glacier or an ice sheet. Each year's snow becomes a layer, which holds the dust, the salts and the air of its time. In a layer after a great eruption there is much sulphur.
+\end{definition}
+
+\omphoto{images/book9/crf-climate-evidence-ice-core.jpg}{0.95\linewidth}{A piece of an \omterm{def:crf:climate-evidence:ice-core}{ice core} from Greenland (GISP2), drilled from a depth of 1837 to 1838~metres. Each pair of bands is one year: snow of summer and snow of winter hold different bubbles of air.}{National Ice Core Laboratory, USGS; Wikimedia Commons, public domain} % ledger: crf:gisp2-photo
+
+Sulphur is the important part. Ash falls within days. Sulphur that reaches the upper air spreads round the earth as a thin veil and dims the sun for a year or more. So one drill hole in Greenland can hold a list of eruptions in the north and in the tropics, dated by counting layers. For those of the far south one drills in Antarctica. Grains of volcanic glass in the ice, with their own chemistry, may even tell which mountain it was.
+
+Six cores from the Arctic show a very large eruption that began early in 43~BC and whose fallout lasted more than two years. Thirty-five splinters of glass match the volcano Okmok in the Aleutian Islands. Tree rings make 43 and 42~BC the second and the eighth coldest summers of 2500~years in the north. Joseph McConnell and his colleagues, who published this in 2020, saw at once what else happened in these years: Caesar had just been murdered, and the Roman Republic was in its last civil wars. The documents at the end of the chapter ask what the one has to do with the other. % ledger: crf:okmok-ice, crf:okmok-cold, crf:okmok-claim
+
+A core has its own errors. Layers melt together or are miscounted. A small eruption near by leaves as much sulphur as a large one far away. And the ice says only that the sun was dimmed. How cold it then became in a given valley has to come from trees, from texts, or from a computer model of the weather. A model is a calculation and not a witness: it shows what would follow if its rules hold.
+
+\section{Written weather}\label{sec:crf:climate-evidence:written}
+
+People have written about the weather whenever it cost them something. The difficulty is that they used words.
+
+\begin{definition}[Documentary index]\label{def:crf:climate-evidence:index}
+A \emph{documentary index}\index{documentary index} turns descriptions of weather into a few steps, for instance from $-2$ (very dry) to $+2$ (very wet), by rules fixed beforehand.
+\end{definition}
+
+\begin{itemize}[nosep]
+  \item \textbf{China.} Local gazetteers and dynastic histories report floods and droughts, county by county. In 1981 the weather service published a grade from 1 (very wet) to 5 (very dry) for 120~places and each year from 1470 to~1979.
+  \item \textbf{South Africa.} Letters of missionaries and officials are turned into five steps: $-2$ for severe drought, $-1$ when no rain is reported for months, 0 for the rains of the season, $+1$ for good rains, $+2$ for severe floods. For Namaqualand each year also carries a grade from 1 to 3 that says how sure the authors are.
+  \item \textbf{Spain.} In a drought the town council asked the church for prayers. There was a fixed ladder: (1)~a prayer inside the church, (2)~the saints shown to the people, (3)~a procession or a pilgrimage. The notary wrote it down. So each year between 1650 and 1899 has a number from 0 to~3 for thirteen places.
+\end{itemize} % ledger: crf:index-china, crf:index-africa, crf:rogations
+
+The prayers are a beautiful proxy, because town and church both had to agree to them, and the step chosen shows how bad things were. In the second year after the eruption of Tambora in 1815 they show a drought in all three regions of the study. After the other great eruptions of the period no such drought came in the second year. % ledger: crf:rogations
+
+\begin{measure}[Counting with grades]
+Step~3 is worse than step~2, and step~2 worse than step~1. But step~2 is not ``twice'' step~1. Grades have an order and no fixed distance. So one may say that a year was worse than another, or count the years of step~3. An average of 1.5 needs a warning. The Spanish study does take averages, with the weights 1, 2 and 3; its authors call the index ``semiquantitative''. The Chinese series avoids the trap by counting places instead: if in a year $D$ of $N$ places report drought or severe drought, the index is $2D/N$. With 30 of 120 places it is 0.5, with all of them~2. % ledger: crf:index-china, crf:rogations
+\end{measure}
+
+Words have a leaning too. A chronicle notes the flood and not the forty ordinary springs. When more people write, more disasters appear. A year without a report is therefore ``no report'', which is not the same as grade~0.
+
+\begin{omchart}{Waves out of nothing. Grey: 400~numbers drawn by chance, one for each ``year'', without any trend. Right, on a larger scale: their mean over 25~years. Warm and cold ``ages'' of several decades appear, and no cause stands behind them}{Our own calculation with random numbers}
+\begin{tikzpicture}
+\begin{axis}[omrecord, name=l, width=0.42\linewidth, height=0.33\linewidth, xmin=0, xmax=400, ymin=-3.6, ymax=3.6, xlabel={``year''}, ylabel={chance}, xtick={0,100,200,300,400}]
+  \addplot[black!55, very thin] table[x=year, y=value, col sep=comma] {figdata/craft/13-climate-evidence/out/chance.csv};
+\end{axis}
+\begin{axis}[omrecord, at={(l.right of south east)}, xshift=11mm, anchor=left of south west, width=0.42\linewidth, height=0.33\linewidth, xmin=0, xmax=400, ymin=-0.6, ymax=0.6, xlabel={``year''}, ylabel={mean of 25}, xtick={0,100,200,300,400}]
+  \addplot[omThm, thick] table[x=year, y=mean, col sep=comma] {figdata/craft/13-climate-evidence/out/smooth.csv};
+  \draw[black!60, thin] (axis cs:0,0) -- (axis cs:400,0);
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+The chart is a warning about smooth curves. A mean over 25~years turns pure chance into long waves. Before an ``age'' is given a name, one has to ask whether waves of this size would come by themselves, and whether other \omterm{def:crf:archives-libraries:archive}{archives}, independent of the first, show the same one at the same time.
+
+\begin{definition}[Little Ice Age]\label{def:crf:climate-evidence:lia}
+The \emph{Little Ice Age}\index{Little Ice Age} is the name for several cool phases, unequal in strength and place, that many researchers find between about 1350 and 1900.
+\end{definition} % ledger: crf:lia-buentgen
+
+\begin{debate}[Was there a Little Ice Age, and did it make a crisis?]
+\textbf{The series show no break.} Morgan Kelly and Cormac \'O Gr\'ada, two economists (2014), examined yearly temperature series from the late Middle Ages to the end of the nineteenth century and found no major breaks, cycles or trends. Frost fairs, growing glaciers and vanished vineyards can, they say, be explained without a change of climate.
+
+\textbf{Many \omterm{def:crf:archives-libraries:archive}{archives} agree.} The historian Sam White (2014) answers that the \omterm{def:crf:climate-evidence:lia}{Little Ice Age} is ``not a dogma'' but a firm consensus from many kinds of sources. Whoever denies it must find errors in several kinds of proxies at once.
+
+\textbf{Yes, with caveats.} Ulf B\"untgen and Lena Hellmann (2014), who work with tree rings, find several cold spells between about 1350 and 1900, of different strength and extent. They add that real uncertainties remain in method and results.
+
+\textbf{And the crisis?} Geoffrey Parker (2013) sees the cold as the common thread of wars, revolts and famines all over the world in the seventeenth century. Jan de Vries (2014) calls his book the fullest account of that crisis. What it leaves open, he objects, is why one region of Eurasia came out of the same trouble in a different way from all others.
+
+\textbf{What all accept:} there were very cold years, and people suffered in them. In dispute are the pattern of the cold and how much of history it explains.
+\end{debate} % ledger: crf:lia-kelly, crf:lia-white, crf:lia-buentgen, crf:parker-devries
+
+\section{From a dry year to a fallen state}\label{sec:crf:climate-evidence:tests}
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\footnotesize, box/.style={draw=omDef, fill=omDef!8, rounded corners=1.5pt, minimum height=9mm, text width=18mm, align=center, inner sep=2pt}, q/.style={text width=24mm, align=center, font=\scriptsize}]
+  \foreach \i/\t in {0/weather in a place, 1/{harvest}, 2/{price and tax}, 3/{hunger, flight, revolt}, 4/{fall of a state}}
+    \node[box] (b\i) at (\i*2.75,0) {\t};
+  \foreach \i/\j in {0/1,1/2,2/3,3/4} \draw[->, thick] (b\i) -- (b\j);
+  \foreach \i/\t in {0/{which crop? watered how?}, 1/{stores? trade? who pays?}, 2/{relief? epidemic? war?}, 3/{rivals? army? luck?}}
+    \node[q] at (\i*2.75+1.375,-1.15) {\t};
+\end{tikzpicture}
+\par\smallskip{\small Between the weather and the fall of a state lie four steps. At each of them people decide something, and at each the chain can break.}
+\end{omfigure}
+
+\begin{method}[Five tests for a climate explanation]\label{met:crf:climate-evidence:five}
+\begin{enumerate}[nosep]
+  \item \textbf{Date.} Did the weather come first, with the errors of both dates added?
+  \item \textbf{Place.} Was the proxy taken where the crops grew? How well do the two places go together today?
+  \item \textbf{Chain.} Is each step attested: bad harvest, high price, lost tax, unrest?
+  \item \textbf{Comparison.} What did the same weather do to the neighbours, and earlier bad weather to the same state?
+  \item \textbf{Chance.} How often would a random date fit as well?
+\end{enumerate}
+\end{method}
+
+\textbf{Date and place.} In a cave in Iran the dust of a drought begins about 2310~BC, with an error of 31~years. The Akkadian empire lost the north about 2240, give or take twenty. Does the drought come first? Others answered that estimates of the end reach from 150~years after its beginning to 13~years \emph{before} it, and that caves of this kind lie some 800~kilometres from the abandoned town of Tell Leilan. The dispute is about tests 1 and~2. % ledger: anc:akkad-drought, anc:akkad-reply
+
+\textbf{Comparison.} In northern China drought came again and again. In 1627--1643 the Ming could not feed their soldiers, and fell. In 1743 the Qing sent \num{400000}~\emph{shi} of grain from the stores near Beijing to the dry province. In 1876--1879 the granaries had decayed, 9 to 13~million people died, and the dynasty stood for another generation. Three droughts, three outcomes. What differed was not only the rain but the stores, the war and the treasury. Whoever writes only about 1627 will find that drought brings dynasties down; whoever looks at all three will ask what the granaries were like. % ledger: emo:ming-military, emo:relief-1743, nin:cn-drought, nin:cn-relief
+
+\omphoto{images/book4/med-pagan-angkor-majapahit-angkorwat.jpg}{0.55\linewidth}{Angkor Wat, with its moat and its causeway. A city that lived by canals and basins could store a wet year for a dry one. So a drought alone explains less here than a drought together with a broken canal.}{Wikimedia Commons, Mark Fischer, CC BY-SA 2.0} % ledger: med:st-angkor-photo, med:angkor-canal
+
+\textbf{Chance.} This is the test that is forgotten most often, and it can be calculated.
+
+\begin{example}[Could it be luck?]\label{ex:crf:climate-evidence:luck}
+The cave record of northern Yucat\'an covers the 150~years from 871 to 1021. It has eight droughts of three years or more. Take only the four whose dates Book~4 gives: 893--897, 899--905, 912--916 and 929--942. Together they last $4+6+4+13=27$~years. A date thrown at random into the record falls into one of them with a chance of $27/150=18$~per cent.
+
+But the years of the cave are certain only to within six. A date up to six years before or after a drought may therefore ``fit'' as well. The windows grow and run together: 887--922 and 923--948, or $35+25=60$ of the 150~years. Now a random date fits with a chance of $60/150=40$~per cent, and with all eight droughts it would be higher still. That the last date carved in \emph{one} city falls close to a drought is thus no evidence. That it happens in nearly \emph{all} the cities would be: for five cities that have nothing to do with one another the chance is $0.4^5\approx 0.01$. The authors of the cave record looked, and found the opposite: the great towns of the north, Uxmal and Chich\'en Itz\'a among them, declined at different times relative to the droughts. % ledger: med:mt-cave, med:mt-cave-cities
+\end{example}
+
+The example teaches two things. An uncertain date makes coincidence easier, not harder. And the strength lies in the number of independent cases, counted before one knows the result, with the cities that do \emph{not} fit counted too.
+
+\begin{evidence}[What a climate explanation can say]
+A dry spell rarely ``causes the fall'' of a state. It can make a bad harvest certain, a revolt more likely, and a weak treasury empty. The study of Scandinavia after 536 is a model of the right size of claim. In the uplands of Norway farms were given up and forest pollen rises. In the south-east by the Oslo fjord fields went on; by a computer model, crops there could more often ripen even with three degrees less. The authors speak of regions, and leave a place for the plague that came to the Mediterranean in 541. % ledger: crf:norway-536
+\end{evidence}
+
+\section{How do we know?}\label{sec:crf:climate-evidence:know}
+
+\begin{source}{A year without shadows}{Cassiodorus, letter to his deputy Ambrosius, \work{Variae} XII, 25, in the 530s; translation by Thomas Hodgkin, 1886, shortened}
+% rights: public domain (Hodgkin d. 1913)
+``The Sun, first of stars, seems to have lost his wonted light, and appears of a bluish colour. We marvel to see no shadows of our bodies at noon, to feel the mighty vigour of his heat wasted into feebleness, and the phenomena which accompany a transitory eclipse prolonged through a whole year. [\dots] We have had a winter without storms, a spring without mildness, and a summer without heat. [\dots] But as last year was one that boasted of an exceptionally abundant harvest, you are to collect all of its fruits that you can, and store them up for the coming months of scarcity.''
+\end{source} % ledger: crf:cassiodorus
+
+\textbf{Who writes, and why?} Cassiodorus is praetorian prefect, the head of the administration of Italy under the Gothic kings. The letter is an order: secure the old grain. An official who invents a famine has to answer for it. But he is also a man of letters who later published his letters as models of style, and ``a winter without storms, a spring without mildness'' is built like a speech.
+
+\textbf{What did he see, and what does he explain?} A blue sun, no shadows, a cool summer: these are observations. He goes on to say that cold air has thickened between heaven and earth, and that this ``often happens in cloudy weather''. That is his theory. It would be wrong to correct the observation because the theory is wrong.
+
+\textbf{When?} The letter has no date. Hodgkin, in 1886, put it in the autumn of 538, because he joined it to the famine of the Gothic war. The historian Procopius places a sun without brightness, like the moon, in the winter of 536 and the year that followed. The ice has sulphur in 536, and later studies date the dimming from March of that year. If the letter belongs to 536, Cassiodorus describes the sky of the eruption; two years later he would describe something else. The ice dates the letter better than the letter dates itself. But then the letter can no longer serve as an \emph{independent} proof of the date of the ice. % ledger: crf:cassiodorus, crf:procopius-sun, crf:dust-536
+
+\textbf{What does it not say?} It speaks of scarcity to come and orders a remedy. Whether people starved, how many, and whether because of the sun or because of the war, in which Belisarius took Rome in 536, must be found elsewhere. % ledger: anc:byz-reconquest
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:crf:climate-evidence:witness}
+Which \omterm{def:crf:archives-libraries:archive}{archive} of the table would you ask first, and what could it not tell you: (a)~whether the summer of 1315 was wet in Flanders; (b)~whether a volcano erupted in a year in which chronicles report a red sky; (c)~whether fields around a town were given up in the course of a century; (d)~whether it froze in Beijing in January 1700; (e)~whether the monsoon failed in Yucat\'an, Mexico, or in Vietnam in the fifteenth century?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:crf:climate-evidence:apply}
+Use the rule $T=31.59-0.061\times\text{day}$. (a)~In 1556 the harvest at Beaune began on 16~August, day~229. Compute the temperature. (b)~How much warmer was that than the mean of 1354 to 1987? How many times the error of 0.6~degrees is this? (c)~A vineyard began four days later than usual. What does the rule say, and would you print it? (d)~Which spring and summer months does the rule speak of? Can it tell you anything about the winter of 1556?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:crf:climate-evidence:letters}
+Invented letters from a mission station in a dry country. Give each year a step from $-2$ to $+2$ with the rules of the South African index. \emph{Year~1}: ``The rains came at their season, and the gardens stand as usual.'' \emph{Year~2}: ``No drop since we last wrote five months ago.'' \emph{Year~3}: no letter has been kept. \emph{Year~4}: ``The river took the bridge, the mill and eleven houses.'' \emph{Year~5}: ``The cattle are dead, the springs have failed, the people have gone to the coast.'' Then (a)~say what you do with year~3; (b)~name two reasons why two readers might disagree; (c)~say why the mean of the steps is a doubtful number.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:climate-evidence:extremes}
+Labb\'e and his colleagues count the 33~earliest harvests in 664~years. Their summary gives 21 between 1393 and 1719, 5 between 1720 and 2002, and 8 since 2003. Their conclusion gives 21 between 1354 and 1719, 4 between 1720 and 1987, and 8 in the last thirty years. (a)~Add up both lists. What do you find? (b)~What does the difference between ``5 up to 2002'' and ``4 up to 1987'' tell you? How could it lead to a double count? (c)~Compute the number per hundred years in 1354--1719, 1720--1987 and 1988--2018. (d)~Seven days were added to all dates before 1718. Would the first number be larger or smaller without this?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:climate-evidence:ring}
+Practice numbers. In five years a tree put on rings of 0.8, 1.0, 1.2, 1.4 and 1.6~mm. The rain gauge showed 420, 500, 520, 640 and 670~mm. (a)~Find the rule as in the worked example. (b)~What is its largest error in the five years? (c)~In a year kept back the ring was 1.1~mm and the rain 600~mm. How large is the error now? (d)~An old ring measures 0.4~mm. What does the rule say, and why is this result the least certain of all? (e)~The rings explain 35~per cent of the changes in rain. What might the other 65~per cent be?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:climate-evidence:coincidence}
+Practice numbers. A lake record of 300~years shows five droughts of six years each, well apart. (a)~With what chance does a random year fall into one of them? (b)~The dates of the lake are uncertain by five years either way. How wide does each window become, and what is the chance now? (c)~A historian finds that the fall of a dynasty ``coincides'' with a drought. What do you answer? (d)~Another finds that in three kingdoms far from one another all three falls fit. What is the chance of that by luck? (e)~In a footnote you read that eleven kingdoms had been examined. Does this change your answer?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:crf:climate-evidence:headline}
+A magazine writes: ``Drought killed Angkor.'' You know this much. Tree rings in southern Vietnam show the longest drought in the middle and late fourteenth century and a harsher one about 1403; they explain about a third of the dryness measured there. In the mud of a moat inside Angkor Thom, traces of fire, clearing and erosion grow fewer from the first decades of the fourteenth century. There were wars with Ayutthaya. Trade moved to the Mekong. (a)~Apply the five tests, one by one. (b)~Which single finding speaks most strongly against the headline, and what could be said in reply? (c)~Write a headline of at most twelve words that is true. % ledger: med:angkor-droughts, med:angkor-penny, med:angkor-causes
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:crf:climate-evidence:norway}
+After 536 farms in the uplands of Norway were given up. Three explanations are offered: cold summers after the eruptions of 536 and 540; plague after 541; a change in who owned the land. (a)~For each, say what you would expect in graves, in pollen, in the size of the later farms, and in the order of dates. (b)~Which finds would allow you to exclude one of them? (c)~The fields by the Oslo fjord went on. Which explanation does this support, and is the support strong? (d)~Can all three be true together? Write three sentences that say how.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[A volcano and a republic]\label{pb:crf:climate-evidence:okmok}
+Caesar was murdered in March 44~BC. Antony was beaten at Mutina in April 43. In October 42 the murderers lost at Philippi. In 30~BC Egypt became Roman. Was a mountain in Alaska one of the causes? % ledger: crf:okmok-claim, crf:okmok-texts, anc:hellenistic-end, anc:actium
+
+\begin{source}{Document A: a pale sun}{Plutarch, \work{Life of Caesar}, about AD~100; the translation called Dryden's, revised by A.~H.~Clough, 1859}
+% rights: public domain (Clough d. 1861)
+``The most signal preternatural appearances were the great comet, which shone very bright for seven nights after Caesar's death, and then disappeared, and the dimness of the sun, whose orb continued pale and dull for the whole of that year, never showing its ordinary radiance at its rising, and giving but a weak and feeble heat. [\dots] The fruits, for that reason, never properly ripened, and began to wither and fall off for want of heat''.
+\end{source} % ledger: crf:plut-sun
+
+\begin{center}\small
+\begin{tabular}{@{}p{0.30\linewidth}>{\raggedright\arraybackslash}p{0.60\linewidth}@{}}
+\toprule
+\textbf{Ice and trees} & \textbf{Finding}\\
+\midrule
+sulphur, early 45~BC & a first, smaller eruption; no effect on the climate seen\\
+sulphur, early 43~BC to 41~BC & a very large eruption; fallout for more than two years\\
+glass in the ice, 43~BC & 35~splinters, chemistry of Okmok in Alaska\\
+tree rings & 43 and 42~BC: second and eighth coldest summers of 2500~years in the north; 43--34~BC the fourth coldest decade\\
+computer model & regions of southern Europe and northern Africa 0.7 to 7.4~degrees cooler, by season\\
+\bottomrule
+\end{tabular}
+\par\smallskip{\small Document B. What was found in 2020. For the sun of 44~BC the authors think of a smaller eruption of Etna in that year.} % ledger: crf:okmok-ice, crf:okmok-cold
+\end{center}
+
+\begin{source}{Document C: Antony crosses the Alps, spring 43~BC}{Plutarch, \work{Life of Antony}; the same translation}
+% rights: public domain (Clough d. 1861)
+``Antony, on this occasion, was a most wonderful example to his soldiers. He, who had just quitted so much luxury and sumptuous living, made no difficulty now of drinking foul water and feeding on wild fruits and roots. Nay, it is related they ate the very bark of trees''.
+\end{source} % ledger: crf:plut-antony
+
+\textbf{Document D.} From Egypt. Seneca, a century later, writes that the Nile did not rise in two successive years, the tenth and eleventh of Cleopatra; these are 43 and 42~BC. Appian, in the second century AD, says that she refused help to Cassius because Egypt had famine and pestilence. An inscription, probably of 39~BC, thanks an official in the south for his help in a time of dearth. % ledger: crf:okmok-texts
+
+\begin{source}{Document E: the claim}{Joseph McConnell and others, \work{Proceedings of the National Academy of Sciences}, 2020}
+% rights: Creative Commons, non-commercial; one sentence quoted
+``Such shocks must be seen as having played a role in the historical developments for which the period is famed.''
+\end{source} % ledger: crf:okmok-claim
+
+\begin{source}{Document F: the objection}{Sebastian Strunz and Oliver Braeckel, letter to the same journal, 2020}
+% rights: Creative Commons, non-commercial; one sentence quoted
+``Also, even if extreme climate effects were unambiguously recorded, this is far from establishing a solid link to the long-term political transformation from republic to empire.''
+\end{source} % ledger: crf:okmok-objection
+
+\begin{enumerate}
+  \item Put the events of the introduction and of Document~B in one list, in order of time.
+  \item In which year does Plutarch place the pale sun? Can the eruption of early 43 be its cause?
+  \item What do the authors of Document~B suggest instead? What does the order of dates gain by this, and what does it cost?
+  \item In Document~A the sun stands beside a comet, and Plutarch goes on with a ghost. What does this tell you about his purpose? Is the pale sun therefore invented?
+  \item When did Plutarch write? What would you need to know about his sources?
+  \item Which statements of Document~B are measured, which are counted, and which are calculated?
+  \item Antony's soldiers eat bark in the spring of 43. Name two causes that need no volcano.
+  \item What is Plutarch's sentence about? Read it again and say what the hunger is there for.
+  \item Document~D has three witnesses. Which is nearest to the events? Which of the three depend on cold or rain in the north, and which on rain in Ethiopia?
+  \item Cleopatra refused help to Cassius, one of Caesar's murderers. She had a son by Caesar. How does this change the value of Appian's sentence?
+  \item Apply the test of chance. Assume twenty great events of Roman history between 250~BC and AD~250, well spread. How likely is it that a year chosen at random in this time lies within two years of one of them, before or after?
+  \item Compare the \emph{sizes} of the claims in E and~F. Do the two contradict each other?
+  \item Find the neighbours: which powers had the same cold and did not change their form of government? What would you look for?
+  \item Write three sentences about 43~BC that both sides could sign.
+  \item Essay plan: ``Climate gives history its dice, and not its moves.'' Use this set, the droughts of northern China, the sun of 536 and the debate on the \omterm{def:crf:climate-evidence:lia}{Little Ice Age}.
+\end{enumerate}
+\end{problem}

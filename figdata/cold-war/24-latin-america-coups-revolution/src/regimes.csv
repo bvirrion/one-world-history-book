@@ -1,0 +1,82 @@
+country,iso,start,end,rule,ledger
+Argentina,ARG,1945,1945,A,cwd:lat-reg-arg
+Argentina,ARG,1946,1950,S,cwd:lat-reg-arg
+Argentina,ARG,1951,1957,A,cwd:lat-reg-arg
+Argentina,ARG,1958,1961,S,cwd:lat-reg-arg
+Argentina,ARG,1962,1962,A,cwd:lat-reg-arg
+Argentina,ARG,1963,1965,S,cwd:lat-reg-arg
+Argentina,ARG,1966,1972,A,cwd:lat-reg-arg
+Argentina,ARG,1973,1974,D,cwd:lat-reg-arg
+Argentina,ARG,1975,1975,S,cwd:lat-reg-arg
+Argentina,ARG,1976,1982,A,cwd:lat-reg-arg
+Argentina,ARG,1983,1991,D,cwd:lat-reg-arg
+Bolivia,BOL,1945,1955,A,cwd:lat-reg-bol
+Bolivia,BOL,1956,1963,S,cwd:lat-reg-bol
+Bolivia,BOL,1964,1981,A,cwd:lat-reg-bol
+Bolivia,BOL,1982,1991,D,cwd:lat-reg-bol
+Brazil,BRA,1945,1945,A,cwd:lat-reg-bra
+Brazil,BRA,1946,1963,D,cwd:lat-reg-bra
+Brazil,BRA,1964,1984,A,cwd:lat-reg-bra
+Brazil,BRA,1985,1991,D,cwd:lat-reg-bra
+Chile,CHL,1945,1972,D,cwd:lat-reg-chl
+Chile,CHL,1973,1989,A,cwd:lat-reg-chl
+Chile,CHL,1990,1991,D,cwd:lat-reg-chl
+Colombia,COL,1945,1948,S,cwd:lat-reg-col
+Colombia,COL,1949,1957,A,cwd:lat-reg-col
+Colombia,COL,1958,1973,S,cwd:lat-reg-col
+Colombia,COL,1974,1989,D,cwd:lat-reg-col
+Colombia,COL,1990,1991,S,cwd:lat-reg-col
+Costa Rica,CRI,1945,1948,S,cwd:lat-reg-cri
+Costa Rica,CRI,1949,1991,D,cwd:lat-reg-cri
+El Salvador,SLV,1945,1983,A,cwd:lat-reg-slv
+El Salvador,SLV,1984,1991,S,cwd:lat-reg-slv
+Ecuador,ECU,1945,1947,A,cwd:lat-reg-ecu
+Ecuador,ECU,1948,1960,D,cwd:lat-reg-ecu
+Ecuador,ECU,1961,1962,S,cwd:lat-reg-ecu
+Ecuador,ECU,1963,1966,A,cwd:lat-reg-ecu
+Ecuador,ECU,1967,1969,S,cwd:lat-reg-ecu
+Ecuador,ECU,1970,1978,A,cwd:lat-reg-ecu
+Ecuador,ECU,1979,1991,D,cwd:lat-reg-ecu
+Guatemala,GTM,1945,1953,S,cwd:lat-reg-gtm
+Guatemala,GTM,1954,1985,A,cwd:lat-reg-gtm
+Guatemala,GTM,1986,1991,S,cwd:lat-reg-gtm
+Haiti,HTI,1945,1991,A,cwd:lat-reg-hti
+Honduras,HND,1945,1956,A,cwd:lat-reg-hnd
+Honduras,HND,1957,1962,S,cwd:lat-reg-hnd
+Honduras,HND,1963,1970,A,cwd:lat-reg-hnd
+Honduras,HND,1971,1971,S,cwd:lat-reg-hnd
+Honduras,HND,1972,1981,A,cwd:lat-reg-hnd
+Honduras,HND,1982,1991,S,cwd:lat-reg-hnd
+Mexico,MEX,1945,1987,A,cwd:lat-reg-mex
+Mexico,MEX,1988,1991,S,cwd:lat-reg-mex
+Nicaragua,NIC,1945,1983,A,cwd:lat-reg-nic
+Nicaragua,NIC,1984,1991,S,cwd:lat-reg-nic
+Panama,PAN,1945,1947,S,cwd:lat-reg-pan
+Panama,PAN,1948,1955,A,cwd:lat-reg-pan
+Panama,PAN,1956,1967,S,cwd:lat-reg-pan
+Panama,PAN,1968,1989,A,cwd:lat-reg-pan
+Panama,PAN,1990,1991,S,cwd:lat-reg-pan
+Paraguay,PRY,1945,1988,A,cwd:lat-reg-pry
+Paraguay,PRY,1989,1991,S,cwd:lat-reg-pry
+Peru,PER,1945,1947,S,cwd:lat-reg-per
+Peru,PER,1948,1955,A,cwd:lat-reg-per
+Peru,PER,1956,1961,S,cwd:lat-reg-per
+Peru,PER,1962,1962,A,cwd:lat-reg-per
+Peru,PER,1963,1967,D,cwd:lat-reg-per
+Peru,PER,1968,1979,A,cwd:lat-reg-per
+Peru,PER,1980,1982,D,cwd:lat-reg-per
+Peru,PER,1983,1984,S,cwd:lat-reg-per
+Peru,PER,1985,1987,D,cwd:lat-reg-per
+Peru,PER,1988,1991,S,cwd:lat-reg-per
+Dominican Republic,DOM,1945,1965,A,cwd:lat-reg-dom
+Dominican Republic,DOM,1966,1973,S,cwd:lat-reg-dom
+Dominican Republic,DOM,1974,1977,A,cwd:lat-reg-dom
+Dominican Republic,DOM,1978,1991,D,cwd:lat-reg-dom
+Uruguay,URY,1945,1972,D,cwd:lat-reg-ury
+Uruguay,URY,1973,1984,A,cwd:lat-reg-ury
+Uruguay,URY,1985,1991,D,cwd:lat-reg-ury
+Venezuela,VEN,1945,1945,A,cwd:lat-reg-ven
+Venezuela,VEN,1946,1946,S,cwd:lat-reg-ven
+Venezuela,VEN,1947,1947,D,cwd:lat-reg-ven
+Venezuela,VEN,1948,1957,A,cwd:lat-reg-ven
+Venezuela,VEN,1958,1991,D,cwd:lat-reg-ven

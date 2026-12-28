@@ -1,0 +1,9 @@
+item,cost,ledger
+K-25: gas diffusion (Oak Ridge),512.2,war:rc-cost
+Y-12: magnets (Oak Ridge),477.6,war:rc-cost
+Hanford: plutonium,390.1,war:rc-cost
+Oak Ridge: town and power,156.0,war:rc-cost
+Special materials,103.4,war:rc-cost
+Los Alamos: the bomb itself,74.1,war:rc-cost
+Research,69.7,war:rc-cost
+All other,106.6,war:rc-cost

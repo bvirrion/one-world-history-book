@@ -1,0 +1,300 @@
+\chapter{The influenza of 1918}\label{ch:war:influenza-1918}
+
+On 27~August 1918 the coaling company in the port of Freetown, in Sierra Leone, waited for its porters. Of 600 men, 500 did not come. Steamers on the way between Europe and southern Africa took on coal here, and it had to be carried on board. For some days people in the town had been coughing, and two had died. Within a week offices and shops were shut. On 6~September 74~people died. % ledger: war:flu-freetown
+Then the disease went away as fast as it had come, leaving about a thousand dead in the town. By that time the ships had carried it on.
+
+In the same weeks it broke out in Brest and in Boston. By Christmas it had reached almost every inhabited coast of the earth. It killed more people than fell in battle on all the fronts of the war. % ledger: war:flu-autumn, war:flu-world-2018
+
+\begin{recall}
+In the last year of the war millions of men were travelling. American soldiers crossed the Atlantic, Indian troops and labourers sailed between Bombay, Basra and Suez (\cref{ch:war:war-outside-europe}). In Europe food and coal were short, and newspapers were censored (\cref{ch:war:societies-war-1914-1918}). Doctors had learned to prevent typhoid and typhus and to operate on wounds in time, but no drug yet killed bacteria inside the body (\cref{ch:war:chemistry-aircraft-medicine-war}).
+\emph{Quarantine}\index{quarantine} is an old measure: ships or travellers who may carry a disease are kept apart until it is clear that they do not.
+\end{recall}
+
+\begin{chronology}{The influenza of 1918--1919}
+\event{March 1918}{First recorded outbreak, at Camp Funston in Kansas}
+\event{April--July}{First \omterm{def:war:influenza-1918:pandemic}{wave}, mild: France, Spain, Britain, Germany, India}
+\event{August}{Deadly second \omterm{def:war:influenza-1918:pandemic}{wave}: Freetown, Brest, Boston}
+\event{Sept.--Oct.}{South Africa, India, the Americas, all of Europe}
+\event{November}{\omterm{def:war:first-world-war-europe:armistice}{Armistice}; New Zealand and Western Samoa}
+\event{January 1919}{The deadly form reaches Australia}
+\event{Early 1919}{Third \omterm{def:war:influenza-1918:pandemic}{wave} in Britain and other countries}
+\event{1920}{Another strong outbreak in some countries}
+\event{1933}{A virus is found to be the cause}
+\end{chronology}
+
+\section{Three waves}
+
+On 5~March 1918 soldiers with fever, headache and sore throats filled the hospital of Camp Funston, a training camp in Kansas. It passed quickly. In April and again in May it came back, each time among recruits who had just arrived. Nobody thought much of it, and it was called influenza only later. % ledger: war:flu-funston
+
+\omphoto{images/book7/war-influenza-1918-camp-funston.jpg}{0.86\linewidth}{Emergency hospital during the influenza, Camp Funston, Kansas, 1918. One large hall holds all the sick, in long rows of beds set close together; attendants, some with masks, sit among them.}{Otis Historical Archives, US National Museum of Health and Medicine, NCP~1603; public domain}
+
+In April the American base ports in France had it, then the trenches on both sides. In May it was in Madrid, where the king fell ill, in June in England, Germany and Bombay. % ledger: war:flu-spring, war:flu-name
+Whole companies lay in their blankets for three or four days and then got up again. Few died. Generals counted the men they were missing. % ledger: war:flu-spring-mild
+
+Spain was neutral, and its newspapers wrote freely about the sickness. In the countries at war censors kept such news small. So the world read about it first from Madrid and called it the Spanish influenza, a name that has nothing to do with its origin. % ledger: war:flu-name
+
+In August the disease changed. It now struck harder, and many of the sick developed pneumonia. Their skin turned blue from lack of oxygen, and some were dead within days. % ledger: war:flu-pneumonia, war:flu-autumn
+This second \omterm{def:war:influenza-1918:pandemic}{wave} ran round the world between the end of August and December. A third followed in the first months of 1919, weaker in most places.
+
+\begin{definition}[Pandemic and wave]\label{def:war:influenza-1918:pandemic}
+A \emph{pandemic}\index{pandemic} is an epidemic that spreads over several continents or the whole world. A \emph{wave}\index{wave (of an epidemic)} is one rise and fall in the number of sick, separated from the next by a quieter time.
+\end{definition}
+
+London shows the pattern clearly, because its deaths were registered every week. The summer \omterm{def:war:influenza-1918:pandemic}{wave} killed 287~people in its worst week, the autumn \omterm{def:war:influenza-1918:pandemic}{wave} \num{2458} and the \omterm{def:war:influenza-1918:pandemic}{wave} of early 1919 only 808. % ledger: war:flu-london-1, war:flu-london-2, war:flu-london-3
+
+\begin{omchart}{Deaths registered as influenza in London, by week, June 1918 to April 1919. Deaths entered under pneumonia are not included.}{Ministry of Health, \emph{Report on the \omterm{def:war:influenza-1918:pandemic}{Pandemic} of Influenza}, 1920, pp.~38--39}
+% ledger: war:flu-london-1, war:flu-london-2, war:flu-london-3
+\begin{tikzpicture}
+\begin{axis}[xmin=23, xmax=69, ymin=0, ymax=2700, width=0.94\linewidth, height=5.6cm, axis lines*=left, ylabel={deaths a week}, scaled y ticks=false,
+  xtick={27,40,53,66}, xticklabels={July 1918,Oct.\ 1918,Jan.\ 1919,April 1919}, ytick={0,500,1000,1500,2000,2500}, y tick label style={/pgf/number format/1000 sep={\,}}]
+\addplot[omThm, very thick, fill=omThm!20] table[x=x, y=deaths] {figdata/world-wars/05-influenza-1918/out/london.csv} \closedcycle;
+\node[font=\footnotesize, anchor=south] at (axis cs:28,330) {first wave};
+\node[font=\footnotesize, anchor=west] at (axis cs:46.5,2300) {second wave};
+\node[font=\footnotesize, anchor=south] at (axis cs:61,860) {third wave};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+Where did it come from? The question is still open. Kansas has the first outbreak on record, but armies kept better records than villages. An American notice of September 1918 repeated a report that the Germans had met the disease on the eastern front in 1917, and other writers looked to China or to the French camps. Comparisons of virus genes suggest that this strain arose some years before anyone noticed it, perhaps about 1915. % ledger: war:flu-origin
+
+\section{How it moved}
+
+Influenza passes from person to person in the air, and it is quick. The sick can infect others before they know that they are ill, and those infected fall ill within about two days. In 1918 it therefore travelled as fast as people did: on steamers and trains. % ledger: war:flu-incubation
+
+\begin{ommap}{The deadly wave of autumn 1918. Dates: first reports, or the arrival of the ship that brought it. Lines: sea routes that linked the first ports (schematic); which of them had it first is not known. New Zealand and Samoa lie on both edges of the map.}{Natural Earth; Vaughan, 1921; Ministry of Health, 1920}
+  \input{figdata/world-wars/05-influenza-1918/out/wave.tex}
+  % ledger: war:flu-freetown, war:flu-autumn, war:flu-dates, war:flu-nz, war:flu-samoa-ship, war:flu-australia, war:flu-india-entry
+  \route[omThm]{(-13.2,8.5) (-17,2) (-2,-18) (17,-36) (31,-30)}
+  \route[omThm]{(-13.2,8.5) (-20,14) (-19,28) (-11,42) (-4.5,48.4)}
+  \route[omThm]{(-4.5,48.4) (-30,46) (-55,42) (-71,42.4)}
+  \place{-13.2}{8.5}{left}{Freetown, Aug.}
+  \place{-4.5}{48.4}{above left}{Brest, Aug.}
+  \place{-71}{42.4}{left}{Boston, Aug.}
+  \place{31}{-29.9}{right}{Durban, 14 Sept.}
+  \place{72.8}{19}{left}{Bombay, Sept.}
+  \place{40.5}{64.5}{below right}{Archangel, 1 Oct.}
+  \place{-82.4}{23.1}{left}{Havana, 9 Oct.}
+  \place{47.5}{-18.9}{above right}{Madagascar, 19 Oct.}
+  \place{174.8}{-36.9}{above left}{Auckland, 12 Oct.}
+  \place{-171.8}{-13.8}{right}{Apia, 7 Nov.}
+  \place{-149.6}{-17.5}{below right}{Tahiti, 8 Dec.}
+  \place{145}{-37.8}{below left}{Melbourne, Jan.\ 1919}
+\end{ommap}
+
+In the United States the port of Boston had it first, then Camp Devens nearby, then within a month the whole country. On troopships and in packed trains it found men sleeping one above another. % ledger: war:flu-devens
+In South Africa it came ashore at Durban in the middle of September. Ten days later it was in the gold mines of the Rand and in the diamond town of Kimberley, and in another two or three weeks it was everywhere. % ledger: war:flu-dates, war:flu-travel
+
+India had met the first \omterm{def:war:influenza-1918:pandemic}{wave} when a transport from Mesopotamia tied up at Bombay in May with sick men on board. In September the deadly form appeared in the Bombay Presidency. On 6~October 768~people died in the city. ``Rail, road and water'', says the census report of 1921, carried the disease from province to province. % ledger: war:flu-india-entry
+It moved from west to east and lost force on the way.
+
+\omrecon{images/book7/ai/war-influenza-1918-station.jpg}{0.74\linewidth}{A small railway station in the Deccan, October 1918. Trains kept running and carried the sick with the healthy. Hardly any photographs of the epidemic in India exist; the scene follows written accounts of the time.}
+
+In the Pacific two neighbouring groups of islands made different choices. On 30~October the steamer \emph{Talune} left Auckland, where the disease was raging. It reached Apia in Western Samoa on 7~November. New Zealand had taken these islands from Germany in 1914 and governed them (\cref{ch:war:war-outside-europe}). The passengers went ashore, and within seven days the island was full of sick people. % ledger: war:flu-samoa-ship
+Before the year ended \num{7542} of \num{38178}~inhabitants were dead: one in five, and almost three in ten of the men. % ledger: war:flu-samoa
+In American Samoa, about 125~kilometres away, the governor made every ship wait for five days before anyone could land. Nobody there died of influenza. % ledger: war:flu-samoa-us
+A quarantine worked where a government could control every harbour and acted in time. Australia kept the deadly form out until January 1919 by the same means, on a continent. After that it failed there too. % ledger: war:flu-australia
+
+\section{Who died}
+
+Influenza had always killed mainly babies and the old. This one did not. In the English epidemic of 1889 to 1892 people aged 15 to 35 were about a tenth of the dead. In 1918 they were 45~per cent. Those over 55, who had been two thirds, were now an eighth. % ledger: war:flu-ages
+The poet Guillaume Apollinaire died of it in Paris at 38. In Vienna the painter Egon Schiele, 28, died three days after his wife Edith, who was expecting a child. % ledger: war:flu-artists
+
+Why the young? Doctors asked at once and disagreed. The usual answer today is that older people had met a similar influenza decades before and kept some protection. It is not proved. % ledger: war:flu-old
+What killed was mostly pneumonia, caused by bacteria that settled in lungs damaged by the influenza. Against these bacteria there was no drug. % ledger: war:flu-pneumonia
+
+\begin{definition}[Case fatality]\label{def:war:influenza-1918:case-fatality}
+\emph{Case fatality}\index{case fatality} is the share of the sick who die of the disease. The \emph{death rate}\index{death rate} is the share of the whole population that dies.
+\end{definition}
+
+The two can differ widely. In the Union of South Africa in the autumn of 1918 about 5 of every 100 reported sick died; in India the census report put it at roughly 10. Since a quarter of the people fell ill in the United States and perhaps two fifths in India, even a low \omterm{def:war:influenza-1918:case-fatality}{case fatality} meant a high death rate. % ledger: war:flu-southafrica, war:flu-india-cases, war:flu-usa
+
+Pregnant women were in special danger. In India deaths were highest among women between 20 and 40. The census report gives a reason: ``in addition to the ordinary tasks of the house, on them fell the duty of nursing the others even when themselves ill''. % ledger: war:flu-india-who
+Everywhere rest and care saved lives, because the sick needed water, warmth and somebody to bring them. The disease was, wrote an official in Bihar, ``more fatal to the poor than to the well-to-do'', who could stay in bed. % ledger: war:flu-india-poor
+
+In South Africa \num{139471}~deaths were reported. Eight in a thousand Europeans died, and 27 in a thousand of the rest of the population, most of whom were Africans. % ledger: war:flu-southafrica
+Among the \num{304854}~American Indians counted by the federal office, \num{6270} died in six months, or 21 in a thousand. An American doctor of the time warned against explaining such differences by race: ``living conditions'' might be the cause. % ledger: war:flu-amerind
+
+India lost the most. The monsoon of 1918 had failed, and grain and cloth were dear. In the worst weeks, says the census report, ``whole villages were absolutely laid desolate''. % ledger: war:flu-india-who
+The provinces of the west, the centre and the north suffered far more than Bengal, Burma or Madras. The report found no explanation for this. It noted only that the disease seemed worse in a cold, dry climate than in a warm, damp one, and called it ``capricious''.
+
+\begin{omchart}{Deaths from influenza in the provinces of British India, 1918, per \num{1000}~inhabitants. Estimated from the deaths above those of normal years. The princely states kept no usable registers and are missing.}{\emph{Census of India, 1921}, Report, p.~13}
+% ledger: war:flu-ind-cp, war:flu-ind-ajmer, war:flu-ind-delhi, war:flu-ind-bombay, war:flu-ind-punjab, war:flu-ind-nwfp, war:flu-ind-up, war:flu-ind-bihar, war:flu-ind-assam, war:flu-ind-madras, war:flu-ind-burma, war:flu-ind-bengal
+\begin{tikzpicture}
+\begin{axis}[xbar, bar width=7pt, bar shift=0pt, xmin=0, xmax=75, ymin=0.4, ymax=12.6, width=0.72\linewidth, height=6.6cm, xlabel={deaths per \num{1000} inhabitants}, axis lines*=left,
+  ytick={12,11,10,9,8,7,6,5,4,3,2,1}, yticklabels={Central Provinces and Berar,Ajmer-Merwara,Delhi,Bombay,Punjab,North-West Frontier,United Provinces,Bihar and Orissa,Assam,Madras,Burma,Bengal}, yticklabel style={font=\footnotesize}, nodes near coords, nodes near coords align={horizontal}, nodes near coords style={font=\footnotesize, /pgf/number format/fixed, /pgf/number format/precision=1}]
+\addplot[fill=omThm!50, draw=omThm] table[x=rate, y=pos] {figdata/world-wars/05-influenza-1918/out/india.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+\section{What was done}
+
+The \omterm{def:war:influenza-1918:pandemic}{wave} of October 1918 fell in the last weeks of the war. Many cities closed schools, theatres and cinemas, limited funerals and disinfected railway carriages. % ledger: war:flu-measures
+Notices told people not to spit, to cover a cough and to keep windows open. How strictly and how early this was done varied. Philadelphia held a great patriotic parade on 28~September, when the disease was already in the city. St.~Louis closed its meeting places early. % ledger: war:flu-philadelphia
+In the first seven weeks 0.76~per cent of the people of Philadelphia died, against 0.34 in Chicago and 0.17 in Detroit. % ledger: war:flu-cities
+Historians think that such measures helped where several of them were taken together and early. Part of the difference may also have been luck.
+
+San Francisco ordered everyone to wear a mask of gauze from 25~October, and nine people in ten did. The deaths fell from 738 in the worst week to 90 three weeks later. The British experts who studied the case were not convinced. The masks had come when the \omterm{def:war:influenza-1918:pandemic}{wave} was at its height, and \omterm{def:war:influenza-1918:pandemic}{waves} fell in cities without masks too. % ledger: war:flu-masks
+
+Vaccines were made in haste in many laboratories. Britain prepared enough for \num{377000}~adults in 1919 and 1920. They could not prevent influenza, because they were made from the wrong germ. % ledger: war:flu-vaccine
+Since 1892 most doctors had believed that influenza was caused by a small bacterium found by the German Richard Pfeiffer. In 1918 they often found it in the sick, but often they did not. Some suspected something smaller, which passed through the finest filters. In 1933 a team in London showed that it was a virus. % ledger: war:flu-pfeiffer
+
+\section{After the wave}
+
+When the \omterm{def:war:first-world-war-europe:armistice}{armistice} came on 11~November, crowds filled the streets from London to Auckland. A commission in New Zealand later blamed the celebrations, the race meetings and unlimited travel for the spread of the disease. % ledger: war:flu-nz
+
+The gaps remained. The dead were largely parents and workers of between 20 and 40. In India births fell below deaths in 1918 and in 1919, and the population of 1921 was only 1.2~per cent larger than that of 1911. % ledger: war:flu-india-cases, war:flu-india-pop
+In the United States about \num{675000}~people died, more than five times as many as American soldiers lost in the war, and life expectancy in 1918 was 12~years lower than the year before. % ledger: war:flu-usa
+Germany lost more than \num{300000}~people, Italy more than \num{450000}, England and Wales about \num{150000}. % ledger: war:flu-europe, war:flu-england
+
+It is striking how little was said about it. Almost every French and English village has a war memorial; monuments to the influenza are few. The dead of a disease died at home, one family at a time, in weeks when newspapers were full of the \omterm{def:war:first-world-war-europe:armistice}{armistice}. In India, writes the historian David Arnold, the epidemic was overshadowed by the plague that came before it, by the war, and by hunger and political unrest. % ledger: war:flu-india-late
+Doctors did not forget. In 1920 the new British Ministry of Health printed a report of more than 500~pages on the \omterm{def:war:influenza-1918:pandemic}{pandemic}, with chapters on most countries of the world, and the search for the cause went on.
+
+\section{How do we know?}
+
+In 1918 influenza had to be reported in few countries. Its history was written afterwards, from death registers, from ships' logs and from inquiries made from door to door. The American doctor Warren Vaughan questioned \num{10000}~people in Boston early in 1920. In 45 of every 100~families somebody had been ill in the great epidemic. % ledger: war:flu-boston
+He also collected what had been tried in the laboratory. This is his account of an experiment of the winter of 1918--19.
+
+\begin{source}{Volunteers at Boston}{Warren T.\ Vaughan, \emph{Influenza: An Epidemiologic Study}, Baltimore, 1921}
+% rights: published in the US in 1921, author died in 1944, public domain. ledger: war:flu-volunteers
+``In an attempt to reproduce the disease in imitation of nature, ten individuals were exposed to cases of acute influenza in hospital wards. Each volunteer was placed very near to the patient, shook hands with him, talked and chatted with him, for five minutes, after which he received the patient's breath full in his face five times while he inhaled, and finally the patient coughed five times directly into the subject's face. Each volunteer did this with each of ten different patients,
+all of them acutely ill, none more than three days sick. No volunteers developed the disease \dots\ The explanation for these failures is not certain. The experiments were started rather late after the onset of the epidemic, and the volunteers may have developed some immunity, although they had not developed the disease. Or, they may never have been susceptible.''
+\end{source}
+
+The result is astonishing: nothing is as easy to catch as influenza, and nobody caught it. Does it show that the disease did not pass from person to person? Vaughan did not think so. The spread along railways and shipping lines, and within families, spoke against it. He looked for what was special in the men who took part. They were sailors aged 18 to 30, from a port through which the epidemic had already passed. Many had probably been infected before without falling
+ill. An experiment answers only the question that was really put: here, whether these men could be infected at that moment. Such a trial, with a disease that was killing people of that age, would not be allowed today. % ledger: war:flu-volunteers
+
+The virus itself was found much later. In 1997 American scientists identified pieces of its genes in the lungs of two soldiers, kept since 1918 in an army collection, and in the body of a woman who had lain in frozen ground in Alaska. In 2005 the whole virus was rebuilt in a guarded laboratory. Its genes come close to those of bird viruses, but how it reached humans is disputed. % ledger: war:flu-1997
+
+\begin{definition}[Excess mortality]\label{def:war:influenza-1918:excess-mortality}
+\emph{Excess mortality}\index{excess mortality} is the number of deaths in a period above the number expected in a normal period of the same length. It counts the victims of a disaster without asking what is written on each death certificate.
+\end{definition}
+
+\begin{measure}[Counting the dead of India]
+The clerks who kept the registers in India did not know influenza and wrote ``fever'' or a disease of the lungs. Nobody could count its victims one by one. So the health commissioner, Norman White, subtracted: the deaths of the epidemic months, less those of the same months in a normal year. In February 1919 he arrived at \num{4933132} for British India, up to 30~November. % ledger: war:flu-india-1919
+
+The census report of 1924 used later returns. It reached about \num{7100000} for 1918 and nearly 8.5~million with 1919, and called this ``a substantial underestimate'': in the worst weeks the clerks themselves were ill, and nobody wrote anything down. The registers also covered little more than three quarters of the people. With the princely states the report arrived at 12 to 13~million for the whole of India, about one person in 25. % ledger: war:flu-india-1924
+Historians today still give at least 12~million, some as many as 20. % ledger: war:flu-india-late
+
+So three numbers, 5, 8.5 and 12 to 13~million, answer three different questions: until when, for which territory, and with what correction. Before two figures are compared, all three must be the same. % ledger: war:flu-india-1919, war:flu-india-1924
+\end{measure}
+
+\begin{omchart}{Estimates of deaths in the world, in millions. The figure of the 1920s was ``just over 20''. Bars: from the lowest to the highest value given by the authors.}{Our World in Data; Nivel; \emph{Journal of World-Historical Information}, 2017}
+% ledger: war:flu-world-1920s, war:flu-world-1991, war:flu-world-2002, war:flu-world-2018
+\begin{tikzpicture}
+\begin{axis}[xmin=0, xmax=108, ymin=0.4, ymax=4.6, width=0.7\linewidth, height=4.4cm, axis lines*=left, xlabel={million deaths}, xmajorgrids, grid style={black!12},
+  ytick={4,3,2,1}, yticklabels={1920s,{Patterson and Pyle, 1991},{Johnson and Mueller, 2002},{Spreeuwenberg and others, 2018}}, yticklabel style={font=\footnotesize}]
+\addplot[only marks, mark=*, mark size=0pt, error bars/.cd, x dir=both, x explicit, error mark=none, error bar style={omDef!60, line width=6pt}] table[x=mid, x error=half, y=pos] {figdata/world-wars/05-influenza-1918/out/world.csv};
+\addplot[only marks, mark=*, mark size=2.2pt, omDef] table[x=low, y=pos] {figdata/world-wars/05-influenza-1918/out/world.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+\begin{debate}[17 million or 50 million?]
+David Patterson and Gerald Pyle collected reports from all continents in 1991 and arrived at 24.7 to 39.3~million dead. In 2002 Niall Johnson and Juergen Mueller added newer regional studies and raised the figure to about 50~million; since so much went unrecorded, it might even be 100. Their number is the one most often quoted. % ledger: war:flu-world-1991, war:flu-world-2002
+
+In 2018 a Dutch team started from the other end. It took the 13~countries with complete death registers, added British India, and calculated for the rest of the world from these. The result was 17.4~million. More than 25~million, the authors say, cannot be reconciled with the registers. % ledger: war:flu-world-2018
+
+The first method depends on local studies, which are often made where things were worst. The second assumes that countries without registers behaved like those with them, and countries that kept complete registers were not like the others. All the estimates agree on one point: the influenza killed more people than fell as soldiers in the war, and most of them within a few months. % ledger: war:flu-world-1991, war:flu-world-2018, war:dead-all
+\end{debate}
+
+\begin{beforeafter}
+\textbf{Before:} doctors expected influenza every winter and feared it for the old. Between armies, ports and mines more people were on the move than ever, in the fourth year of a war (\cref{ch:war:societies-war-1914-1918}). \textbf{After:} between 17 and 50~million people were dead, most of them young. In India the epidemic, the high prices and the return of the soldiers formed the background to the protests of 1919 (\cref{ch:war:india-between-wars}).
+Drugs that kill the bacteria of pneumonia came in the 1930s and 1940s (\cref{ch:war:insulin-vitamins-penicillin}).
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:war:influenza-1918:waves}
+Use the chart of London. (a) In which months did the three \omterm{def:war:influenza-1918:pandemic}{waves} reach their peaks? (b) About how many weeks did the second \omterm{def:war:influenza-1918:pandemic}{wave} stay above 500~deaths a week? (c) How many times higher was the second peak than the first? (d) Why does the chart show too few deaths?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:war:influenza-1918:map}
+Use the map. (a) Name three ports that had the deadly form in August 1918. (b) How long after Freetown did it reach Durban, Auckland and Tahiti? (c) Which place on the map had it last, and why? (d) What do nearly all the places on the map have in common?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:war:influenza-1918:true-false}
+True or false? Correct the false statements. (a) The epidemic started in Spain. (b) It killed mostly people over 55. (c) The vaccines of 1918 were directed against bacteria. (d) Western Samoa was governed by New Zealand. (e) The cause was found in 1919.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:war:influenza-1918:fatality}
+In South Africa \num{2616805}~cases and \num{139471}~deaths were reported between August and November 1918; of these, \num{454653}~cases and \num{11726}~deaths were of Europeans. % ledger: war:flu-southafrica
+(a) Compute the \omterm{def:war:influenza-1918:case-fatality}{case fatality} for Europeans and for the rest of the population. (b) Among \num{304854}~American Indians there were \num{73651}~cases and \num{6270}~deaths. % ledger: war:flu-amerind
+Compute the \omterm{def:war:influenza-1918:case-fatality}{case fatality} and the death rate per \num{1000}. (c) Many mild cases are never reported. In which direction does this change the \omterm{def:war:influenza-1918:case-fatality}{case fatality}? (d) Give two possible reasons for the differences other than biology.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:war:influenza-1918:masks}
+Deaths in San Francisco in the weeks from the one ending 2~November 1918: 738, 414, 198, 90, 56. Masks were compulsory from 25~October to 21~November. % ledger: war:flu-masks
+(a) Draw the figures as a curve and mark the dates. (b) An inhabitant says: ``Masks went on, deaths went down, so masks work.'' Compare with the curve of London, where masks were not compulsory. (c) A person who dies has usually been infected one to three weeks before. What follows for the week of the peak? (d) What information would you need to decide the question?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:war:influenza-1918:samoa}
+Western and American Samoa are neighbours and share a language. (a) Why do historians like to compare them? (b) What did the governor of American Samoa do, and from when? (c) The \emph{Talune} arrived on 7~November, and American Samoa closed its port on the 20th. What part may luck have had? (d) Why could Britain or Germany not do so in October 1918?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:war:influenza-1918:estimates}
+World population in 1918 was about 1.8~billion. % ledger: war:flu-world-pop
+(a) Compute the share of the world that died according to the lowest and the highest estimates of the chart. (b) If 12.5~million people died in India, what share of the world's dead does this make in each case? (c) India had somewhat more than a sixth of the world's people. What does the answer to~(b) suggest about the two estimates? (d) Explain in five sentences why a newspaper should not write ``50~million dead'' without adding something.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:war:influenza-1918:war}
+Did the war cause the \omterm{def:war:influenza-1918:pandemic}{pandemic}? Write a page. Separate three questions: whether the war created the disease, whether it spread it faster, and whether it made people die of it more easily. For each, use at least one fact that supports a link with the war and one that speaks against it, such as the age of the dead in neutral countries or the losses in India and Samoa.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Advice, islands, villages and masks]\label{pb:war:influenza-1918:documents}
+\textbf{Document 1.} US Public Health Service, notice for the public, 28~September 1918. ``Although the present epidemic is called `Spanish influenza,' there is no reason to believe that it originated in Spain \dots\ No matter what particular kind of germ causes the epidemic, it is now believed that influenza is always spread from person to person, the germs being carried with the air along with the very small droplets of mucus, expelled by coughing or sneezing, forceful talking, and the like by one who
+already has the germs of the disease \dots\ One should keep out of crowds and stuffy places as much as possible, keep homes, offices, and workshops well aired, spend some time out of doors each day, walk to work if at all practicable.'' % ledger: war:flu-usphs
+
+\textbf{Document 2.} Population of the islands of Upolu and Savaii, Western Samoa, from a report of the Department of Native Affairs in Apia, printed in Washington in October 1919. % ledger: war:flu-samoa
+\begin{center}
+\begin{tabular}{lrrrr}
+\hline
+ & Men & Women & Children & Total\\
+\hline
+Before the epidemic & \num{10988} & \num{12327} & \num{14863} & \num{38178}\\
+After the epidemic & \num{7723} & \num{9623} & \num{13290} & \num{30636}\\
+\hline
+\end{tabular}
+\end{center}
+
+\textbf{Document 3.} \emph{Census of India, 1921}, Report, published in 1924. ``It is no exaggeration to say that at the worst period whole villages were absolutely laid desolate by the disease. There was sometimes no means of disposing of the dead, crops were left unharvested and all local official action was largely paralysed, owing to the fact that the majority of the official staff were put out of action by the epidemic. To add to the distress the disease came at a period of widespread crop failure and reached its
+climax in November when the cold weather had set in; and, as the price of cloth happened at the time to be at its highest, many were unable to provide themselves with the warm clothing that was essential.'' % ledger: war:flu-india-who
+
+\textbf{Document 4.} Deaths from influenza in British India by two official counts. % ledger: war:flu-india-1919, war:flu-ind-bombay, war:flu-ind-up, war:flu-ind-bengal, war:flu-india-1924, war:flu-indprov
+\begin{center}
+\begin{tabular}{lrr}
+\hline
+ & To 30 November 1918 & Whole of 1918\\
+ & (count of February 1919) & (count printed in 1924)\\
+\hline
+Bombay & \num{900000} & \num{1059497}\\
+United Provinces & \num{1072671} & \num{2034257}\\
+Bengal & \num{213098} & \num{386572}\\
+All provinces & \num{4933132} & about \num{7100000}\\
+\hline
+\end{tabular}
+\end{center}
+
+\textbf{Document 5.} British Ministry of Health, \emph{Report on the \omterm{def:war:influenza-1918:pandemic}{Pandemic} of Influenza}, 1920. ``None of the sensational statements in the Press that epidemics of influenza abroad have been controlled by the compulsory wearing of masks in public have been found trustworthy. In our opinion the general wearing of masks is neither expedient nor scientifically defensible. On the other hand, when the question is of affording extra protection to the attendants upon the sick in hospital wards,
+the objections just adduced lose validity.'' % ledger: war:flu-masks
+
+\begin{enumerate}
+\item (Document~1) Who speaks, to whom, and at what moment of the epidemic?
+\item What does the notice know correctly about the way in which the disease spreads? What does it leave open?
+\item Which pieces of advice could a factory worker in a crowded house follow, and which not?
+\item (Document~2) Compute the loss for each group and in all.
+\item Compute the share lost of the men, the women and the children. Which general feature of this \omterm{def:war:influenza-1918:pandemic}{pandemic} do you recognise?
+\item The report itself gives 29.478~per cent for the men. It took the average of the two islands, 30.448 and 28.509. Why does this differ from your result, and which is correct?
+\item ``Population after'' less ``population before'' is not exactly the number who died of influenza. Name two other things that it contains.
+\item (Document~3) List the causes that made the epidemic worse in India. Which of them had to do with the war?
+\item What does the passage tell you about the reliability of the registers of these weeks?
+\item (Document~4) By what factor did the count grow between the two columns for Bombay, the United Provinces and Bengal?
+\item Give two reasons for the difference. Which of them explains why it is much larger in the United Provinces than in Bombay?
+\item Neither column contains all the dead of India. Who is missing?
+\item (Document~5) What do the authors reject, and what do they accept? Is that a contradiction?
+\item Compare Documents 1 and~5: both are official advice. What differs in the time and in the readers?
+\item Write the plan, in three parts, of an essay on the question: ``Could the deaths of 1918 have been prevented?'' For each part give its main idea and two facts or documents.
+\end{enumerate}
+\end{problem}

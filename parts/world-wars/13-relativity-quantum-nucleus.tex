@@ -1,0 +1,335 @@
+% Book 7B, main region W, main theme T.
+\chapter{Relativity, the quantum and the nucleus}\label{ch:war:relativity-quantum-nucleus}
+
+On the morning of 29~May 1919 a thunderstorm broke over the island of Príncipe, off the west coast of Africa. Arthur Eddington, a Cambridge astronomer, and Edwin Cottingham, a clockmaker, had come by ship from Liverpool to photograph stars beside the Sun during an eclipse. At thirteen minutes past two the day went dark for 302 seconds. They worked through drifting cloud, one timing, one changing the plates, and made sixteen photographs. Two were good enough to measure.
+They were asked to decide between Newton and Einstein. % ledger: war:eclipse-day, war:eclipse-result
+
+\begin{recall}
+By 1911 physicists knew that atoms are real, that some give off rays (\emph{radioactivity}), and that nearly all the weight of an atom sits in a tiny \emph{nucleus} with light, negative \emph{electrons} around it. In 1900 Max Planck had found that hot bodies exchange energy in fixed portions. Hitler's government took power in Germany on 30~January 1933 (\cref{ch:war:nazi-germany-1939}).
+\end{recall}
+
+\begin{chronology}{Physics, 1905--1939}
+  \event{1905}{Einstein, a clerk in the Swiss patent office: special relativity.}
+  \event{1913}{Bohr's atom, with fixed orbits for the electrons.}
+  \event{1915--1916}{Einstein's general relativity.}
+  \event{May 1919}{Eclipse photographed at Sobral and Príncipe.}
+  \event{1925--1928}{\omterm{def:war:relativity-quantum-nucleus:quantum}{Quantum mechanics}: Heisenberg, Schrödinger, Dirac.}
+  \event{1932}{Chadwick finds the \omterm{def:war:relativity-quantum-nucleus:neutron}{neutron}. Cockcroft and Walton split a nucleus with a machine.}
+  \event{April 1933}{German law on the civil service; scholars lose their posts.}
+  \event{1934}{Artificial radioactivity: Irène and Frédéric Joliot-Curie.}
+  \event{December 1938}{Hahn and Strassmann find barium in uranium.}
+  \event{March 1939}{Fission frees \omterm{def:war:relativity-quantum-nucleus:neutron}{neutrons}: a \omterm{def:war:relativity-quantum-nucleus:chain}{chain reaction} is possible.}
+\end{chronology}
+% ledger: war:einstein-1905, war:quantum-dates, war:nucleus-dates, war:law-1933, war:fission-dates, war:chain-1939
+
+\section{Light, space and gravitation}
+
+In 1905 Albert Einstein, aged 26, held that the speed of light is the same for every observer, and that lengths and times therefore depend on how the observer moves. Ten years later, now a professor in Berlin, he extended the idea to gravitation. % ledger: war:einstein-1905
+
+\begin{definition}[General relativity]\label{def:war:relativity-quantum-nucleus:relativity}
+\emph{General relativity}\index{relativity, general} is Einstein's theory of gravitation (1915--1916). It describes gravitation not as a force pulling across empty space but as a bending of space and time by matter, which bodies and light follow.
+\end{definition}
+
+For planets and falling stones the new theory gives almost the same results as Newton's, which engineers went on using. The differences are tiny. One was known already: the orbit of Mercury turns by 43 seconds of arc a century more than Newton's law allows, and Einstein's equations gave that amount. Another could be looked for. A ray of starlight that grazes the Sun should be bent, so that the star seems to stand a little too far out. If light simply had weight under Newton's law, the
+shift at the Sun's edge would be 0.87 second of arc; in Einstein's theory, twice as much, 1.75 seconds. That is the width of a small coin seen from more than two kilometres. % ledger: war:eclipse-pred, war:eclipse-scale, war:eclipse-lens
+
+Stars near the Sun can be seen only in a total eclipse. Frank Dyson, the Astronomer Royal, noticed that the Sun of May 1919 would stand in front of an unusual number of bright stars. Preparations began before the \omterm{def:war:first-world-war-europe:armistice}{armistice}. So a British expedition tested the theory of a man who worked in Berlin. One party went to Sobral, in the north of Brazil, with two telescopes, and one to Príncipe. Each photographed the stars around the dark Sun; the same stars had to be taken again at night, months before or after, without the Sun, and the two sets of plates compared under a microscope. % ledger: war:eclipse-day
+
+\begin{omchart}{How far the Sun shifted the stars at its edge, in seconds of arc, as measured in 1919 with three instruments. Bars show the probable error; the authors gave none for the third. Dashed line: Newton's law. Full line: Einstein's theory.}{F.~W.~Dyson, A.~S.~Eddington, C.~Davidson, \work{Philosophical Transactions} A 220 (1920)}
+\begin{tikzpicture}
+\begin{axis}[omtime, width=0.72\linewidth, height=0.34\linewidth, xmin=0, xmax=2.5, ymin=0.3, ymax=3.9, xtick={0,0.5,1,1.5,2,2.5}, xticklabels={0,0.5,1,1.5,2,2.5}, ytick={1,2,3}, yticklabels={Sobral{,} astrographic lens, Príncipe, Sobral{,} 4-inch lens}, xlabel={seconds of arc}]
+\addplot[omExo, thick, dashed] table[x=shift, y=y] {figdata/world-wars/13-relativity-quantum-nucleus/out/newton.csv};
+\addplot[omDef, thick] table[x=shift, y=y] {figdata/world-wars/13-relativity-quantum-nucleus/out/einstein.csv};
+\addplot[only marks, mark=*, mark size=2.2pt, omThm, error bars/.cd, x dir=both, x explicit, error bar style={line width=1.1pt}] table[x=shift, y=y, x error=error] {figdata/world-wars/13-relativity-quantum-nucleus/out/eclipse.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: war:eclipse-result, war:eclipse-pred
+
+\begin{definition}[Probable error]\label{def:war:relativity-quantum-nucleus:error}
+The \emph{probable error}\index{probable error} of a measurement is the distance on either side of the result within which the true value is as likely to lie as outside it, if only accidental errors are at work.
+\end{definition}
+
+Two results lay near Einstein's figure and one near Newton's. The authors set the third aside, for reasons they printed, and told the Royal Society on 6~November 1919 that the light was bent as Einstein's theory demanded. American astronomers repeated the test in Australia in 1922 and found 1.72 seconds, with an error of 0.11. % ledger: war:eclipse-result, war:eclipse-1922
+
+\omphoto{images/book7/war-relativity-quantum-nucleus-eclipse.jpg}{0.4\linewidth}{A negative made with the 4-inch lens at Sobral, 29~May 1919. The dark disc of the Moon looks white, and the glow round the Sun black. Each pair of short dashes, for example at the upper right, marks a star.}{F.~W.~Dyson, A.~S.~Eddington, C.~Davidson, \work{Philosophical Transactions} A 220 (1920); Wikimedia Commons, public domain.}
+% ledger: war:photos-9-13, war:eclipse-result
+
+\begin{debate}[Were the plates of 1919 read fairly?]
+\textbf{They were not.} In 1980 the philosophers John Earman and Clark Glymour wrote that the expeditions ``confirmed the theory only if part of the observations were thrown out''. The rejected telescope had shown more stars than the one at Príncipe. Eddington was already convinced of the theory, and as a pacifist he hoped that it would help to reconcile British and German science.
+
+\textbf{They were.} Daniel Kennefick went back to the letters and work sheets. The plates of Sobral were measured at Greenwich by Dyson and Davidson, not by Eddington, and Dyson doubted the theory. The mirror had been warped by the heat of the Sun; the astronomers noted the spoilt focus on the day after the eclipse, before any result was known. The paper itself shows how weak the third figure was: with the scale worked out from the plates it is 0.93, with a scale calculated without the stars, 1.52. When the
+plates were measured again with a modern machine in 1978, the rejected ones gave 1.55, with an error of 0.34.
+
+Neither side now doubts the theory, which rests on many later tests. What divides them is whether a scientist may set aside a measurement that looks bad, and how a reader can check that it was done for a good reason. % ledger: war:eclipse-1980, war:eclipse-1978, war:eclipse-astro
+\end{debate}
+
+\section{Atoms and light}
+
+\begin{definition}[Quantum]\label{def:war:relativity-quantum-nucleus:quantum}
+A \emph{quantum}\index{quantum} is the smallest portion in which energy of a given kind can be given or taken. \emph{Quantum mechanics}\index{quantum mechanics} (1925--1928) is the theory of atoms and light built on this fact.
+\end{definition}
+
+Planck's portions of energy seemed at first a trick of calculation. Einstein in 1905 took them for real: light itself comes in grains. In 1913 a Dane of 27, Niels Bohr, used the idea to explain why each element shines in its own colours. The electrons of an atom, he supposed, can stand only at certain distances, and give out light when they jump from one to another. The picture worked for hydrogen and failed for most of the rest. % ledger: war:quantum-dates, war:einstein-1905
+
+The answer came in three years, from people in their twenties and thirties. Louis de Broglie, in a thesis defended in Paris in 1924, proposed that matter too behaves as a wave; in 1927 two Americans saw electrons bent by a crystal as waves are. In 1925 Werner Heisenberg, aged 23, built a mechanics out of nothing but quantities that can be observed. In the first half of 1926 Erwin Schrödinger, at Zurich, found an equation for the wave. The two theories turned out to say the same thing. In 1928 Paul Dirac joined
+them to Einstein's relativity of 1905, and his equation asked for a particle that nobody had seen, a positive electron. It was found in 1932. % ledger: war:quantum-dates
+
+The new theory explained the table of the elements, the light of the stars and why atoms join. It also changed what an explanation is. For a single atom it gives only chances: one can say how many atoms of a gram of radium will break up this year, and not which. Heisenberg showed that the position and the motion of a particle cannot both be known exactly. When the leaders of physics met at Brussels in October 1927, at a conference named after the industrialist Ernest Solvay, it was the subject
+of the meeting. Seventeen of the 29 people in the photograph had or would have a Nobel Prize. Bohr saw nothing missing in the theory. Einstein, who had welcomed it at first, argued in print in 1935 that it was incomplete, and Bohr answered him the same year. % ledger: war:solvay-1927, war:quantum-dates, war:epr
+
+\omphoto{images/book7/war-relativity-quantum-nucleus-solvay.jpg}{0.8\linewidth}{The Solvay conference, Brussels, October 1927. In the front row Planck, second from the left, holds his hat; Marie Curie is third, Einstein fifth. Bohr sits at the right end of the second row. In the back row Schrödinger is sixth from the left and Heisenberg ninth.}{Benjamin Couprie, Institut International de Physique Solvay; Wikimedia Commons, public domain.}
+% ledger: war:solvay-1927
+
+\section{Radium}
+
+Radium was the one substance of the new physics that ordinary people could buy. It shone in the dark, stayed warm and destroyed tissue, and doctors used it against tumours. To make a gram, hundreds of tons of ore had to be mined and dissolved. About 1920 a gram of gold cost 66 cents and a gram of radium \num{100000} dollars. % ledger: war:radium-price, war:radium-gold
+
+Marie Curie and her husband had taken no patent. In 1920 her institute in Paris owned one gram, while hospitals and laboratories in the United States held about fifty. An American editor, Marie Meloney, collected \num{100000} dollars among women, and on 20~May 1921 President Harding handed Curie the key to its lead-lined coffer in the White House. The institute divided its work between physics and medicine, and became a leading centre for the treatment of cancer. The price of radium then fell to
+\num{70000} dollars, when rich ore from the Belgian Congo drove out the American makers, and to about \num{25000} in the 1930s, after a find in the north of Canada. % ledger: war:radium-gram, war:radium-inst, war:radium-price
+
+\omphoto{images/book7/war-relativity-quantum-nucleus-curie.jpg}{0.34\linewidth}{Marie Curie about 1920, in a Paris studio portrait.}{Henri Manuel; Wikimedia Commons, public domain.}
+% ledger: war:photos-9-13
+
+From 1917 a factory at Orange, New Jersey, painted the numerals of watches and aircraft instruments with a paint that held a trace of radium. The young women who did it were told to point the brush with their lips. In 1924 a dentist saw one of them, whose jaw was decaying, and suspected the paint. In 1925 the county medical examiner, Harrison Martland, found radium in the bodies of the living and the dead. Five women sued. The company paid experts to show that the sick women had other diseases. In 1928 it settled, without admitting that it was to blame. Until 1932 the
+American Medical Association still approved radium as a medicine to be swallowed. The measurements made on the painters became the basis of the first limits on exposure. % ledger: war:dial-painters
+
+\section{Into the nucleus}
+
+In 1919 Ernest Rutherford shot the rays of radium at nitrogen and knocked pieces out of its nucleus: one element had been changed into another by human hands. For thirteen years progress was slow, since nuclei are positive and push positive projectiles away. Then, in 1932, two things happened in Rutherford's laboratory at Cambridge. James Chadwick proved that a puzzling radiation, first seen in Germany and studied in Paris, was made of particles without charge. John Cockcroft and Ernest Walton built a machine that sped up protons
+with a high voltage, and with it they split the nucleus of lithium. % ledger: war:nucleus-dates
+
+\begin{definition}[Neutron]\label{def:war:relativity-quantum-nucleus:neutron}
+A \emph{neutron}\index{neutron} is a particle of the nucleus with about the mass of the hydrogen nucleus (the \emph{proton}) and no electric charge, so that it can enter any other nucleus without being pushed away.
+\end{definition}
+
+In 1934 Irène Curie, Marie's daughter, and her husband Frédéric Joliot made ordinary aluminium radioactive, and Enrico Fermi's group in Rome began to fire \omterm{def:war:relativity-quantum-nucleus:neutron}{neutrons} at one element after another. With uranium, the heaviest, they got new kinds of radioactivity and thought that they had made still heavier elements. They had split the atom, and did not see it. In Berlin the chemist Otto Hahn, the physicist Lise Meitner and the chemist Fritz Strassmann followed the same trail. Strassmann thought in 1936
+that he saw barium, a much lighter element. Meitner told him to throw the result away. % ledger: war:nucleus-dates, war:fission-missed
+
+Would any of this be useful? On 11~September 1933 Rutherford told the British Association that anyone who looked for a source of power in the changes of atoms was talking ``moonshine''. One newspaper added his condition: with the means at present at our disposal. In 1934 Leo Szilard, a Hungarian who had fled from Berlin to London, thought of one. A nucleus that is hit by one \omterm{def:war:relativity-quantum-nucleus:neutron}{neutron} and gives off two could set off the next. He could find no money to look for such an element. % ledger: war:moonshine, war:szilard
+
+In December 1938 Hahn and Strassmann, two of the best analysts in the world, could no longer explain their results away. The product they had taken for radium was barium. Uranium has 92 positive charges in its nucleus and barium 56. As chemists, they wrote, they were obliged to call it barium; as nuclear chemists, close to physics, they could not yet bring themselves to take the step. Hahn had already written to Meitner, who was in Sweden. At Christmas she and her nephew, Otto Frisch, worked out what had
+happened: the nucleus had divided like a drop of water. Frisch went back to Copenhagen, saw the fragments in his instruments, and borrowed a word from biology. % ledger: war:fission-dates
+
+\begin{definition}[Nuclear fission]\label{def:war:relativity-quantum-nucleus:fission}
+\emph{Nuclear fission}\index{fission, nuclear} is the splitting of a heavy nucleus, such as that of uranium, into two nuclei of middle size, with a release of energy millions of times larger than a chemical reaction gives for one atom.
+\end{definition}
+
+The paper of Hahn and Strassmann appeared on 6~January 1939. Bohr carried the news to New York on the 16th. By the 26th it had been checked at Columbia University and in Paris. In March the teams of Joliot, in Paris, and of Fermi and Szilard, in New York, found that each fission frees two or three \omterm{def:war:relativity-quantum-nucleus:neutron}{neutrons}. Szilard wanted the result kept secret; both teams' figures were printed. Within a month every physics institute in the world could read that a \omterm{def:war:relativity-quantum-nucleus:chain}{chain reaction} was possible. What governments did with
+that is told in \cref{ch:war:radar-codes-rockets-atomic}. % ledger: war:fission-dates, war:chain-1939
+
+\begin{definition}[Chain reaction]\label{def:war:relativity-quantum-nucleus:chain}
+In a nuclear \emph{chain reaction}\index{chain reaction} the \omterm{def:war:relativity-quantum-nucleus:neutron}{neutrons} freed by one fission cause further fissions, which free more \omterm{def:war:relativity-quantum-nucleus:neutron}{neutrons}. If on average more than one \omterm{def:war:relativity-quantum-nucleus:neutron}{neutron} from each fission causes another, the reaction grows.
+\end{definition}
+
+\begin{beforeafter}
+\textbf{Before.} In 1890 an atom was, for those who believed in it, the last and unchangeable piece of matter; space and time were the same for all; and a complete knowledge of the present would give the future. \textbf{After.} By 1939 atoms could be made, changed and split; clocks and lengths depended on motion and gravitation; and the laws of the smallest things gave chances. In daily life there was little to see of it but rays in hospitals and watches that glowed.
+\end{beforeafter}
+
+\section{Who paid and who left}
+
+All this was cheap by later standards and expensive by those of 1900. States paid professors. Private wealth paid for much of the rest: Solvay's conferences, Meloney's gram, and above all the Rockefeller boards, which gave Bohr \num{40000} dollars to enlarge his institute in Copenhagen and paid for the travels of the young Fermi and Heisenberg. The Kaiser Wilhelm Society in Berlin lived on the money of the state and of private donors together. Göttingen, where Max Born and James Franck taught, was one of the leading centres of physics in the world. % ledger: war:bohr-grant, war:kwg, war:radium-gram, war:solvay-1927, war:franck
+
+The law of 7~April 1933 ended that. It retired officials ``not of Aryan descent'', for which one Jewish grandparent was enough, and allowed the dismissal of those whose politics were not trusted. German professors were officials. Men who had been in office since 1914, had fought at the front or had lost a father or son in the war were spared at first, on the wish of President Hindenburg; after his death the exceptions went too. Franck, who had served in the war and held a Nobel Prize, was exempt. He resigned in protest. Planck, as president of the Kaiser Wilhelm Society, advised against a joint protest: if thirty professors stood up, he said, 150 would come the next day who wanted their posts. The Society dismissed 104 scientists. % ledger: war:law-1933, war:moves, war:kwg, war:franck, war:nonaryan, war:planck-150
+
+\begin{omchart}{Scientists dismissed from German and Austrian universities, 1933--1940, in per cent of each subject: of those in post in 1931, of the papers printed in leading journals before 1933, and of the citations of those papers.}{F.~Waldinger, ``Bombs, Brains, and Science'' (2012), table 1}
+\begin{tikzpicture}
+\begin{axis}[omtime, ybar, bar width=13pt, width=0.74\linewidth, height=0.38\linewidth, xmin=0.4, xmax=3.6, ymin=0, ymax=72, xtick={1,2,3}, xticklabels={physics,chemistry,mathematics}, ytick={0,20,40,60}, ylabel={per cent}, area style, axis on top=false, nodes near coords, every node near coord/.append style={font=\scriptsize, /pgf/number format/fixed, /pgf/number format/precision=0}, legend pos=outer north east, legend cell align=left]
+\addplot[fill=omDef!35, draw=omDef] table[x=x, y=scientists] {figdata/world-wars/13-relativity-quantum-nucleus/out/dismissed.csv};
+\addplot[fill=omMeth!35, draw=omMeth] table[x=x, y=papers] {figdata/world-wars/13-relativity-quantum-nucleus/out/dismissed.csv};
+\addplot[fill=omThm!45, draw=omThm] table[x=x, y=citations] {figdata/world-wars/13-relativity-quantum-nucleus/out/dismissed.csv};
+\legend{people, papers, citations}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: war:dismissed
+
+\begin{measure}[How much did German physics lose?]
+Count people, and it lost 51 physicists, 15 per cent. Count their papers in the leading journals, and it lost 24 per cent. Count how often those papers have been cited, and it lost 64 per cent. The first figure describes the damage to a profession; the last, the damage to its summit, because a few people, Einstein first, account for a very large share of citations. Citations also favour subjects that later became fashionable. In chemistry the share of citations, 23 per cent, is hardly larger than the share of papers, though more people were dismissed. None of the three counts the students who never came.
+\end{measure}
+% ledger: war:dismissed
+
+\begin{ommap}{Physicists on the move, 1933--1939. Blue: from Germany to the United States in 1933. Green, dash and dot: Hans Bethe, who went by way of Manchester. Dashed: Enrico Fermi, from Rome to New York by way of Stockholm, where he collected his Nobel Prize. Lines are drawn straight between home and first lasting post. Shaded: Germany and Italy; approximate borders of 1935.}{Nobel Foundation, biographies; Cliopatria; Natural Earth}
+  \input{figdata/world-wars/13-relativity-quantum-nucleus/out/atlantic.tex}
+  \place{-74.66}{40.35}{below right}{Princeton}
+  \place{-76.61}{39.29}{below left}{Baltimore}
+  \place{-79.99}{40.44}{left}{Pittsburgh}
+  \place{-76.50}{42.44}{above}{Ithaca}
+  \place{-2.24}{53.48}{above}{Manchester}
+  \place{13.40}{52.52}{right}{Berlin}
+  \place{12.50}{41.90}{below}{Rome}
+\end{ommap}
+
+\begin{ommap}{Within Europe. Red: Max Born to Cambridge and Erwin Schrödinger to Oxford (1933), Lise Meitner to Stockholm (1938). Dashed: Otto Frisch, to London in 1933 and Copenhagen in 1934. Pale blue and green: the ways to America. Shaded: Germany; approximate borders of 1935.}{Nobel Foundation, biographies; Trinity College, Cambridge; Science History Institute; Cliopatria; Natural Earth}
+  \input{figdata/world-wars/13-relativity-quantum-nucleus/out/europe.tex}
+  \place{13.40}{52.52}{right}{Berlin}
+  \place{9.93}{51.53}{right}{Göttingen}
+  \place{9.99}{53.55}{right}{Hamburg}
+  \place{9.05}{48.52}{right}{Tübingen}
+  \place{0.12}{52.21}{above}{Cambridge}
+  \place{-1.26}{51.75}{left}{Oxford}
+  \place{-0.13}{51.51}{below}{London}
+  \place{-2.24}{53.48}{above}{Manchester}
+  \place{12.57}{55.68}{right}{Copenhagen}
+  \place{18.07}{59.33}{right}{Stockholm}
+\end{ommap}
+% ledger: war:moves
+
+Help came quickly, from scholars and private givers. In April 1933 William Beveridge founded in London the Academic Assistance Council, with Rutherford at its head; in time it helped more than \num{2500} people. An American committee helped more than 300. A list printed in 1936 names 129 displaced physicists. Of the 126 whose way is known, 36 went first to Britain and 30 to the United States; others to Turkey, Palestine and Canada. The youngest had the hardest time: ``unplaced'', says the list after many names. In Italy laws
+against Jews followed in 1938. Fermi's wife was of Jewish family. Allowed out to receive his Nobel Prize in Stockholm, he did not go home; in January 1939 he was in New York. % ledger: war:exiles, war:moves
+
+Within Germany two Nobel laureates, Philipp Lenard and Johannes Stark, called for a ``German physics'' without Einstein. In 1937 the paper of the SS, with Stark behind the attack, called Heisenberg, who taught relativity and was not Jewish, a ``white Jew''. They did not win. The German Physical Society kept Stark out of its chair, and the engineer Ludwig Prandtl spoke up for modern theory to Göring and Himmler. He did it in the language of the regime: it was good, he wrote to Himmler, that the work of some ``inferior'' Jewish researchers should disappear, but others were of the first rank. The Society expelled its last Jewish members in 1938.
+Soviet physics had a strong school too, with its own losses. At the institute of Kharkov several leading men were arrested in 1937. Lev Shubnikov and Vadim Gorsky, whose names are still used in physics, were shot. Hans Hellmann, a chemist who had fled from Germany to the Soviet Union, was executed in the same purge (\cref{ch:war:collectivisation-famine-five-year}). % ledger: war:stark, war:kharkov
+
+\section{How do we know?}
+
+Physicists of this age printed their work at once, with figures that others could check, and wrote many letters. The published paper is the best source for what was claimed, and a poor one for how it was found: it leaves out the wrong turnings. For these we have work sheets, letters and memories. Memories need care. Rutherford's ``moonshine'' exists in at least three versions, and stories of discovery grow better with the years.
+
+\begin{source}{Two plates against twelve stars}{F.~W.~Dyson, A.~S.~Eddington and C.~Davidson, ``A Determination of the Deflection of Light by the Sun's Gravitational Field'', \work{Philosophical Transactions of the Royal Society} A 220 (1920), pp.~309, 328--329, 331.}
+% rights: published 1920; Eddington died 1944, Dyson 1939, Davidson 1970: short quotations
+``There had been a serious change of focus, so that, while the stars were shown, the definition was spoilt. \dots{} It seems doubtful whether much can be got from these plates.'' [Note written on 30~May 1919.] \dots{} ``At first sight everything is in favour of the Sobral astrographic plates. There are 12 stars shown against 5 \dots{}'' ``There remain the Sobral astrographic plates which gave the deflection 0$^{\prime\prime}$.93 discordant by an amount much beyond the limits of its accidental error. For the reasons already described at
+length not much weight is attached to this determination.''
+\end{source}
+% ledger: war:eclipse-astro, war:eclipse-result
+
+The authors give the awkward figure, the case for it and their reason for not using it. That is what makes the paper open to their critics sixty years later. They also print, against themselves, that another prediction of the theory, a small shift in the colours of sunlight, had not been confirmed. The photographic plates were kept, and could be measured again. A reader should notice what the authors do not say: that one of them already hoped for this answer. % ledger: war:eclipse-scale, war:eclipse-1978
+
+For the scholars in exile the sources are lists. The one of 1936 was drawn up to find them work, so it leaves out those who had given up, and those dismissed later. Citation counts are modern, and measure what later scientists found useful. % ledger: war:exiles, war:dismissed
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:war:relativity-quantum-nucleus:eclipse}
+Use the first section of the chapter.
+\begin{enumerate}
+\item Why could the shift of the stars be measured only during a total eclipse, and why did the astronomers need a second set of plates?
+\item Which three results were possible before the measurement? What would each have meant?
+\item Why was May 1919 a good moment for the sky, and a surprising one for politics?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:war:relativity-quantum-nucleus:who}
+Match each person with a discovery and a year from the chapter: Bohr, Chadwick, de Broglie, Dirac, Irène Joliot-Curie, Hahn, Heisenberg.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:war:relativity-quantum-nucleus:map}
+Use the two maps.
+\begin{enumerate}
+\item Name three physicists who reached the United States in 1933, with the towns they left.
+\item Which of the physicists on the maps made two moves? Suggest a reason.
+\item Meitner left five years after the others. She came from Vienna and counted in Germany as a foreigner. What happened in March 1938 that explains the date?
+\end{enumerate}
+\end{exercise}
+% ledger: war:moves, war:meitner-austrian
+
+\begin{exercise}[$\star\star$]\label{exo:war:relativity-quantum-nucleus:errors}
+Study the chart of the three results of 1919.
+\begin{enumerate}
+\item How many \omterm{def:war:relativity-quantum-nucleus:error}{probable errors} separate the result of the 4-inch lens from Einstein's figure, and from Newton's?
+\item Answer the same question for Príncipe. Could Príncipe alone have decided the matter?
+\item The third result has no error bar. Why is this important?
+\end{enumerate}
+\end{exercise}
+% ledger: war:eclipse-result, war:eclipse-pred
+
+\begin{exercise}[$\star\star$]\label{exo:war:relativity-quantum-nucleus:radium}
+About 1920 a gram of radium cost \num{100000} dollars and a gram of gold 0.66 dollar.
+\begin{enumerate}
+\item How many kilograms of gold would one gram of radium buy?
+\item Give two reasons for the price, and two for its fall to \num{25000} dollars.
+\item Who bore the risks of radium, and who knew of them, at Orange between 1917 and 1928?
+\end{enumerate}
+\end{exercise}
+% ledger: war:radium-gold, war:radium-price, war:dial-painters
+
+\begin{exercise}[$\star\star$]\label{exo:war:relativity-quantum-nucleus:missed}
+Fission was produced in Rome in 1934 and recognised in Berlin in December 1938. Explain why it was missed for four years, and why it was then understood and checked on two continents within six weeks.
+\end{exercise}
+% ledger: war:fission-missed, war:fission-dates
+
+\begin{exercise}[$\star\star\star$]\label{exo:war:relativity-quantum-nucleus:citations}
+Use the chart of dismissals and the ``measure'' box. The 51 physicists dismissed were 15.0 per cent of those in post.
+\begin{enumerate}
+\item How many physicists were in post in 1931?
+\item Compare the citations per person of the dismissed and of those who stayed.
+\item ``Germany threw away two thirds of its physics.'' Is this a fair statement? Rewrite it so that it is exact.
+\end{enumerate}
+\end{exercise}
+% ledger: war:dismissed
+
+\begin{exercise}[$\star\star\star$]\label{exo:war:relativity-quantum-nucleus:money}
+Compare three ways in which physics was paid for between the wars: a state university, a private foundation, and a gift from the public. Take one example of each from the chapter. For each, say who chose the subject, what the giver expected, and what could go wrong.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[What can be proved, and who may prove it?]\label{pb:war:relativity-quantum-nucleus:proof}
+A table of stars, a Nobel lecture, a law and a sentence from exile.
+
+\textbf{Document 1.} Displacement of seven stars away from the Sun on the plates of the 4-inch lens at Sobral, in seconds of arc: calculated from Einstein's theory, and observed (Dyson, Eddington and Davidson, 1920). The star farthest from the Sun comes first.
+\begin{center}\small
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Star no. & 11 & 10 & 6 & 5 & 4 & 2 & 3\\
+\midrule
+Calculated & 0.32 & 0.33 & 0.40 & 0.53 & 0.75 & 0.85 & 0.88\\
+Observed & 0.20 & 0.32 & 0.56 & 0.54 & 0.84 & 0.97 & 1.02\\
+\bottomrule
+\end{tabular}
+
+\end{center}
+\begin{omchart}{The seven stars of Document 1: displacement calculated from Einstein's theory and displacement observed, in seconds of arc.}{F.~W.~Dyson, A.~S.~Eddington, C.~Davidson, \work{Philosophical Transactions} A 220 (1920), p.~331}
+\begin{tikzpicture}
+\begin{axis}[omtime, width=0.52\linewidth, height=0.42\linewidth, xmin=0, xmax=1.05, ymin=0, ymax=1.15, xtick={0,0.25,0.5,0.75,1}, xticklabels={0,0.25,0.5,0.75,1}, ytick={0,0.25,0.5,0.75,1}, yticklabels={0,0.25,0.5,0.75,1}, xlabel={calculated}, ylabel={observed}, legend pos=outer north east, legend cell align=left]
+\addplot[only marks, mark=*, mark size=2pt, omThm] table[x=calculated, y=observed] {figdata/world-wars/13-relativity-quantum-nucleus/out/stars.csv};
+\addplot[omDef, thick] table[x=calculated, y=einstein] {figdata/world-wars/13-relativity-quantum-nucleus/out/lines.csv};
+\addplot[omExo, thick, dashed] table[x=calculated, y=newton] {figdata/world-wars/13-relativity-quantum-nucleus/out/lines.csv};
+\legend{stars, if Einstein is right, if Newton is right}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: war:eclipse-stars
+
+\begin{enumerate}
+\item In theory, how does the displacement change with the distance from the Sun? Do the observations agree?
+\item Add up the two rows. By what factor does the sum observed exceed the sum calculated? What deflection at the Sun's edge does this give, if Einstein's 1.75 is multiplied by the factor?
+\item Newton's law would give half the calculated figures. Which star lies nearest to that line? Why is it wrong to rest a case on this star alone?
+\item One second of arc was 0.028 millimetre on these plates. How far had star 3 moved on the glass? What does this tell you about the care that was needed?
+\end{enumerate}
+% ledger: war:eclipse-lens
+
+\begin{source}{Document 2. A new science}{Marie Curie, Nobel lecture in chemistry, Stockholm, 11 December 1911; translation of the Nobel Foundation.}
+% rights: author died 1934; translation Nobel Foundation: short quotation
+``And now, only 15 years after Becquerel's discovery, we are face to face with a whole world of new phenomena \dots{} The history of the discovery and the isolation of this substance [radium] has furnished proof of my hypothesis that radioactivity is an atomic property of matter and can provide a means of seeking new elements.'' \dots{} [On her work and Pierre Curie's:] ``The chemical work aimed at isolating radium in the state of the pure salt, and at characterizing it as a new element, was carried out specially by me, but it is intimately connected with our common work.''
+\end{source}
+
+\begin{enumerate}[resume]
+\item What does Curie offer as proof of her hypothesis? Compare the kind of proof with that of Document~1.
+\item Why does she separate her own part from the common work so exactly? Pierre Curie had died in 1906.
+\item What did her institute lack in 1920, and who supplied it?
+\end{enumerate}
+
+\begin{source}{Document 3. The law}{Law for the Restoration of the Professional Civil Service, Berlin, 7 April 1933, \work{Reichsgesetzblatt} 1933~I, p.~175, §§~3 and~4; \omourtranslation}
+% rights: official text, public domain in Germany; our translation
+``§~3. Officials who are not of Aryan descent are to be retired \dots{} Paragraph~1 does not apply to officials who have been in office since 1~August 1914, or who fought at the front in the World War for the German Reich or its allies, or whose fathers or sons fell in the World War. \dots{} §~4. Officials who, by their political activity up to now, do not offer the assurance that they will at all times support the national state without reserve may be dismissed from the service.''
+\end{source}
+% ledger: war:law-1933
+
+\begin{enumerate}[resume]
+\item Which two groups does the law remove? Which of the two can prove its case by its own conduct?
+\item What do the exceptions show about the public that the government still had to consider in April 1933?
+\item The title speaks of a ``restoration''. What does the word suggest, and why was it chosen?
+\end{enumerate}
+
+\begin{source}{Document 4. A drop that divides}{Lise Meitner (Stockholm) and Otto R.~Frisch (Copenhagen), letter in \work{Nature}, 11 February 1939.}
+% rights: modern copyright: one sentence
+``It seems therefore possible that the uranium nucleus has only small stability of form, and may, after \omterm{def:war:relativity-quantum-nucleus:neutron}{neutron} capture, divide itself into two nuclei of roughly equal size.''
+\end{source}
+% ledger: war:fission-dates
+
+\begin{enumerate}[resume]
+\item What had Hahn and Strassmann established, and what did Meitner and Frisch add?
+\item Both authors sign from abroad. Use Document~3 and the chapter to explain how each had come to be there.
+\item Use the chart of dismissals and Documents~3 and~4. Can a historian show that the law of 1933 cost Germany the atomic bomb? What would have to be known?
+\item \emph{Essay.} ``Between 1919 and 1939 physics belonged to no nation.'' Using the four documents and the chapter, write a detailed plan of an answer in three parts, with an introduction and a conclusion. Take account of publication, money, travel, the war of 1914--1918, and what states did to scientists.
+\end{enumerate}
+\end{problem}

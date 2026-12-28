@@ -1,0 +1,322 @@
+% Book 9C, chapter 23. Ledger: sources/ledger/book9C.md; charts: figdata/craft/23-cause-counterfactual/; readings: sources/readings/cause-counterfactual.md
+\chapter{Cause and counterfactual}\label{ch:crf:cause-counterfactual}
+
+On 28~June 1914, at about half past eleven, a line of cars drove along the river in Sarajevo. A bomb had been thrown at them an hour or two before. For safety the plan had been changed, and they were to go straight on. The first car turned right, as the old programme said, and the driver of Archduke Franz Ferdinand followed it. ``That's the wrong way!'' called the governor of Bosnia. The driver braked to back up. On that corner stood Gavrilo Princip with a pistol. % ledger: crf:sar-turn
+
+Five weeks later Europe was at war. Did a wrong turn cause it? Most readers say no at once, and find it hard to say why. The word \emph{because} stands in almost every sentence that a historian writes. This chapter takes it apart. It shows what kinds of causes there are, how to test one that cannot be repeated in a laboratory, and what to do with chance.
+
+\begin{recall}
+An \omterm{def:crf:facts-sources-inference:inference}{inference} leads from what a source shows to what it does not show (\cref{ch:crf:facts-sources-inference}). A \omterm{def:crf:sampling-statistics-text-data:correlation}{correlation} says that two things move together, and not that one moves the other (\cref{ch:crf:sampling-statistics-text-data}). The social saving of railways and the days of July 1914 are told in Book~6.
+\end{recall} % no-ledger: recall
+
+\begin{chronology}{The cases of this chapter}
+  \event{under Augustus}{Livy asks what would have happened if Alexander had come to Italy}
+  \event{1281}{A storm wrecks a Mongol fleet off Japan}
+  \event{1848}{Two shots before the palace in Berlin, and a revolution}
+  \event{1849, 1854}{Cholera in the south of London, before and after a change of water}
+  \event{1906}{Max Weber writes on the question ``what if?''}
+  \event{1914}{From Sarajevo to a European war in thirty-seven days}
+  \event{1964}{Robert Fogel removes the railways from American history}
+\end{chronology} % ledger: crf:livy-date, med:japan-1281, crf:weber-shots, crf:snow-t12, crf:weber-why, nin:sarajevo, crf:fogel-nobel
+
+\section{Necessary, sufficient, contributing}\label{sec:crf:cause-counterfactual:kinds}
+
+\begin{definition}[Necessary and sufficient condition]\label{def:crf:cause-counterfactual:necessary}
+A \emph{necessary condition}\index{necessary condition} of an event is something without which it does not happen. A \emph{sufficient condition}\index{sufficient condition} is something that, when it is there, always brings the event about.
+\end{definition}
+
+The bacterium \emph{Yersinia pestis} is necessary for plague, by the meaning of the word. It is not sufficient: round the Tian Shan it lives on among wild rodents, and years go by without an epidemic. In history nearly everything we call a cause is neither. It is a \emph{contributing} cause. With it, and with other things that were also there, the event became possible or more likely. % ledger: med:bd-node
+
+The two words are still useful, because they show how to attack a claim. One case is enough.
+
+\begin{center}\small
+\begin{tabular}{@{}p{0.27\linewidth}p{0.16\linewidth}p{0.48\linewidth}@{}}
+\toprule
+Claim & It says & A case that breaks it\\
+\midrule
+A crown that cannot pay its debts falls to a revolution. & sufficient & Spain stopped payment six times between 1557 and 1647, and its kings stayed. In France the debt came before 1789, but with other things.\\\addlinespace[3pt]
+Revolutions come after a lost war. & necessary & The shah of Iran fell in 1979 with an army that nobody had beaten.\\\addlinespace[3pt]
+Alliances turn a local quarrel into a general war. & sufficient & The same alliances existed in 1912, when the Balkan states fought, and the great powers stayed at peace.\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: emo:bankrupt, nin:debt-1788, cwd:iran-fall, nin:agree, nin:crises
+
+A broken claim is not a useless one. ``Debt was one of the reasons for 1789'' survives. The table only takes away the word \emph{always}, or the word \emph{only}.
+
+\section{Underlying cause and trigger}\label{sec:crf:cause-counterfactual:trigger}
+
+\begin{definition}[Trigger]\label{def:crf:cause-counterfactual:trigger}
+A \emph{trigger}\index{trigger} is the event that sets off, at a given moment, something for which other causes have prepared the ground. These lasting causes are called \emph{underlying causes}\index{underlying cause}.
+\end{definition}
+
+On 18~March 1848 two shots were fired in front of the palace in Berlin. That night soldiers and citizens fought at the barricades, and more than 200 people died. The historian Eduard Meyer held that the revolution would have come without them: the ground was ready, and any spark would do. The sociologist Max Weber, who read him closely in 1906, agreed that they might matter only for the \emph{moment} of the outbreak. But he added a condition. If somebody could show that a revolution would probably have been avoided without them, then they, and not the state of Prussia, would be what brought it about. So the difference between a \omterm{def:crf:cause-counterfactual:trigger}{trigger} and a cause that decides is not one of size. It depends on what else would have happened. % ledger: crf:weber-shots, nin:berlin-march48
+
+``Any spark would do'' sounds wise, and it can be checked. If the ground was ready, how many sparks had fallen on it before?
+
+\begin{example}[Sparks that went out]\label{ex:crf:cause-counterfactual:sparks}
+Before 1914 the great powers went through four sharp crises: Morocco in 1905, Bosnia in 1908--1909, Morocco again in 1911, the Balkans in 1912--1913. Each time there was talk of war, and each time it was avoided. So tension alone was not sufficient. What does that prove about the fifth? % ledger: nin:crises
+
+Suppose, as a pure exercise, that every crisis has a chance of one in five of ending in a great war. Then all is quiet after one crisis in 80 cases of 100, after two in $0.8\times0.8=64$, after four in 41. % ledger: crf:cf-calc
+
+\begin{omchart}{How often is there still peace after a number of crises, if each has one chance in five of ending in war? Out of 100 cases.}{our calculation, invented risk}
+\begin{tikzpicture}
+\begin{axis}[omrecord, ybar, bar width=13pt, xmin=0.3, xmax=10.7, ymin=0, ymax=95, width=0.78\linewidth, height=0.3\linewidth, xlabel={crises so far}, ylabel={still at peace}, xtick={1,2,3,4,5,6,7,8,9,10}, xmajorgrids=false, nodes near coords, every node near coord/.append style={font=\scriptsize}]
+\addplot[fill=omDef!35, draw=omDef!80!black] table[x=n, y=p] {figdata/craft/23-cause-counterfactual/out/quiet.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: crf:cf-calc
+
+Four quiet crises are therefore nothing strange, even if the danger was real each time. After ten there is peace in only one case of nine, and yet nobody can say which crisis will bring it. Both sentences can be true at once: \emph{the war was likely in the long run}, and \emph{this war, in this summer, was not bound to come}. An \omterm{def:crf:cause-counterfactual:trigger}{underlying cause} raises the risk. A \omterm{def:crf:cause-counterfactual:trigger}{trigger} picks the day, and sometimes the shape.
+\end{example}
+
+\section{What if?}\label{sec:crf:cause-counterfactual:whatif}
+
+\begin{definition}[Counterfactual]\label{def:crf:cause-counterfactual:counterfactual}
+A \emph{counterfactual}\index{counterfactual} is a statement about what would have happened if something had been different from what it was.
+\end{definition}
+
+``The harvest failed, and therefore the villagers rebelled.'' The sentence looks like plain fact. But it says that \emph{without} the bad harvest they would not have rebelled, or later, or fewer of them. If that is false, the \emph{therefore} is false. Many philosophers conclude that whoever writes about causes is making \omterm{def:crf:cause-counterfactual:counterfactual}{counterfactual} claims, whether he says so or not. Others refuse the step.
+
+\begin{debate}[Is ``what if?'' history?]
+\textbf{No.} The philosopher Michael Oakeshott held that the question in history is ``never what must, or what might have taken place, but solely what the evidence obliges us to conclude did take place''. Richard Evans, a historian of Germany, wrote in 2013 that such speculation is ``of little real use in the serious study of the past''. For what did not happen there is no evidence, and the rules of evidence are all that a historian has. The longer the chain of supposed events, the more links are left out. And the writers tend to find the world that they would have liked. Nor does an explanation need a ``without'', on Oakeshott's view: the historian shows how earlier events led to this one, and has done. % ledger: crf:cf-oakeshott, crf:cf-oak-past, crf:cf-evans
+
+\textbf{Yes, within rules.} Niall Ferguson answered in 1997 that the people of the past did not know the end; to write as if it had been certain is to falsify what they faced. He would admit only alternatives that people of the time really weighed. Weber had said something close to it in 1906. The jurist Cass Sunstein, in a review of Evans, answered that nobody can explain anything without them, Evans included. % ledger: crf:cf-ferguson, crf:weber-why, crf:cf-sunstein
+
+\textbf{What is left between them.} Neither side wants the novel of another world: Ferguson has no use for a Paris whose people ``had suddenly sprouted wings''. The quarrel is about the short question, what this one cause changed. For Sunstein that is a ``what if'', and nobody can do without it. Evans respects Fogel's work on railways, but says that Fogel is not asking a ``what if'' question at all, since he proposes no other history. And Oakeshott would not grant that a historian who tells how one thing led to another has said anything about a world without it. % ledger: crf:cf-evans, crf:cf-ferguson, crf:cf-sunstein, crf:cf-oak-past
+\end{debate}
+
+\section{Rules for a counterfactual}\label{sec:crf:cause-counterfactual:rules}
+
+\begin{method}[Testing a cause by removing it]\label{met:crf:cause-counterfactual:rules}
+\begin{enumerate}[nosep]
+  \item \emph{Name the result} that is to be explained, with its date and size. ``The war of August 1914'', not ``the age of wars''.
+  \item \emph{Change one thing}, as small and as late as possible, and leave the rest.
+  \item \emph{Show that it could have been otherwise}: a paper, an order, a vote in which somebody of the time had the other road before him.
+  \item \emph{Follow the consequences by what is known} from other cases, step by step, and stop after a few steps.
+  \item \emph{Say what speaks against you}: would something else have taken the place of the missing cause?
+  \item \emph{Write ``probably''} where it belongs, and never a date or a name that did not exist.
+\end{enumerate}
+\end{method}
+
+\begin{example}[Nine links of July 1914]\label{ex:crf:cause-counterfactual:july}
+We take the chain from the murder to the British declaration of war and ask of each link the third question. Was there another road, and does a paper show it?
+
+\begin{center}\footnotesize
+\begin{tabular}{@{}p{0.27\linewidth}p{0.35\linewidth}p{0.31\linewidth}@{}}
+\toprule
+What happened & The other road & What shows it\\
+\midrule
+28 June. The heir to the throne is shot. & Straight on along the quay. & The change of route; those who sat in the cars.\\\addlinespace[3pt]
+5--6 July. Berlin promises Vienna its support. & ``Against too hasty steps''. & The German ambassador's report, with the emperor's angry note in the margin.\\\addlinespace[3pt]
+7--14 July. Vienna decides on a war with Serbia. & Diplomacy first. & Minutes of the ministers: István Tisza, premier of Hungary, holds out for a week.\\\addlinespace[3pt]
+21--24 July. France assures Russia of its support. & Advise St~Petersburg to wait. & The French ambassador's report and his memoirs; Sidney Fay, 1928: he ``did not attempt to restrain Russia''.\\\addlinespace[3pt]
+23 July. Vienna sends Belgrade a note with 48~hours to answer. & A longer time; talks on the points in dispute. & The text of the note.\\\addlinespace[3pt]
+25 July. Belgrade accepts most points, refuses one, and has already called up its army. & Accept all; or refuse, and leave the army at home. & The text of the reply.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{center}\footnotesize
+\begin{tabular}{@{}p{0.27\linewidth}p{0.35\linewidth}p{0.31\linewidth}@{}}
+\toprule
+What happened & The other road & What shows it\\
+\midrule
+28 July. Austria-Hungary declares war on Serbia. & Take the Serbian reply as a basis for talks. & The reply, which accepted most points; Grey's proposal of a conference, which Germany refused.\\\addlinespace[3pt]
+30 July. Russia mobilises its whole army. & Wait, or mobilise in part. & The tsar had cancelled the order the evening before.\\\addlinespace[3pt]
+1 August. Germany declares war on Russia. & Press Vienna to accept talks. & Bethmann's telegram to Vienna in the night to 30~July.\\\addlinespace[3pt]
+4 August. Britain declares war on Germany. & Stay out. & The cabinet was divided until 2~August.\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: crf:sar-turn, nin:cheque, nin:nownever, nin:council7, nin:tisza-yes, nin:poincare-firm, nin:france-word, nin:note, nin:reply, nin:war-serbia, nin:conference, nin:schilling, nin:bethmann30, nin:mobil-order, nin:grey-2aug, nin:declarations
+
+Every link has its paper. This is evidence against the view that the war ran down like a clock. The third rule needs care with the clock, however. On the morning of 28~July the German emperor, too, thought that the Serbian reply left no ground for war; but his letter reached the ministry a day after Vienna had declared it. And look at the second column again. Another road was open, and it was not taken, nine times. Were these nine separate accidents? Or did something lasting, such as fear of the other side's army, push each choice the same way? The table cannot tell. It turns ``was the war inevitable?'' into nine smaller questions, and each of them has documents. % ledger: nin:wilhelm293, nin:halt, nin:war-serbia
+\end{example}
+
+\begin{measure}[America without railways]
+Robert Fogel removed something much larger. Joseph Schumpeter and Walt Rostow had tied modern growth to a few great inventions, the railway among them. In 1964 Fogel asked what the farm goods of 1890 would have cost to move without them, by river, canal and wagon. % ledger: crf:fogel-nobel, nin:social-saving
+
+\emph{Between regions}, from the Middle West to the east and south, water was almost as cheap: \$73~million a year more. \emph{Within regions}, longer hauls by wagon: \$94~million. Land more than 40~miles from water would have been given up; what it earned was \$154~million. % ledger: crf:fogel-sum
+\[
+73+94+154=321\ \text{million dollars},\qquad \frac{321}{\num{11900}}=2.7~\text{per cent of national product.}
+\]
+By the figures of Angus Maddison's successors American production stood 2.7~per cent below its level of 1890 at some time between 1888 and 1889. On this reckoning, and for farm goods alone, the railways had brought the year 1890 forward by less than two years. % ledger: crf:cf-calc
+
+\emph{What it does not say.} It leaves out passengers, coal and ore. It keeps the farms where they stood, although railways had led many of them there. In a draft of a paper Dave Donaldson and Richard Hornbeck, with better maps, got \$480~million in place of 248 for the hauls within regions, by Fogel's own method. In the article that they printed in 2016 they used another one, and found that farm land would have lost 60~per cent of its value. Some of the missing railways would have been replaced: Fogel drew more canals, which would have brought back most of the lost land; the two economists, with their method, found that canals would have helped little. % ledger: crf:fogel-sum, nin:social-saving
+\end{measure}
+
+Fogel's answer is still disputed, but notice what the dispute is about: freight rates, distances, land prices. Each side can show the other where it goes astray. That is the use of a \omterm{def:crf:cause-counterfactual:counterfactual}{counterfactual} with numbers. ``Railways were indispensable'' could not be discussed. ``2.7~per cent'' can.
+
+\section{Experiments that nobody planned}\label{sec:crf:cause-counterfactual:natural}
+
+\begin{definition}[Natural experiment]\label{def:crf:cause-counterfactual:natural}
+A \emph{natural experiment}\index{natural experiment} is a situation in which a border, a law or an accident has treated two similar groups differently, for reasons that have nothing to do with the result that is studied. The second group then shows what would have happened to the first.
+\end{definition}
+
+Book~6 told how John Snow compared the customers of two water companies in the cholera of 1854. Both sold water from the dirty Thames; in 1852 the Lambeth company moved its intake above London's sewage, and the Southwark and Vauxhall stayed. Snow also printed a table that is less known. It sets 1854 beside the cholera of 1849, when \emph{both} companies still drew bad water. % ledger: nin:lambeth-move, crf:snow-t12
+
+\begin{omchart}{Deaths from cholera in the south of London. Left: twelve districts supplied by the Southwark and Vauxhall alone. Right: sixteen districts where the two companies competed. The dash shows the deaths expected in 1854 if they had changed as on the left.}{Snow, 1855, table XII; our calculation}
+\begin{tikzpicture}
+\begin{axis}[omrecord, ybar=2pt, bar width=26pt, xmin=0.4, xmax=2.7, ymin=0, ymax=4950, width=0.74\linewidth, height=0.4\linewidth, ylabel={deaths}, xtick={1,2}, xticklabels={Southwark and Vauxhall only, both companies}, xmajorgrids=false, scaled y ticks=false, y tick label style={/pgf/number format/1000 sep={}}, nodes near coords, every node near coord/.append style={font=\scriptsize, /pgf/number format/1000 sep={}}, legend style={at={(0.03,0.97)}, anchor=north west, font=\footnotesize, draw=none}]
+\addplot[fill=omExo!45, draw=omExo] table[x=x, y=y1849] {figdata/craft/23-cause-counterfactual/out/cholera.csv};
+\addplot[fill=omDef!55, draw=omDef!80!black] table[x=x, y=y1854] {figdata/craft/23-cause-counterfactual/out/cholera.csv};
+\addplot[only marks, forget plot, mark=-, mark size=15pt, very thick, omThm, xshift=15pt] table[x=x, y=y] {figdata/craft/23-cause-counterfactual/out/expected.csv};
+\legend{1849, 1854}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: crf:snow-t12, crf:cf-calc
+
+\begin{example}[What clean water did]\label{ex:crf:cause-counterfactual:water}
+Where nothing had changed, deaths rose from 2261 to 2458, by the factor $2458/2261=1.087$. If the mixed districts had gone the same way, they would have had $3905\times1.087=4245$ deaths. They had 2547. The difference, about 1700, is what must be explained. % ledger: crf:snow-t12, crf:cf-calc
+
+The first group is not used for its own sake. It stands in for a world that never existed: the mixed districts of 1854 \emph{without} the new intake. The sum works only if nothing else had changed in one group alone. Snow knew the danger, and had an answer in the same streets: there the two companies' pipes ran side by side, to rich and poor, to large and small houses. % ledger: nin:snow-words, crf:snow-t12
+\end{example}
+
+Such cases are rare gifts. In November 1918 two neighbouring groups of islands gave another. Western Samoa let a ship from Auckland land its passengers, and lost \num{7542} of \num{38178} people to influenza. American Samoa made every ship wait five days and lost nobody. Always ask how the difference arose. If the healthier place had chosen quarantine because it was already the better governed, the comparison would measure two things at once. % ledger: war:flu-samoa, war:flu-samoa-us, war:flu-samoa-ship
+
+\section{Chance}\label{sec:crf:cause-counterfactual:chance}
+
+\begin{definition}[Contingency]\label{def:crf:cause-counterfactual:contingency}
+An event is \emph{contingent}\index{contingency} if it depended on something that could easily have gone the other way. It had causes, like everything else, but they had no connection with the matter in hand.
+\end{definition}
+
+The driver's turn had a cause: he followed the car in front. The storm that broke over the Mongol fleet off Japan in 1281 had causes too. Neither had anything to do with the plans of an empire. That is all that ``chance'' means here. % ledger: crf:sar-turn, med:japan-1281
+
+\begin{definition}[Overdetermination]\label{def:crf:cause-counterfactual:over}
+A result is \emph{overdetermined}\index{overdetermination} if it had more causes than were needed, so that it would have come even if one of them had been missing.
+\end{definition}
+
+Where a result is \omterm{def:crf:cause-counterfactual:over}{overdetermined}, chance has little room, and the test of removing one cause fails: take any one away, and the result remains, although all of them pushed. Philip Levy said this of the end of apartheid (Book~8). So we come back to the corner in Sarajevo with a clear question. Was the war of 1914 \omterm{def:crf:cause-counterfactual:contingency}{contingent}, or \omterm{def:crf:cause-counterfactual:over}{overdetermined}? % ledger: cwd:rsa-levy
+
+\begin{evidence}[The wrong turn, for and against]
+\textbf{For chance.} Without it the archduke would probably have lived, for the first attempt had failed. He was more than a victim. During the Balkan War of 1912--1913 the chief of staff, Conrad, wanted to settle accounts with Serbia even at the risk of a war with Russia; Franz Ferdinand had been ``absolutely opposed'', and the troops were reduced. He was no friend of Serbia, and at times he would have allowed a blow to punish it, without taking land. But he did not want a war with Russia. The shot gave the men who wanted war their occasion and removed a man who had held them back. Even so Tisza resisted for a week. And four earlier crises had passed. % ledger: crf:sar-ferdinand, crf:sar-turn, nin:tisza-yes, nin:crises
+
+\textbf{Against.} Bosnia's young nationalists would have tried again. Vienna's fear of Serbia, Berlin's fear of a Russia that would be ready ``in a few years'', and the war plans that counted in days did not hang on one man. The next crisis might have met the same rooms and the same papers. % ledger: nin:jagow, nin:plan, nin:council7
+
+\textbf{Where the evidence ends.} It is strong for a short claim: without the murder, \emph{no war in the summer of 1914}. It is weak for the long one, \emph{no great war at all}. A war in 1917 would have found other armies, other ministers and perhaps other sides. Nobody can say more, in either direction.
+\end{evidence}
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\footnotesize, >=stealth]
+  \draw[thick, ->] (0,0) -- (13.2,0) node[anchor=north east] {length of the supposed story};
+  \draw[thick, ->] (0,0) -- (0,3.5) node[anchor=west] {how far the evidence carries};
+  \draw[very thick, omDef] (0.3,3.0) .. controls (3.2,2.8) and (4.6,0.9) .. (12.6,0.25);
+  \fill[omDef] (1.2,2.86) circle (2pt) node[anchor=south west, xshift=4pt] {no war that summer};
+  \fill[omProp] (4.54,1.79) circle (2pt) node[anchor=south west] {the next crisis, with Franz Ferdinand alive};
+  \fill[omThm] (10.39,0.48) circle (2pt) node[anchor=south] {Europe in 1940};
+\end{tikzpicture}
+
+{\small\emph{A \omterm{def:crf:cause-counterfactual:counterfactual}{counterfactual} is worth less with each step away from the change (a sketch, not a measurement).}}
+\end{omfigure} % no-ledger: sketch
+
+Calling something an accident is itself a claim, and needs the same care. Losers are fond of accidents, and winners of deep causes. The wind of 1281 is a good example. In the Korean and Chinese records it is the storm that beats the great fleet. But the earlier fleet of that summer had already fought for weeks without getting past the wall that the Japanese had built along the bay. Was the storm the cause, or did it finish what the wall had begun? % ledger: med:japan-1281, med:japan-1281-yuan, med:hakata-wall
+
+\section{How do we know?}\label{sec:crf:cause-counterfactual:know}
+
+\begin{source}{An idle question?}{Max Weber, ``Critical studies in the logic of the cultural sciences'', 1906; \omourtranslation}
+% rights: public domain (Weber d. 1920)
+And in spite of all this the question what could have become if Bismarck, for example, had not found the resolution to make war is by no means an ``idle'' one. For it touches just what decides in the historical shaping of reality: what causal weight is to be given to this individual resolution within the whole of the infinitely many circumstances, all of which had to be so and not otherwise for just this result to come out of them. [\dots] In order to see through the real causal connections, we construct unreal ones.
+\end{source} % ledger: crf:weber-why, crf:weber-unreal
+
+\emph{Whom he answers.} Eduard Meyer had written that the war of 1866 came from a decision of Bismarck's, and that others would have decided otherwise. In a footnote he called the question whether there would then have been a war ``unanswerable and therefore idle''. Weber saw that the footnote cuts the ground from under the text. If the question is idle, so is the claim that Bismarck decided anything. % ledger: crf:weber-why
+
+\emph{What he grants.} The circumstances are ``infinitely many''. We never remove one and see the whole of the other world. We compare a few of its features, those we care about, and use what experience tells of how such things go. Elsewhere in the essay he adds that even with every source in hand the answer often cannot be given with any great probability.
+
+\emph{What he does not say.} The text gives no rule for telling a good construction from a pleasant one. A \omterm{def:crf:cause-counterfactual:counterfactual}{counterfactual} is a tool for weighing real causes. It adds no fact to the past.
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:crf:cause-counterfactual:kinds}
+Say whether each sentence claims a \omterm{def:crf:cause-counterfactual:necessary}{necessary condition}, a sufficient one or a contributing one. Break the first two kinds with a case from the earlier volumes. (a)~``Where there is coal there will be an industrial revolution.'' (b)~``Only a state with a script can hold a large empire.'' (c)~``Smallpox helped Cortés to take Tenochtitlan.'' (d)~``No quarantine, no safety from the influenza of 1918.'' (e)~``A country beaten in war changes its government.'' % ledger: emo:smallpox1520, war:flu-samoa-us
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:crf:cause-counterfactual:bastille}
+Paris, 14~July 1789. (a)~Interest on the debt takes a third of royal spending in 1788. (b)~The four-pound loaf goes from 9~sous in August 1788 to 14.5 in February 1789. (c)~On 12~July the city learns that the king has dismissed Necker. (d)~Troops are drawn together round Paris. (e)~On the morning of the 14th a crowd takes muskets at the Invalides, and needs powder. Sort the five into \omterm{def:crf:cause-counterfactual:trigger}{underlying causes} and \omterm{def:crf:cause-counterfactual:trigger}{triggers}, from the slowest to the fastest. Which one explains the \emph{day}, which one the \emph{number} of people, and which one the \emph{place}? % ledger: nin:debt-1788, nin:bread-price, nin:necker-dismissed
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:crf:cause-counterfactual:hidden}
+Rewrite each sentence so that the hidden \omterm{def:crf:cause-counterfactual:counterfactual}{counterfactual} can be seen, and say what one would compare in order to test it. (a)~``The potato fed the growth of Europe's population.'' (b)~``Thanks to the wall at Hakata the Mongols could not land.'' (c)~``Printing spread the Reformation.'' (d)~``The Suez Canal made the sailing ship obsolete on the way to India.''
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:cause-counterfactual:fogel}
+Work with Fogel's sum. % ledger: crf:fogel-sum, crf:cf-calc
+\begin{enumerate}[nosep]
+  \item Replace his \$248~million within regions by the \$480~million of the later authors. What is the new total, and its share of \$\num{11900}~million?
+  \item American production, by Maddison's successors, in thousand million dollars of 2011: 376.4 (1886), 393.4 (1887), 391.6 (1888), 415.9 (1889), 421.9 (1890). How many years does the new share take away?
+  \item Is a low answer a compliment to rivers and canals, or an insult to railways? Name two effects of railways which no freight bill contains.
+  \item Which rule of \cref{met:crf:cause-counterfactual:rules} does the thought ``no railways at all until 1890'' break?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:cause-counterfactual:samoa}
+Western Samoa let the \emph{Talune} land on 7~November 1918. American Samoa held ships back from 20~November. % ledger: war:flu-samoa, war:flu-samoa-us, war:flu-samoa-ship
+\begin{enumerate}[nosep]
+  \item What share of the \num{38178} people of Western Samoa's two large islands died?
+  \item About \num{8000} people lived in American Samoa (a round figure for the exercise). How many might have died there without the quarantine? Which assumption do you make?
+  \item What must be true of the two groups for this to be a \omterm{def:crf:cause-counterfactual:natural}{natural experiment}? Give one fact that supports it and one that might not.
+  \item The two dates do not fit perfectly. What role may chance have played in the safety of American Samoa?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:cause-counterfactual:wall}
+Berlin, 9~November 1989. Shortly before seven in the evening Günter Schabowski read out a new rule on travel and, asked for the date, said ``immediately, without delay''. It had been meant for the next day, through the offices that gave permits. By half past nine up to 1000 people stood at one crossing. Towards 11.30 an officer without orders opened the barrier. Since September tens of thousands had fled through Hungary; in October the crowds in Leipzig had grown to more than \num{100000}. % ledger: cwd:r89-schab, cwd:r89-9nov, cwd:r89-guards, cwd:r89-leipzig
+\begin{enumerate}[nosep]
+  \item Name the \omterm{def:crf:cause-counterfactual:trigger}{trigger} and two \omterm{def:crf:cause-counterfactual:trigger}{underlying causes}.
+  \item Remove Schabowski's ``immediately''. What would probably have happened on 10~November? Which paper shows the other road?
+  \item Remove the officer's decision instead. Which result is now possible that the first change did not make possible?
+  \item Was the opening of the Wall \omterm{def:crf:cause-counterfactual:contingency}{contingent} or \omterm{def:crf:cause-counterfactual:over}{overdetermined}? Answer for two results: ``that night'' and ``within a few months''.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:crf:cause-counterfactual:risk}
+Use the model of \cref{ex:crf:cause-counterfactual:sparks}. % no-ledger: calculation
+\begin{enumerate}[nosep]
+  \item After how many crises is the chance of peace below one half, if each has a risk of one in five? And with a risk of one in ten? ($0.9^6=0.53$, $0.9^7=0.48$.)
+  \item War breaks out in the fifth crisis. An author writes: ``The fifth crisis must have been far more dangerous than the four before.'' Does this follow?
+  \item Another writes: ``Diplomacy had learnt to settle crises; so the fifth had to be an accident.'' Which assumption of the model does this author change? How would you look for evidence?
+  \item Why is one century not enough to find the true risk? Which other cases could one add, and at what price?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:crf:cause-counterfactual:tlaxcala}
+In 1519 the city state of Tlaxcala, an old enemy of the Aztecs, first fought Cortés and then became his ally. At Cholula he had 315 Spaniards and 5400 allies. In one action of the siege of 1521 more than \num{80000} men of Tlaxcala and other cities fought beside him. In the autumn of 1520 smallpox raged in the city for sixty days. Write a page: \emph{If Tlaxcala had stayed out.} Follow the six rules one after the other, name the sources that could show the other road, and end with what you cannot say. % ledger: emo:tlaxcala, emo:cholula, emo:mexsiege-80, emo:smallpox1520
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[If Alexander had come to Italy]\label{pb:crf:cause-counterfactual:alexander}
+Alexander died at Babylon in 323~BC, aged thirty-two. Rome was then fighting the Samnites in the mountains behind Naples. Three centuries later the Roman historian Livy interrupted his story to ask how Rome would have fared if he had turned west. It is one of the oldest \omterm{def:crf:cause-counterfactual:counterfactual}{counterfactuals} that we have. % ledger: anc:alexander-dates, crf:livy-alex
+
+% rights: public domain (translations of 1850 and 1884)
+\textbf{Document 1. Livy, IX 17--19}, trans. D.~Spillan and C.~Edmonds, 1850. ``The Macedonians would have had but one Alexander, who was not only liable, but fond of exposing himself to casualties; the Romans would have had many equal to Alexander [\dots]; any one of whom might live or die according to his destiny, without any material consequence to the public. [\dots] In the general surveys of the age, there were rated two hundred and fifty thousand men. [\dots] He would have crossed the sea with his veteran Macedonians, amounting to no more than thirty thousand infantry and four thousand horse. [\dots] Alexander, if overcome in one battle, would have been overcome in war. The Roman, whom Claudium [the Caudine Forks, where the Samnites had made a Roman army surrender], whom Cannae, did not crush, what line of battle could crush?'' % ledger: crf:livy-alex, crf:livy-caudium
+
+\medskip
+\textbf{Document 2. The same digression}, a little earlier. ``[Alexander] would have entered Italy more like Darius than Alexander; and would have brought thither an army that had forgotten Macedonia, and were degenerating into the manners of the Persians. [\dots] As is frequently repeated by the silliest of the Greeks, [\dots] the danger was that the Roman people would not have had resolution to bear up against the splendour of Alexander's name.'' % ledger: crf:livy-alex
+
+\medskip
+\textbf{Document 3. Arrian, \emph{Anabasis}, VII 1}, second century AD, trans. E.~J. Chinnock, 1884. ``[\dots] others assert that he intended to go to Sicily and the Iapygian Cape [the heel of Italy], for the fame of the Romans spreading far and wide was now exciting his jealousy. For my own part I cannot conjecture with any certainty what were his plans; and I do not care to guess.'' Of an embassy from Rome to Alexander, Arrian writes (VII 15) that two authors report it, that no Roman writer mentions it, and that neither do Ptolemy and Aristobulus, who had been with the king. % ledger: crf:arrian-plans, crf:arrian-embassy
+
+\medskip
+\textbf{Document 4. Pyrrhus}, from the summaries of Livy's lost books XIII and XIV. King Pyrrhus of Epirus, who fought in the Macedonian manner, came to Italy to help the Greeks of Tarentum. In 280~BC he beat a consul, whose soldiers were terrified by the elephants. The senate refused peace while he stood in Italy. A second battle was undecided. He went to Sicily, came back, was defeated in 275~BC and left. The Roman census counted \num{278222} citizens during this war and \num{271224} at its end. % ledger: crf:livy-pyrrhus, anc:pyrrhus
+
+\begin{enumerate}[nosep]
+  \item What result does Livy want to explain or to judge, and which one thing does he change?
+  \item Does he follow the third rule? Which document is the nearest thing to a proof that the road to Italy was open?
+  \item How good is this proof? Who are ``others'', and what does Arrian think of them?
+  \item Why does Arrian doubt the Roman embassy? Name the kind of argument, and its weakness.
+  \item Set out Livy's reasons in Document~1 in three lines. Which of them can be checked with numbers?
+  \item Alexander had led about \num{47000} men at Gaugamela, by Arrian. What happens to Livy's comparison if he brings an army of that size, or the money of Asia?
+  \item ``If overcome in one battle, would have been overcome in war.'' Which later event had taught Livy that this is true of an invader and false of Rome? Could Alexander's contemporaries have known?
+  \item Document~2: which two arguments about character does he use? What do we learn from them about Livy's own time?
+  \item Who are ``the silliest of the Greeks'', and what may they have written? Why do we know them only through him?
+  \item Compare Pyrrhus with the supposed Alexander: three things that are alike, two that are not.
+  \item What does the case of Pyrrhus support in Livy's judgement? What can it not prove?
+  \item The census fell by \num{6998}. Compute the share. May one read it as the loss of the war?
+  \item Rome in 323~BC did not yet rule the men of all Italy. Livy counts the Samnites among those ``he would have found either powerful allies to the Romans or deprived of power by their arms''. Is that fair in 323? What would an invader have offered the Samnites?
+  \item Rewrite Livy's question so that it obeys the six rules. Change one small and late thing, and say where you stop.
+  \item Essay plan: ``A \omterm{def:crf:cause-counterfactual:counterfactual}{counterfactual} says more about its author than about the past.'' Discuss with Livy, Fogel and July 1914, in three parts. % no-ledger: question
+\end{enumerate}
+\end{problem}

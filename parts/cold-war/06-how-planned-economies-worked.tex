@@ -1,0 +1,342 @@
+\chapter{How planned economies worked}\label{ch:cwd:how-planned-economies-worked}
+
+In the early 1930s a Soviet official named Chernov wanted twenty lorries for the second quarter of the year. The draft of the State Planning Committee gave them to his office. When the final list came out they were gone: a commission of the government had crossed them off at a meeting that nobody had told him about. ``I could not represent our interests,'' he complained, ``because I did not know about the meeting.'' % ledger: cwd:truck-chernov
+% rights: one sentence quoted from an official letter of the 1930s printed in Lazarev and Gregory
+In a market Chernov would have needed money. Here money was not the difficulty; what he needed was a place on a list. By 1950 a third of mankind lived under governments that wanted most goods to move in this way. This chapter asks how the lists were made, what they achieved, and why growth in every one of these countries slowed. % ledger: cwd:third-mankind
+
+\begin{recall}
+The Soviet Union abolished most private trade and industry at the end of the 1920s, forced the peasants into collective farms, and began its first five-year plan in 1928; the volume on the World Wars tells that story and the famine that followed. After 1945 the same way of running an economy was set up in eastern Europe (\cref{ch:cwd:eastern-europe-communist-rule}), North Korea and China. How Soviet people lived under it is told in \cref{ch:cwd:soviet-union-stalin}.
+\end{recall}
+
+\begin{chronology}{Planned economies, 1946--1989}
+  \event{18 March 1946}{The Supreme Soviet passes the law on the fourth five-year plan.}
+  \event{January 1949}{Six states found Comecon.}
+  \event{1957}{Khrushchev replaces most industrial ministries by about a hundred regional councils; they are abolished in 1965.}
+  \event{September 1964}{The ``Friendship'' oil pipeline is finished from end to end.}
+  \event{September 1965}{Kosygin announces a reform of industrial management.}
+  \event{1975}{Comecon links the price of its oil to a five-year average of world prices.}
+  \event{July 1977}{An American study forecasts slower Soviet growth.}
+  \event{1977}{Gregory Grossman gives the ``\omterm{def:cwd:how-planned-economies-worked:second}{second economy}'' its name.}
+  \event{30 October 1989}{The head of East German planning reports to the Politburo on the state of the economy.}
+\end{chronology}
+% ledger: cwd:law46, cwd:comecon, cwd:planscale, cwd:druzhba, cwd:reform65, cwd:bucharest, cwd:cia77, cwd:second-ec, cwd:schuerer
+
+\begin{ommap}{Comecon in Europe in the late 1960s, approximate borders: tinted, the member states. Mongolia, Cuba and, from 1978, Vietnam also belonged. The thick line is the ``Friendship'' pipeline, drawn through the towns on its route and not surveyed.}{Cliopatria; Natural Earth; route after a NATO report of 1973}
+  \input{figdata/cold-war/06-how-planned-economies-worked/out/comecon.tex}
+  \draw[omThm, very thick] plot[smooth, tension=0.4] coordinates {(50.1,53.2) (45,52.9) (39.5,52.7) (34.4,53.3) (32.7,52.85) (29.3,52.05)};
+  \draw[omThm, very thick, -{Latex}] plot[smooth, tension=0.4] coordinates {(29.3,52.05) (23.7,52.1) (19.7,52.5) (14.3,53.05)};
+  \draw[omThm, very thick, -{Latex}] plot[smooth, tension=0.4] coordinates {(29.3,52.05) (24,49.8) (22.3,48.6) (17.1,48.15)};
+  \draw[omThm, very thick, -{Latex}] plot[smooth, tension=0.4] coordinates {(22.3,48.6) (18.9,47.35)};
+  \place{50.1}{53.2}{above}{Kuybyshev}
+  \place{37.6}{55.75}{above}{Moscow}
+  \place{32.7}{52.85}{above}{Unecha}
+  \place{29.3}{52.05}{below right}{Mozyr}
+  \place{23.7}{52.1}{above right}{Brest}
+  \place{19.7}{52.5}{above}{P\l{}ock}
+  \place{14.3}{53.05}{above left}{Schwedt}
+  \place{24}{49.8}{right}{Lvov}
+  \place{17.1}{48.15}{left}{Bratislava}
+  \place{18.9}{47.35}{below}{Budapest}
+  \place{26.1}{44.45}{below}{Bucharest}
+  \place{23.3}{42.7}{right}{Sofia}
+\end{ommap}
+% ledger: cwd:comecon, cwd:druzhba
+
+\section{Making a plan}
+
+\begin{definition}[Central planning]\label{def:cwd:how-planned-economies-worked:planning}
+\emph{Central planning}\index{central planning} is a way of running an economy in which a public authority, and not buyers and sellers agreeing on prices, decides what each enterprise is to produce, with what materials, and who receives the product.
+\end{definition}
+
+A Soviet plan had the force of law. The five-year plan set the direction; the annual plan, cut up into quarters and months, was what a factory lived by. Each year the paper travelled down, up and down again. The Politburo said what mattered most. The State Planning Committee, \emph{Gosplan}, turned this into a set of \emph{control figures}. Ministries divided the figures among their factories. The factories answered with drafts, in which they asked for more materials and offered less output; there was bargaining at every step; and a final plan came back. % ledger: cwd:planlaw
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\footnotesize, box/.style={draw=omDef, thick, rounded corners=2pt, fill=omDef!8, align=center, text width=4.1cm, minimum height=0.85cm}, down/.style={-{Latex}, very thick, omThm}, up/.style={-{Latex}, very thick, omDef}]
+\node[box] (p) at (0,5.4) {Politburo: priorities};
+\node[box] (g) at (0,3.6) {Gosplan: material balances};
+\node[box] (m) at (0,1.8) {Ministries, by branch};
+\node[box] (e) at (0,0) {Enterprises};
+\node[box, text width=3.5cm] (s) at (6.2,1.8) {Committee for Material and Technical Supply};
+\foreach \a/\b in {p/g,g/m,m/e} {\draw[down] ([xshift=-1.3cm]\a.south) -- ([xshift=-1.3cm]\b.north); \draw[up] ([xshift=1.3cm]\b.north) -- ([xshift=1.3cm]\a.south);}
+\node[anchor=east, align=right, text width=2.5cm] at (-1.6,2.7) {control figures, then final plans};
+\node[anchor=west, align=left, text width=2.6cm] at (1.5,4.5) {drafts, requests, complaints};
+\draw[-{Latex}, thick, black!70] (g.east) -| (s.north);
+\draw[-{Latex}, thick, black!70] (s.south) |- (e.east);
+\node[anchor=north] at (4.4,-0.1) {vouchers for materials};
+\end{tikzpicture}
+
+\smallskip{\small A simplified diagram of the yearly round in the Soviet Union. Orders ran down the lines; almost no information passed sideways, from one factory to another.}
+\end{omfigure}
+% ledger: cwd:planlaw, cwd:balances
+
+\begin{definition}[Material balance]\label{def:cwd:how-planned-economies-worked:balance}
+A \emph{material balance}\index{material balance} is a planner's account of one product in physical units: on one side the stocks, output and imports expected, on the other the amounts required by all users.
+\end{definition}
+
+The heart of the work was arithmetic. If the requests for steel came to more than the steel, planners could ask the mills for more, look for a substitute, or cut the requests. But more steel needs more coal and more wagons, so every correction upset other accounts. Detailed balances were therefore drawn up only for the products that mattered most. In the 1980s there were more than 20~million types and sizes of goods, \num{45000}~industrial enterprises and \num{60000}~farms. % ledger: cwd:balances, cwd:planscale
+
+\omrecon{images/book8/ai/cwd-how-planned-economies-worked-planners.jpg}{0.78\linewidth}{A planning office in Moscow, about 1962. The requests of the factories lie in the folders; a clerk adds columns on an abacus, another checks them on a mechanical calculator. A mistake in one column will reappear as a missing delivery a thousand kilometres away.}
+
+What did this look like from the inside? For the 1930s the files are open, and the economists Valery Lazarev and Paul Gregory have followed one product through them: motor vehicles. Gosplan drew up a draft every quarter. It then went to a commission led by the head of the government himself, Vyacheslav Molotov, whose decrees were secret. On a single day, 21~January 1933, the commission took 26~decisions about vehicles. % ledger: cwd:truck-molotov
+Everyone asked for too much, because everyone expected to be cut. The Ministry of Heavy Industry put in for \num{40000}, then for \num{16000}. In 1932 the government granted 15~per cent of what was asked; in the good second quarter of 1937, 88~per cent. % ledger: cwd:truck-ask, cwd:truck-rate
+
+\begin{omchart}{Cars for the first quarter of 1932: allotted in the planners' first draft, granted in the final plan, and delivered. The first draft counted on 500~cars; the factories delivered 242. Only seven of the thirteen claimants are shown.}{Lazarev and Gregory 2002, from the files of the Soviet government}
+\begin{tikzpicture}
+\begin{axis}[ybar, bar width=6pt, width=0.86\linewidth, height=6cm, ymin=0, ymax=185, symbolic x coords={Army,Agriculture,Industry,Police,Moscow,Leningrad,Ukraine}, xtick=data, x tick label style={font=\footnotesize}, ylabel={cars}, enlarge x limits=0.09, legend style={at={(0.97,0.95)}, anchor=north east, font=\footnotesize, draw=none}, legend cell align=left, legend image code/.code={\draw[#1] (0cm,-0.08cm) rectangle (0.3cm,0.12cm);}, axis lines*=left, ymajorgrids, grid style={black!12}]
+\addplot[fill=omDef!35, draw=omDef] table[x=claimant, y=first]{figdata/cold-war/06-how-planned-economies-worked/out/cars1932.csv};
+\addplot[fill=omThm!80, draw=omThm] table[x=claimant, y=final]{figdata/cold-war/06-how-planned-economies-worked/out/cars1932.csv};
+\addplot[fill=black!55, draw=black!70] table[x=claimant, y=delivered]{figdata/cold-war/06-how-planned-economies-worked/out/cars1932.csv};
+\legend{planners' first draft, final plan, delivered}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: cwd:truck-cars32
+
+Two things stand out. The cut did not fall equally: the final plan was kinder to the army, heavy industry and the police than the planners' own second draft had been. And the plan was not the end. The maker of the cars belonged to the ministry of industry, which received more cars than the final plan had given it. A further list, drawn up in the middle of the quarter, promised Moscow 22~cars. It got nine. In 1936 the administration of the labour camps got less than a fifth of its new vehicles through the plan. The rest came from other offices, by arrangement. % ledger: cwd:truck-cars32, cwd:truck-gulag
+The authors' conclusion is that the plan was the beginning of the allocation, not the allocation itself: somebody with power had to go on deciding.
+
+\begin{evidence}[Who knows what a factory can do?]
+Only the factory. Its director reported last year's output and asked for next year's materials, and had a reason to understate the first and overstate the second: next year's target was usually last year's output plus a few per cent. Outside observers called this the \emph{ratchet}. Planners knew it, and raised targets and cut requests as a matter of course. Each side therefore discounted what the other said, and the true figure stood in no file. A historian who uses plan documents works under the same handicap. % ledger: cwd:plancon
+\end{evidence}
+
+\section{Prices, shortage and the second economy}
+
+Prices existed, but they had another task. They were set by an office, for years at a time, and often bore little relation to cost. Stalin himself complained in 1951 that his officials had proposed to pay the same for a tonne of grain as for a tonne of baked bread. % ledger: cwd:plancon, cwd:stalin51
+Bread, rents and trams were cheap by decision. The state preferred to pay the difference, and after the rising of Novocherkassk in 1962 it feared to do otherwise (\cref{ch:cwd:soviet-union-stalin}). % ledger: cwd:prices62
+A price that does not move cannot tell anyone that a thing has become scarce. The queue tells them.
+
+\begin{definition}[Shortage economy]\label{def:cwd:how-planned-economies-worked:shortage}
+A \emph{shortage economy}\index{shortage economy} is one in which buyers, firms as well as households, regularly fail to find goods that they have the money and the permission to buy.
+\end{definition}
+
+\begin{definition}[Soft budget constraint]\label{def:cwd:how-planned-economies-worked:sbc}
+A firm has a \emph{soft budget constraint}\index{soft budget constraint} when it can expect to be rescued whenever it spends more than it earns.
+\end{definition}
+
+The Hungarian economist J\'anos Kornai watched this at home in the 1970s. A socialist firm that made losses was never closed: the ministry found it a subsidy, a tax reduction or a new credit. Such a firm had no reason to refuse any machine or worker it could get. When every firm behaves in this way, he argued, demand has no limit, and no amount of output will remove the shortage. % ledger: cwd:sbc
+
+From this followed habits that visitors found odd and that every manager knew:
+\begin{itemize}
+\item \textbf{Hoarding.} A works kept more steel, spare parts and workers than it needed, hid them from the ministry, and swapped them for what it lacked. % ledger: cwd:plancon
+\item \textbf{Storming.} Materials arrived late, so a large part of the month's plan was made in a rush in its last ten days. % ledger: cwd:plancon
+\item \textbf{Making it oneself.} Ministries built their own foundries and brickworks, because their own could not refuse them. % ledger: cwd:plancon
+\item \textbf{The \emph{tolkach}.} The word means ``pusher'': a go-between, on no official staff list, who travelled to suppliers and talked, traded and obliged until the goods were sent. % ledger: cwd:tolkach
+\end{itemize}
+
+\omphoto{images/book8/cwd-how-planned-economies-worked-shop.jpg}{0.55\linewidth}{A food store in Pappelallee, East Berlin, December 1976, in a picture of the state news agency. Its caption gives the shop's floor space, says that it serves about \num{15000}~people of the old district around it, and counts some \num{3600}~articles.}{Gabriele Senft; Bundesarchiv, Bild 183-R1216-403, CC BY-SA 3.0 Germany.}
+% ledger: cwd:pappel
+
+For households, shortage meant money that could not be spent. Soviet savings accounts held 1.9~billion roubles in 1950 and 156.5~billion in 1980. % ledger: cwd:savings
+Much of what people wanted was to be had elsewhere.
+
+\begin{definition}[Second economy]\label{def:cwd:how-planned-economies-worked:second}
+The \emph{second economy}\index{second economy} is all production and exchange for private gain, legal or not, in a country whose economy is otherwise run by the state.
+\end{definition}
+
+Part of it was legal. Farm families were allowed about half a hectare each. In the 1980s these plots took up 3~per cent of the Soviet sown area. They yielded more than a quarter of farm output by value: two thirds of the potatoes, some 30~per cent of the meat and milk. The plots were tended by hand, and the collective farm next door had other crops to grow, so the two are not quite comparable. % ledger: cwd:plots
+Part of it was tolerated: the plumber after hours, the seamstress, the private lesson. Part of it was a crime: goods stolen from the works, whole workshops running a night shift for the black market. Gregory Grossman, who gave the thing its name in 1977, thought that it supplied about a quarter of the services bought by town households; a later estimate puts it at 10 to 12~per cent of output. No such figure can be exact. % ledger: cwd:second-ec
+
+\section{Growth and slowdown}
+
+\begin{definition}[Net material product]\label{def:cwd:how-planned-economies-worked:nmp}
+\emph{Net material product}\index{net material product} was the measure of national income used in the Soviet bloc: the value of goods produced, and of the services that serve production, after deducting materials and wear. Schools, hospitals, haircuts and government are left out.
+\end{definition}
+
+By that official measure Soviet output was 10.8~times as large in 1987 as in 1950; by the reckoning of the Central Intelligence Agency, 5.8~times. (The table in \cref{ch:cwd:soviet-union-stalin} gives the rival series.) Officials were rewarded for output reported, and a rise in price was easily passed off as a new and better model. % ledger: cwd:harr-slow, cwd:goodhart
+All series agree on the direction: growth was fast in the 1950s, slower in the 1970s and slowest of all in the early 1980s, when one of them has it close to nothing. % ledger: cwd:growth-est, cwd:harr-slow
+
+\begin{omchart}{Output per person, dollars of 2011. From 1950 to 1989 the Soviet figure grew 2.5~times, much like the American (2.4) and the Mexican (2.7). Italy grew 4.6~times, Japan 9.3 and South Korea 12.8.}{Maddison Project 2023}
+\begin{tikzpicture}
+\begin{axis}[omtime, width=0.84\linewidth, height=6.4cm, xmin=1950, xmax=2001, ymin=0, ymax=39000, xtick={1950,1960,1970,1980,1990}, scaled y ticks=false, ylabel={dollars per person}]
+\addplot[omThm, very thick] table[x=year,y=SUN]{figdata/cold-war/06-how-planned-economies-worked/out/gdppc.csv} node[right, pos=1, yshift=3pt] {USSR};
+\addplot[omDef, thick] table[x=year,y=ITA]{figdata/cold-war/06-how-planned-economies-worked/out/gdppc.csv} node[right, pos=1] {Italy};
+\addplot[omDef, thick, dashed] table[x=year,y=JPN]{figdata/cold-war/06-how-planned-economies-worked/out/gdppc.csv} node[right, pos=1] {Japan};
+\addplot[black!60, thick, dashed] table[x=year,y=USA]{figdata/cold-war/06-how-planned-economies-worked/out/gdppc.csv} node[right, pos=1] {U. States};
+\addplot[omMeth, thick] table[x=year,y=MEX]{figdata/cold-war/06-how-planned-economies-worked/out/gdppc.csv} node[right, pos=1, yshift=-5pt] {Mexico};
+\addplot[black!60, thick] table[x=year,y=KOR]{figdata/cold-war/06-how-planned-economies-worked/out/gdppc.csv} node[right, pos=1] {S. Korea};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: cwd:su-gdp, cwd:sk-kkl, cwd:gdp-factors
+
+The early growth had a plain source: more of everything. Millions moved from villages to factories, and a high share of income went into mines, dams and mills. The state could set this share because it did not have to ask: it took grain from the farms by quota, and in the early 1950s about 2.5~million prisoners worked for it (\cref{ch:cwd:forced-labour-twentieth-century}). % ledger: cwd:farm-quota, cwd:fl-gulagn
+Steel output, 18~million tonnes in 1940 and 12 in 1945, reached 65 in 1960 and 116 in 1970. % ledger: cwd:steel, cwd:cia77, cwd:allen
+American intelligence analysts wrote in July~1977 that this formula was used up.
+
+\begin{source}{``The simple growth formula''}{Central Intelligence Agency, Directorate of Intelligence, \work{Soviet Economic Problems and Prospects}, July 1977, summary. Written for the American government and published in the same year by a committee of Congress.}
+% rights: work of the United States government, public domain
+``The Soviet economy faces serious strains in the decade ahead. The simple growth formula upon which the economy has relied for more than a generation---maximum inputs of labor and capital---will no longer yield the sizeable annual growth which has provided resources needed for competing claims.
+
+In the past, rapid growth enabled Moscow simultaneously to pursue three key objectives: catching up with the US militarily; steadily expanding the industrial base; and meeting at least minimal consumer expectations for improved living conditions and welfare.''
+\end{source}
+% ledger: cwd:cia77
+
+The forecast that growth would sink to between 2 and 3.5~per cent a year in the 1980s was near the mark, or even too high. The forecast about oil was not. Output was to fall to between 8 and 10~million barrels a day by 1985; it was 11.6~million in that year, and higher still in 1988. % ledger: cwd:cia77, cwd:oil85, cwd:growth-est
+
+The planners had seen the trouble themselves. In September 1965 the prime minister, Aleksei Kosygin, announced that enterprises would be judged by sales and profit and no longer by gross output, would receive fewer orders and would pay for their capital. But managers still could not set a price or choose a supplier, and the ministries kept sending instructions. By the early 1970s the reform had faded. % ledger: cwd:reform65
+Hungary went further in 1968 (\cref{ch:cwd:eastern-europe-communist-rule}).
+
+\begin{debate}[Why did growth slow?]
+\textbf{Knowledge and incentives.} In 1920 the Austrian economist Ludwig von Mises had argued that a socialist government could not calculate: without a market for machines and land there are no prices to compare one use with another. % ledger: cwd:mises20
+His compatriot Friedrich Hayek wrote in 1945 that the facts which matter in an economy, a machine idle here, a cheaper route there, are scattered among millions of people, and that planning by statistics ``by its nature cannot take direct account of these circumstances of time and place''. On this view early growth was bought with labour and sacrifice, and the slowdown was built in. Kornai's soft budgets point the same way.
+
+\textbf{Machines instead of workers.} William Easterly and Stanley Fischer find that Soviet growth from 1960 to 1989 was the worst in the world once investment and schooling are allowed for. Capital was piled up beside a labour force that hardly grew, and machines replaced workers poorly. Defence was a further, smaller burden. % ledger: cwd:eastfisch
+
+\textbf{Bad decisions.} Robert Allen gives the system more credit. Orders for output and soft budgets put to work people for whom a market economy had no jobs. Growth failed once the surplus labour was used up, he argues, because of disastrous investment decisions and because research was turned to military ends; the plans themselves were carried out.
+
+\textbf{What the evidence allows.} The slowdown came at about the same time in all the Soviet bloc, under different leaders, which tells against pure accident. The system had also grown fast for twenty years, which tells against the view that it could not work at all. How much each cause weighed is not settled. % ledger: cwd:hayek, cwd:sbc, cwd:eastfisch, cwd:allen, cwd:harr-slow, cwd:ark
+% rights: part of one sentence of Hayek 1945 quoted
+\end{debate}
+
+\section{Strengths, failures and a common market of sorts}
+
+Defenders of \omterm{def:cwd:how-planned-economies-worked:planning}{central planning} made four claims. A state can pursue a long aim and need not follow the buyer of the day. No hand or machine need stand idle, and there need be no slump. Income can follow the social value of work. And people work better for a common good than for an owner. % ledger: cwd:planpro
+The record gives some support to the first two. The Soviet Union rebuilt its heavy industry within five years of 1945 and put the first satellite into orbit (\cref{ch:cwd:rockets-satellites-moon}); jobs were safe and hardly anyone was openly unemployed. % ledger: cwd:steel, cwd:littledeal
+But a plan is best at what can be counted. Tonnes were counted; the fit of a shoe was not. An invention interrupted production and so endangered the month's plan. The result showed in the shops: in 1984 Soviet consumption per person was about a third of the American level, half of the French and two thirds of the Japanese. % ledger: cwd:plancon, cwd:percap84
+
+Trade between the planned economies was itself planned. In January 1949 the Soviet Union, Bulgaria, Czechoslovakia, Hungary, Poland and Romania founded the Council for Mutual Economic Assistance, known abroad as \emph{Comecon}\index{Comecon}; East Germany joined in 1950. With no market prices of its own the bloc borrowed those of its rivals: goods were exchanged at past world prices, frozen for five years. % ledger: cwd:comecon, cwd:bucharest
+Its best-known work was the oil pipeline agreed in December 1959 and named \emph{Druzhba}, Friendship. By 1964 it ran over \num{5300}~kilometres from the Volga to Schwedt on the Oder and to the Danube. A Western embargo on wide pipes delayed it, yet, by a Slovak account, 40~per cent of the pipes had been made in Sweden, Italy and West Germany. % ledger: cwd:druzhba, cwd:pipes
+
+When the world price of oil jumped in 1973 (\cref{ch:cwd:oil-gulf}), the Comecon price followed only slowly, as a five-year average from 1975. For some years the eastern Europeans paid far less than the world price. By 1985 the average had caught up, world prices were falling, and they paid more. % ledger: cwd:bucharest
+Who profited from whom is disputed for this reason: the answer changes with the year.
+
+Several governments tried to buy their way out of the slowdown with Western machines and Western credit, to be repaid in goods. Poland's story is in \cref{ch:cwd:eastern-europe-communist-rule}. East Germany's was a state secret. On 30~October 1989, ten days before the opening of the Berlin Wall, the chief planner Gerhard Sch\"urer laid it before the Politburo. The debt to the West, 2~billion marks in 1970, had reached 49~billion; the State Security had its own figure, about 42. To stop its growth in the coming year, living standards would have to fall by a quarter or more. % ledger: cwd:schuerer, cwd:debt-stasi
+
+\section{Two pairs: Germany and Korea}
+
+Comparing a planned economy with a market economy usually compares two different countries as well. In two cases history came nearer to an experiment: one nation, one language, one level of schooling, divided in 1945 and run in two ways.
+
+\begin{omchart}{Output per person employed, European Union = 100 in each year. The three planned economies kept pace until about 1960 and then fell back.}{Van Ark 1999}
+\begin{tikzpicture}
+\begin{axis}[omtime, width=0.84\linewidth, height=5.6cm, xmin=1950, xmax=1997, ymin=0, ymax=90, xtick={1950,1960,1973,1979,1989}, ylabel={EU = 100}]
+\addplot[omThm, very thick, mark=*, mark size=1.5pt] table[x=year,y=gdr]{figdata/cold-war/06-how-planned-economies-worked/out/worker.csv};
+\addplot[omDef, thick, mark=square*, mark size=1.5pt] table[x=year,y=cs]{figdata/cold-war/06-how-planned-economies-worked/out/worker.csv};
+\addplot[black!60, thick, mark=triangle*, mark size=1.8pt] table[x=year,y=pl]{figdata/cold-war/06-how-planned-economies-worked/out/worker.csv};
+\node[omThm, anchor=south] at (axis cs:1971,66) {East Germany};
+\node[omDef, anchor=north] at (axis cs:1969,58) {Czechoslovakia};
+\node[black!70, anchor=north] at (axis cs:1965,38) {Poland};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: cwd:ark
+
+\textbf{Germany.} In 1989 an East German worker produced about half as much as the average worker of the European Union, down from three quarters in 1960. Sch\"urer's secret report put the gap to West Germany at 40~per cent. % ledger: cwd:ark, cwd:schuerer
+How much of it is due to planning? The Soviet Union dismantled 30 to 50~per cent of the industrial plant of its zone; the western powers, about 5~per cent of theirs. The West received Marshall aid while the East paid reparations. Until 1961 the young and the trained left for the West. And the starting point itself is uncertain: for 1954 one method makes East German industry 38~per cent as productive as West German industry, another 52. If the lower figure is right, the East lagged from the start and later lost little; if the higher one, most of the gap opened under the plan. % ledger: cwd:dismantle-share, cwd:ark-manuf, cwd:leavers
+
+\textbf{Korea.} The North held most of the heavy industry built under Japanese rule. American bombing in the war of 1950--1953 had left almost no modern building standing (\cref{ch:cwd:korea-war-two-states}). It rebuilt fast with Soviet, Chinese and eastern European help, and until the 1960s it was ahead of the South in output per person. Pyongyang reported growth of 30~per cent a year for 1954--1956. An American study of 1978 found the two level as late as 1976. By 1991 a South Korean estimate put the North at \num{1038}~dollars a head and the South at \num{5569}. % ledger: cwd:nk-inherit, cwd:nk-lead, cwd:nk-par
+Later estimates give the North 1.9~per cent of growth per person a year between 1954 and 1989; for the South the Maddison series shows 6.6. % ledger: cwd:nk-kkl, cwd:sk-kkl
+Here too the experiment is impure. The South received large American aid; the North spent a very large share of its income on its army. And ``the market side'' was no pure case: the South had plans and state-owned banks of its own (\cref{ch:cwd:japan-south-korea-taiwan}). % ledger: cwd:jkt-aid-kr, cwd:nk-army, cwd:jkt-park
+
+\begin{measure}[Estimating a country that publishes nothing]
+North Korea usually announced percentages without the quantities behind them. Its foreign trade is better known than its output, because its partners reported their side. Everything else has to be built up from fragments and then turned into dollars, and there each step is a choice. Services that the Marxist definition of output leaves out must be added. The won could not be exchanged freely, so somebody must decide what it was worth. That is why two honest estimates of one year can lie far apart, and why the two figures for 1976 and 1991 should not be joined by a line. % ledger: cwd:nk-method, cwd:nk-par
+\end{measure}
+
+\section{How do we know?}
+
+On 16~April 1951 Gosplan and the Central Statistical Administration reported on the five-year plan that had ended with the year 1950. The Soviet embassy in Washington printed the report in English. Beside it we have the plan itself, a law of March~1946, with its targets in numbers, and a Soviet yearbook of 1973.
+
+\begin{source}{A plan fulfilled}{Statement of the State Planning Committee and the Central Statistical Administration, 16 April 1951, official English text}
+% rights: official document and its official translation, not protected in Russia (law on copyright of 1993, art. 8)
+``The Five-Year Plan envisaged that in 1950---the last year of the Five-Year Plan period---the volume of output of all USSR industry was to increase 48~per cent compared with the prewar year 1940. Actually in 1950, the industrial output was 73~per cent above 1940. USSR industry fulfilled the Five-Year Plan ahead of time---in four years and three months. [\dots]
+
+However, the Five-Year Plan assignment for the production of cotton goods and footwear was not fully met. [\dots] The gross harvest of grain in 1950 was \num{345000000}~poods above 1940.''
+\end{source}
+% ledger: cwd:res51, cwd:offdoc
+
+\emph{Who, when, for whom?} The office that wrote the plans reports on their success, together with the office that counts. The English version is meant for American readers in the middle of the Korean War. \emph{What it shows.} Heavy industry had recovered, and more. The plan of 1946 asked for 25.4~million tonnes of steel. The report claims half as much again as in 1940, that is, about 27~million, and the later yearbook has 27.3. This claim holds. % ledger: cwd:law46, cwd:res51, cwd:steel
+The report also shows, in half a sentence, which goods came last. The law had promised 4.7~billion metres of cotton cloth and 240~million pairs of leather shoes. The reader is told that this was ``not fully met'' and is given no number. % ledger: cwd:law46, cwd:res51
+
+\emph{What to doubt.} First, the 73~per cent. Output was added up in roubles of 1926--1927, and a new product entered the sum at whatever price it was given; the total is less solid than any single tonnage. % ledger: cwd:law46, cwd:goodhart
+Second, the grain. The pood is an old Russian weight of 16.4~kilograms, so the claim is a harvest 5.7~million tonnes above 1940. The later yearbook gives 95.6~million tonnes for 1940 and 81.2 for 1950: not more but 14~million less. The explanation is a method. Since 1933 the state had counted the crop as it stood in the field, before anything was lost in cutting, carting and storing. In December 1958 Khrushchev published the harvest actually brought in. % ledger: cwd:grain-later, cwd:bioyield
+Nobody had to invent a number in 1951. It was enough to choose what to count.
+
+\begin{beforeafter}
+\emph{Before}: war economies of 1914--1918 and 1939--1945 had also allotted steel by voucher and food by ration card, in market countries too; and the first Soviet plans date from 1928. \emph{After}: from 1978 China let farmers and then factories sell at market prices beside the plan (\cref{ch:cwd:chinas-reforms-1978}); the Soviet Union tried partial reform from 1987 (\cref{ch:cwd:gorbachevs-soviet-union}); in eastern Europe planning ended with communist rule (\cref{ch:cwd:revolutions-1989}).
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:cwd:how-planned-economies-worked:map}
+Use the map of Comecon. (a) Follow the pipeline from Kuybyshev and name the town where it divides. (b) Which four states outside the Soviet Union did it supply? (c) Name two members in Europe that it did not reach.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:cwd:how-planned-economies-worked:round}
+Put in order: final plan sent to the enterprises; drafts sent up by the enterprises; priorities set by the Politburo; control figures sent down by the ministries. At which steps could an enterprise gain by hiding something, and what?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:cwd:how-planned-economies-worked:terms}
+Match each case with a term of the chapter: (a) a works loses money every year and buys a new press; (b) a teacher gives paid lessons in his kitchen; (c) shoppers with full purses find no soap; (d) an office compares all the copper expected next year with all the copper requested.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:cwd:how-planned-economies-worked:cars}
+Use the chart of cars in 1932. (a) What share of its first allotment did the army keep in the final plan? Agriculture? Leningrad? (b) Which claimants received more than the final plan gave them? (c) What does this say about the ``final'' plan?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:cwd:how-planned-economies-worked:plots}
+Private plots covered 3~per cent of the Soviet sown area and gave more than 25~per cent of farm output by value. (a) By this measure, how many times as much did a hectare of plot yield as a hectare of collective field? (b) Give three reasons why the comparison is unfair to the collective fields. (c) What does it nevertheless suggest?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:cwd:how-planned-economies-worked:forecast}
+The American study of 1977 foresaw growth of 2 to 3.5~per cent a year in the 1980s and an oil output of 8 to 10~million barrels a day in 1985. (a) What happened? (b) Why can a forecast of growth be right although one of its reasons was wrong?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:cwd:how-planned-economies-worked:germany}
+``East Germany shows what \omterm{def:cwd:how-planned-economies-worked:planning}{central planning} costs.'' List the facts of this chapter that support the sentence and those that weaken it. Which single piece of missing evidence would help most?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:cwd:how-planned-economies-worked:debate}
+Take the three explanations of the slowdown in the debate box. For each, name one observation that would speak against it. Then say what the experience of eastern Europe adds that the Soviet case alone cannot.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Planners on planning]\label{pb:cwd:how-planned-economies-worked:documents}
+\textbf{Document A.} Law on the Five-Year Plan, Supreme Soviet, 18 March 1946: targets for the year 1950.
+% rights: official document and its official translation, not protected in Russia (law on copyright of 1993, art. 8)
+% ledger: cwd:law46, cwd:offdoc
+\begin{center}
+\begin{tabular}{@{}lr@{\qquad}lr@{}}
+steel, tonnes & \num{25400000} & leather footwear, pairs & \num{240000000}\\
+grain, tonnes & \num{127000000} & socks and stockings, pairs & \num{580000000}\\
+meat, tonnes & \num{1300000} & clocks and watches & \num{7400000}\\
+cotton cloth, metres & \num{4686000000} & samovars & \num{200000}\\
+\end{tabular}
+\end{center}
+
+\textbf{Document B.} Stalin, \work{Economic Problems of Socialism in the USSR}, 1951, on his own price officials.
+% rights: one sentence quoted from a party text
+% ledger: cwd:stalin51
+``The trouble is that our business executives and planners, with few exceptions, are poorly acquainted with the operations of the law of value, do not study them, and are unable to take account of them in their computations.''
+
+\textbf{Document C.} Aleksei Kosygin, report to the Central Committee, \work{Izvestia}, 28 September 1965.
+% rights: two sentences quoted from a party text
+% ledger: cwd:kosygin-q
+``Experience indicates that the index of volume of gross output does not stimulate the enterprise to produce goods which are really needed by the national economy and the public, and in many cases the index tends to limit any improvement in the assortment of goods and their quality. Not infrequently our enterprises produce low-quality goods which the consumer does not want and which therefore remain unsold.''
+
+\textbf{Document D.} Central Intelligence Agency, July 1977.
+% rights: work of the United States government, public domain
+% ledger: cwd:cia77
+``These problems are not new. The Soviet leadership has tried to offset their effect by improvisation and palliatives, without impairing the priority development of defense production. They did not succeed, however, in preventing a steady fall-off in economic growth from its earlier high rate.''
+
+\textbf{Document E.} Gerhard Sch\"urer and others, analysis for the Politburo of the Socialist Unity Party, secret, 30 October 1989 (\omourtranslation).
+% rights: two sentences quoted from a party paper; our translation
+% ledger: cwd:schuerer
+``The statement that we have a working system of management and planning does not, however, stand up to a strict examination. [\dots] In an international comparison of labour productivity the GDR is at present 40~per cent behind the FRG.''
+
+\begin{enumerate}
+\item For each document say who speaks, to whom, and whether the text was meant to be public.
+\item Document A: which of the products are investment goods and which are for households?
+\item In what units is the plan written? What does such a unit leave out in the case of shoes?
+\item Set the steel and grain targets beside the results known later (see ``How do we know?''). What do you find?
+\item Document B: whom does Stalin blame, and whom does he not mention?
+\item Which fact of the chapter shows why a price official might not know that bread costs more than grain?
+\item Document C: explain in your own words how a target in gross output leads to goods that nobody buys.
+\item What did the reform of 1965 put in the place of gross output? Why was that not enough while prices were fixed by an office?
+\item Document D: which two priorities, according to the authors, could no longer be served together? What interest might the authors have in stressing defence?
+\item Document E: compare its date with the events told in \cref{ch:cwd:revolutions-1989}. How does the moment affect what officials were ready to write?
+\item Three of the documents, B, C and E, are complaints by leaders about their own system. Are they stronger evidence than document~D? Give one argument on each side.
+\item Which complaint returns in all of B, C and E?
+\item Name one success of the planned economies that these five documents would not let you guess.
+\item \textbf{Essay plan.} ``Planned economies failed because they were badly led.'' Draw up a plan in three parts that discusses this sentence with the help of the documents and the chapter.
+\end{enumerate}
+\end{problem}

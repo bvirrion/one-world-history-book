@@ -1,0 +1,47 @@
+Atlantic embarked	slave|Atlantic|captives|Africans	1[012][.,]?\d* million
+Barbary	Barbary|Algiers|corsair|Christians	(1\.25|1|one) million|1250000|1 250 000
+Holocaust	Jew|Holocaust	(six|6|5\.\d) million
+Gulag	camp|Gulag	1\.[5-9] million|2\.5 million|6 million
+Great terror	1937	68\d ?000|68\d,?\d{3}|386
+Soviet famine	Ukrain|Kazakh|famine	(2\.6|3\.[3-9]|5\.5|7\.2|1\.[35]) (to|and|million)
+Leap	Leap|famine|1958|1959	(16\.5|23|30|45) (to|and|million)
+Terror	Terror|sentenced|tribunal	16[ ,]?[56]\d\d
+Vendee	Vend	1[4-9]0 ?000|\d{3} ?000
+Taiping	Taiping|war	(20 to 30|70) million
+Congo	Congo|Leopold	(10|ten) million
+Herero	Herero|Nama	\d{2} ?\d{3}
+Black Death England	England	(2\.[56]0?|4\.[78]\d?) million
+Black Death Europe	(Black Death|plague).*Europe|Europe.*(Black Death|plague)	third|half|60
+Witches	witch	[3-6]0 ?000
+Thirty Years War	Empire|German|Thirty	(15|20|30|40) (to|and|per cent|in 100)
+Bengal 1770	Bengal	(1770|1769|1943).*million|million.*(1770|1769|1943)
+Irish famine	Irish|Ireland	(1|one|1\.1|8\.18|6\.55|8\.2|8|6\.5|6\.6) (to|million|and)
+Armenians	Armenian	\d{3} ?000|1\.\d million
+Ethiopia war	Ethiopia	760 ?000|350 ?000|480 ?000
+Spain	Franco|Republic|Spain	(30|38|49|50|55|56|80|100|130) ?000
+Nanjing	Nan[jk]ing	\d{2,3} ?000
+Soviet war dead	Soviet	(8\.7|2[0-9]|26\.6) million
+Hiroshima	Hiroshima|Nagasaki	\d{2,3} ?000
+Expulsion	German	(1[0-5](\.\d)?|2\.2) (to|million)
+Partition India	India|Pakistan|Punjab	(14\.5|1[0-8]|15) (to|million)|(200|500) ?000
+Palestinian refugees	Arab|Palestin	(520|5\d\d|6\d\d|7\d\d|8\d\d|9\d\d) ?000
+Indonesia	Indonesia|communists	(78 ?500|500 ?000)
+Algeria	Algeria	(1\.5|300 ?000|400 ?000|10 ?000|150 ?000)
+Korea war	Korea	(2|2\.5|3|two|three) (to|million)
+Vietnam	Vietnam	(1\.\d|2|3) (to|million)
+Cambodia	Khmer|Cambodia|Pol Pot	(1\.\d|2\.\d|1|2)\d* (to|million)
+Indonesia	Indonesia|Sukarno|Suharto|communists	78|500 ?000|half a million|hundred thousand
+Bangladesh	Bengal|Bangladesh	(3|three) million|(50|58|269|300) ?000
+Korean dead	Korea	million
+Sea and Sahara slave trades	Sahara|Red Sea	\d(\.\d+)? (to|million)
+Indentured	indentur|Indian	1\.[23]\d? million
+Terror free China land reform	land reform|landlords|executed|execut	712 ?000|(one|1) (to|and) (2|two) million
+Spanish silver	silver	(85|150) ?000|1[0-9]{2} ?000 ton
+Influenza	influenza|flu 	(17|50|100|21|20) (to|million)
+Blockade	blockade	763 ?000|424 ?000
+Americas 1492	1492|Americas	(8|54|60(\.5)?|40|44\.8|110|100) (to|million)
+Aztec Tenochtitlan	Tenochtitlan	\d{2,3} ?000
+World pop	world|people on Earth|mankind	(1 to 10|170|5\.3|2\.5|1,?272|1,?547|1\.5|1\.6) (thousand )?million
+Omo	Omo|Kibish	\d{3} ?000
+Seen flights Kadesh	Kadesh	12\d\d
+Jerusalem	Jerusalem	(10|70|3) ?000

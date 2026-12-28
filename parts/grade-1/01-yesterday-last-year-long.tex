@@ -1,0 +1,308 @@
+% Book 1A, main region W, main theme M.
+% Outline: days, years, birthdays, a family tree, a first timeline
+\chapter{Yesterday, last year, long ago}\label{ch:g1:yesterday-last-year-long}
+
+More than two hundred years ago, a girl in Scotland sat down to write. Her name was Marjory. She was six or seven years old. She wrote that yesterday there had been thunder over
+the hills. Today, she wrote, there was none. % ledger: g1:marjory-life, g1:marjory-diary
+
+Marjory had a yesterday, and she had a today. So do you. Every person who ever lived had them. This book is about all their yesterdays: what people did, what they ate, what they
+built, and what they were afraid of. It begins with the days you know yourself.
+
+\section{Yesterday, today, tomorrow}
+
+The Sun comes up. You eat, you play, you learn, you go to bed. The Sun comes up again. That is one day.
+
+The Earth is a very big ball, and it turns round and round. One full turn takes 24~hours. When your side looks at the Sun, you have day. When your side looks away, you have
+night. % ledger: g1:day
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\small, >=Stealth]
+  \fill[ocYellow!70] (0,0) circle[radius=1.15];
+  \foreach \a in {0,30,...,330} \draw[ocYellow!90!omProp, very thick] (\a:1.3) -- (\a:1.65);
+  \node at (0,0) {\textbf{Sun}};
+  \foreach \y in {-0.7,0,0.7} \draw[->, ocYellow!80!omProp, thick] (2.2,\y) -- (5.2,\y);
+  \begin{scope}[shift={(8,0)}]
+    \fill[ocBlue!25] (0,0) circle[radius=1.6];
+    \fill[ocInk!80] (90:1.6) arc[start angle=90, end angle=-90, radius=1.6] -- cycle;
+    \draw[thick] (0,0) circle[radius=1.6];
+    \node[align=center] at (-0.8,0) {day};
+    \node[white, align=center] at (0.8,0) {night};
+    \draw[->, very thick, omThm] (60:1.95) arc[start angle=60, end angle=120, radius=1.95];
+    \node[above, omThm] at (0,2) {the Earth turns};
+    \fill[omThm] (180:1.6) circle[radius=2.6pt]; \node[left, align=right] at (180:1.65) {};
+    \node[below left, align=right] at (222:1.8) {this child\\is awake};
+    \fill[omThm] (0:1.6) circle[radius=2.6pt];
+    \node[right, align=left] at (0:1.75) {this child\\is asleep};
+  \end{scope}
+\end{tikzpicture}
+\par\smallskip{\small Day and night. The Earth turns, and every child on it comes round to the Sun again. The sizes are not true: the Sun is much bigger.}
+\end{omfigure}
+
+Today is the day you are in now. Yesterday is the day before. It is over, and nobody can change it. Tomorrow has not come yet, and nobody has seen it.
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\small]
+  \foreach \d/\c [count=\i from 0] in {Monday/ocBlue!12, Tuesday/ocBlue!12, Wednesday/omMeth!30, Thursday/ocYellow!75, Friday/ocRed!25, Saturday/ocBlue!12, Sunday/ocBlue!12} {
+    \draw[fill=\c, rounded corners=3pt, draw=black!50] (\i*2.05,0) rectangle ++(1.95,0.95);
+    \node at (\i*2.05+0.975,0.475) {\d};}
+  \node[omMeth!80!black] at (5.075,-0.35) {yesterday};
+  \node[omProp!90!black] at (7.125,-0.35) {\textbf{today}};
+  \node[ocRed!80!black] at (9.175,-0.35) {tomorrow};
+\end{tikzpicture}
+\par\smallskip{\small A week has seven days. In this week today is Thursday. When you go to bed and wake up again, everything moves one box on.}
+\end{omfigure}
+
+So ``today'' is a word that walks. This day will be called ``yesterday'' very soon. The birds you hear now, and the soup you eat tonight, will then belong to the past.
+
+Some words help to put things in order. \textbf{First} you wake up. \textbf{Then} you wash. You put on your socks \textbf{before} your shoes. You go out \textbf{after} you
+have put on your coat. People who study the past use the same small words all day long.
+
+\section{The year goes round}
+
+Seven days make a week. The Moon grows from a thin line to a round ball, and shrinks again, in about 29~days and a half. That is nearly a month. And while the Earth turns,
+it also travels. It goes all the way round the Sun, and that takes about 365~days. That is a year. % ledger: g1:month, g1:year
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\small, >=Stealth]
+  \foreach \m/\c [count=\i from 0] in {January/ocBlue!35, February/ocBlue!28, March/omMeth!18, April/omMeth!28, May/omMeth!35, June/ocYellow!55, July/ocYellow!80, August/ocYellow!60, September/omProp!25, October/omProp!35, November/omProp!22, December/ocBlue!25} {
+    \pgfmathsetmacro{\a}{105-\i*30}
+    \draw[fill=\c, draw=white, very thick] (\a:1.75) arc[start angle=\a, end angle=\a-30, radius=1.75] -- (\a-30:3.45) arc[start angle=\a-30, end angle=\a, radius=3.45] -- cycle;
+    \node[font=\scriptsize] at (\a-15:2.62) {\m};}
+  \draw[->, thick, omDef] (150:1.35) arc[start angle=150, end angle=-150, radius=1.35];
+  \node[align=center] at (0,0) {365 days,\\then again};
+  \fill[ocRed] (-90:3.7) circle[radius=3pt];
+  \node[left, align=right, ocRed!80!black] at (-93:3.95) {Lena's birthday,\\in July};
+\end{tikzpicture}
+\par\smallskip{\small The ring of the year. After December comes January, and the ring starts again.}
+\end{omfigure}
+
+In many countries a year has a warm time and a cold time. When children in Europe go swimming in July, children in the south of Africa put on their winter coats. In other countries
+it is warm all year, and people wait for the rain instead of the sun. % ledger: g1:seasons
+
+A birthday comes once in each ring. When you are seven, you have been round the Sun seven times. You did not feel it, because the ground, the houses and the air all came with you.
+
+Birthdays are old. About \num{1900}~years ago a woman called Claudia lived near a Roman fort in the north of what is now England. Her birthday was on the eleventh of September. She asked a
+friend to come. She wanted her friend there, she wrote, because the day would then be happier for her. The friend kept the letter, or threw it away. Either way it fell into wet earth, and it was dug up in
+1985. % ledger: anc:vindolanda-291, g1:severa-letter
+
+\omphoto{images/book3/anc-roman-empire-government-army-tablet.jpg}{0.62\linewidth}{Claudia's birthday letter. It is written with ink on two thin sheets of wood. A helper wrote most of it. Claudia wrote the last lines herself, at the lower right.}{F\ae, Wikimedia Commons, CC BY-SA 3.0.}
+% ledger: anc:vindolanda-291
+
+How did people know what time it was? They looked at the Sun, or listened for a bell. The clock below was made to ring the hours for a whole town. It has no face and no
+hands. You could not look at the time. You could only hear it. % ledger: med:saliclock
+
+\omphoto{images/book4/med-cathedrals-clocks-spectacles-clock.jpg}{0.36\linewidth}{The clock of Salisbury Cathedral in England, more than six hundred years old. The cathedral gives its year as 1386.}{Immanuel Giel; public domain, Wikimedia Commons.}
+% ledger: med:saliclock
+
+\section{What number has this year?}
+
+Every year has a number. The number is printed on calendars, on coins and on letters. It goes up by one each year, on the first of January. But who began to count?
+
+This count was begun by Christians. About \num{1500}~years ago a monk in Rome, Dionysius, counted the years since the birth of Jesus as well as he could. Later, more and more countries used his numbers. Today people all over the world use them, also
+people who are not Christians. % ledger: g1:era
+
+Other people start at other days. Muslims have a calendar that starts in the year 622, when Muhammad moved from the town of Mecca to the town of Medina. So the same day can have two numbers, one on each calendar. Nobody has counted wrong. They
+started at different years. And the Muslim year is a little shorter than ours. % ledger: med:hijra-medina, g1:muslim-year
+
+\begin{definition}[Century]\label{def:g1:yesterday-last-year-long:century}
+A hundred years together are called a \emph{century}\index{century}.
+\end{definition}
+
+\section{Who is older?}
+
+A family is a little like a tree. The oldest people are the trunk, and the youngest are the newest twigs. Some families have had such a tree painted. The one below comes from Scotland and was made in 1635. The names hang on it like fruit. % ledger: g1:campbell-tree
+
+\omphoto{images/book1/g1-yesterday-last-year-long-family-tree.jpg}{0.42\linewidth}{The family tree of the Campbells of Glenorchy, painted by George Jamesone in 1635. The man lying at the foot of the tree is the oldest. The others grow out of him.}{National Galleries of Scotland; Wikimedia Commons, public domain.}
+% ledger: g1:campbell-tree
+
+This is Lena. She is seven. Her little brother Sami is four. Lena has a mother and a father. Her mother has a mother too, and so has her father. Here they all are. This time the youngest stand at the bottom.
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\small,
+  pics/person/.style args={#1}{code={\fill[#1] (0,0.42) circle[radius=0.21]; \fill[#1] (-0.33,-0.38) -- (-0.33,-0.1) arc[start angle=180, end angle=0, radius=0.33] -- (0.33,-0.38) -- cycle;}}]
+  % links
+  \draw[black!55, thick] (6.05,0.85) -- (6.05,1.25) (7.95,0.85) -- (7.95,1.25) (6.05,1.25) -- (7.95,1.25) (7,1.25) -- (7,2.05) (3.6,2.05) -- (10.4,2.05);
+  \draw[black!55, thick] (3.6,3.25) -- (3.6,4.05) (1.9,4.05) -- (5.3,4.05) (10.4,3.25) -- (10.4,4.05) (8.7,4.05) -- (12.1,4.05);
+  \draw[black!55, thick] (1.9,5.25) -- (1.9,6.05) (0.8,6.05) -- (3,6.05);
+  \draw[black!30, thick, dotted] (5.3,5.25) -- (5.3,6) (8.7,5.25) -- (8.7,6) (12.1,5.25) -- (12.1,6);
+  % people
+  \pic at (6.05,0.2) {person=ocRed}; \node[below] at (6.05,-0.2) {\textbf{Lena}, 7};
+  \pic at (7.95,0.2) {person=ocRed!60}; \node[below] at (7.95,-0.2) {Sami, 4};
+  \pic at (3.6,2.55) {person=omMeth}; \node[left, align=right] at (3.2,2.5) {mother\\Eva, 35};
+  \pic at (10.4,2.55) {person=omMeth}; \node[right, align=left] at (10.8,2.5) {father\\Omar, 37};
+  \pic at (1.9,4.55) {person=omDef}; \node[left, align=right] at (1.5,4.5) {Ana,\\62};
+  \pic at (5.3,4.55) {person=omDef}; \node[right, align=left] at (5.7,4.5) {Peter,\\64};
+  \pic at (8.7,4.55) {person=omDef}; \node[left, align=right] at (8.3,4.5) {Fatima,\\60};
+  \pic at (12.1,4.55) {person=omDef}; \node[right, align=left] at (12.5,4.5) {Yusuf,\\66};
+  \pic at (0.8,6.55) {person=omProp}; \node[above] at (0.8,7.2) {Rosa, 88};
+  \pic at (3,6.55) {person=omProp!45}; \node[above] at (3,7.2) {Jan (dead)};
+  \foreach \x in {5.3,8.7,12.1} \node[black!60] at (\x,6.35) {two more};
+  % rows
+  \node[left, align=right, font=\footnotesize\itshape, black!70] at (15.6,0.2) {children};
+  \node[left, align=right, font=\footnotesize\itshape, black!70] at (15.6,2.5) {parents};
+  \node[left, align=right, font=\footnotesize\itshape, black!70] at (15.6,5.4) {grandparents};
+  \node[left, align=right, font=\footnotesize\itshape, black!70] at (15.6,6.9) {great-\\grandparents};
+\end{tikzpicture}
+\par\smallskip{\small Lena's family tree. This family is invented. The number after each name is the person's age. Jan died before Lena was born.}
+\end{omfigure}
+
+Look at the rows. Lena has two parents. She has four grandparents. She has eight great-grandparents, but the picture has room for only two names. Two, four, eight: every time it is
+twice as many.
+
+\begin{definition}[Generation]\label{def:g1:yesterday-last-year-long:generation}
+One row of a family tree is a \emph{generation}\index{generation}. You and your brothers, sisters and cousins are one generation. Your parents, aunts and uncles are the one before.
+\end{definition}
+
+Great-grandmother Rosa is 88. She was once seven, like Lena. That was 81~years ago. When Rosa tells Lena what she ate for breakfast as a little girl, she is speaking about a morning that nobody else in
+the room has seen.
+
+What does Rosa remember? A stove that burned wood. A big box with a voice in it, which was the radio. A long walk to school with a slice of bread in her pocket. And she remembers her own great-grandmother, who was very old then, and
+who told Rosa stories about \emph{her} childhood.
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\small, >=Stealth,
+  pics/person/.style args={#1}{code={\fill[#1] (0,0.42) circle[radius=0.21]; \fill[#1] (-0.33,-0.38) -- (-0.33,-0.1) arc[start angle=180, end angle=0, radius=0.33] -- (0.33,-0.38) -- cycle;}}]
+  \pic at (0,0) {person=black!55}; \pic at (6.6,0) {person=omProp}; \pic at (12.8,0) {person=ocRed};
+  \draw[<->, thick, omDef] (0.7,0) -- (5.9,0) node[midway, above] {held hands 81 years ago}; \draw[<->, thick, omDef] (7.3,0) -- (12.1,0) node[midway, above] {hold hands today};
+  \node[below, align=center] at (0,-0.45) {Rosa's great-\\grandmother, born\\169 years ago};
+  \node[below, align=center] at (6.6,-0.45) {Rosa,\\born 88 years ago};
+  \node[below, align=center] at (12.8,-0.45) {Lena,\\born 7 years ago};
+\end{tikzpicture}
+\par\smallskip{\small Three people, hand to hand. Rosa was seven when she held the hand of a woman of 88. Today she is 88 herself, and holds the hand of a girl of seven.}
+\end{omfigure}
+
+So Lena is only two hands away from a time before cars. % ledger: nin:engines
+A story can travel like that, from mouth to ear. But a story changes a little each time somebody tells it. What is written down does not change.
+
+\section{A line for your life}
+
+Lena's mother takes a long strip of paper. At one end she writes ``born''. At the other end she writes ``today''. Then they put Lena's life on it, in order.
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\small, >=Stealth]
+  \draw[very thick, omDef, ->] (0,0) -- (14.6,0);
+  \foreach \i in {0,...,7} {\draw[omDef, thick] (\i*1.95,-0.12) -- (\i*1.95,0.12); \node[below, omDef] at (\i*1.95,-0.15) {\i};}
+  \foreach \x/\t/\h in {0/{Lena\\is born}/0.75, 1.95/{first\\steps}/0.75, 5.85/{Sami\\is born}/0.75, 11.7/{first day\\at school}/0.75, 13.65/{\textbf{today}}/0.75} {
+    \draw[black!50] (\x,0.12) -- (\x,\h); \node[above, align=center] at (\x,\h) {\t}; \fill[omThm] (\x,0) circle[radius=2.8pt];}
+  \node[below] at (7.3,-0.7) {Lena's age in years};
+\end{tikzpicture}
+\par\smallskip{\small Lena's life on a line. The spaces are all the same, because every year is as long as the next.}
+\end{omfigure}
+
+\begin{definition}[Timeline]\label{def:g1:yesterday-last-year-long:timeline}
+A \emph{timeline}\index{timeline} is a line on which things stand in the order in which they happened. What happened first stands at the start.
+\end{definition}
+
+Lena does not remember her first steps. How does she know about them? Her mother told her, and there is a photograph. Most of what people know about the past comes to them in this way. Somebody saw it, and
+left something behind.
+
+\omrecon{images/book1/ai/g1-yesterday-last-year-long-doorpost.jpg}{0.7\linewidth}{a grandfather marks on a door post how tall the children are, about a hundred years ago. The oldest mark is at the bottom.}
+
+\begin{method}[Make a timeline]\label{met:g1:yesterday-last-year-long:timeline}
+\begin{enumerate}[nosep]
+  \item Take a strip of paper. Write ``born'' at the left end and ``today'' at the right end.
+  \item Make one mark for each year. Keep the spaces the same.
+  \item Ask at home what happened, and how old you were.
+  \item Put each thing at its mark. Is the order right? Ask again if you are not sure.
+\end{enumerate}
+\end{method}
+
+\section{The walk into the past}
+
+Rosa's whole life is 88~years. That is nearly a hundred. A hundred years is about as long as a very long life.
+
+Now go into a big yard or a field. Stand still. Where you stand is today. Take one big step back. That step is a hundred years. You are now in the time when Rosa's own mother was young. Every
+step takes you another hundred years back.
+
+\begin{chronology}{The walk into the past. One big step is a hundred years. The numbers are round.}
+  \event{half a step}{Two men walk on the Moon.}
+  \event{2 steps}{A new railway joins two towns in England, and people ride behind a steam engine.}
+  \event{5 steps}{Columbus sails from Spain and lands on islands that Europe did not know.}
+  \event{19 steps}{Romans build the Pantheon. It still stands in Rome. Claudia writes about her birthday.}
+  \event{46 steps}{Workers in Egypt build the Great Pyramid.}
+  \event{113 steps}{People near the Dead Sea fill a store with wild barley. Farmers come soon after.}
+  \event{370 steps}{Somebody draws lions and horses on the wall of a dark cave in France.}
+\end{chronology}
+% ledger: cwd:rk-a11, nin:kemble, emo:daily-runs, anc:pantheon, anc:vindolanda-291, anc:khufu, anc:dhra, anc:chauvet, g1:walk
+
+The first steps are full of things. Then come long walks with little to see. That is not because nothing happened. People lived all that time. They got up, they cooked, they sang to their children. But they left
+fewer things behind, and nobody could write yet.
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\small, >=Stealth]
+  % 370 steps = 14.8 cm ; 1 step = 0.04 cm; today at the right
+  \fill[omDef!15] (0,0) rectangle (14.8,0.7);
+  \draw[omDef, thick] (0,0) rectangle (14.8,0.7);
+  \foreach \s in {100,200,300} \draw[omDef!60, thin] (14.8-\s*0.04,0) -- (14.8-\s*0.04,0.7);
+  \foreach \s in {100,200,300} \node[below, omDef!80!black, font=\footnotesize] at (14.8-\s*0.04,0) {\s\ steps};
+  \draw[omThm, very thick] (0,0) -- (0,1.0) node[above right, align=left, inner sep=1pt, black] {cave drawings,\\370 steps};
+  \draw[omThm, very thick] (14.8-113*0.04,0) -- (14.8-113*0.04,1.0) node[above, align=center, black] {stores of barley,\\113 steps};
+  \draw[omThm, very thick] (14.8-46*0.04,0) -- (14.8-46*0.04,1.0) node[above, align=center, black] {pyramid,\\46 steps};
+  \draw[omThm, very thick] (14.8,0) -- (14.8,1.0) node[above, align=center, black] {\textbf{today}};
+  \draw[ocRed, line width=1.6pt] (14.8-0.035,0) -- (14.8-0.035,0.7);
+  \draw[->, ocRed!80!black] (13.4,-0.95) -- (14.7,-0.08); \node[left, ocRed!80!black] at (13.4,-0.95) {Rosa's whole life is this thin line};
+\end{tikzpicture}
+\par\smallskip{\small The same walk, drawn in one piece. Each part is as long as it should be.}
+\end{omfigure}
+
+``Long ago'' is a big word, then. The steam engine is long ago. The pyramid is long ago too. But from the steam engine to the pyramid it is much farther than from you to the steam engine. That is why this book often asks:
+\emph{how} long ago? And what came first?
+
+And the dinosaurs? They are not on this walk. The last big dinosaurs died 66~million years ago. To reach them you would have to take \num{660000}~steps. You would walk for many days, over hills and
+through towns. No person ever saw a living one. The first people like you and me lived about \num{300000} years ago, and that is \num{3000}~steps back. % ledger: g1:dinosaurs, anc:irhoud
+
+\section{How do we know?}
+
+Marjory Fleming lived in Scotland. Her cousin Isabella gave her lessons. One of them was to write a little every day in a notebook. Here are some lines from it. Marjory did not spell every
+word as people spell it today, and nobody has corrected her here. % ledger: g1:marjory-life, g1:marjory-diary
+
+\begin{source}{A girl writes about yesterday}{Marjory Fleming, diary, about 1810, when she was six or seven; printed in L.~MacBean (ed.), \work{Marjorie Fleming} (New York, 1904)}
+% rights: public domain (author died 1811, printed 1904)
+``Yesterday the thunder bolts roled Mightily oer the hils it was very majestick but to Day there has been no thunder'' \dots{} ``a young Cocker came to our house to stay, it is very beautiful and it is named Crakey'' \dots{} ``This is
+Saturday, \& I am very glad of it because I have play half of the day''.
+\end{source}
+% ledger: g1:marjory-diary
+
+Listen to it again. ``Bolts'' are flashes of lightning, but thunder is the noise, so Marjory mixed the two. ``Majestick'' means grand, like a king. A cocker is a small dog with long ears.
+
+What do these lines tell? In Marjory's days a child in Scotland had half of Saturday free, at least in this house. She had a dog to play with. She was taught to read and write. She did not like sums. Eight times eight and seven times seven, she wrote on another
+day, are ``what nature itselfe cant endure''. % ledger: g1:marjory-diary
+
+What do they not tell? They do not say what the servants thought, or what children did who had no cousin and no notebook. One diary is one window. To see the whole house you
+must look through many.
+
+Marjory fell ill and died before she was nine. Her family kept her notebooks. In 1858 some of her lines were printed for the first time. Later the whole diary was printed. So she can still tell about her yesterday. % ledger: g1:marjory-life, g1:marjory-books
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:g1:yesterday-last-year-long:words}
+Today is Tuesday. Which day was yesterday? Which day will be tomorrow? Which day was it seven days ago?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g1:yesterday-last-year-long:order}
+Put these in the right order, the first thing first: Lena goes to school for the first time. Lena is born. Sami is born. Lena takes her first steps.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g1:yesterday-last-year-long:ring}
+Look at the ring of the year. Which month comes after April? Which month comes before January? Lena's birthday is in July. How many months does she wait from the start of January to the start of July?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g1:yesterday-last-year-long:tree}
+Look at Lena's family tree. Who is the oldest living person on it? Who is Ana's mother? Who are Sami's grandparents? There are four of them.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g1:yesterday-last-year-long:clock}
+The clock of Salisbury has no face. How did people in the town know what time it was? Name one other thing they could look at.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g1:yesterday-last-year-long:walk}
+On the walk into the past, what do you pass first: the pyramid, the stores of barley, or the steam engine? What do you pass last?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g1:yesterday-last-year-long:ages}
+Ana is 62. Her daughter Eva is 35. Who is older? Count on from 35 to 62, together with a grown-up. How many years is that?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g1:yesterday-last-year-long:marjory}
+Read Marjory's lines once more. Find one thing in them that children still have today. Then find the words that show which day she was writing on.
+\end{exercise}

@@ -1,0 +1,388 @@
+% Book 9C, chapter 21. Ledger: sources/ledger/book9C.md; readings: sources/readings/slave-trade-databases.md
+\chapter{The slave-trade databases}\label{ch:crf:slave-trade-databases}
+
+On 9~January 1804 the ship \emph{Enterprize} of Liverpool reached Havana. Her captain, Caesar Lawson, handed 412~people over to a merchant house: 194 men, 32 ``men-boys'', 66 boys, 42 women, 36 ``women-girls'' and 42 girls. Nineteen of them died before they were sold. One girl had fits, and nobody bought her. The ship's memorandum says that Lawson ``sold there 392 Negroes''. His orders mention a third number: by law he was allowed to carry 400. How many he had taken on board at Bonny in the Niger delta, the printed papers do not say. % ledger: crf:sl-enter
+
+One voyage, three numbers, and the one a historian would like best is missing. The statement that about 12.5~million Africans were embarked for the Americas is put together from some \num{35000} voyages like this one. This chapter shows how. It then asks the same questions of the slave trades that had no ships, no insurers and no customs books: who caught people, who sold, carried and bought them, what was written down, and how a number is made of it. % ledger: emo:ast-total, emo:ast-method
+
+\begin{recall}
+Books~4 to~6 tell the story of these trades. Here we look at their numbers. From \cref{ch:crf:counting-populations} we need \omterm{def:crf:counting-populations:capture}{capture and recapture} and the \omterm{def:crf:counting-populations:balance}{balancing equation}, from \cref{ch:crf:estimating-deaths} the \omterm{def:crf:estimating-deaths:sensitivity}{sensitivity test}, from \cref{ch:crf:machines-instruments-laboratory-notebooks} \omterm{def:crf:machines-instruments-laboratory-notebooks:survival}{survival bias}.
+\end{recall} % no-ledger: recall
+
+\section{A voyage as a row}\label{sec:crf:slave-trade-databases:row}
+
+A database is a table. Each voyage is a row; each question put to it is a column: ship, flag, year, place of purchase, people taken on board, people \omterm{def:crf:slave-trade-databases:embarked}{landed}. Here are nine voyages from Book~5 and from papers printed in the eighteenth and nineteenth centuries.
+
+\begin{center}\small
+\begin{tabular}{@{}llrrl@{}}
+\toprule
+Ship & Year & \omterm{def:crf:slave-trade-databases:embarked}{Embarked} & \omterm{def:crf:slave-trade-databases:embarked}{Landed} & What the paper says\\
+\midrule
+Portuguese ship, from São Tomé & 1525 & 300 & 213 & \\
+\emph{Hannibal}, London & 1694 & 700 & 372 & captain's journal\\
+\emph{Zong}, Liverpool & 1781 & 440 & 208 & 132 thrown or driven overboard\\
+\emph{Bloom}, Liverpool & 1784 & --- & --- & 307 sold\\
+Falconbridge's ship, Bonny & 1780s & 380 & 275 & 380 less 105 dead\\
+\emph{Mampookata} & 1787--88 & 195 & 192 & log-book; 188 sold\\
+\emph{Enterprize}, Liverpool & 1804 & --- & 412 & 392 sold\\
+\emph{Fortune}, Liverpool & 1805 & --- & --- & 343 sold\\
+\emph{Louisa}, Liverpool & --- & --- & --- & 326 sold\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: emo:ast-firstvoyage, crf:sl-hannibal, emo:ast-falc-deaths, emo:ast-zong, crf:sl-mampookata, crf:sl-others, crf:sl-enter
+
+\begin{definition}[Embarked and landed]\label{def:crf:slave-trade-databases:embarked}
+\emph{Embarked}\index{embarked (slave trade)} are the captives put on board in Africa; \emph{landed}\index{landed (slave trade)} are those who left the ship alive in the Americas. The difference is made up of deaths on the crossing, and of a few people taken off on the way.
+\end{definition}
+
+The definition looks simple. In the papers it is not. Merchants cared for what was sold, so accounts often give the sales and nothing else. The \emph{Enterprize} \omterm{def:crf:slave-trade-databases:embarked}{landed} 412 and sold 392. A clerk who copies the second number into the column ``\omterm{def:crf:slave-trade-databases:embarked}{landed}'' makes the voyage look deadlier than it was, and the port healthier. Whoever fills a table has to note, cell by cell, what kind of number it is. % ledger: crf:sl-enter
+
+Read the \emph{Zong} in the same way. She left the African islands with 440 slaves, and 380 were alive on 29~November: 60 had died. Then 132 were thrown into the sea or jumped, and 208 were \omterm{def:crf:slave-trade-databases:embarked}{landed}. So 40 more died in the last weeks. In all 100 people died besides the 132 of whom every book speaks. The row ``440 embarked, 208 \omterm{def:crf:slave-trade-databases:embarked}{landed}'' contains both groups and shows neither. % ledger: emo:ast-zong, crf:sl-calc-voy
+
+\section{From known voyages to all voyages}\label{sec:crf:slave-trade-databases:all}
+
+\subsection{Holes in a row}
+
+\begin{definition}[Imputation]\label{def:crf:slave-trade-databases:imputation}
+\emph{Imputation}\index{imputation} fills an empty cell of a table with a value worked out from other cells: from similar cases, or from another number of the same case.
+\end{definition}
+
+\begin{example}[How many had the \emph{Enterprize} embarked?]\label{ex:crf:slave-trade-databases:enterprize}
+We know that 412 were \omterm{def:crf:slave-trade-databases:embarked}{landed}. If a share $q$ of those on board died, the number embarked was $412/(1-q)$. Which $q$?
+
+\emph{From the five complete rows above.} Together they have 2015 embarked and 1260 \omterm{def:crf:slave-trade-databases:embarked}{landed}: 755 lost, or 37~per cent. This gives 659.
+
+\emph{From the average of thousands of voyages}, 12 to 13~per cent. This gives 471.
+
+\emph{From a healthy voyage}, 5~per cent: 434. % ledger: crf:sl-calc-voy, emo:ast-voyage
+
+The first rule is a bad one. Why do we know the \emph{Zong}, the \emph{Hannibal} and Falconbridge's ship? Because so many died on them. A lawsuit, a journal and a pamphlet came out of it. Quiet voyages, like that of the \emph{Mampookata} with three deaths in six weeks, left a log-book in a private house. It is \omterm{def:crf:machines-instruments-laboratory-notebooks:survival}{survival bias} once more: famous rows must not teach us how to fill the others. % ledger: crf:sl-mampookata, emo:ast-zong-court, emo:ast-falc-deaths
+
+The second rule is a fair guess for a large group and may be far off for one ship. By law the \emph{Enterprize} might carry 400. She \omterm{def:crf:slave-trade-databases:embarked}{landed} more than that already. Did Lawson break the law by twelve people, or by seventy? The average cannot tell. % ledger: crf:sl-enter
+\end{example}
+
+In the Atlantic database the number embarked is recorded for about one voyage in four, and the number \omterm{def:crf:slave-trade-databases:embarked}{landed} for about half. All other cells are filled by \omterm{def:crf:slave-trade-databases:imputation}{imputation}, from ships of the same size, route and time. For a single voyage such a value is a guess. Over thousands the guesses that are too high and those that are too low largely cancel, provided that ships with papers and ships without were alike. % ledger: emo:ast-missing, crf:sl-method
+
+\subsection{Missing rows}
+
+A voyage may have left no paper at all. How can one count what is not there? By a second, independent list. David Eltis and Paul Lachance, who made the estimates, used the principle of \omterm{def:crf:counting-populations:capture}{capture and recapture}. French captains wrote down the slave ships that they met at sea. They did so by chance, not in order to help historians, and 95 in 100 of these ships were in the database already. Sailors and widows in Bristol sent petitions for relief that name 46 slave ships; 45 were known. % ledger: crf:sl-method
+
+\begin{definition}[Coverage]\label{def:crf:slave-trade-databases:coverage}
+The \emph{coverage}\index{coverage (of a database)} of a list is the share of all cases, known and unknown, that stand in it. A total is then estimated as the number listed divided by the coverage.
+\end{definition}
+
+For the British flag the database holds \num{3101000} people embarked, and the \omterm{def:crf:slave-trade-databases:coverage}{coverage} is put at 95.1~per cent: $\num{3101000}/0.951$ makes about 3.26~million. The step adds \num{158000} people, and it is small because the \omterm{def:crf:archives-libraries:archive}{archives} are good. % ledger: crf:sl-cov-gb
+
+\begin{omchart}{How much of each estimate rests on named voyages? People embarked on voyages in the database, for every 100 people in the estimate, by flag.}{D.~Eltis and P.~Lachance, 2010}
+\begin{tikzpicture}
+\begin{axis}[omrecord, xbar, bar width=9pt, xmin=0, xmax=108, ymin=0.4, ymax=6.6, width=0.74\linewidth, height=0.36\linewidth, xlabel={per 100 people embarked}, ymajorgrids=false, ytick={1,2,3,4,5,6}, yticklabels={Spanish, United States, Danish and Baltic, French, British, Dutch}, y tick label style={font=\footnotesize}, nodes near coords, every node near coord/.append style={font=\scriptsize, /pgf/number format/.cd, fixed, precision=1}]
+\addplot[fill=omThm!50, draw=omThm!80!black] table[x=share, y=row] {figdata/craft/21-slave-trade-databases/out/coverage.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: crf:sl-cov-gb, crf:sl-cov-fr, crf:sl-cov-nl, crf:sl-cov-dk, crf:sl-cov-us, crf:sl-cov-es
+
+These averages hide the weak places. For Spanish ships between 1501 and 1641 the database has 2176 people. The estimate is \num{239744}. Here the voyages are less than 1~per cent of the number, and nearly all of it is built from other papers: the crown sold licences to import slaves, a historian worked out \num{335641} arrivals from them, and the authors divided by 0.70, on the assumption that three in ten died at sea. Half of the result was then given to Spanish ships. For Rio de Janeiro before 1710 not even licences are left. Arrivals are set at 70~per cent of those of Bahia, according to what was thought of the size of the two sugar industries. The authors say so openly. Another step shares out the arrivals at Rio among the coasts of Africa: for one small coast, four years stand for eighty-three. It ``may seem audacious'', they write, and they add that the better data after 1793 also show a small share. This step does not change the total. % ledger: crf:sl-cov-es1500, crf:sl-brazil-gaps
+
+So one printed total, 12.5~million, joins cells of very different quality: counted, imputed from sister ships, blown up by a \omterm{def:crf:slave-trade-databases:coverage}{coverage}, and derived from sugar. Its last digits mean nothing. Is its size right? Patrick Manning and Yu Liu filled the same holes by another rule and found 11~per cent more for 1650--1870. When new \omterm{def:crf:archives-libraries:archive}{archives} turned up, the change was moderate: for London between 1700 and 1750 the authors had expected to be missing 10~per cent, and the new papers added 13.7. A total that moves by a tenth when its method is changed is a good one by the standards of this book. % ledger: emo:ast-manning, crf:sl-method, emo:ast-total
+
+\section{What the sum leaves out}\label{sec:crf:slave-trade-databases:out}
+
+``12.5~million embarked'' is no count of all the people whom the trade took from their homes. It begins on the ship's ladder. Nobody counted those who were killed when a village was raided, who died on the way to the coast or in the sheds on the beach, or whom a captain refused. At Bonny 15 of the people whom Falconbridge's captain had bought died before the ship left; they are in no column of our table. Nor does it hold the people who were enslaved and kept in Africa. And it ends on the quay: in Jamaica, wrote the planter Edward Long, most deaths of slaves fell among those just \omterm{def:crf:slave-trade-databases:embarked}{landed}. % ledger: emo:ast-falc-deaths, emo:ast-falc-canoes, emo:pla-long
+
+Then there is the difference between a trade and an institution.
+
+\begin{definition}[Stock and flow]\label{def:crf:slave-trade-databases:stock}
+A \emph{stock}\index{stock and flow} is a number at one moment, such as the slaves in a country on a given day. A \emph{flow}\index{flow} is a number over a period, such as the people sold in a year. The two are linked: the stock grows by captures, purchases and births, and shrinks by deaths, flight, manumission and ransom.
+\end{definition}
+
+Around 1900 between a quarter and a half of the perhaps ten million people of the Sokoto Caliphate in West Africa were slaves: 2.5 to 5~million. This is a \omterm{def:crf:slave-trade-databases:stock}{stock}. The 1.2~million people taken across the Sahara in the whole nineteenth century are a \omterm{def:crf:slave-trade-databases:stock}{flow}. To write that one is ``more'' than the other is to compare a lake with a river. Slaves who were captured in the caliphate's own wars, or born there, stand in no column of any trade. % ledger: nin:shares-1900, nin:sahara-estimates, crf:sl-calc-stock, nin:slave-prices-africa
+
+For slavery inside Africa, Asia and the Americas \omterm{def:crf:slave-trade-databases:stock}{stocks} are often all we have. They too were counted by very different people.
+
+\begin{center}\small
+\begin{tabular}{@{}llrl@{}}
+\toprule
+Place & Date & Slaves per 100 & What kind of number\\
+\midrule
+Four villages in Korea & between 695 and 815 & 5 & a register: 25 of 462 people\\
+Korea & 15th--17th century & about 33 & historians' estimate, in dispute\\
+Muscovy & to about 1700 & about 10 & estimate (Hellie)\\
+Pacific Northwest, villages & 1830s--1850s & 20 to 40 & visitors' reports\\
+Province of Kano, West Africa & 1851 & at least 50 & one traveller (Barth)\\
+Roman Italy & about 1~BC & --- & up to 1.5 million (Scheidel)\\
+United States & 1860 & 13 & a census (3.95 million)\\
+Cuba & early 1860s & 27 & a census\\
+Brazil & 1872 & 15 & a census\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: med:silla-register-total, med:silla-register-date, emo:cmp-nobi-share, emo:cmp-russlaves, med:na-slaves, nin:kano-share, anc:scheidel-italy, nin:us-slaves-series, crf:sl-calc-us, nin:cuba-share, nin:brazil-1872
+
+Only the United States, Cuba and Brazil had bought these people, or their forebears, across the ocean. In Korea and in Muscovy most were born or sold among their own countrymen; on the Pacific coast of North America raiding parties went up to 1000~km. A list of trades alone would leave these places blank. % ledger: emo:cmp-nobi, emo:cmp-russlaves, med:na-slaves
+
+\omphoto{images/book5/emo-slave-systems-compared-contract.jpg}{0.45\linewidth}{A sale that stands in no table of any trade. By this paper of 1822 a poor man in Korea sold himself and his wife for 25~\emph{nyang}. The outline of a hand serves as signature. There was no raid, no caravan and no ship, and only the sheet of paper shows that it happened.}{Jocelyndurrey, Wikimedia Commons, CC BY-SA 4.0} % ledger: emo:cmp-contract
+
+\section{Trades without ships' papers}\label{sec:crf:slave-trade-databases:without}
+
+\subsection{From coins, from caravans}
+
+Slavs were carried to Baghdad and to Córdoba in the ninth and tenth centuries. Their neighbours and one another had captured them; Rus, Jewish and Muslim merchants bought and moved them. No list survives. What survives is part of the price: at least \num{400000} silver dirhams found in the soil of Scandinavia and eastern Europe. Marek Jankowiak concludes that thousands of people a year were sold. Look at the chain: from coins found to coins brought, from coins to goods, from goods to people. Each step needs a share that nobody knows, and the author stops at a word, ``thousands''. That is a result too. % ledger: med:st-dirhams, med:st-prague, med:st-caravan, med:st-lewis-supply
+
+For the Sahara there are travellers. Ibn Battuta left Takedda in 1353 with a caravan in which some six hundred slave girls walked. Consuls and merchants of later centuries noted what they saw or were told: 400 to \num{4000} people in a caravan of Tripoli in 1697, 2000 or more a year at Tripoli in the 1750s. To get a total one has to say how many such caravans there were, on how many roads, in how many years. % ledger: med:st-battuta-road, emo:mus-petis, emo:mus-tripoli
+
+\begin{omchart}{Slaves taken north across the Sahara, in thousands a year, by three authors. Each mark stands in the middle of its period.}{R.~Mauny, 1971, and R.~Austen, 1979, in S.~Prange, 2005; P.~Lovejoy, 2012, in tables of Boston University}
+\begin{tikzpicture}
+\begin{axis}[omrecord, xmin=1400, xmax=1890, ymin=0, ymax=24, width=0.86\linewidth, height=0.36\linewidth, ylabel={thousands a year}, xtick={1450,1550,1650,1750,1840}, xticklabels={1400--1500, 1500--1600, 1600--1700, 1700--1800, 1800--1880}, xticklabel style={font=\scriptsize}, legend style={at={(0.03,0.72)}, anchor=north west, font=\footnotesize, draw=none, fill=white}, legend cell align=left]
+\addplot[omThm, line width=1.1pt, mark=triangle*, mark size=2.2pt] table[x=year, y=mauny] {figdata/craft/21-slave-trade-databases/out/sahara.csv};
+\addplot[omProp, line width=1.1pt, mark=*, mark size=1.8pt] table[x=year, y=austen] {figdata/craft/21-slave-trade-databases/out/sahara.csv};
+\addplot[omDef, line width=1.1pt, dashed, mark=square*, mark size=1.5pt, mark options={solid}] table[x=year, y=lovejoy] {figdata/craft/21-slave-trade-databases/out/sahara.csv};
+\legend{Mauny, Austen, Lovejoy}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: crf:sl-sah-1400, crf:sl-sah-1500, crf:sl-sah-1600, crf:sl-sah-1700, crf:sl-sah-1800
+
+The shape of a curve betrays how it was made. Mauny's is flat: two million in every century, for five hundred years. Nothing in trade is so constant. It is one judgement, written down five times. For the fifteenth and sixteenth centuries Austen and Lovejoy agree to the first decimal, and after 1600 Lovejoy's 7.0 looks like Austen's 7.1 rounded. That looks like strong support, but two men who guess separately do not hit the same decimals. Such an agreement points to one estimate used twice, and then it counts once. % ledger: crf:sl-prange, crf:sl-sah-1400, crf:sl-sah-1500
+
+A test of size helps. With caravans like Ibn Battuta's, Lovejoy's 4300 a year in the fifteenth century would mean seven caravans a year for the whole desert, Mauny's \num{20000} would mean 33. Either is possible, given the number of roads. The evidence does not decide between them, and an honest page prints both with their names. % ledger: crf:sl-calc-sah, crf:sl-600
+
+\subsection{From chronicles: how to fill a gap}
+
+From the Crimea Tatar horsemen raided Poland-Lithuania and Russia, and sold their captives at Caffa, mostly to Ottoman merchants. In 2026 Volha Charnysh and Ranjit Lall listed 2511 raids between 1453 and 1774. For 44 in 100 a source gives the number of captives: 3.64~million together, some 3290 a raid. What to do with the 1406 raids for which no number is known? % ledger: emo:mus-blacksea, emo:mus-raids, crf:sl-calc-bs
+
+\begin{center}\small
+\begin{tabular}{@{}p{0.6\linewidth}r@{}}
+\toprule
+Rule for the raids without a number & Total, million\\
+\midrule
+Count them as nothing & 3.64\\
+Estimate each from its place, year and the size of the party & 5.23 (4.41 to 6.27)\\
+Give each the average of the known raids & 8.3\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: crf:sl-bs-src, crf:sl-bs-pred, crf:sl-bs-mean
+
+The same evidence yields a number and more than twice that number. If the chroniclers did not exaggerate, the first rule is too low. The third is probably too high, because a chronicler takes the trouble to give a figure when the loss was great. The second gives an unknown raid 1130 captives on average, about a third of a known one. It is the best reasoned, and it stands or falls with the same condition; the authors looked for signs of exaggeration and found none. % ledger: crf:sl-calc-bs, emo:mus-blacksea
+
+\subsection{From stocks: the rate of replacement}
+
+For the corsair cities of North Africa we have what visitors wrote: so many Christian slaves in Algiers, so many in Tunis. These are \omterm{def:crf:slave-trade-databases:stock}{stocks}. Robert Davis turned them into a \omterm{def:crf:slave-trade-databases:stock}{flow}. ``It is not the best way to make population estimates'', he said, ``but it is the only way with the limited records available.'' % ledger: emo:mus-davis, crf:sl-davis-way
+
+\begin{definition}[Replacement rate]\label{def:crf:slave-trade-databases:replacement}
+The \emph{replacement rate}\index{replacement rate} is the share of a group that has to be brought in anew each year to keep its number constant. \omterm{def:crf:slave-trade-databases:stock}{Stock} times rate gives the \omterm{def:crf:slave-trade-databases:stock}{flow}.
+\end{definition}
+
+Davis took a quarter: each year one slave in four died, fled, was ransomed or became a Muslim. For the century from 1580 to 1680 he reached 8500 new captives a year. So he reckoned with a \omterm{def:crf:slave-trade-databases:stock}{stock} of about \num{34000}. Over the hundred years the result is \num{850000}. % ledger: emo:mus-davis, crf:sl-calc-stock
+
+Run a \omterm{def:crf:estimating-deaths:sensitivity}{sensitivity test}. The \omterm{def:crf:slave-trade-databases:stock}{stock} may be too large. The friar Pierre Dan put it at about \num{36000} for the whole coast in the 1630s. He took it from people on the spot, and he was collecting money for ransoms. The rate may be too large as well. Other slave societies had low rates. On the Banda Islands in the East Indies the Dutch brought in 200 a year to keep 4000, or 5~per cent. In Jamaica planters spoke of four new slaves a year for every hundred. In Barbary the rate had to be higher, since captives left by ransom too; that is what they had been taken for. One case speaks for Davis. Moroccan corsairs took 336 English sailors between 1714 and 1719. Of these 53 died and 17 changed their faith, and in 1721 the English who were left were ransomed. After four or five years on average nobody of the group was a slave there. That is 20 to 25~per cent a year, which agrees with his quarter. Where few were ransomed the rate was lower. The low rates of Banda and Jamaica also set births against deaths. With a tenth in place of a quarter the century gives \num{340000}, with 30 in 100 about a million. % ledger: emo:mus-dan, emo:cse-slaves, emo:pla-long, emo:mus-morocco, crf:sl-calc-stock, crf:sl-calc-morocco
+
+Two uncertain numbers multiplied together make a very uncertain one. Michel Fontenay raised the same doubts for the other shore. The corsairs of Malta took Muslims, and France bought or seized \num{10000} to \num{12000} of them for its galleys in less than half a century. Salvatore Bono puts all slaves of the Mediterranean lands between 1450 and 1850, Christians, Muslims and Africans on both shores, at 4.5 to 9~million. The top is twice the bottom. % ledger: emo:mus-critics, emo:mus-bono, emo:mus-malta, emo:mus-france
+
+\begin{debate}[One captive, one slave?]
+\emph{They belong in one sum.} Robert Davis counts everybody who was carried off to Barbary, whatever became of him. In his view the captives' lives were as hard as those of slaves in America. On this reading a man taken on the beach and sold was a slave from that day, and a ransom paid years later ended his slavery; it does not show that there had been none. % ledger: emo:mus-davis
+
+\emph{They do not.} Michel Fontenay separates the captive, whom the owner keeps in order to sell him back to his family, from the slave, whom he keeps for his work. In his view the two are not units of one kind and should not be added up in one total. One may add: the faster captives were ransomed, the faster they were replaced, and so a total of this kind can grow without a larger number of slaves at any time. % ledger: emo:mus-critics
+
+Fontenay asks the question of both shores of the sea. The two answers can stand side by side if a table has two columns, one for people taken and one for people held. % no-ledger: method
+\end{debate}
+
+\section{One form for all}\label{sec:crf:slave-trade-databases:form}
+
+The table puts each trade into the same form. The order is that of dates. The lines cannot be added up: they overlap, they count different things, and several have no total. % no-ledger: method
+
+Other trades have no line because we have found no total for them: people taken from India to Central Asia, the raids from Sulu, the young men bought in the Black Sea ports for the army of Cairo before 1453. % ledger: emo:mus-mughal, emo:mus-sulu, med:st-caffa-trade
+
+In every line there is a seller. Nearly everywhere the people of one coast or steppe captured strangers and sold them to merchants from elsewhere. And the best known trade is the one whose carriers insured their ships, paid customs and went to law. A large number may stand for a large trade, for many papers, or for both. % ledger: emo:ast-eligible, emo:ast-method
+
+\begin{center}\footnotesize
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.165\linewidth}>{\raggedright\arraybackslash}p{0.285\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}@{}}
+\toprule
+Trade & Who caught and sold; who carried and bought & Number, with its author & Papers, and weakest step\\
+\midrule
+Sahara, 650--1900 & Rulers and raiders of the grassland; Arab, Berber and Saharan merchants; buyers in North Africa and Egypt & 7.4 million (Lovejoy); for 1300--1880, 5.15 (Austen) or 10.6 (Mauny) & travellers, consuls; how many caravans?\\\addlinespace
+Slavs to the caliphates, 800--1000 & Neighbours, Rus, one another; Rus, Jewish and Muslim merchants; buyers in Iraq, Central Asia, Spain & ``thousands'' a year (Jankowiak) & \omterm{def:crf:coins-seals-inscriptions:hoard}{hoards} of coins; what share was paid for people?\\\addlinespace
+Red Sea and East Africa, 800--1896 & Raiders and rulers inland; Swahili, Arab and Ethiopian merchants; buyers in Arabia, Persia, India & 2.9 to 3.6 million (Lovejoy), of them 1.5 after 1500; for 1500--1890, 2.9 (Austen) & a few customs returns after 1860; before 1500 hardly any figure\\\addlinespace
+Black Sea, 1453--1774 & Tatars of the Crimea; merchants of Caffa; Ottoman buyers & 5.2 million, 4.4 to 6.3 (Charnysh and Lall); older 1 to 2.5, without the eighteenth century & chronicles; more than half of the raids without a number\\\addlinespace
+Indian Ocean, by Europeans, 1500--1896 & Malagasy and East African rulers and dealers; Portuguese, Dutch, French ships; planters of Mauritius and Réunion & \num{309000} to \num{391000} (Allen) & companies' and ships' papers\\\addlinespace
+Atlantic, 1501--1875 & African rulers, raiders and merchants; European and American ships; planters and mine owners in the Americas & 12.5 million embarked, 10.7 \omterm{def:crf:slave-trade-databases:embarked}{landed} (Eltis and others); Manning about a tenth more & ships' papers; before 1650, licences and sugar\\\addlinespace
+Christians in Barbary, 1530--1780 & Corsairs of Algiers, Tunis, Tripoli, Salé; owners there, the rulers first & 1 to 1.25 million (Davis); Fontenay and Gheziel object to the method and give no total & visitors' counts; the yearly quarter\\\addlinespace
+Muslims in Christian lands, 1530--1798 & Corsairs of Malta and others; owners on Malta and in Italy, the galleys of Malta and France & no separate total; within Bono's 4.5 to 9 million for all & port and galley registers, scattered\\\addlinespace
+Bay of Bengal and Bali, 1600s--1700s & Raiders of Arakan and Portuguese; rulers of Bali; Dutch and Asian merchants & \num{11556} bought by the Dutch in Arakan and the Bay, 1621--1665; Bali \num{100000} to \num{150000} & company books; the share of Asian ships\\\addlinespace
+South-east of North America, about 1670--1715 & Creek and other Indian warriors, with English traders; planters of Carolina and the islands & up to \num{50000} Indians (estimates) & letters, few customs papers\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: med:st-sahara-lovejoy, crf:sl-prange, med:st-dirhams, med:st-lewis-supply, crf:sl-lovejoy-east, crf:sl-calc-east, med:st-redsea, emo:mus-austen, emo:mus-blacksea, emo:mus-raids, emo:ast-total, emo:ast-landed, emo:ast-manning, emo:ast-sellers, emo:mus-kilwa, emo:mus-mascarene, emo:mus-davis, emo:mus-critics, emo:mus-malta, emo:mus-bono, emo:mus-dutch, emo:mus-asia, emo:cna-indsl-total, emo:cna-moore, emo:cna-creek
+
+\begin{timebars}{600}{1900}{200}{The years for which each line of the table is counted. A bar shows what the author's number covers, not when the trade began or ended.}
+  \timebar{650}{1900}{Sahara (Lovejoy)}
+  \timebar[omMeth]{800}{1000}{Slavs to the caliphates (Jankowiak)}
+  \timebar[omThm]{800}{1896}{Red Sea, East Africa (Lovejoy)}
+  \timebar[omProp]{1453}{1774}{Black Sea (Charnysh, Lall)}
+  \timebar[omProp]{1530}{1780}{Barbary (Davis)}
+  \timebar[omThm]{1501}{1875}{Atlantic (Eltis and others)}
+  \timebar[omExo]{1670}{1715}{Indians of the south-east}
+\end{timebars}
+% ledger: med:st-sahara-lovejoy, med:st-dirhams, emo:mus-blacksea, emo:mus-davis, emo:ast-total, crf:sl-lovejoy-east, med:st-redsea, emo:cna-indsl-total
+
+\begin{method}[Taking a trade in human beings apart]\label{met:crf:slave-trade-databases:method}
+\begin{enumerate}[nosep]
+  \item Name the four hands: who captured, who sold, who carried, who bought.
+  \item Say what is counted: captured, embarked, \omterm{def:crf:slave-trade-databases:embarked}{landed}, sold, or present on one day.
+  \item Find the paper behind the number. Who wrote it, and what did the writer want to know?
+  \item Separate what was counted from what was filled in. Repeat the filling by another rule.
+  \item Turn the total into people a year and into ships, caravans or raids. Is that possible?
+  \item Print the range with its authors. Do not add lines, and do not put two trades side by side unless both count the same thing over the same years.
+\end{enumerate}
+\end{method}
+
+\section{How do we know?}\label{sec:crf:slave-trade-databases:know}
+
+Thomas Phillips commanded the \emph{Hannibal} for the Royal African Company of London. He bought 700 people at Whydah, 480 men and 220 women, and reached Barbados on 4~November 1694. % ledger: crf:sl-hannibal
+
+\begin{source}{A captain's balance}{Thomas Phillips, \emph{A Journal of a Voyage made in the Hannibal of London}, 1693--1694, printed in Churchill's \emph{Collection of Voyages}, vol.~VI, 3rd edition, 1744, pp.~252--253; spelling modernised}
+% rights: published in 1732 and 1744, public domain
+We spent in our passage from St.~Thomas to Barbadoes two months eleven days [\dots] in which time there happened such sickness and mortality among my poor men and negroes, that of the first we buried 14, and of the last 320, which was a great detriment to our voyage, the royal African company losing ten pounds by every slave that died, and the owners of the ship ten pounds ten shillings, being the freight agreed on to be paid them by the charter-party for every negro delivered alive ashore [\dots]; whereby the loss in all amounted to near 6560~pounds sterling. [\dots] I delivered alive at Barbadoes to the company's factors 372, which being sold, came out at about nineteen pounds per head one with another.
+\end{source} % ledger: crf:sl-hannibal, crf:sl-hannibal-quote
+
+\emph{Is the number right?} The money lets us check it. Ten pounds and ten pounds ten shillings make 20.5 for each dead slave; 320 times 20.5 is exactly 6560. So 320 is no printer's error. Now add: 320 dead and 372 delivered make 692, and he had bought 700. Eight people are missing from his balance. Did they die before the ship left São Tomé, where his sentence begins? He does not say. % ledger: crf:sl-hannibal, crf:sl-calc-voy
+
+\emph{Why did he count?} Because he was paid for each person ``delivered alive ashore''. It is why slave ships have better records of deaths than most villages of their time. The number is trustworthy \emph{because} the writer had an interest in it, and the interest was money. It could tempt him in one direction, to put the blame on the disease. He adds that he had the rooms kept ``as clean and sweet as possible''. That sentence no account can check. % ledger: crf:sl-hannibal-quote
+
+\emph{What is not there?} A name. The \num{35000} rows hold ships, captains and dates, and of the 700 on the \emph{Hannibal} not one is named by Phillips. For persons we have to go to other sources, such as Equiano's book, a court record from Istanbul, or the register of Florence. A database shows size and direction. It does not tell what happened to anybody. % ledger: emo:ast-method, emo:ast-equiano, emo:mus-suits, med:st-florence-reg
+
+\begin{evidence}[What we know, and what we do not]
+For the Atlantic the size is known to within about a tenth, and flags and coasts for most of it. For the other trades we know roads, sellers, prices and some years, and the totals may be off by a factor of two, and for the Sahara of three. For slavery inside Africa, India, South-East Asia, China or the Americas before 1492 there is no total at all. The absence of a number does not show the absence of the thing. % ledger: emo:ast-manning, crf:sl-prange, emo:mus-bono
+\end{evidence}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:crf:slave-trade-databases:log}
+The brig \emph{Mampookata} took her first slaves aboard at Ambriz on 8~September 1787. She left the coast on 21~December with 195, anchored at Barbados on 3~February 1788 with 192, and sold 188 of them on 14~February. Four stayed on board. % ledger: crf:sl-mampookata
+\begin{enumerate}[nosep]
+  \item How many days did the first captives spend on the ship before she sailed? How long was the crossing?
+  \item What share of those embarked died on it?
+  \item Fill in the row: embarked, \omterm{def:crf:slave-trade-databases:embarked}{landed}, sold. Which wrong number might a hurried clerk write under ``\omterm{def:crf:slave-trade-databases:embarked}{landed}''?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:crf:slave-trade-databases:coverage}
+\begin{enumerate}[nosep]
+  \item French ships: \num{1302000} documented, \num{1381000} estimated. Find the \omterm{def:crf:slave-trade-databases:coverage}{coverage} and the number of people added.
+  \item In the Bristol petitions 45 of 46 slave ships were known already. Which \omterm{def:crf:slave-trade-databases:coverage}{coverage} does this suggest? Why should the result be read with care, although the share is high?
+  \item Suppose that the \omterm{def:crf:slave-trade-databases:coverage}{coverage} of another list is 50~per cent, and that it could as well be 40 or 60. The list has \num{100000} people. Give the range of the total. What does this show about good and poor lists?
+\end{enumerate} % ledger: crf:sl-cov-fr, crf:sl-method
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:crf:slave-trade-databases:sort}
+\omterm{def:crf:slave-trade-databases:stock}{Stock} or \omterm{def:crf:slave-trade-databases:stock}{flow}? \omterm{def:crf:slave-trade-databases:embarked}{Embarked}, \omterm{def:crf:slave-trade-databases:embarked}{landed} or neither? (a)~Damascus: 13 estates in 100 included a slave about 1700. (b)~Caffa: 70 in 100 of those sold were shipped to Istanbul. (c)~Malta: about 1800 slaves in 1599. (d)~Bahia: a list of ships entering the port, with the number of living slaves. (e)~Cairo about 1420: some 2000 young men a year. % ledger: emo:mus-bursa, emo:mus-raids, emo:mus-malta, med:st-cairo-2000
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:slave-trade-databases:jamaica}
+Edward Long wrote in 1774 that Jamaica had \num{146000} slaves in 1761, that about 6000 a year were brought in during the next seven years, and that \num{166904} were there in 1768. % ledger: emo:pla-long
+\begin{enumerate}[nosep]
+  \item How many slaves had been lost, once births had been set against deaths?
+  \item Express it as a share of the average \omterm{def:crf:slave-trade-databases:stock}{stock} for one year.
+  \item Compare with the quarter used for Barbary. Name the ways out of slavery that existed in one place and were rare in the other.
+  \item Why would it be a mistake to conclude from the two rates alone that slaves lived longer in Jamaica?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:slave-trade-databases:austen}
+Austen's rows for the Sahara are \num{550000} (1300--1400), \num{430000}, \num{550000}, \num{710000}, \num{715000} and \num{1165000} (1800--1880). A note says: ``plus 5\% desert-edge retention and plus 20\% mortality en route''. The printed total is \num{5150000}. % ledger: crf:sl-prange
+\begin{enumerate}[nosep]
+  \item Add the rows, and find by which factor the total was made from them.
+  \item If 20 in 100 of the people who \emph{set out} died, by which number must the people who \emph{arrived} be divided? Redo the total.
+  \item Does the total then count people who arrived, or people who set out? With which column of the Atlantic table may it be compared?
+  \item In a later study Austen put the losses at 20~per cent on the roads to Libya, 10 to Algeria and 6 to Morocco. What does this do to the total?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:crf:slave-trade-databases:malta}
+Between December 1659 and March 1663, forty months, 707 slaves were \omterm{def:crf:slave-trade-databases:embarked}{landed} at Malta, most of them Turks and Moors. In the 1630s the island had 1933 slaves. % ledger: emo:mus-malta-sales, emo:mus-malta
+\begin{enumerate}[nosep]
+  \item How many were \omterm{def:crf:slave-trade-databases:embarked}{landed} a year? If the \omterm{def:crf:slave-trade-databases:stock}{stock} was still about 1900, what \omterm{def:crf:slave-trade-databases:replacement}{replacement rate} would keep it constant?
+  \item Give two reasons why this rate may be too high or too low.
+  \item With this rate, what \omterm{def:crf:slave-trade-databases:stock}{flow} would \num{34000} slaves in Barbary need? Compare with Davis.
+  \item Is it sound to carry a rate from one shore to the other? Give one argument for and one against.
+  \item Davis holds that from 1500 to 1650 more Christians were probably taken to Barbary than Africans to the Americas. The database estimates \num{945397} Africans embarked from 1501 to 1650. Davis reckons 8500 a year from 1580, and \num{475000} for all the 150 years outside 1580--1680. Compare. % ledger: crf:sl-davis-1650, emo:mus-davis
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:crf:slave-trade-databases:witness}
+A history of Liverpool of 1897 says that by ``statistics kept by several vessels'' 2053 of 7904 slaves died on the passage. The average of the voyages in the database is 12 to 13~per cent. % ledger: crf:sl-7904, emo:ast-voyage
+\begin{enumerate}[nosep]
+  \item Compute the share. How many of the 7904 would have died at one in eight?
+  \item The figures come from the years in which Parliament heard witnesses against the trade. Explain how a true figure can mislead here. What would you want to know about the ``several vessels''?
+  \item On the road from Bornu to Fezzan an English traveller camped in 1822 beside more than a hundred skeletons. Can a death rate for the desert be worked out from them? What else is needed?
+  \item The defenders of the trade also had true figures. Which voyages of our table would they have quoted?
+\end{enumerate}
+% ledger: med:st-denham
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:crf:slave-trade-databases:sentences}
+Rewrite each sentence so that it says no more than the evidence allows, and name the fault.
+\begin{enumerate}[nosep]
+  \item ``Between 1501 and 1875 exactly \num{12521337} Africans were enslaved.''
+  \item ``The Sahara trade was smaller than the Atlantic trade, 7.4~million against 12.5.''
+  \item ``Two scholars agree on 5500 slaves a year in the sixteenth century, so the figure is confirmed.''
+  \item ``There are no figures for India, so slavery cannot have been important there.''
+\end{enumerate}
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[The custom-house at Kilwa]\label{pb:crf:slave-trade-databases:kilwa}
+In 1871 a committee of the British Parliament inquired into the slave trade of East Africa. The ruler of Zanzibar taxed slaves in his ports, and Britain wanted a treaty to stop their transport by sea. One captain of the navy printed the evidence in his memoirs. % ledger: crf:sl-kilwa
+
+\textbf{Document 1. A return.} Slaves exported through the custom-house at Kilwa, the main port on the mainland. % ledger: crf:sl-kilwa
+
+\begin{center}\small
+\begin{tabular}{lrr}
+\toprule
+Year & to Zanzibar & elsewhere\\
+\midrule
+1862--63 & \num{13000} & 5500\\
+1863--64 & \num{14000} & 3500\\
+1864--65 & \num{13821} & 3000\\
+1865--66 & \num{18344} & 4000\\
+1866--67 & \num{17538} & 4500\\
+\bottomrule
+\end{tabular}
+\end{center}
+In the year to 23~August 1869, by a despatch of Dr.~Kirk, \num{14944} in all. % ledger: crf:sl-kilwa
+
+\medskip
+
+\textbf{Document 2. The report of the committee.} ``But besides those passed through the Custom-house at Kilwa, numbers are exported from other places on the coast.'' Further: ``There are no means of ascertaining the exact numbers intended for the foreign market, but different witnesses have estimated the numbers annually needed to maintain the supply of slave labour in the dominion of Zanzibar, at from 1700 to 4000, which would leave at least \num{16000} as the number destined for the foreign slave-market.'' And: ``according to Dr.~Livingstone and others, not one in five, in some cases not one in ten, of the victims of the slave hunters ever reach the coast alive.'' From 1867 to 1869 the navy took 116~dhows with 2645~slaves, while \num{37000}, by the returns, must have passed. % ledger: crf:sl-kilwa-else, crf:sl-kilwa-need, crf:sl-kilwa-road, crf:sl-kilwa-navy
+
+\medskip
+\textbf{Document 3. The tax.} The sultan ``levies a tax of two dollars upon all slaves shipped from Kilwa for Zanzibar, and four dollars upon those shipped for Lamoo, and a further tax of two dollars upon all slaves shipped from Zanzibar. The witnesses have estimated the proceeds of this tax at various amounts, some putting it as high as \num{15000}\textit{l.}\ or \num{20000}\textit{l.}; others as low as 5000\textit{l.}'' (A pound was worth about 4.8~dollars.) % ledger: crf:sl-kilwa-tax
+
+\medskip
+\textbf{Document 4. A witness is examined.} C.~Vivian: ``We estimated it in our Report at about \num{20000} a year, but it may be more. I was looking at Dr.~Kirk's returns, in which he says, as I understand him, that between 1867 and 1868 the Sultan got \num{270000}~dollars for his tax upon slaves; if that is the case, that amounts to about \num{56000}\textit{l.}; we only calculated it at \num{20000}\textit{l.}\ a year on \num{20000} slaves.'' The next question: ``You suspect that the number would be double?'' Answer: ``Yes, upon that calculation; but I am not quite sure whether Dr.~Kirk included in that the sale of slaves as well as the tax; you can safely take it at \num{20000}, it certainly is not less.'' % ledger: crf:sl-kilwa-tax, crf:sl-kilwa-viv
+
+\medskip
+\textbf{Document 5. Two historians and an older account.} In 1837 the sultan leased \emph{all} his customs, on ivory, cloves, cloth and slaves, to merchants for \num{150000}~dollars a year, in 1856 for \num{220000}. After the work of Abdul Sheriff, the clove estates and houses of Zanzibar Island kept some 9000 to \num{12000} new slaves a year between 1865 and 1870. Paul Lovejoy puts all slaves taken from East Africa by Arab, Muslim and Swahili merchants between 1801 and 1896 at \num{347000}. % ledger: nin:zanz-trade, crf:sl-island, crf:sl-lovejoy-east
+
+\begin{enumerate}[nosep]
+  \item Add up the return. How many slaves a year passed through Kilwa?
+  \item Two numbers of the first column end in 000 and three do not; every number of the second column is a multiple of 500. What does this suggest about how the return was made?
+  \item Who had an interest in the custom-house at Kilwa writing down every slave? Who had an interest that some were not written down?
+  \item Rework the committee's subtraction for 1866--67, for slaves sent to Zanzibar only, with 4000 kept on the island. Repeat it with \num{10000}.
+  \item On which of the two numbers did the witnesses have papers? Admiral Heath told the committee: ``Zanzibar cannot want anything like that number.'' What is this statement worth? % ledger: crf:sl-kilwa-need
+  \item Work out the tax of 1866--67 from Documents~1 and~3. Treat ``elsewhere'' as Lamu and assume that all but 4000 went on from Zanzibar. Change it into pounds. Which witnesses does it support?
+  \item How many slaves would \num{270000}~dollars require, at four dollars and at two dollars for each?
+  \item Use Document~5 to explain what the \num{270000}~dollars probably were. How do Vivian's own words show that he had noticed something?
+  \item The naval captain set these \num{270000}~dollars, or \num{56000}~pounds, beside the \num{19000} to \num{20000}~pounds given for 1860, and took the difference as a measure of ``the increase in the trade''. Why is a surprising number a reason to go back to the source? % ledger: crf:sl-kilwa-tax
+  \item Check the share of slaves freed by the navy. The committee says ``about 6.6~per cent''. What is in the numerator, what in the denominator?
+  \item ``Not one in five'': who can have known this? What would a count need? Should the number be printed, and in what words?
+  \item Compare \num{16000} a year with Lovejoy's total for the century. If the committee were right for every year, what would the total be? Give two reasons for the gap that do not accuse anybody of lying.
+  \item Which hands of the trade do the documents name, and which do they leave out? Use also Book~6: captors, porters, financiers, shippers, buyers. % ledger: crf:sl-kilwa-road, nin:tippu
+  \item Fill in the form of \cref{sec:crf:slave-trade-databases:form} for Kilwa in the 1860s: hands, number, papers, weakest step.
+  \item Essay plan: ``The better a trade was recorded, the larger it looks.'' Discuss with four trades from this chapter, in three parts. % no-ledger: question
+\end{enumerate}
+\end{problem}

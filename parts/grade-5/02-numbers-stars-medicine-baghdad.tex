@@ -1,0 +1,251 @@
+\chapter{Numbers, stars and medicine in Baghdad}\label{ch:g5:numbers-stars-medicine-baghdad}
+
+This chapter follows a book on a long journey. It was written in Greek at Alexandria in Egypt, about \ad{150}. Its author, Ptolemy, explained how the sun, the moon and the planets move. With its tables one could work out where they would stand on any day. People called it ``the greatest''. % ledger: anc:ptolemy, anc:science-lives
+
+About 827 it was in Baghdad, in Arabic. In 1175 it was in Spain, in Latin. In 1515 it was printed at Venice. In Europe it kept its Arabic name, \emph{Almagest}. Who carried it from language to language? And what did people learn, correct and invent on the way? % ledger: g5:num-almagest, med:gerard-toledo, anc:ptolemy
+
+\begin{ommap}{Two journeys. Red: Ptolemy's book, from Alexandria to Baghdad, Toledo and Venice. Blue: the nine signs for numbers, from India to Baghdad, Bugia and Pisa. The lines join places; they are not roads.}{Natural Earth; places after the sources of this chapter}
+  \input{figdata/grade-5/02-numbers-stars-medicine-baghdad/out/roads.tex}
+  \route{(29.9,31.2) (36.3,33.5) (39.03,36.0) (44.0,33.6)}
+  \route{(44.0,33.8) (38.5,37.4) (25,38.2) (12,38.6) (-3.6,39.9)}
+  \route{(-3.8,40.1) (3,43.6) (12.0,45.5)}
+  \route[mapB!85!black]{(75.8,23.2) (66,26) (56,28.6) (45.0,32.9)}
+  \route[mapB!85!black]{(44.0,33.0) (32,31.6) (18,33.6) (5.5,36.6)}
+  \route[mapB!85!black]{(5.2,36.9) (8,40.5) (10.3,43.6)}
+  \place{29.9}{31.2}{below}{Alexandria}
+  \place{44.4}{33.3}{above right}{Baghdad}
+  \place{36.3}{33.5}{above left}{Damascus}
+  \place{39.03}{36.86}{above right}{Harran}
+  \place{-4.03}{39.86}{above left}{Toledo}
+  \place{12.33}{45.44}{right}{Venice}
+  \place{10.4}{43.7}{right}{Pisa}
+  \place{5.07}{36.75}{below}{Bugia}
+  \place{75.8}{23.2}{right}{Ujjain}
+
+\end{ommap}
+% ledger: g5:num-almagest, g5:num-fibonacci, med:sindhind, med:gerard-toledo
+
+\begin{chronology}{A book, nine signs and a hospital}
+  \event{about 150}{Ptolemy writes his book in Alexandria.}
+  \event{about 770}{A book of astronomy comes from India to Baghdad.}
+  \event{about 827}{Ptolemy's book is put into Arabic.}
+  \event{982}{A hospital with 25 doctors opens in Baghdad.}
+  \event{1175}{Ptolemy's book is put into Latin at Toledo.}
+  \event{1202}{Leonardo of Pisa explains the nine signs to merchants.}
+\end{chronology}
+% ledger: anc:ptolemy, med:sindhind, g5:num-almagest, med:bimaristans, med:gerard-toledo, g5:num-fibonacci
+
+\section{A city that bought books}\label{sec:g5:numbers-stars-medicine-baghdad:books}
+
+The \omterm{def:g5:islam-caliphates:caliph}{caliphs} of Baghdad needed doctors for their families and engineers for their canals. They also wanted men who knew the stars, to keep the calendar and to choose a lucky day. Where was all this known? In books, in Greek, in Persian and in the Sanskrit of India. So the rich of Baghdad paid to have these books put into Arabic. Owning books became a fashion. Three brothers, sons of a man named Musa, spent 500 gold pieces a month on translators. A labourer would have worked for decades to earn that much. % ledger: med:banu-musa, med:wage-baghdad, med:sindhind, med:hunayn-patrons
+
+Hardly any Arab knew Greek. Many of the translators were Christians from Syria and Iraq. One of the best, Thabit, came from Harran, where people still prayed to the stars. He made the Arabic version of Ptolemy's book better. % ledger: med:hunayn-patrons, g5:num-almagest
+
+The most careful of all was Hunayn, a Christian doctor. Once he wanted a book by the Greek doctor Galen. He looked for it in Iraq, in Syria, in Palestine and in Egypt. In Damascus he found half of it, with the pages in the wrong order. He never trusted one old copy. He laid several side by side and compared them, line by line, until he had a good text. Then he began to translate. % ledger: med:hunayn-method
+
+\section{Nine signs and a zero}\label{sec:g5:numbers-stars-medicine-baghdad:zero}
+
+How do you write two hundred and seven? A Roman wrote CCVII. Now add LXXXVIII to it. That is hard to do in writing. So people did sums with counters on a board ruled in columns. % ledger: g5:num-abacus
+
+In India people had found another way. They had nine signs, one for each number from one to nine. The \emph{place} of a sign tells how much it is worth. And where a place is empty, they put a small ring or a dot. % ledger: anc:im-places, anc:im-gwalior, anc:im-numerals
+
+\begin{definition}[Place value]\label{def:g5:numbers-stars-medicine-baghdad:place}
+In numbers with \emph{place value}\index{place value} the same sign is worth more or less according to its place. In 222 the first 2 means two hundred, the second twenty and the third two. The \emph{zero}\index{zero} keeps an empty place open.
+\end{definition}
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\small, x=1cm, y=0.62cm]
+  \foreach \x/\t in {0/hundreds,1.9/tens,3.8/ones} {\node[font=\footnotesize] at (\x+0.95,3.6) {\t};}
+  \foreach \y/\a/\b/\c/\r in {2/2/0/7/CCVII,1/0/8/8/LXXXVIII,0/2/9/5/CCXCV} {
+    \foreach \x/\d in {0/\a,1.9/\b,3.8/\c} {\draw[black!45] (\x,\y) rectangle (\x+1.9,\y+1);}
+    \ifnum\y=1 \node at (0.95,\y+0.5) {}; \else \node at (0.95,\y+0.5) {\a}; \fi
+    \node at (2.85,\y+0.5) {\b}; \node at (4.75,\y+0.5) {\c};
+    \node[anchor=west] at (6.6,\y+0.5) {\r};}
+  \draw[thick] (-0.1,1) -- (5.8,1);
+  \node at (-0.45,1.5) {$+$};
+  \node[anchor=west, font=\footnotesize] at (6.6,3.6) {the same in Roman numbers};
+\end{tikzpicture}
+
+\smallskip{\small $207+88=295$. The \omterm{def:g5:numbers-stars-medicine-baghdad:place}{zero} keeps the place of the tens, so nobody reads 27.}
+\end{omfigure}
+
+From India the signs travelled west. In 662 a bishop in Syria already praised them. The Indians, he wrote, reckon with nine signs in a way that is hard to put into words. In the ninth century a scholar in Baghdad, al-Khwarizmi, explained them in a little book. At first people used them on a board covered with dust, where a figure can be rubbed out. Then, in the tenth century, al-Uqlidisi showed how to do the same sums with pen and paper. % ledger: med:sebokht, med:sindhind, med:khwar-numerals, med:uqlidisi
+
+\omphoto{images/book3/anc-indian-mathematics-astronomy-medicine-numerals.jpg}{0.72\linewidth}{Old Indian signs for 1 to 9 and a dot for \omterm{def:g5:numbers-stars-medicine-baghdad:place}{zero}, from a book written on birch bark. Drawn by a scholar in 1887. Which ones can you still read?}{Wikimedia Commons, public domain.}
+% ledger: anc:im-numerals, anc:im-bakhshali
+
+Before 1200 a boy from Pisa in Italy came to Bugia, a port in what is now Algeria. His father wrote the customs papers there for the merchants of Pisa. The boy was sent to a teacher of sums and learned ``the art of the Indians' nine symbols''. It pleased him above everything else, he said later. His name was Leonardo. We know him as Fibonacci. In 1202 he wrote a thick book that taught the signs to the merchants of Italy. A few scholars in Europe knew the signs already. Now signs from India, taught by Arabs in Africa, came to the merchants too, and in time into their account books. Today nearly the whole world counts with them. Our word \emph{\omterm{def:g5:numbers-stars-medicine-baghdad:place}{zero}} comes from an Arabic word, \emph{sifr}. % ledger: g5:num-fibonacci, g5:num-gerbert, g5:num-zero-word
+
+\section{The hunt for the unknown number}\label{sec:g5:numbers-stars-medicine-baghdad:algebra}
+
+Al-Khwarizmi wrote a second book, for the \omterm{def:g5:islam-caliphates:caliph}{caliph} al-Mamun. It was meant for everyday quarrels and work: sharing out what a dead man leaves, trade, measuring fields, digging canals. In all these there is often a number that nobody knows yet. Al-Khwarizmi calls it ``the thing''. He writes about the thing as if he knew it already, and moves the other numbers about until the thing stands alone. % ledger: med:khwar-preface, med:khwar-39
+
+\begin{definition}[Algebra]\label{def:g5:numbers-stars-medicine-baghdad:algebra}
+\emph{Algebra}\index{algebra} is the art of finding an unknown number by keeping two sides equal. The word comes from \emph{al-jabr} in the title of al-Khwarizmi's book.
+\end{definition}
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\footnotesize, x=1cm, y=1cm]
+  \foreach \s/\n in {0/1,5.6/2,11.2/3} {
+    \begin{scope}[shift={(\s,0)}]
+      \draw[thick] (-1.9,1) -- (1.9,1); \draw[thick] (0,1) -- (0,-0.1) (-0.5,-0.1) -- (0.5,-0.1);
+      \foreach \x in {-1.5,1.5} {\draw (\x,1) -- (\x-0.72,0.45) (\x,1) -- (\x+0.72,0.45); \draw[thick, fill=omProp!20] (\x-0.75,0.45) -- (\x+0.75,0.45) -- (\x+0.45,0.25) -- (\x-0.45,0.25) -- cycle;}
+    \end{scope}}
+  \foreach \x in {-2.22,-1.95,-1.68} {\draw[fill=omThm!40] (\x,0.45) rectangle (\x+0.25,0.7);}
+  \node[anchor=base] at (-1.26,0.5) {5}; \node[anchor=base] at (1.5,0.5) {17};
+  \foreach \x in {-2.05,-1.66,-1.27} {\draw[fill=omThm!40] (5.6+\x,0.45) rectangle (5.6+\x+0.32,0.77);}
+  \node[anchor=base] at (7.1,0.5) {12};
+  \draw[fill=omThm!40] (9.54,0.45) rectangle (9.86,0.77); \node[anchor=base] at (12.7,0.5) {4};
+  \node at (0,-0.5) {three things and 5 make 17}; \node at (5.6,-0.5) {take 5 from both sides}; \node at (11.2,-0.5) {share by three: the thing is 4};
+\end{tikzpicture}
+
+\smallskip{\small An easy puzzle in al-Khwarizmi's manner, made up for this book. He himself used no pictures of scales and no signs: he wrote everything in words.}
+\end{omfigure}
+% ledger: med:khwar-39
+
+Such puzzles were older than Baghdad. Babylonian \omterm{def:g3:writing-counting:scribe}{scribes} had solved hard ones more than two thousand years before. Al-Khwarizmi put them in order, gave a rule for each kind, and proved that the rule works. His own name became a word too: an \emph{algorithm} is a list of steps that leads to the answer. Computers follow such lists all day long. % ledger: med:babylon-quadratic, med:khwar-39, med:khwar-numerals
+
+\section{Reading the sky}\label{sec:g5:numbers-stars-medicine-baghdad:sky}
+
+Muslims pray at hours that follow the sun, and they face Mecca. How do you know the hour without a clock? One answer was an instrument made of brass. % ledger: med:qibla
+
+\begin{definition}[Astrolabe]\label{def:g5:numbers-stars-medicine-baghdad:astrolabe}
+An \emph{astrolabe}\index{astrolabe} is a flat model of the sky, made of metal. You measure how high a star or the sun stands, turn the star map to fit, and read off the hour.
+\end{definition}
+
+\omphoto{images/book4/med-mathematics-astronomy-arabic-astrolabe.jpg}{0.27\linewidth}{A brass \omterm{def:g5:numbers-stars-medicine-baghdad:astrolabe}{astrolabe} of the ninth century. The points of the curly plate on top each stand for a star.}{Khalili Collections, Wikimedia Commons, CC BY-SA 3.0 igo.}
+
+In 829 the \omterm{def:g5:islam-caliphates:caliph}{caliph} al-Mamun had an \emph{observatory} at Baghdad, a place built for watching the sky. His men checked the numbers of Ptolemy. Some were wrong. Al-Battani, who watched the sky for more than forty years, corrected more of them. That, he said, was what Ptolemy himself had asked later people to do. % ledger: med:baghdad-829, med:obl-mamun, med:battani-life, med:battani-preface
+
+Al-Mamun also wanted to know the size of the Earth. Two groups went out into the flat steppe. One walked straight north, the other straight south, and they measured the way. They stopped when the pole star stood one degree higher or lower than before. There are 360 degrees in a circle. So one degree of the way, taken 360 times, goes once round the Earth. They agreed on $56\frac23$ miles for a degree. That makes \num{20400} miles for the whole Earth. Nobody knows any more exactly how long their mile was.
+% ledger: med:mamun-degree
+
+\section{The house of the sick}\label{sec:g5:numbers-stars-medicine-baghdad:hospital}
+
+In 982 a ruler of Baghdad opened a hospital. It had 25 doctors, and among them were eye doctors, surgeons and men who set broken bones. Damascus and Cairo had such houses too. Shops, mills and villages were given to the hospital for ever, and their rents paid for doctors, food and medicine. The sick paid nothing. The rich did not go there. They were treated at home. The hospital was for travellers, for the poor, and for old people without a family. % ledger: med:bimaristans, med:hospital-plan
+
+\omrecon{images/book1/ai/g5-numbers-stars-medicine-baghdad-ward.jpg}{0.72\linewidth}{doctors and helpers in the court of a hospital in Baghdad, about 1000.}
+% ledger: med:hospital-plan
+
+The great hospitals of Syria and Egypt had a court with running water, a kitchen and a pharmacy, where medicines were mixed. There were separate halls for women, for people with fever, and for people sick in the mind. Christian and Jewish doctors worked beside Muslim ones. It was not so everywhere. The founder of the largest hospital of Cairo forbade it in 1286 to employ or to treat Christians and Jews. % ledger: med:hospital-plan, med:qalawun-rule
+
+About 900 the doctor al-Razi had a question. Should one bleed people who are falling ill with brain fever? To bleed someone means to open a vein and let blood run out. The old books said yes. Al-Razi bled one group of patients. On purpose he did not bleed another. Then he compared. All those who had not been bled fell ill, he wrote. So he went on bleeding. Today we know that bleeding does not help against this illness. His answer was wrong. But to compare two groups is a very good way to ask, and doctors still do it. % ledger: med:razi-groups
+
+\omphoto{images/book4/med-medicine-optics-philosophy-arabic-nuri.jpg}{0.3\linewidth}{The gate of a hospital in Damascus, built in the middle of the twelfth century.}{seier+seier, Wikimedia Commons, CC BY 2.0.}
+% ledger: med:bimaristans, med:hospital-plan
+
+\section{Light in a dark room}\label{sec:g5:numbers-stars-medicine-baghdad:light}
+
+How do we see? Some Greeks had said that the eye sends out rays, as a blind man feels with his stick. Ibn al-Haytham, who was born at Basra and worked in Cairo, tested light itself. About 1025 he put several candles in front of a hole in the wall of a dark room. What appears on the wall inside? % ledger: med:haytham-vision, med:haytham-life, med:haytham-candles
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\footnotesize, x=1cm, y=0.8cm]
+  \fill[black!8] (3.2,-1.7) rectangle (6.6,1.7);
+  \draw[thick] (3.2,1.7) -- (6.6,1.7) -- (6.6,-1.7) -- (3.2,-1.7);
+  \draw[line width=2pt] (3.2,1.7) -- (3.2,0.08) (3.2,-0.08) -- (3.2,-1.7);
+  \foreach \y/\c/\n in {1.1/omThm/A,0/omProp/B,-1.1/omDef/C} {
+    \draw[fill=white] (0.55,\y-0.45) rectangle (0.75,\y-0.05);
+    \fill[\c] (0.65,\y+0.08) ellipse (0.07 and 0.14);
+    \node at (0.25,\y) {\n};
+    \draw[\c, thick] (0.75,\y+0.08) -- (3.2,0) -- (6.6,{-(\y+0.08)*3.4/2.45});
+    \fill[\c] (6.6,{-(\y+0.08)*3.4/2.45}) circle (2.2pt);}
+  \node[below] at (0.65,-1.7) {three candles};
+  \node[below] at (4.9,-1.7) {dark room};
+  \node[above] at (3.2,1.72) {hole};
+  \node[right, align=left] at (6.75,0) {three spots of light,\\upside down};
+\end{tikzpicture}
+
+\smallskip{\small The light goes straight through the hole. So the highest candle makes the lowest spot.}
+\end{omfigure}
+% ledger: med:haytham-candles
+
+Light runs in straight lines from the thing to the eye, he decided. The lights of the three candles pass through one small hole and do not mix. Whoever looks for the truth, he wrote, must ``make himself an enemy of all that he reads''. He meant: test every book, and test yourself as well. % ledger: med:haytham-vision, med:haytham-candles, med:haytham-doubt
+
+\section{The book travels on}\label{sec:g5:numbers-stars-medicine-baghdad:toledo}
+
+In 1085 the Christian king of Castile took the city of Toledo from its Muslim ruler. Its Arabic books stayed. Some time later an Italian came to Toledo, Gerard of Cremona. He had looked for Ptolemy's great book among the Latins, the scholars of western Europe, and had not found it. Here it was, but in Arabic. So he learned Arabic. A Christian of the city who spoke the language helped him. By the time he died in 1187 he had put about seventy books into Latin, on stars, numbers and medicine. Ptolemy was among them, and al-Khwarizmi too. % ledger: med:taifa-tribute, g5:num-gerard, med:gerard-toledo
+
+Now students in Italy, France and England could read what had been thought in Alexandria, India and Baghdad. In 1258 the Mongols took Baghdad and killed people in the city for days. The next year their prince paid for a new observatory in Iran. And for 1400 years, from Alexandria to the printers of Venice and beyond, people went on learning the stars from the same book. % ledger: med:baghdad-1258, med:maragha, anc:ptolemy, g5:num-almagest
+
+\section{How do we know?}\label{sec:g5:numbers-stars-medicine-baghdad:how}
+
+The books themselves are the best witnesses. They were copied by hand hundreds of times. Even so, some are lost. Of al-Khwarizmi's little book on the nine signs we have no Arabic copy, only versions in Latin. His book on \omterm{def:g5:numbers-stars-medicine-baghdad:algebra}{algebra} has survived. Here is what he says on its first pages about scholars. % ledger: med:khwar-numerals
+
+\begin{source}{What scholars do}{Al-Khwarizmi, preface to the \work{\omterm{def:g5:numbers-stars-medicine-baghdad:algebra}{Algebra}}, Baghdad, between 813 and 833; translation by F.~Rosen, 1831, shortened}
+% rights: public domain (translator d. 1837)
+``The learned in times which have passed away \dots\ were constantly employed in writing books \dots\ Some applied themselves to obtain information which was not known before them, and left it to posterity; others commented upon the difficulties in the works left by their predecessors \dots; others again discovered mistakes in preceding works, \dots\ and corrected the faults of their fellow-labourers, without arrogance towards them.''
+\end{source}
+% ledger: g5:num-khwar-learned, med:khwar-preface
+
+\emph{Posterity} means the people who come later, and \emph{predecessors} are those who came before. Al-Khwarizmi names three kinds of work: to find something new, to explain, and to put mistakes right. Was it always done ``without arrogance'', that is, without thinking oneself better? We cannot know that from these lines. They tell us how a scholar thought it should be.
+
+Not every story is a witness. A famous one tells how al-Razi chose the place for the hospital of 982. He hung up pieces of meat all over Baghdad and built where the meat rotted last. It is a clever idea. But al-Razi died about 925, more than fifty years too early. % ledger: med:razi-life, med:bimaristans
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:g5:numbers-stars-medicine-baghdad:journey}
+Where was Ptolemy's book, and in which language? Fill in: about 150 at \dots\ in \dots; about 827 at \dots\ in \dots; in 1175 at \dots\ in \dots
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g5:numbers-stars-medicine-baghdad:who}
+Who was it? (a) He compared several old copies before he translated. (b) He called the unknown number ``the thing''. (c) He put candles in front of a dark room. (d) He learned the nine signs in Africa and brought them to Italy.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g5:numbers-stars-medicine-baghdad:map}
+Use the map. (a) Through which two places did the nine signs pass between Baghdad and Italy, or arrive there? (b) Which city lies on both journeys? (c) With the scale, about how far is it in a straight line from Baghdad to Toledo?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g5:numbers-stars-medicine-baghdad:roman}
+(a) Write CCCVI, CXX and DCCCII with our signs. (In Roman numbers X is 10, C is 100 and D is 500.) (b) In which of the three do you need a \omterm{def:g5:numbers-stars-medicine-baghdad:place}{zero}, and what does each \omterm{def:g5:numbers-stars-medicine-baghdad:place}{zero} tell you? (c) Why do the Romans need no \omterm{def:g5:numbers-stars-medicine-baghdad:place}{zero}?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g5:numbers-stars-medicine-baghdad:thing}
+Solve in al-Khwarizmi's way, and say each step in words. (a) Two things and 7 make 19. (b) A man leaves 100 gold pieces to three children. The youngest gets 10 more than each of the others. How much does each get?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g5:numbers-stars-medicine-baghdad:earth}
+One of the two groups in the steppe measured 57 miles for a degree. (a) How many miles round the Earth does that make? (b) How far is this from the number that was chosen in the end, \num{20400}? (c) Why did the \omterm{def:g5:islam-caliphates:caliph}{caliph} send two groups and not one?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g5:numbers-stars-medicine-baghdad:razi}
+What was good about al-Razi's test? His answer was wrong. Think of one reason how that could happen.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:g5:numbers-stars-medicine-baghdad:many}
+``The science of Baghdad was the work of many peoples and several religions.'' Find four facts in the chapter that show it.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Three people who looked for themselves]\label{pb:g5:numbers-stars-medicine-baghdad:looked}
+A traveller, a doctor and a student of light. Read, then answer.
+
+\begin{source}{Document 1. The hospital of Baghdad}{Benjamin of Tudela, a Jewish traveller from Spain, about 1170; translation by M.~N. Adler, 1907, shortened}
+% rights: public domain (translator d. 1911)
+``Here there are about sixty physicians' stores which are provided from the \omterm{def:g5:islam-caliphates:caliph}{Caliph}'s house with drugs and whatever else may be required. Every sick man who comes is maintained at the \omterm{def:g5:islam-caliphates:caliph}{Caliph}'s expense and is medically treated. \dots\ Money is given to those that have stayed in the hospices on their return to their homes.''
+\end{source}
+% ledger: med:benjamin-hospital
+
+\begin{source}{Document 2. Smallpox is coming}{Al-Razi, \work{On the Smallpox and Measles}, about 910; translation by W.~A. Greenhill, 1848, shortened}
+% rights: public domain (translator d. 1894)
+``The eruption of the Small-Pox is preceded by a continued fever, pain in the back, itching in the nose, and terrors in sleep. \dots\ The inquietude, nausea, and anxiety are more frequent in the Measles than in the Small-Pox; while, on the other hand, the pain in the back is more peculiar to the Small-Pox than to the Measles.''
+\end{source}
+% ledger: med:razi-smallpox
+
+\begin{source}{Document 3. The covered candle}{Ibn al-Haytham, \work{Optics}, Cairo, about 1025; \omourtranslation{} from the Latin edition of 1572, shortened}
+% rights: public domain (printed in 1572); our translation
+``When in one place there are many candles, \dots\ and all of them face one hole that leads into a dark place, \dots\ then the lights of those candles appear \dots\ on that wall separately, as many as the candles. \dots\ And if one candle is covered, only the light opposite that candle is destroyed; and if the cover is taken away, the light comes back. This can be tested at any hour.''
+\end{source}
+% ledger: med:haytham-candles
+
+\emph{Words:} ``is maintained'' means that he gets food and a bed; ``eruption'' is the coming out of the spots; ``inquietude'' is not being able to rest; ``nausea'' is feeling sick.
+\begin{enumerate}
+\item Document 1: who pays for the sick? What do they get when they go home?
+\item Why might a poor man need money when he leaves the hospital?
+\item Document 2: which signs come before smallpox? Which sign helps the doctor to tell it from measles?
+\item How could al-Razi know all this?
+\item Document 3: there are three candles, and the highest is covered. Which spot of light goes out? Use the drawing in the chapter.
+\item Why does Ibn al-Haytham say that ``this can be tested at any hour''?
+\item Which document would you trust most, and which would you like to check? Give a reason from the texts.
+\end{enumerate}
+\end{problem}

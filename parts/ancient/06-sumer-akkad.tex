@@ -1,0 +1,319 @@
+% Book 3A, main region ME, main theme P.
+% Outline: temples, palaces, irrigation, the first empires
+\chapter{Sumer and Akkad}\label{ch:anc:sumer-akkad}
+
+About \bc{2450} the men of Umma, a city in the south of today's Iraq, lost a battle over a field. The winner, Eannatum of the neighbouring city of Lagash, made them swear by the great net of the god Enlil never to cross the boundary canal again, and had the oath
+carved in stone. Within two generations Umma had crossed the canal. % ledger: anc:vultures-text, anc:lagash-dates, anc:entemena
+The quarrel can be followed for a century, because both the field and the oath were written down. How were the first cities fed and ruled, and how did one city come to rule them all?
+
+\begin{recall}
+Villages of farmers could grow large without a palace. A chief had followers, but no officials and no written law. \omterm{def:anc:first-metals:bronze}{Bronze} needs tin, and in the plain of Mesopotamia there is none.
+\end{recall}
+
+\begin{ommap}{The cities of Sumer and Akkad named in this chapter. The rivers and the coast are those of today; the Euphrates then ran further east, past Nippur and Uruk. The city of Akkad has not been found.}{Natural Earth; positions after the Cuneiform
+Digital Library Initiative and Adams (1981)}
+  \input{figdata/ancient/06-sumer-akkad/out/cities.tex}
+  \place{45.64}{31.32}{left}{Uruk}
+  \place{46.10}{30.96}{right}{Ur}
+  \place{46.18}{31.56}{right}{Girsu}
+  \place{46.41}{31.41}{below right}{Lagash}
+  \place{45.87}{31.67}{above left}{Umma}
+  \place{45.23}{32.13}{above right}{Nippur}
+  \place{44.60}{32.54}{above right}{Kish}
+  \place{44.42}{32.54}{left}{Babylon}
+  \place{44.25}{33.06}{left}{Sippar}
+  \place{48.26}{32.19}{above}{Susa}
+  \region{46.4}{31.98}{Sumer}
+  \region{44.56}{32.84}{Akkad}
+  \region{49.2}{31.6}{Elam}
+\end{ommap}
+% ledger: anc:lagash-dates, anc:naramsin-stele
+
+\begin{timebars}{-3500}{-1700}{300}{Cities and kingdoms of this chapter. Dates before \num{1500} follow the ``middle chronology'', the one most often used; others differ by some decades, and this book keeps to it throughout.}
+  \timebar{-3500}{-3100}{Uruk, great city}
+  \timebar[omExo]{-2450}{-2340}{Lagash and Umma at war}
+  \timebar[omThm]{-2334}{-2154}{kings of Akkad}
+  \timemark{-2120}{Gudea of Lagash}
+  \timebar[omMeth]{-2112}{-2004}{Third Dynasty of Ur} % after1991-ok: BC
+  \timebar[omDebate]{-1792}{-1750}{Hammurabi}
+\end{timebars}
+% ledger: anc:uruk-size, anc:lagash-dates, anc:akkad-dates, anc:hammurabi-date
+
+\section{A plain of mud and water}
+
+Southern Mesopotamia, the land between the lower Euphrates and Tigris, is flat, hot and made of river mud. Less rain falls than the 200~mm that grain needs. There is clay without limit, there are reeds, fish and good soil; building stone, tall timber and metals must come from
+elsewhere. Without water led from the river nothing grows. % ledger: anc:euphrates, anc:gudea
+
+And the river comes at the wrong time. Barley is sown in autumn, when the Euphrates is at its lowest, and stands ripe in late April and May, when the river is in flood. The farmer needs a canal to bring water in November and a bank to keep it out in April. % ledger: anc:euphrates
+
+\begin{omchart}{Average flow of the Euphrates in the months when grain grows, in cubic metres a second. The figures are modern averages from before the great dams; about half of all years bring less.}{Adams, \work{Heartland of Cities} (1981), p.~6}
+\begin{tikzpicture}
+\begin{axis}[omrecord, width=0.76\linewidth, height=0.3\linewidth, ybar, bar width=13pt, ymin=0, ymax=2400, xmin=0.4, xmax=7.6, ylabel={m$^3$/s}, xtick={1,2,3,4,5,6,7}, xticklabels={Oct (sowing),Nov,Dec,Jan,Feb,Mar,Apr (harvest)}, x tick label style={font=\scriptsize}, xmajorgrids=false]
+  \addplot[fill=omDef!35, draw=omDef] table[x=row, y=flow, col sep=comma] {figdata/ancient/06-sumer-akkad/out/euphrates.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: anc:euphrates
+
+For more than a thousand years, from about \num{5500} to \bc{4000}, people lived here in villages that seldom covered more than two hectares. Then came a jump. By \bc{3100} one place, Uruk, covered about 250~hectares, with great decorated halls in its centre. It was not quite alone: Tell Brak, in the rain-fed north, had reached
+130~hectares some centuries before. % ledger: anc:uruk-size
+In the rubbish of the great halls of Uruk lay more than \num{5400} clay tablets, the oldest writing known from the region, and nearly all of them count something. The next chapter reads them. % ledger: anc:uruk-tablets
+
+\begin{measure}[How many people lived at Uruk?]
+No census exists. Robert Adams, who mapped the ancient sites of the plain, took old quarters of modern towns as a guide and reckoned with 125 people to an inhabited hectare:
+\[ 250 \times 125 = \num{31250} . \]
+The area is measured from broken pots on the ground. The 125 is an assumption, and Adams thought that some cities were packed much more tightly. With 250 to a hectare Uruk would have had \num{62500}. Halls, gardens and empty plots pull the other way. ``Some tens of thousands'' is as far as the evidence goes. % ledger: anc:density, anc:uruk-size
+\end{measure}
+
+\begin{definition}[City-state]\label{def:anc:sumer-akkad:city-state}
+A \emph{city-state}\index{city-state} is a city that, with the fields and villages around it, governs itself.
+\end{definition}
+
+In the third millennium the plain was a country of cities as few have been since: up to 78~\% of its people may have lived in places of 40~hectares or more. % ledger: anc:urban-share
+Each city had a chief god who was held to own it, and a ruler who acted for the god.
+
+\begin{definition}[Ensi and lugal]\label{def:anc:sumer-akkad:ensi}
+\emph{Ensi}\index{ensi} was the title of the ruler of a Sumerian city, as steward of its god; later, under stronger kings, of a governor. \emph{Lugal}\index{lugal}, literally ``big man'', means king, often one with power over more than his own city.
+\end{definition}
+
+Did canals make kings? In 1957 Karl Wittfogel argued that great waterworks need great command, and that despotism grew out of the ditch. The idea can be tested on the ground. Adams's surveys showed that most southern cities are older than large canal systems; for a long time people used the river's own side arms, which a village can clean and
+guard by itself. Most scholars now find Wittfogel's rule too rigid. Kings did dig canals and boast of it. Even in \bc{2050} there is no sign that they ran them day by day. % ledger: anc:hydraulic, anc:canals-ur3
+
+\section{Houses of gods, houses of kings, houses of people}
+
+Sumerian had no word for ``the state''. A palace was a ``great house'', a temple the house of a god, and both were run like large families with fields, herds, workshops and stores. % ledger: anc:household
+
+\begin{definition}[Temple household]\label{def:anc:sumer-akkad:temple-household}
+A \emph{temple household}\index{temple household} was the economic side of a Mesopotamian temple: the land, animals and workshops held in the name of a god, and the people who worked for them and were fed or given fields by them.
+\end{definition}
+
+The first such household to be known well stood in Girsu, in the state of Lagash. About \num{1800} tablets from the half-century after \bc{2400} list its fields, ploughs, sheep, fishermen, brewers, weavers and what each received. For a long time historians took it for a picture of the whole: a ``temple city'' in which the god owned all the land and fed all the people.
+The tablets do not carry so much. They come from the household of the ruler's wife. It had not much more than 200 people on its staff, by one count, and was perhaps a twentieth of the size of the city's main temple. Three women headed it in turn, Dimtur, Baranamtara and Sasa, and they put their seals to the accounts of a large business. % ledger: anc:lagash-emi, anc:hall-land
+What families outside such households owned was seldom written down, for a family has no need of a clerk. Where contracts survive, kin groups are found selling land, often to rulers and their officials. % ledger: anc:hall-land
+
+\begin{definition}[Ration]\label{def:anc:sumer-akkad:ration}
+A \emph{ration}\index{ration} is a fixed share of food, oil or wool that a household or a state gives to those who work for it, usually each month, according to their rank, sex and age.
+\end{definition}
+
+\begin{omfigure}
+\omphoto{images/book3/anc-sumer-akkad-standard-peace.jpg}{0.72\linewidth}{Peace, on the so-called Standard of Ur, a box covered with shell, red limestone and blue lapis lazuli, from a large grave of about 2600--\bc{2400}. Top: seated men raise their cups with a larger figure, the ruler, third from the left; on the right a man plays the lyre. Below: men lead cattle, sheep and goats, and others carry loads on their backs. Its excavator thought of a standard carried on a pole, others of the sound box of an instrument.}{Photograph: Wikimedia Commons, public domain.}
+\end{omfigure} % ledger: anc:ur-standard
+
+How rich the great houses were shows in the cemetery of Ur, about \bc{2500}. Among some \num{2000} graves 16 stood out by their gold, their lapis lazuli from Afghanistan and their dead attendants, laid in rows. It was long believed that these had walked in and taken poison. Scans of two of the skulls tell something else: the
+victims had been felled with a sharp instrument, and their bodies were treated so as to keep before they were dressed and put in place. % ledger: anc:ur-tombs, anc:ur-victims, anc:trade-lands
+
+\begin{debate}[Temples or markets: how did the first cities feed themselves?]
+\textbf{Through markets as well.} Morris Silver, an economist, collected cuneiform evidence for prices that move with supply and demand, for trade in goods, land and labour, and for loans. In his view long periods of free exchange alternated with periods of control by the state. % ledger: anc:silver
+
+\textbf{Through storehouses.} Silver was answering Karl Polanyi. In Polanyi's picture temple and palace gathered goods in and handed them out, and what looks like a price was a rate fixed by custom or by the king. % ledger: anc:silver
+
+\textbf{Through great households, with a little beside them.} Piotr Steinkeller, who reads the accounts of about \bc{2050}, finds three sectors: the land of the temples, the land of the king and a private one. The last certainly existed. In his judgement it carried little weight in that century. % ledger: anc:three-sectors
+
+All three agree that silver and barley served as measures of value and that private contracts were made. They differ on the share. Here the evidence leans: storehouses kept clerks, and families did not. Nor need the answer be the same for \num{2400}, \num{2050} and \bc{1750}. % ledger: anc:silver, anc:three-sectors
+\end{debate}
+
+\section{Umma and Lagash: a war about a field}
+
+Between the cities of Umma and Girsu lay a strip of good land, which the texts call Guedin. Lagash tells the story at length. Umma's side is almost lost: on a clay vase Gishakidu, a ruler of Umma, says that he made the boundary and put its stele back in its place, and he lists the boundary stones of Umma's god Shara with the distances between them. % ledger: anc:umma-vase
+In the account of Lagash, in a distant past Mesilim, king of Kish, had measured the border and set up a stele. Ush of Umma broke it. Eannatum of Lagash beat Umma, dug a boundary canal, put the stele back and let Umma farm some of the land in return for a
+part of the grain. Umma used the grain as a loan, and with the interest the debt grew, says the text, to \num{144000} great measures. Then Urlumma of Umma set fire to the steles, led the water off and crossed the canal; Enmetena of Lagash threw him back. Sixty teams of donkeys stood abandoned on the bank of a canal, and the bones of their crews were heaped into five mounds. % ledger: anc:entemena, anc:vultures-text
+
+The account has everything that later wars have: a border drawn by an outside power, a treaty, a debt that nobody can pay, an oath, and a claim that heaven was on one side. Also a hint of scale: the loss of sixty chariot teams was worth recording. % ledger: anc:entemena
+
+About \bc{2350} another ruler of Lagash, Urukagina, had a different kind of victory written down. Under his predecessors, he says, overseers had been set over the boatmen and the shepherds; officials took the money for a white sheep; the oxen of the gods ploughed the ruler's fields; a burial cost seven jars of beer and 420 loaves. He
+removed the overseers, cut the fee to three jars and 80 loaves, gave the god's land back to the god, and ordered that a powerful man who wanted a neighbour's house or ass must pay a price that satisfied the owner, who was free to refuse. % ledger: anc:urukagina, anc:urukagina-more
+The text is a ruler's praise of himself. It still shows what people in \bc{2350} thought a ruler could be blamed for: too many officials, and taking what was not his. A few years later Lugalzagesi of Umma took Lagash. He ruled from Uruk over most of Sumer until he met a stronger man. % ledger: anc:lagash-dates, anc:lugalzagesi
+
+\section{Akkad: one king for many cities}
+
+North of Sumer people spoke Akkadian, a Semitic language, related to Arabic and Hebrew, not to Sumerian. From there came Sargon (about 2334--\bc{2279}). His inscriptions, known from copies that scribes made centuries later, count 34 battles. He brought Lugalzagesi in fetters to the gate of Enlil at Nippur, tore down city walls ``as far as the shore
+of the sea'', and tied up at the quay of Akkad the ships of Meluhha, Magan and Dilmun: from the Indus, from Oman and from Bahrain. \num{5400} men, he says, ate bread before him daily. % ledger: anc:sargon, anc:akkad-dates, anc:lugalzagesi, anc:trade-lands
+No earlier king is known to have fed so many. They may have been a standing guard.
+
+\begin{definition}[Empire]\label{def:anc:sumer-akkad:empire}
+An \emph{empire}\index{empire} is a state in which one people, city or dynasty rules over several others that keep some of their own languages, laws or rulers.
+\end{definition}
+
+\begin{ommap}{The kingdom of Akkad about \bc{2250}, under Naram-Sin, and the lands whose ships came to its quay. Approximate borders: they join the places where Akkadian buildings, tablets or inscriptions are known, and rule between those places may have been thin.}{Natural Earth; \work{Cliopatria}; places after the Tell Leilan Project and royal inscriptions}
+  \input{figdata/ancient/06-sumer-akkad/out/akkad.tex}
+  \place{45.23}{32.13}{left}{Nippur}
+  \place{48.26}{32.19}{right}{Susa}
+  \place{40.89}{34.55}{below left}{Mari}
+  \place{41.5}{36.96}{above}{Tell Leilan}
+  \place{36.80}{35.80}{below}{Ebla}
+  \region{50.6}{25.0}{Dilmun}
+  \region{57.0}{22.4}{Magan}
+  \region{69.6}{27.6}{Meluhha}
+  \sea{51.8}{27.6}{Gulf}
+  \sea{63}{22}{Arabian Sea}
+  \route{(68,24.2) (60,24.4) (56.8,26.4) (51.5,27.0) (48.8,29.6)}
+\end{ommap}
+% ledger: anc:sargon, anc:leilan, anc:trade-lands
+
+How does one rule cities that have always ruled themselves? The kings of Akkad used several means. Sargon made his daughter, known as \textbf{Enheduanna}, priestess of the moon god in Ur, a Sumerian post at the heart of the south. A stone disc shows her at a sacrifice, with her name. Hymns are ascribed to her, and if they are hers, she is the only author
+of Sumerian poetry known to us by name. % ledger: anc:enheduanna
+Cities kept an \emph{\omterm{def:anc:sumer-akkad:ensi}{ensi}}, now the king's man. And the grandson, \textbf{Naram-Sin} (about 2254--\bc{2218}), who had put down a great revolt, went further than any king before him: he was made a god, with a temple in the city of Akkad. New standard measures came in under him. % ledger: anc:naramsin, anc:naramsin-reform, anc:akkad-dates
+
+\begin{omfigure}
+\omphoto{images/book3/anc-sumer-akkad-naram-sin.jpg}{0.36\linewidth}{The victory stele of Naram-Sin, about \bc{2250}; limestone, 2~m high. The king climbs a mountain above his soldiers, much larger than they are, with the horned helmet of a god. The Lullubi, a mountain people, fall or beg in front of him. In the 12th century BC the stone was carried off to Susa, where it was dug up in 1898.}{Photograph: Rama, Wikimedia Commons, CC~BY-SA~3.0~FR.}
+\end{omfigure} % ledger: anc:naramsin-stele
+
+What rule from Akkad meant in a province can be seen at Tell Leilan, in today's north-east Syria. The palace of the local ruler was burnt and levelled. On its ruins the Akkadians put a building of at least 17 rooms, with a granary, twelve large ovens and a stone vessel of two litres, the official measure. Ninety-seven clay sealings show officials at work, some
+in the southern style, some in the local one. The excavators conclude that grain was collected here for the south, for about fifty years. % ledger: anc:leilan
+
+After Naram-Sin's son the kingdom shrank to a city again, and about \bc{2154} it ended. At Tell Leilan and other towns of the north the streets were empty by about \num{2200}. % ledger: anc:akkad-dates, anc:leilan
+
+\begin{debate}[Did a drought destroy Akkad?]
+\textbf{Yes, or largely.} Harvey Weiss, who digs at Tell Leilan, sees farmers leaving the northern plain because the rain failed. A stalagmite in a cave in northern Iran supports a dry time: about 4260 years ago, counted from 1950, more dust began to settle in it, and this went on for some 290 years. The authors date the end of Akkad in the north at 4190, some
+decades later. % ledger: anc:akkad-drought, anc:leilan
+
+\textbf{Not shown.} Three critics answer that both dates are uncertain. By the measurements in use the drought could have started 150 years before the collapse, or 13 years after it. The cave lies 800~km from Tell Leilan. Climate, they say, is too easily taken for a cause when two dates come near. % ledger: anc:akkad-reply
+
+\textbf{One cause of several.} A study of settlements in the whole north finds that numbers did fall in the dry centuries, after a growth such as the region had never seen, out into land where harvests often fail. That might not have lasted even in good years. % ledger: anc:akkad-north
+
+A Sumerian poem of the next century has its own answer. Naram-Sin broke into the temple of Enlil, and the god sent the Gutians, a mountain people, against his land; the clouds gave no rain, and a shekel of silver bought half a litre of grain. Its author looked for guilt, not for weather, and yet he puts hunger, drought, invaders and a bad king side by side. % ledger: anc:curse
+\end{debate}
+
+\section{Ur keeps the books, Babylon writes the law}
+
+\textbf{Ur.} The cities of the south soon stood on their own feet. Gudea of Lagash, about \bc{2120}, filled his city with buildings and with statues of himself in hard black stone from Magan. % ledger: anc:gudea, anc:lagash-dates
+Then Ur-Nammu of Ur (about 2112--\num{2095}) and his son Shulgi (to \num{2047}) joined Sumer and Akkad again, in a smaller state than Sargon's and a far more closely counted one. % ledger: anc:akkad-dates
+
+More than twenty provinces followed the lines of the old \omterm{def:anc:sumer-akkad:city-state}{city-states}. In each sat a governor, mostly from a leading local family, whose son often followed him, and beside him a general, who answered to the king alone. Each province owed the crown a yearly payment, called \emph{bala}, in the goods it had: Girsu barley, Umma reeds and timber as well. A central yard near Nippur received and passed on cattle and sheep by the thousand. In one year Girsu paid almost half of its barley. % ledger: anc:three-sectors, anc:bala
+All this was written down. About \num{120000} tablets of this one century have been recovered, most of them torn from the ground by looters in the early twentieth century, so that nobody knows what lay beside what. % ledger: anc:ur3-tablets
+
+It did not last much over a hundred years. Under Ibbi-Sin grain grew scarce, cities declared themselves independent, herding peoples from the west, the Amorites, pressed in, and in \num{2004} an army from Elam took Ur. The king, says a lament, was led to Elam in fetters. % ledger: anc:ur-end, anc:akkad-dates, anc:ibbisin
+
+\textbf{Babylon.} For two centuries several kingdoms shared the land. \textbf{Hammurabi} of Babylon (about 1792--\bc{1750}) joined most of them under his rule, from Ur to Nineveh, and had rules, 282 in the modern count, carved on a pillar of black stone 2.25~m high, ``that the strong might not injure the weak, in order to protect the widows and orphans''. % ledger: anc:hammurabi-date, anc:hammurabi-eye, anc:hammurabi-prologue
+It was not the first such work. A collection in the name of Ur-Nammu of Ur is some three centuries older. Where a man destroys another's eye, it asks for half a mina of silver. % ledger: anc:urnamma-laws
+
+\begin{definition}[Law collection]\label{def:anc:sumer-akkad:law-collection}
+A \emph{law collection}\index{law collection} is a written set of legal rules or model decisions issued in a ruler's name. Unlike a modern code it leaves many matters out.
+\end{definition}
+
+Most of it is about daily business. A man who hires oxen, a boat or a labourer finds the rate. An agent who takes a merchant's goods on a journey must give a receipt and get one. A farmer whose crop is lost to storm or drought pays no grain to his creditor that year and ``washes his debt-tablet in water''. A landlord may take a half or a third of the crop. If a man is too lazy to keep his dyke in order
+and the water ruins his neighbours' corn, he pays; if he cannot, he is sold, or he and his goods are divided among them. % ledger: anc:hammurabi-law, anc:hammurabi-water, anc:hammurabi-boat
+
+\begin{omchart}{What it cost to hire for a year, by Hammurabi's laws (§§ 242, 243, 239, 258, 257 and 261), in gur of barley. A gur was about 300 litres.}{\work{The Code of Hammurabi}, translated by L. W. King (1910)}
+\begin{tikzpicture}
+\begin{axis}[omrecord, xbar, bar width=9pt, width=0.66\linewidth, height=0.34\linewidth, xmin=0, xmax=9, ymin=0.4, ymax=6.6, xlabel={gur of barley a year}, ytick={1,2,3,4,5,6}, yticklabels={cattle from the herd,ploughing oxen,sailor,ox-driver,herdsman,field labourer}, ymajorgrids=false]
+  \addplot[fill=omProp!35, draw=omProp] table[x=gur, y=row, col sep=comma] {figdata/ancient/06-sumer-akkad/out/hire.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: anc:hammurabi, anc:hammurabi-boat, anc:measures
+
+The laws do not treat all alike. For the eye of an equal a man lost his own eye. For the eye of someone of the group that this translation calls ``freed men'' he paid a mina, half a kilogram, of precious metal; for a slave, half the slave's price to the owner. % ledger: anc:hammurabi-eye, anc:measures
+Hired labourers, tenants, owners, merchants, women who kept taverns, slaves: all appear in one text. That is why it is worth more to the historian than its judgements were, perhaps, to the judges. A later chapter returns to its rules on slaves. % ledger: anc:hammurabi-law
+
+\begin{measure}[Could a hired man feed a family?]
+A field labourer earned 8 gur a year. With 300 litres to the gur and 0.62~kg to the litre of barley,
+\[ 8 \times 300 \times 0.62 = \num{1488}\ \text{kg a year} . \]
+In the model of the farming chapter a person eats 200~kg of grain a year. The wage would feed seven, and leaves something for oil, cloth and rent if the family has four or five. But the law says what \emph{shall} be paid. Whether it was, and how many months of the year a man found work, must be sought in contracts. % ledger: anc:hammurabi, anc:measures
+\end{measure}
+
+\section{How do we know?}
+
+More is known about Umma and Lagash than about many towns three thousand years younger, because clay lasts. But inscriptions were made to impress gods and later kings, and accounts were made for the clerk's next inspection. The oldest treaty whose words we have stands on a victory monument.
+
+\begin{source}{The oath of Umma, about \bc{2450}}{Stele of the Vultures, columns 16 and 17; from G.~A.~Barton, \work{The Royal Inscriptions of Sumer and Akkad} (New Haven, 1929), pp.~27 and 29.}
+% rights: public domain (translator died 1942)
+``Over the men of Umma I, Eannatum, the great net of Enlil threw. An oath the men of Umma to Eannatum swore by the life of Enlil king of heaven and earth. The field of Ningirsu its whole extent, by a deep canal he surrounded.\,[\dots] When this covenant they overthrow, may the net of Enlil, by whom they swore, [on] Umma, descend from heaven. I Eannatum the great net of Ninkhursag over the men of Umma cast; an oath the men of Umma to Eannatum swore.''
+\end{source}
+% ledger: anc:vultures-text
+
+\textbf{Who speaks?} The winner, in the first person. The men of Umma have no voice; we hear that they swore, not what they thought they had promised. \textbf{Before whom?} Enlil, chief god of all Sumer, then the mother goddess, then the gods of water, moon and sun in turn. A treaty between two cities had no court above it, so the gods whom both feared were made its guards. \textbf{What
+is it about?} A field that belongs to a god, Ningirsu of Lagash. In this way of speaking the king is not greedy: he recovers his master's property. \textbf{What does the stone add?} On one side Ningirsu holds the enemies in his net; on the other the king leads his spearmen over the dead, and vultures carry off heads, which gave the monument its name. The stele, once 1.8~m high, was found in pieces at Girsu, and long passages of the text are lost, as the dots show.
+What Umma said about the field, these texts do not tell; only Gishakidu's vase gives its claim. % ledger: anc:vultures, anc:vultures-lost, anc:umma-vase
+
+\begin{omfigure}
+\omrecon{images/book3/ai/anc-sumer-akkad-harvest-boats.jpg}{0.72\linewidth}{the harvest at a canal near Lagash, about \bc{2400}. Barley, reed boats sealed with bitumen, wool skirts and clerks with clay tablets are known from texts and finds; the place and the people are imagined.}
+\end{omfigure}
+% ledger: anc:lagash-emi, anc:reed-boats
+
+\begin{beforeafter}
+\textbf{Before:} villages and chiefs, without writing. \textbf{After:} from Uruk's tablets came writing and the art of reckoning, the subject of the next chapter. Akkad gave later kings of Assyria, Babylon and Persia a model: one ruler, many peoples, a common script.
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:anc:sumer-akkad:order}
+Put in order and add a date: Hammurabi's laws; the great halls of Uruk; the fall of Ur to Elam; Eannatum's treaty; Sargon; Naram-Sin. How many years lie between Sargon's first year and the end of his dynasty?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:anc:sumer-akkad:terms}
+Choose for each the right term (\omterm{def:anc:sumer-akkad:city-state}{city-state}, \omterm{def:anc:sumer-akkad:ensi}{ensi}, \omterm{def:anc:sumer-akkad:ration}{ration}, \omterm{def:anc:sumer-akkad:empire}{empire}, \omterm{def:anc:sumer-akkad:law-collection}{law collection}, \omterm{def:anc:sumer-akkad:temple-household}{temple household}) and say why: (a) a weaver receives 30 litres of barley each month; (b) Umma with its fields; (c) the governor of Girsu under Shulgi; (d) Akkad under Naram-Sin; (e) fields and flocks held in the name of the goddess Bau; (f) Hammurabi's pillar.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:anc:sumer-akkad:river}
+Use the chart of the Euphrates. By what factor is the flow of April larger than that of October? In which month does a farmer risk drought, and in which flood? What two kinds of work does this require?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:anc:sumer-akkad:population}
+A city covers 400~hectares, of which three quarters are inhabited. (a) Estimate its people with 125 and with 200 to a hectare. (b) At 200~kg of grain a person and a surplus of 300~kg from each hectare of field, how many square kilometres of fields does the smaller number need? (c) Which assumption matters most?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:anc:sumer-akkad:wages}
+By the laws, how many gur a year must a farmer pay who hires one ploughing ox, one ox-driver and one field labourer? Express it in kilograms. A tenant who gives a third of his harvest to the owner reaps \num{9000}~kg. Can he afford all three?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:anc:sumer-akkad:urukagina}
+List four complaints in Urukagina's text and what he says he did about each. Then give two reasons why a new ruler would paint the time before him in dark colours, and one reason to think that the complaints were not invented.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:anc:sumer-akkad:lamp}
+A traveller finds \num{10000} tablets in a ruined storehouse and concludes that ``in this city everything belonged to the storehouse''. Explain the mistake in about 150 words, with the household of Girsu as an example. What finds could correct it?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:anc:sumer-akkad:drought}
+Take the first two views in the debate on Akkad. What would a tree-ring date for the last Akkadian building at Tell Leilan have to be to support each? Would even a perfect match in time prove that the drought was the cause? Say what else you would need to know.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Three kings speak for themselves]\label{pb:anc:sumer-akkad:kings}
+Kings wrote about battles, trade, abuses and water. What can be believed?
+
+\begin{source}{Document A. Sargon of Akkad}{Copy of an inscription on a statue, made some centuries after Sargon; Barton, \work{The Royal Inscriptions of Sumer and Akkad} (1929), pp.~109 and 111.}
+% rights: public domain (translator died 1942)
+``34 campaigns he won, the walls he destroyed as far as the shore of the sea, the ships of Melukha, the ships of Magan, the ships of Dilmun, at the wharf before Agade he moored.\,[\dots] \num{54000} men daily in his presence eat food. Whoever this tablet destroys may Anu his name destroy, may Enlil his seed extirpate.''
+\end{source}
+% ledger: anc:sargon, anc:sargon-54000
+
+\begin{enumerate}
+  \item What kinds of success does the king claim? Which could a visitor to Akkad have seen?
+  \item Find the three lands on the map. What does the third line of ships tell us about the sea route?
+  \item Barton read \num{54000} men. Later editors of the same signs read \num{5400}. At 1~kg of barley a day, how much a year does each number need, in tonnes? Which is easier to believe?
+  \item We have this text only from scribes who copied it much later. Give one danger and one advantage of that.
+  \item Why does the inscription end with a curse? What does it tell us about what the king feared?
+\end{enumerate}
+
+\begin{source}{Document B. Urukagina of Lagash, about \bc{2350}}{Cones B and C; Barton (1929), pp.~79 to 85, shortened.}
+% rights: public domain (translator died 1942)
+``The oxen of the gods the irrigated land of the patesi cultivated. The good fields of the gods\,[\dots] as a land of pleasure, for the patesi were taken.\,[\dots] The naked and the widow the mighty man shall not oppress. With the aid of Ningirsu Urukagina this edict by decree established. In this year the small canal of Girsu he constructed; for Ningirsu he made it deep.''
+\end{source}
+% ledger: anc:urukagina
+
+\begin{enumerate}[resume]
+  \item ``Patesi'' is an old reading of \emph{\omterm{def:anc:sumer-akkad:ensi}{ensi}}. What exactly is the former ruler accused of?
+  \item On whose authority does Urukagina act? Compare with Eannatum's oath.
+  \item Why is the canal in the same text as the widow?
+\end{enumerate}
+
+\begin{source}{Document C. Hammurabi's laws on water, about \bc{1755}}{§§ 53 to 56; translated by L.~W.~King (1910).}
+% rights: public domain (translator died 1919)
+``If any one be too lazy to keep his dam in proper condition, and does not so keep it; if then the dam break and all the fields be flooded, then shall he in whose dam the break occurred be sold for money, and the money shall replace the corn which he has caused to be ruined. If he be not able to replace the corn, then he and his possessions shall be divided among the farmers whose corn he has flooded. If any one open his ditches to water his crop, but is careless, and the water flood the field of his neighbor, then he shall
+pay his neighbor corn for his loss. If a man let in the water, and the water overflow the plantation of his neighbor, he shall pay ten gur of corn for every ten gan of land.''
+\end{source}
+% ledger: anc:hammurabi-water
+
+\begin{enumerate}[resume]
+  \item Who is responsible for the dykes here: the king's officials or the farmers? What does this mean for the idea that canals made despots?
+  \item Compare the three cases: laziness, carelessness in § 55, letting in the water in § 56. How does the penalty change, and why?
+  \item Ten gan are about 3.6~hectares. How many kilograms of barley a hectare does § 56 ask for? (One gur is 300 litres, one litre 0.62~kg.) What might this tell us about a normal harvest?
+  \item The law speaks of selling a man. What does this presuppose about the society in which it was written?
+  \item The pillar tells us what the king ordered. Which other clay tablets would show whether anyone obeyed?
+  \item Essay plan. ``In Sumer and Akkad kings ruled by fighting; they were accepted because they protected.'' Discuss, using the three documents, the Stele of the Vultures and Tell Leilan.
+\end{enumerate}
+\end{problem}
+% ledger: anc:gan

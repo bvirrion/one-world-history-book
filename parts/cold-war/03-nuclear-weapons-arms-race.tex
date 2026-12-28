@@ -1,0 +1,313 @@
+% Book 8A, main region W, main theme T.
+% Outline: bombs, missiles, submarines, tests, treaties, strategy
+\chapter{Nuclear weapons and the arms race}\label{ch:cwd:nuclear-weapons-arms-race}
+
+In the night of 9~November 1979 the telephone rang beside the bed of Zbigniew Brzezinski, the American president's adviser on security. The warning centre reported 250 Soviet missiles in the air. A second call said \num{2200}. He had a few minutes to decide whether to wake the president. The third call came a minute before he meant to do so: no other warning system saw anything.
+A program that simulated an attack had run on the live screens. % ledger: cwd:alarm-1979
+
+\begin{recall}
+How a chain reaction releases energy, and how the first bombs were built and used in 1945, are told in the volume on the first half of the century. \Cref{ch:cwd:course-cold-war} told the crises in which these weapons were a threat. This chapter counts the weapons, and tells what they cost, where they were tested and how two rivals agreed to limit them.
+\end{recall}
+
+\begin{chronology}{From one tested bomb to the first treaty that cut long-range missiles, 1945--1991}
+\event{1945}{The first atomic explosion, in New Mexico; two cities destroyed.}
+\event{29 August 1949}{First Soviet test.}
+\event{1 November 1952}{First American test of a thermonuclear device; Soviet in 1955.}
+\event{1957}{Soviet test of a missile able to cross between continents; Sputnik.}
+\event{November 1960}{First patrol of a missile submarine, the \emph{George Washington}.}
+\event{1963}{Treaty banning tests in the air, in space and under water.}
+\event{1964}{China becomes the fifth nuclear power.}
+\event{1 July 1968}{Treaty on the Non-Proliferation of Nuclear Weapons.}
+\event{26 May 1972}{SALT~I and the treaty on missile defence.}
+\event{8 December 1987}{INF treaty: a whole class of missiles is destroyed.}
+\event{31 July 1991}{START: the first cut in long-range weapons.}
+\end{chronology}
+% ledger: cwd:first-tests, cwd:polaris-1960, cwd:treaties
+
+\section{From one bomb to thirty thousand}
+
+At the end of 1945 the United States alone knew how to make the bomb. In June 1946 it proposed that an international authority should own the mines and the factories. The Soviet Union would have had to open its territory to inspectors first; the Americans would have destroyed their bombs last. Moscow proposed instead that all such weapons be destroyed; Washington refused, since nothing would have been checked. The Soviet Union abstained in the vote, and the plan died. % ledger: cwd:baruch, cwd:baruch-counter
+
+The Soviet programme was already under way. Igor Kurchatov directed the science, the secret police directed the building. Klaus Fuchs, a German-born British physicist at Los Alamos, had sent Moscow the design of the plutonium bomb; Theodore Hall, a young American, sent more. On 29~August 1949 the Soviet Union tested a close copy, in the steppe near Semipalatinsk in Kazakhstan. American intelligence had expected it
+in 1952 or later. Espionage saved a year or two, by the American energy department's own estimate: the uranium, the reactors and the calculations had to be made at home. % ledger: cwd:soviet-bomb, cwd:first-tests
+
+\begin{definition}[Thermonuclear weapon]\label{def:cwd:nuclear-weapons-arms-race:thermonuclear}
+A \emph{thermonuclear weapon}\index{thermonuclear weapon}, or hydrogen bomb, uses an atomic explosion to start the fusion of light nuclei. Its power has no fixed upper limit. It is given in \emph{megatonnes}: the explosion of a million tonnes of the ordinary explosive TNT.
+\end{definition}
+
+The first American device of this kind, on 1~November 1952, released more than ten megatonnes, about 700 times the bomb of Hiroshima. The Soviet Union followed in November 1955. The largest explosion ever made was Soviet, on 30~October 1961: about 50 megatonnes. % ledger: cwd:first-tests, cwd:tsar
+Neither army had a use for it. Engineers went the opposite way, to small warheads: shells, depth charges, mines, and bombs that a single fighter could carry. When Dwight Eisenhower became president in 1953 the United States had about \num{1400} bombs; when he left there were some \num{24000}. The peak was \num{31255}, in 1967. The Soviet peak came later and is known only from Russian statements:
+about \num{45000} in 1986. % ledger: cwd:stock-early, cwd:stock-1967, cwd:soviet-peak
+
+\begin{omchart}{Warheads in the American stockpile, 1962--1991 (line), with two earlier estimates (circles) and the Soviet peak as Russian officials gave it (square).}{National Nuclear Security Administration, 2024; Brookings Institution, 1998; SIPRI, 1995}
+\begin{tikzpicture}
+\begin{axis}[omtime, width=0.84\linewidth, height=0.40\linewidth, ymin=0, ymax=50000, xmin=1950, xmax=1992, xtick={1950,1955,1960,1965,1970,1975,1980,1985,1990},
+  ytick={0,10000,20000,30000,40000,50000}, scaled y ticks=false, yticklabels={0,\num{10000},\num{20000},\num{30000},\num{40000},\num{50000}}, ylabel={warheads}]
+\addplot[omDef, very thick] table[x=year,y=warheads] {figdata/cold-war/03-nuclear-weapons-arms-race/out/stockpile.csv};
+\addplot[omDef, only marks, mark=*, mark size=2pt] table[x=year,y=usa] {figdata/cold-war/03-nuclear-weapons-arms-race/out/points_us.csv};
+\addplot[omThm, only marks, mark=square*, mark size=2.4pt] table[x=year,y=ussr] {figdata/cold-war/03-nuclear-weapons-arms-race/out/points_ussr.csv};
+\node[omThm, font=\footnotesize, anchor=east] at (axis cs:1985.4,45000) {Soviet Union};
+\node[omDef, font=\footnotesize, anchor=south] at (axis cs:1970,32000) {United States};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: cwd:stock-1962, cwd:stock-1991, cwd:stock-early, cwd:soviet-peak
+
+\begin{measure}[What does an arsenal cost?]
+No government added up the bill. A team at the Brookings Institution, in Washington, rebuilt it from budgets: nearly 5.5~million million dollars (of 1996) for the American programme from 1940 to 1996. They called it a floor, because many files are missing. The surprise was the split. The explosives were the cheap part; 86~per cent went to the bombers, missiles, submarines and
+defences, and to the means of keeping control of them. No such reckoning exists for the Soviet side. % ledger: cwd:cost-us
+\end{measure}
+
+The Soviet programme had its own geography. Ten or so towns were left off every map and known by a post-office number: Arzamas-16, where bombs were designed, and Chelyabinsk-40, where plutonium was made. Prisoners did much of the building. Those who moved in found good housing, full shops and a fence. In September 1957 a tank of waste blew up at Chelyabinsk-40, and its cloud crossed the fields of 87~villages.
+Prisoners in barracks near the plant were left there. Soldiers had the villagers, children among them, bury the harvest, many with their bare hands. Three villages were cleared within ten days and four more by the end of 1958; the others stayed. Nothing was announced. % ledger: cwd:closed-cities, cwd:waste-1957, cwd:waste-people
+
+Others followed the two leaders. Britain tested in 1952, France in 1960, China in 1964. India exploded a device in 1974 and called it peaceful. % ledger: cwd:first-tests
+Israel never announced a weapon and never signed the treaty against them. % ledger: cwd:npt
+
+\section{Bombers, missiles, submarines}
+
+\begin{definition}[Intercontinental ballistic missile]\label{def:cwd:nuclear-weapons-arms-race:icbm}
+An \emph{intercontinental ballistic missile}\index{intercontinental ballistic missile} is a rocket that throws a warhead above the atmosphere to a target more than about \num{5500}~kilometres away. The flight lasts about half an hour.
+\end{definition}
+
+Until the late 1950s a bomb travelled in an aircraft, for many hours. In August 1957 the Soviet Union tested a missile that could cross between continents, and in October it put Sputnik, the first artificial satellite, into orbit. Nikita Khrushchev boasted of growing stocks of such missiles. American politicians, John F. Kennedy among them, spoke of a ``missile gap''. % ledger: cwd:gap-claim
+There was one, in the opposite direction.
+In September 1961 American intelligence, on new evidence, put the Soviet force at 10~to 25 launchers. % ledger: cwd:nie-1961
+The United States built on: \num{1000} Minuteman missiles were placed in silos under the northern plains in the 1960s, each ready about a minute after the keys were turned. % ledger: cwd:minuteman
+
+On 15~November 1960 the submarine \emph{George Washington} left on patrol with 16 Polaris missiles. An enemy could aim at an airfield or a silo. It could not aim at a ship that it could not find. % ledger: cwd:polaris-1960
+
+\omphoto{images/book8/cwd-nuclear-weapons-arms-race-george-washington.jpg}{0.55\linewidth}{The \emph{George Washington} on the surface, 1970s. The missile tubes stand upright behind the tower, under the two rows of hatches.}{U.S. Navy; Wikimedia Commons, public domain.}
+
+\begin{definition}[Second-strike capability]\label{def:cwd:nuclear-weapons-arms-race:second-strike}
+A state has a \emph{second-strike capability}\index{second-strike capability} when enough of its weapons would survive a surprise attack to destroy the attacker in return.
+\end{definition}
+
+In June 1970 came a missile that carried three warheads, each sent to its own target. The Soviet Union soon had such missiles too, and larger ones. % ledger: cwd:mirv
+
+\begin{definition}[MIRV]\label{def:cwd:nuclear-weapons-arms-race:mirv}
+A missile with \emph{multiple independently targetable re-entry vehicles}\index{MIRV} (MIRV) carries several warheads that separate in space and fall on different targets.
+\end{definition}
+
+The arithmetic of \omterm{def:cwd:nuclear-weapons-arms-race:mirv}{MIRV} troubled both staffs. With one warhead per missile, an attacker spends one missile, at least, to destroy one. With three or ten warheads, one missile can destroy several in their silos, and the side that fires first gains. The report on the American project had listed ``enhancement of a first-strike capability'' among the benefits. % ledger: cwd:mirv
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\footnotesize, x=0.385cm, y=0.95cm]
+\draw[->, thick] (0,0) -- (32.5,0);
+\foreach \x in {0,5,10,15,20,25,30} {\draw (\x,0.08) -- (\x,-0.08) node[below] {\x};}
+\node[anchor=north] at (16,-0.55) {minutes after a missile is launched};
+\fill[omThm!55] (0,0.45) rectangle (30,0.85); \node[anchor=west] at (0.3,0.65) {flight of an intercontinental missile, silo to target};
+\fill[omDef!45] (2,1.25) rectangle (30,1.65); \node[anchor=west] at (2.3,1.45) {seen by satellite (1970s): 25 to 30 minutes left};
+\fill[omDef!45] (15,2.05) rectangle (30,2.45); \node[anchor=west] at (15.3,2.25) {seen by radar (1960s): 15 left};
+\fill[omExo!60] (23,2.85) rectangle (30,3.25); \node[anchor=east] at (22.7,3.05) {submarine near the coast: 3 to 7 minutes of warning};
+\draw[omProp, very thick, <->] (23,3.75) -- (30,3.75); \node[anchor=east] at (22.7,3.75) {time for a president to decide: 3 to 7 minutes};
+\end{tikzpicture}
+
+\smallskip{\small The half hour: how long an attack would have taken to arrive, and how long before that it could be seen, by American documents.}
+\end{omfigure}
+% ledger: cwd:warning-times, cwd:minuteman
+
+\section{Tests and fallout}
+
+\begin{ommap}{Main places of nuclear tests to 1991, by the state that used them, and the fields of the first intercontinental missiles (names in italics). Coasts only.}{Natural Earth}
+  \input{figdata/cold-war/03-nuclear-weapons-arms-race/out/sites.tex}
+  \battle{-116}{37.1}{above}{Nevada (US, UK)}
+    \battle{165.3}{11.6}{left}{Bikini (US)}
+    \battle{-157.4}{1.9}{right}{Christmas I. (UK, US)}
+  \battle{115.6}{-20.4}{below}{Monte Bello (UK)}
+  \battle{78}{50.3}{above}{Semipalatinsk (USSR)}
+    \battle{55}{73}{right}{Novaya Zemlya (USSR)}
+  \battle{0}{26.7}{above}{Reggane (France)}
+  \battle{-138.9}{-21.9}{below}{Mururoa (France)}
+  \battle{88.7}{41}{below}{Lop Nor (China)}
+  \battle{71.8}{27}{below}{Pokhran (India)}
+  \place{-111.2}{47.5}{above}{\itshape Montana}
+    \place{40.5}{62.9}{below}{\itshape Plesetsk}
+\end{ommap}
+
+From 1945 to 1991 the nuclear powers announced \num{2025} test explosions: \num{1024} American, 715 Soviet, 286 by four more states. % ledger: cwd:tests-1962, cwd:tests-total
+Of these, 528 took place in the open air: 219 Soviet, 215 American and 94 British, French and Chinese. The peak year was 1962, with 178. % ledger: cwd:tests-air, cwd:tests-1962
+
+\begin{omchart}{Nuclear tests per year, 1945--1991. The gap of 1959--1960 is a truce that the three powers kept without a treaty; the Soviet Union ended it on 1~September 1961. Most tests after 1963 were underground.}{Arms Control Association, from official lists}
+\begin{tikzpicture}
+\begin{axis}[omrecord, ybar stacked, bar width=4.6pt, width=0.92\linewidth, height=0.38\linewidth, ymin=0, ymax=190, xmin=1944, xmax=1992,
+  xtick={1945,1950,1955,1960,1965,1970,1975,1980,1985,1990}, xticklabel style={/pgf/number format/1000 sep=}, ylabel={tests}, legend pos=north east, legend style={font=\footnotesize, draw=none}]
+\addplot+[fill=omDef!70, draw=omDef] table[x=year,y=us] {figdata/cold-war/03-nuclear-weapons-arms-race/out/tests.csv}; \addlegendentry{United States}
+\addplot+[fill=omThm!70, draw=omThm] table[x=year,y=ussr] {figdata/cold-war/03-nuclear-weapons-arms-race/out/tests.csv}; \addlegendentry{Soviet Union}
+\addplot+[fill=omMeth!60, draw=omMeth] table[x=year,y=others] {figdata/cold-war/03-nuclear-weapons-arms-race/out/tests.csv}; \addlegendentry{Britain, France, China, India}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: cwd:tests-1945, cwd:tests-1991
+
+On 1~March 1954 the American test ``Bravo'', on Bikini atoll in the Marshall Islands, was expected to give 6~megatonnes and gave 15. The fireball sucked up the coral of the reef, and radioactive ash fell for hours downwind. It covered Rongelap, 180~kilometres away, whose people were taken off only two days later: 236~islanders in all were evacuated. It also covered a Japanese fishing boat, the \emph{Lucky Dragon}. All 23 men
+were contaminated, and one of them, Aikichi Kuboyama, died in September. Washington paid Japan two million dollars. The islanders' health claims took decades. % ledger: cwd:bravo, cwd:bravo-japan
+
+\omphoto{images/book8/cwd-nuclear-weapons-arms-race-bravo.jpg}{0.42\linewidth}{The test ``Bravo'' at Bikini atoll, 1 March 1954, photographed from the air above the clouds.}{United States Department of Energy; Wikimedia Commons, public domain.}
+
+At Semipalatinsk the Soviet Union fired 456 charges, 118 of them above ground or in the air. Villages lay just outside the site. A European research project that tried to follow their inhabitants found that the effects on their health ``have not been well investigated''. % ledger: cwd:semipalatinsk
+
+Dust that rises to the stratosphere falls everywhere. In public the American atomic commission denied any harm; in private its scientists worried about strontium-90 in the food supply. How dangerous was it? By the count of the United Nations' scientific committee, the average person's yearly dose from fallout peaked in 1963 at 0.15~millisieverts, about 7~per cent of what rocks, air and food give anyway. Averages hide the Marshall Islands and the
+steppe. A small extra risk, multiplied by a whole population, also becomes a number of deaths: an American official study put the deaths from cancer in the United States at more than \num{11000}, tentatively. % ledger: cwd:fallout-dose, cwd:fallout-us
+
+\section{Living with the weapon}
+
+\begin{definition}[Deterrence]\label{def:cwd:nuclear-weapons-arms-race:deterrence}
+\emph{Deterrence}\index{deterrence} means preventing an attack by the threat of a reply that would cost the attacker more than he could gain.
+\end{definition}
+
+In the 1950s Washington promised to answer even an attack by tanks with nuclear bombs: this ``massive retaliation'' was cheaper than keeping as many divisions as the Soviet Union. The first complete war plan, of 1960, showed what it meant. In a first blow with everything, \num{3200} weapons would have fallen on \num{1060} targets, from East Germany to China. Eisenhower said that it ``frighten[ed] the devil out of
+me''. % ledger: cwd:siop
+From 1962 his successors asked the allies for something between surrender and that: more ordinary troops, and nuclear use by steps. NATO adopted this ``flexible response'' five years later. % ledger: cwd:flexible
+
+By then each side could destroy its rival even after being struck first. The Americans called it ``mutual assured destruction''. John Lewis Gaddis writes that by signing the treaty of 1972, which kept both sides open to attack, the Soviet Union accepted the same reasoning. The treaty also let Moscow keep the interceptors that it had placed round the capital, and it modernised them in the 1980s. % ledger: cwd:mad, cwd:abm-moscow
+
+\omrecon{images/book8/ai/cwd-nuclear-weapons-arms-race-school-drill.jpg}{0.36\linewidth}{A shelter drill in an American primary school of the early 1950s. Children were taught to crouch under their desks. The official campaign of 1951 had a cartoon turtle as its teacher.} % ledger: cwd:duck-cover
+
+Machines and men sometimes failed. On 17~January 1966 a bomber with four thermonuclear bombs collided with its tanker above Palomares, in Spain. None exploded, but two broke open and scattered plutonium; \num{1400}~tons of earth were shipped away, and one bomb lay in the sea for eighty days. After the false alarm of 1979, Leonid Brezhnev wrote to President Carter that there ``should be no errors in such
+matters''. There were three more within a year. One was blamed on a faulty chip worth 46~cents. In September 1983 a new Soviet satellite system reported five American missiles. The officer on duty, Stanislav Petrov, judged that nobody starts a war with five, and reported a false alarm. % ledger: cwd:palomares, cwd:alarm-1979, cwd:alarm-1980, cwd:petrov
+
+\section{Limits by treaty}
+
+\begin{definition}[Verification]\label{def:cwd:nuclear-weapons-arms-race:verification}
+\emph{Verification}\index{verification of treaties} is the checking, by inspectors, instruments or satellites, that the parties to a treaty do what they signed.
+\end{definition}
+
+Every negotiation met the same obstacle. The United States wanted inspectors on the ground; the Soviet Union saw them as spies. A ban on all tests failed over the number of visits a year: Washington came down from twenty to about six, Moscow offered two or three. % ledger: cwd:test-ban-inspections
+What instruments could see from afar was another matter. So the treaty signed in Moscow on 5~August 1963 forbade tests in the air, in space and under water, and left those underground. The air grew cleaner. The number of tests did not fall. France and China did not sign, and went on testing in the open air. % ledger: cwd:test-ban, cwd:tests-air
+
+The treaty of 1968 against the spread of the weapon is a bargain between unequal partners. Five states keep it for the time being and promise to negotiate about giving it up. All others renounce it, accept inspection, and get help with peaceful atomic energy. China and France did not sign, nor did India, Pakistan and Israel. % ledger: cwd:npt
+
+Satellites made the next step possible, since silos and submarines under construction can be counted from orbit. SALT~I, in 1972, limited the number of missiles. The treaty that went with it limited each side to 200 interceptors, so that neither would feel safe enough to strike. Warheads, which satellites cannot see, were not limited, and \omterm{def:cwd:nuclear-weapons-arms-race:mirv}{MIRV} multiplied them. A second agreement, of 1979, was never ratified. % ledger: cwd:salt-content
+
+Treaties could also be broken. The convention of 1972 against biological weapons had no inspectors. Moscow signed it and went on making them. In 1979 anthrax escaped from a military plant at Sverdlovsk and killed at least 68~people; the government blamed tainted meat, and it was the Russian president, Boris Yeltsin, who admitted the breach in February 1992. % after1991-ok % ledger: cwd:sverdlovsk
+In 1987 President Reagan reported to Congress that a large radar near Krasnoyarsk, in Siberia, was ``a clear violation'' of the treaty on missile defence; Moscow said that it served to track objects in space. In October 1989 its foreign minister, Eduard Shevardnadze, told the Soviet parliament that the radar did break the treaty and would be taken down. % ledger: cwd:krasnoyarsk
+
+In March 1983 President Reagan broke with that reasoning. He asked his engineers for a shield in space that would stop missiles in flight. Moscow protested that it would allow an attacker to strike and then hide behind it. At Reykjavik in 1986 he and Mikhail Gorbachev talked for some hours of abolishing nuclear weapons altogether, and parted over the shield. % ledger: cwd:sdi-1983
+
+In 1981 Reagan had proposed that both sides give up their medium-range missiles in Europe. Moscow refused, and new American missiles arrived there in 1983. Reductions came only when Gorbachev accepted that offer, and inspectors with it. The INF treaty of December 1987 abolished land-based missiles with a range of 500 to \num{5500}~kilometres: \num{1846} Soviet and 846 American ones were destroyed, under the eyes of officers of the former target. % ledger: cwd:inf, cwd:inf-sides, cwd:zero-option
+START, signed on 31~July 1991, set a ceiling of \num{6000} long-range warheads for each side, by its own rules of counting. % ledger: cwd:start
+
+\section{How do we know?}
+
+American figures come from the owner. Washington published the size of its stockpile in 1993 and 2010. Soviet totals rest on statements by Russian ministers, and nobody outside can check them. War plans and accident reports were released one by one, with passages blacked out. Large tests are the best known fact of all: seismographs on every continent recorded them. % ledger: cwd:stock-open, cwd:soviet-peak
+
+\begin{source}{A policy of bluff}{National Security Council, report NSC-68, 14~April 1950, \emph{Foreign Relations of the United States}, 1950, volume~I, no.~85}
+% rights: United States government document, public domain
+``Without superior aggregate military strength, in being and readily mobilizable, a policy of `containment'---which is in effect a policy of calculated and gradual coercion---is no more than a policy of bluff. At the same time, it is essential to the successful conduct of a policy of `containment' that we always leave open the possibility of negotiation with the U.S.S.R.''
+\end{source}
+% ledger: cwd:nsc68
+
+\emph{Who, when, for whom?} A small group of officials wrote it for the president, eight months after the first Soviet test. It was secret. \emph{What it shows.} The authors tie strength and negotiation together: talks without arms would be bluff, arms without talks a dead end. \emph{What to doubt.} The paper was written to obtain money. It guessed that the Soviet Union would have 200~bombs by the middle of the
+decade, and gave its guesses the weight of facts. The war in Korea, ten weeks later, did more than the argument: the defence budget nearly tripled. % ledger: cwd:nsc68, cwd:nsc68-budget
+
+\begin{evidence}[Two versions of one telephone call]
+The story that opens this chapter comes from the memoir of Robert Gates, who later headed the intelligence agency and had it from Brzezinski. He places it on 9~November 1979. The Arms Control Association tells the same story and dates it 3~June 1980, the night of another false alarm. The archives prove both alarms and explain their causes, but contain no record of the call. The memory
+may be exact, or two nights may have become one. % ledger: cwd:alarm-1979, cwd:alarm-1980
+\end{evidence}
+
+\begin{debate}[Did the bomb keep the peace?]
+\textbf{Yes, in large part.} John Lewis Gaddis called the years after 1945 the ``long peace'' and held that nuclear weapons had something to do with it. Lawrence Freedman argues that fear of retaliation was the source of prudence: without it, leaders of earlier generations had gone to war hoping for a quick victory. % ledger: cwd:debate-peace
+
+\textbf{Hardly.} John Mueller, in 1988, called the weapons irrelevant to the result. Two governments that remembered the Second World War, and were content with what they had gained from it, would have avoided a third in any case. In 1950 American bombs did not stop the attack on South Korea. % ledger: cwd:debate-peace
+
+\textbf{The difficulty.} Both sides explain something that did not happen. No document can show the war that was avoided. The false alarms add a question to each view: prudence, or luck? % ledger: cwd:debate-peace
+\end{debate}
+
+\begin{beforeafter}
+\textbf{Limiting arms by treaty.} Before: the naval treaties of the 1920s, in the volume on the first half of the century. After: the reforms in Moscow that made inspection possible, \cref{ch:cwd:gorbachevs-soviet-union}.
+
+\textbf{Splitting the atom.} Before: the physics of the 1930s. After: electricity from reactors, \cref{ch:cwd:energy-nuclear-power-environment}.
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:cwd:nuclear-weapons-arms-race:order}
+Put in order, with a year for each: first missile submarine on patrol; first Soviet test; ban on tests in the air; first Chinese test; INF treaty; first intercontinental missile.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:cwd:nuclear-weapons-arms-race:map}
+Look at the map. (a) Which states tested outside their home territory? (b) What do most of the places have in common? (c) Why does that not mean that nobody lived there?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:cwd:nuclear-weapons-arms-race:chart}
+Use the chart of tests. (a) When did testing stop for two years, and was there a treaty? (b) What changed after 1963, and what did not?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:cwd:nuclear-weapons-arms-race:mirv}
+Two rivals have 100 silos each. An attacking warhead destroys a silo with a chance of one half, and an attacker sends two at each silo. (a) What share of the silos survives? (b) With one warhead per missile, how many missiles must the attacker fire to attack them all? (c) And with four? (d) Which case makes a surprise attack more tempting?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:cwd:nuclear-weapons-arms-race:gap}
+Why could many informed Americans believe in the ``missile gap'' in 1960? Who gained from the belief in Moscow, and who in Washington? What ended it?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:cwd:nuclear-weapons-arms-race:dose}
+The highest yearly dose from fallout was, on average, about 7~per cent of the natural one. One newspaper writes ``harmless'', another ``thousands of deaths''. Show that both can start from correct figures, and say what each leaves out.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:cwd:nuclear-weapons-arms-race:defence}
+In 1972 the two rivals agreed \emph{not} to defend themselves against missiles. Explain the reasoning, using the definitions of \omterm{def:cwd:nuclear-weapons-arms-race:deterrence}{deterrence} and \omterm{def:cwd:nuclear-weapons-arms-race:second-strike}{second-strike capability}. What would a critic of the treaty answer?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:cwd:nuclear-weapons-arms-race:verification}
+``It was the means of checking, not the will to agree, that decided what each treaty contained.'' Test this with the treaties of 1963, 1972 (missiles, and biological weapons) and 1987.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Counting, checking, promising]\label{pb:cwd:nuclear-weapons-arms-race:documents}
+Four documents on what was known, what was suffered and what was promised, between 1954 and 1968.
+
+\begin{source}{Document 1. The islanders' petition}{Congress of the Marshall Islands to the United Nations, 20~April 1954, as summarised by the National Security Archive, which quotes some of its words}
+% rights: three short phrases quoted
+The petition cites the ``increasing danger'' of the tests and calls land ``the very life of the people''. It asks for an end to testing in the area. If that cannot be had, it asks for ``all possible precautionary measures'' and for instruction in safety. The islands were then a United Nations trust territory governed by the United States.
+\end{source}
+% ledger: cwd:petition
+
+\begin{source}{Document 2. A secret estimate}{National Intelligence Estimate 11-8/1-61, 21~September 1961, top secret, \emph{Foreign Relations of the United States}, 1961--1963, volume~VIII, no.~45}
+% rights: United States government document, public domain
+``We estimate that the present Soviet ICBM strength is in the range of 10--25 launchers from which missiles can be fired against the US [\dots]. Although Soviet propaganda has assiduously cultivated an image of great ICBM strength, the bulk of the USSR's present capability to attack the US is in bombers and submarine-launched missiles rather than in a large ICBM force.''
+\end{source}
+% ledger: cwd:nie-1961
+
+\begin{source}{Document 3. Tests by year}{Arms Control Association, from official lists}
+% rights: facts, table made for this book
+\centering\small
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+ & 1957 & 1958 & 1959 & 1960 & 1961 & 1962 & 1963 & 1964\\
+\midrule
+United States & 32 & 77 & 0 & 0 & 10 & 96 & 47 & 45\\
+Soviet Union & 16 & 34 & 0 & 0 & 59 & 79 & 0 & 9\\
+Other states & 7 & 5 & 0 & 3 & 2 & 3 & 3 & 6\\
+\bottomrule
+\end{tabular}
+\end{source}
+% ledger: cwd:tests-1957, cwd:tests-1958, cwd:tests-1959, cwd:tests-1960, cwd:tests-1961, cwd:tests-1962, cwd:tests-1963, cwd:tests-1964
+
+\begin{source}{Document 4. The bargain of 1968}{Treaty on the Non-Proliferation of Nuclear Weapons, 1~July 1968, extracts}
+% rights: international treaty, official text
+``Article~I. Each nuclear-weapon State Party to the Treaty undertakes not to transfer to any recipient whatsoever nuclear weapons [\dots]. Article~IV.1. Nothing in this Treaty shall be interpreted as affecting the inalienable right of all the Parties to the Treaty to develop research, production and use of nuclear energy for peaceful purposes [\dots]. Article~VI. Each of the Parties to the Treaty undertakes to pursue negotiations in good
+faith on effective measures relating to cessation of the nuclear arms race at an early date and to nuclear disarmament [\dots]. Article~X.1. Each Party shall in exercising its national sovereignty have the right to withdraw from the Treaty if it decides that extraordinary events, related to the subject matter of this Treaty, have jeopardized the supreme interests of its country.''
+\end{source}
+% ledger: cwd:npt-text
+
+\begin{enumerate}
+\item What event, seven weeks earlier, explains document~1?
+\item What does the petition ask first, and what does it ask if the first is refused?
+\item Why could the islanders write to the United Nations?
+\item For whom was document~2 written? What does it say about Soviet speeches?
+\item Compare document~2 with the talk of a ``missile gap''. Who could correct it in public, and what would the correction reveal?
+\item Khrushchev knew the true number. Suggest a reason why he let the larger one be believed.
+\item In document~3, which years show the truce? Who ended it? Check with the figures of 1961.
+\item Add up the tests of 1961 and 1962 for the two leaders. Which one fired more?
+\item The ban on tests in the air was signed in August 1963. Does document~3 show that testing stopped? Explain.
+\item What does Article~I ask of the nuclear powers? What does Article~VI ask of them?
+\item Which words of Article~VI make it hard to say whether the promise has been kept?
+\item What does Article~IV give to the states that renounce the weapon? Why did it worry some inspectors?
+\item What does Article~X allow? Why did states insist on it?
+\item Which of the four documents is weakest as evidence, and for what question is it still the best? Why could the villagers near Chelyabinsk-40 have written no such document?
+\item Plan an essay in three parts: ``Why was it easier to ban some tests than to ban the bomb?''
+\end{enumerate}
+\end{problem}

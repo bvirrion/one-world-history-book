@@ -1,0 +1,377 @@
+% Book 3A, main region W, main theme T.
+% Outline: copper, tin, bronze, furnaces, long-distance ore trade
+\chapter{The first metals}\label{ch:anc:first-metals}
+
+About \bc{1320} a ship sank off Uluburun, a cape on the south coast of today's Turkey. Divers later found ten tonnes of copper in its hold, and one tonne of tin. Ten to one is the recipe for good \omterm{def:anc:first-metals:bronze}{bronze}. % ledger: anc:uluburun, anc:tin-bronze
+The copper came from Cyprus. Some of the tin may have come from mountains more than \num{3000}~km to the east, where nobody can have heard of the ship. How did people learn to make metal out of stone, and why did they go so far for it?
+
+\begin{recall}
+Farming villages stood in south-west Asia by \bc{8000} and in much of Europe by \bc{5000}. Some of them raised great works and buried a few of their dead with treasures. They cut wood, meat and grain with stone.
+\end{recall}
+
+\begin{ommap}{Copper, tin and early metalworking named in this chapter, about \num{8200} to \bc{1000}. Red squares: sources of tin, some of them disputed.}{Natural Earth; positions after the works cited}
+  \input{figdata/ancient/05-first-metals/out/metals.tex}
+  \place{39.73}{38.22}{right}{Çayönü}
+  \place{21.4}{44.3}{below left}{Belovode}
+  \place{22.1}{44.35}{above right}{Rudna Glava}
+  \place{27.86}{43.2}{right}{Varna}
+  \place{11.0}{46.8}{above left}{Iceman}
+  \place{13.1}{47.4}{above right}{Mitterberg}
+  \place{-3.85}{53.33}{above right}{Great Orme}
+  \place{35.5}{30.6}{right}{Faynan}
+  \place{33.45}{29.05}{below left}{Serabit el-Khadim}
+  \place{43.26}{35.46}{below right}{Assur}
+  \place{29.69}{36.13}{below}{Uluburun}
+  \begin{scope}[every node/.style={font=\scriptsize, fill=white, fill opacity=0.8, text opacity=1, inner sep=1pt}]
+    \foreach \x/\y in {-5/50.35, 13.2/50.6, 34.7/37.8, 68/39.4} \fill[red!70!black] (\x-0.4,\y-0.3) rectangle (\x+0.4,\y+0.3);
+    \node[below] at (-5,49.9) {Cornwall};
+    \node[above right] at (13.4,50.8) {Ore Mountains};
+    \node[above] at (34.7,38.2) {Kestel};
+    \node[above left] at (72.4,39.7) {Mušiston and Karnab};
+  \end{scope}
+  \sea{17.4}{34.5}{Mediterranean Sea}
+\end{ommap}
+% ledger: anc:native-copper, anc:belovode, anc:rudna, anc:varna, anc:iceman, anc:orme, anc:faynan, anc:harurre, anc:kanesh, anc:uluburun, anc:kestel, anc:musiston, anc:tin-bronze
+
+\begin{timebars}{-8500}{-1000}{1000}{Metals in the lands of the map. Every date moves when an older piece is found and dated.}
+  \timebar{-8200}{-5000}{native copper, hammered, in Turkey}
+  \timebar[omThm]{-5000}{-1000}{copper smelted from ore}
+  \timebar[omMeth]{-4000}{-2050}{copper with arsenic}
+  \timebar[omProp]{-3000}{-1000}{\omterm{def:anc:first-metals:bronze}{bronze} with tin}
+  \timemark{-4450}{gold of Varna}
+  \timemark{-1900}{Kanesh}
+\end{timebars}
+% ledger: anc:native-copper, anc:belovode, anc:arsenical, anc:tin-bronze, anc:varna, anc:kanesh
+
+\section{From a green stone to a red metal}
+
+A little copper lies in the earth as metal, ready to pick up. This is called native copper. In south-eastern Turkey, at Çayönü and in villages near it, people hammered it into beads and hooks from the late 9th millennium BC. They learned a trick as well. Hammered copper grows hard and cracks; heated to a few hundred degrees, it is soft again and can be
+hammered further. Most of their beads, however, were not metal. They were cut from malachite, a green ore of copper, for its colour. % ledger: anc:native-copper
+
+The same discovery was made on the other side of the world. Around the Great Lakes of North America hunters heated and hammered native copper into knives, awls and spear points. By recent dates they began before \bc{7500}, and used the metal most between \num{5000} and \bc{3000}. % ledger: anc:old-copper
+
+\begin{definition}[Smelting]\label{def:anc:first-metals:smelting}
+\emph{Smelting}\index{smelting} is the making of metal from ore by heat and a second substance, usually charcoal, which takes the oxygen out of the ore.
+\end{definition}
+
+\omterm{def:anc:first-metals:smelting}{Smelting} is a much larger step than hammering or melting. A green stone goes into the fire, and a red metal comes out. Two things are needed at once. The heat must reach about \num{1080}~°C, more than an open wood fire gives, so air has to be blown in. And the ore must lie buried in burning charcoal, short of air: the charcoal then gives off a gas, carbon
+monoxide, which pulls the oxygen from the ore. Too little air, and the metal does not run; too much, and it turns back into something like ore. % ledger: anc:copper-melt, anc:smelting
+
+\begin{definition}[Slag]\label{def:anc:first-metals:slag}
+\emph{Slag}\index{slag} is the dark, glassy waste of \omterm{def:anc:first-metals:smelting}{smelting}: the melted rock that was in the ore. It is heavy, worthless and nearly indestructible, and so it is the archaeologist's best sign of a furnace.
+\end{definition}
+
+The oldest \omterm{def:anc:first-metals:slag}{slag} known was found at Belovode in Serbia. It weighs about five grams, and it was thrown into a pit about \bc{5000}. The metalworkers there chose their ore by eye: stones both green and black, rich in manganese. % ledger: anc:belovode
+Many scholars think that \omterm{def:anc:first-metals:smelting}{smelting} was invented more than once; others look for one place from which it spread. Five grams cannot settle it. % ledger: anc:belovode
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\scriptsize, line cap=round, line join=round]
+  % panel A: smelting in a crucible
+  \node[font=\small\bfseries] at (2.6,3.75) {A. Smelting in a pit};
+  \fill[brown!25] (0,0) -- (0,1.7) -- (1.2,1.7) .. controls (1.25,0.55) and (1.7,0.3) .. (2.6,0.3) .. controls (3.5,0.3) and (3.95,0.55) .. (4,1.7) -- (5.2,1.7) -- (5.2,0) -- cycle;
+  \draw[brown!60!black, thick] (0,1.7) -- (1.2,1.7) .. controls (1.25,0.55) and (1.7,0.3) .. (2.6,0.3) .. controls (3.5,0.3) and (3.95,0.55) .. (4,1.7) -- (5.2,1.7);
+  \foreach \x/\y in {1.5/1.65,1.8/1.85,2.15/2.05,2.6/2.12,3.05/2.02,3.4/1.85,3.7/1.62,1.55/1.25,3.65/1.22,2/1.65,2.45/1.75,2.9/1.72,3.3/1.5,1.75/0.95,3.45/0.9} \fill[black!80, rotate around={20*\x:(\x,\y)}] (\x-0.17,\y-0.1) rectangle (\x+0.17,\y+0.1);
+  \foreach \x/\y in {2.2/1.38,2.65/1.45,3/1.28,2.4/1.15,2.8/1.08} \fill[green!45!black] (\x,\y) circle (0.12);
+  \draw[orange!90!black, thick, fill=orange!30] (1.95,0.85) .. controls (2,0.5) and (3.2,0.5) .. (3.25,0.85) -- cycle;
+  \fill[red!65!brown] (2.1,0.68) .. controls (2.3,0.56) and (2.9,0.56) .. (3.1,0.68) -- cycle;
+  \draw[line width=2.2pt, brown!70!black] (0.15,2.95) -- (1.5,1.5);
+  \draw[line width=2.2pt, brown!70!black] (5.05,2.95) -- (3.7,1.5);
+  \draw[->, blue!60!black, thick] (0.5,3.05) -- (1.05,2.45); \draw[->, blue!60!black, thick] (4.7,3.05) -- (4.15,2.45);
+  \node[blue!60!black] at (1.15,3.2) {air}; \node[blue!60!black] at (4.05,3.2) {air};
+  \node[anchor=west] (c) at (5.35,2.2) {charcoal}; \draw (c.west) -- (3.45,1.9);
+  \node[anchor=west] (o) at (5.35,1.45) {green ore}; \draw (o.west) -- (3.1,1.28);
+  \node[anchor=west] (s) at (5.35,0.85) {slag, floating}; \draw (s.west) -- (3.05,0.8);
+  \node[anchor=west] (m) at (5.35,0.3) {copper, below}; \draw (m.west) -- (2.95,0.63);
+  % panel B: lost wax
+  \begin{scope}[xshift=8.1cm]
+    \node[font=\small\bfseries] at (3.1,3.75) {B. Casting in lost wax};
+    \foreach \i/\t in {0/{1. wax\\model},1/{2. clay\\around it},2/{3. fire: the\\wax runs out},3/{4. metal\\poured in}} \node[align=center] at (0.4+1.8*\i,0.15) {\t};
+    \foreach \i in {1,2,3} \draw[fill=brown!45, thick, draw=brown!60!black, rounded corners=3pt] (-0.22+1.8*\i,0.85) rectangle (1.02+1.8*\i,2.85);
+    \foreach \i/\c in {0/yellow!70!orange!60,1/yellow!70!orange!60,2/white,3/red!65!brown} {
+      \begin{scope}[xshift=1.8*\i cm]
+        \fill[\c] (0.4,1.25) ellipse (0.33 and 0.26) (0.32,1.35) rectangle (0.48,2.1) (0.4,2.2) circle (0.2) (0.33,2.3) -- (0.24,2.86) -- (0.56,2.86) -- (0.47,2.3) -- cycle;
+      \end{scope}}
+    \draw[->, thick, yellow!60!orange!80!black] (4.0,2.95) .. controls (4.05,3.25) and (4.35,3.25) .. (4.45,2.95);
+    \draw[->, thick, red!65!brown] (5.8,3.3) -- (5.8,2.95);
+  \end{scope}
+\end{tikzpicture}
+\par\smallskip{\small Two inventions in section, simplified. A: a charcoal fire in a pit, blown through pipes; at the end \omterm{def:anc:first-metals:slag}{slag} floats on the heavier copper. B: the clay form is broken to free the metal, so every piece is unique.}
+\end{omfigure}
+% ledger: anc:smelting, anc:belovode, anc:lost-wax
+
+Ore had to be dug. At Rudna Glava, in the same hills, miners followed the veins 15 to 20~m down through more than twenty shafts. They lit fires against the rock, threw water on the hot face so that it cracked, and broke it out with stone hammers and picks of antler. The method had been known for flint. % ledger: anc:rudna
+At Ai Bunar in Bulgaria the remains of three people lay in the mine. % ledger: anc:rudna
+
+\section{Gold and copper in graves}
+
+For a long time metal was above all beautiful. In 1972 a cemetery came to light by chance at Varna, on the Black Sea coast of Bulgaria. It has more than 310 graves of the middle of the 5th millennium BC, and in some of them lay the oldest great treasure of gold known. % ledger: anc:varna
+A man of 40 to 60 years had been buried with over a thousand objects, among them almost 1.6~kg of gold. The next grave held a youth and nothing else at all. Some graves held no body, only the objects, laid out as if someone were there. % ledger: anc:varna
+
+\begin{omfigure}
+\omphoto{images/book3/anc-first-metals-varna-grave.jpg}{0.6\linewidth}{A rich grave of the Varna cemetery, as shown in the Archaeological Museum of Varna. Gold rings lie on both arms, gold discs around the head, on the body and where the clothes were; beside them axes and blades of copper and stone.}{Photograph: Zde, Wikimedia Commons, CC~BY-SA~4.0.}
+\end{omfigure}
+
+It is easy to call the man of grave 43 a king. The bones advise some care. They show that he ate more meat or fish than most, but over the whole cemetery rich food and rich graves do not go together. % ledger: anc:varna
+
+A different picture comes from the ice. The Iceman, found in the Alps in 1991, died between \num{3350} and \bc{3000} with a flint arrowhead in his left shoulder, shot from behind, and with a copper axe still fixed in its handle of yew. The metal is nearly pure, with 0.4~\% arsenic. Its lead matches the ores of southern Tuscany, some 400~km away, although there was copper ore much nearer, in the Alps, and people
+there were already mining it. % ledger: anc:iceman, anc:iceman-death
+So even a man on foot in the mountains owned metal from far off.
+
+\section{Bronze}
+
+\begin{definition}[Alloy]\label{def:anc:first-metals:alloy}
+An \emph{alloy}\index{alloy} is a metal made by melting two or more substances together, at least one of them a metal, so that the product has properties of its own.
+\end{definition}
+
+The first \omterm{def:anc:first-metals:alloy}{alloy} in wide use was an accident, a choice, or first one and then the other. Many copper ores contain arsenic. Smelted, they give a metal that pours better and, when hammered, becomes harder than copper. In Europe such copper, with 2 to 6~\% arsenic, was in use through the fourth and third millennia BC. % ledger: anc:arsenical
+
+\begin{definition}[Bronze]\label{def:anc:first-metals:bronze}
+\emph{Bronze}\index{bronze} is an \omterm{def:anc:first-metals:alloy}{alloy} of copper with tin, best at about nine or ten parts of copper to one of tin. Copper with arsenic is often called arsenical bronze.
+\end{definition}
+
+Tin \omterm{def:anc:first-metals:bronze}{bronze} spread in south-west Asia after about \bc{3000}, and reached Britain about \bc{2150}. It melts fully at about \num{1000}~°C, some eighty degrees below copper, and it runs into fine moulds. Colour counted too: \omterm{def:anc:first-metals:bronze}{bronze} shines like gold. % ledger: anc:tin-bronze, anc:copper-melt
+Was it also harder? That was long taken for granted. Laboratories have since measured many old pieces, and the answer depends less on the metal than on the last blow. % ledger: anc:hardness
+
+\begin{omchart}{Hardness of eight objects from the Early Bronze Age of south-east Spain, on the Vickers scale. Open circles: heated last. Full circles: hammered last. Per cent: share of tin or arsenic in the copper.}{Murillo-Barroso and others (2024)}
+\begin{tikzpicture}
+\begin{axis}[omrecord, width=0.74\linewidth, height=0.42\linewidth, xmin=0, xmax=240, ymin=0.4, ymax=8.6, xlabel={hardness (HV)},
+  ytick={1,2,3,4,5,6,7,8}, yticklabels={{rivet, 2.3~\% arsenic},{awl, 4.1~\% arsenic},{awl, 6.6~\% tin},{dagger, 5.1~\% arsenic},{dagger, 9.4~\% tin},{awl, copper alone},{bracelet, 4.1~\% tin},{rivet, 3.9~\% arsenic}}]
+  \addplot[omThm, only marks, mark=*, mark size=2.2pt] table[x=hv, y=row, col sep=comma] {figdata/ancient/05-first-metals/out/hammered.csv};
+  \addplot[omMeth, only marks, mark=o, mark size=2.2pt, line width=1pt] table[x=hv, y=row, col sep=comma] {figdata/ancient/05-first-metals/out/annealed.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: anc:hardness
+
+A well-hammered copper awl was almost as hard as a \omterm{def:anc:first-metals:bronze}{bronze} dagger. What tin gave without fail was good casting and a colour. It could also be measured out: a smith who adds one part of tin to nine of copper knows what he will get, which is not true of a stone with arsenic in it. Which of these reasons weighed most is still
+argued. % ledger: anc:hardness, anc:arsenical
+
+\begin{definition}[Lost-wax casting]\label{def:anc:first-metals:lost-wax}
+\emph{Lost-wax casting}\index{lost-wax casting} is a way of casting metal in one piece: a model is made of wax and covered with clay; the clay is baked, the wax runs out, and metal is poured into the hollow.
+\end{definition}
+
+Axes and sickles were cast in open or two-part moulds of stone and clay. For figures and complicated shapes smiths turned to wax. So were made the finest pieces of a hoard from a cave near the Dead Sea, of the time before
+\num{3600}~BC: a crown set with birds, sceptres, ornate mace heads. % ledger: anc:lost-wax
+
+\begin{omfigure}
+\omrecon{images/book3/ai/anc-first-metals-crucible-foundry.jpg}{0.72\linewidth}{casting \omterm{def:anc:first-metals:bronze}{bronze} in an Egyptian workshop, about \bc{1450}. The tomb of the vizier Rekhmire speaks of coppersmiths who cast the doors of a temple; the room, the faces and the light are imagined.}
+\end{omfigure}
+% ledger: anc:rekhmire
+
+\section{Where did the tin come from?}
+
+Copper ore is found in many hills. Tin is rare, and in the plains of Mesopotamia, whose cities used much \omterm{def:anc:first-metals:bronze}{bronze}, there is none. Every knife with tin in it had therefore come by a chain of hands. Which chain, and from where, is one of the oldest questions about the \omterm{def:anc:first-metals:bronze-age}{Bronze Age}.
+
+\begin{debate}[The sources of the tin]
+\textbf{Anatolia.} In 1987 the mine of Kestel was found in the Taurus mountains of Turkey, worked from about \bc{3000}, and beside it a village with more than a tonne of broken crucibles. The finders held that this was an early source of tin. Critics replied that the rock holds little tin, mostly under 0.5~\%, that miners there may have sought something else, and that later
+merchants carried tin \emph{into} Anatolia. A study of 2021 found no other ore worth digging in the mine. % ledger: anc:kestel (after1991-ok: date of a study)
+
+\textbf{Central Asia.} At Karnab and Mušiston, in today's Uzbekistan and Tajikistan, herders mined tin, probably in one season of the year, between about \num{2600} and \bc{1250}. The tin of the Assyrian merchants too came from the east. % ledger: anc:musiston, anc:kanesh
+
+\textbf{Western Europe.} Cornwall in Britain is rich in tin. Ingots found in the sea off Israel, of the 13th and 12th centuries BC, match it best. % ledger: anc:israel-tin
+
+These are not three answers to one question, for the sources may have changed with the centuries. Even one cargo is disputed. For the tin of the Uluburun ship one team names the Taurus and Central Asia (2022). Another answers that the measurements do not show it, and thinks of south-west England and Afghanistan (2023). % after1991-ok: dates of the studies % ledger: anc:uluburun, anc:uluburun-reply
+\end{debate}
+
+Written records begin to help about \bc{1900}. Some \num{23000} clay tablets have been dug up at Kanesh in central Turkey, from the houses of merchants whose home was Assur, on the Tigris, \num{1200}~km away. % ledger: anc:kanesh
+
+\begin{ommap}{The road from Assur to Kanesh, about \bc{1900}. The route drawn is approximate; the caravans had several.}{Natural Earth; route after Dercksen and Klengel, simplified}
+  \input{figdata/ancient/05-first-metals/out/kanesh.tex}
+  \route{(43.26,35.46) (42.1,36.4) (40.2,36.9) (38.2,37.4) (36.9,38.2) (35.63,38.85)}
+  \place{43.26}{35.46}{below}{Assur}
+  \place{35.63}{38.85}{above}{Kanesh}
+  \place{48.25}{32.19}{left}{Susa}
+  \place{44.42}{32.54}{below left}{Babylon}
+  \node[font=\scriptsize, fill=white, fill opacity=0.8, text opacity=1, inner sep=1pt, align=center] at (46.6,34.1) {tin from\\the east};
+  \node[font=\scriptsize, fill=white, fill opacity=0.8, text opacity=1, inner sep=1pt, align=center] at (38.9,34.7) {silver and gold\\back to Assur};
+\end{ommap}
+% ledger: anc:kanesh, anc:kanesh-tax
+
+The merchants bought tin that had come through Susa, and cloth from the south or woven by their own wives and daughters. They packed both on donkeys, about 65~kg of tin to an animal, and walked for six weeks. At Kanesh the local palace opened the packs, took two parts in 65 of the tin and one in 20 of the cloth, and had the first right to buy a tenth of the
+cloth. In return its ruler gave the merchants a place to live and protected the roads as far as he could. The silver went home, and the round began again. % ledger: anc:kanesh, anc:kanesh-tax, anc:kanesh-women
+
+Some preferred side roads to taxes. One letter advises bringing the tin in under the caravan men's clothes; another reports that a smuggler sits in the palace prison under guard. % ledger: anc:kanesh-smuggling
+
+The money behind the trade was organised with care. A dozen or so people put silver into one merchant's ``bag'', for ten years or longer, and shared the gain. A share could be inherited, and even sold. % ledger: anc:naruqqum
+
+\begin{measure}[What did one donkey earn?]
+A donkey leaves Assur with 130 minas of tin, about 65~kg. The palace at Kanesh takes 2 parts in 65:
+\[ 130 \times \tfrac{2}{65} = 4 \text{ minas}, \qquad 130 - 4 = 126 \text{ minas left to sell}. \]
+In Assur such a load cost between 9 and 12 minas of silver. Take 10, that is 600 shekels, or 4.6 for each mina of tin. In Anatolia the price was about double: $126 \times 9.2 \approx 1160$ shekels. So 560 remain. From this must be paid the donkey, its fodder, the driver and the tolls on the way. One modern estimate puts the net profit of the whole trade at about 50~\%, or 300 shekels here. % ledger: anc:kanesh-tax, anc:kanesh-profit
+How much tin moved in all is far less certain. For the same thirty years scholars have proposed 4, 15 and 200~tonnes a year. % ledger: anc:kanesh-volume
+\end{measure}
+
+\begin{definition}[Oxhide ingot]\label{def:anc:first-metals:oxhide}
+An \emph{oxhide ingot}\index{oxhide ingot} is a flat slab of copper or tin, often of 20 to 40~kg, with four drawn-out corners: a common form of metal in the trade of the eastern Mediterranean in the later second millennium BC.
+\end{definition}
+
+The corners probably made it easier to carry. Such ingots have been found from Sardinia to Mesopotamia, and Egyptian painters drew them in tombs. % ledger: anc:oxhide
+
+\begin{omfigure}
+\omphoto{images/book3/anc-first-metals-uluburun.jpg}{0.72\linewidth}{The Uluburun ship as rebuilt in the museum of Bodrum, cut open to show the hold. \omterm{def:anc:first-metals:oxhide}{Oxhide ingots} lie in crossed layers, with round ingots on top; rope, sacks and a large jar stand beside them. The painted sailors are the museum's.}{Photograph: Dosseman, Wikimedia Commons, CC~BY-SA~4.0.}
+\end{omfigure}
+
+\section{What metal changed}
+
+\textbf{Work.} Mines grew. At Faynan in Jordan smelters of the Early \omterm{def:anc:first-metals:bronze-age}{Bronze Age} left some \num{5000}~tonnes of \omterm{def:anc:first-metals:slag}{slag}. In a workshop there, buried by an earthquake, room after room held moulds for axes, chisels and ingots. The Great Orme in Wales has kilometres of narrow tunnels and gave perhaps 230 to 830~tonnes of copper; the Mitterberg
+in Austria, by the highest estimate, \num{20000}. % ledger: anc:faynan, anc:orme
+
+Who dug? For many mines the best guess is farmers in the slack months, some with their families. Others lived by the mine. At Prigglitz in Austria, about \bc{1000}, the miners left almost no chaff, which means that threshed grain was brought up to them. Somebody grew it and was given something in return. To Sinai Egypt's
+kings sent whole expeditions under an official. % ledger: anc:orme-children, anc:prigglitz, anc:harurre
+No miner of this age has left us a word about it.
+
+\textbf{Tools and weapons.} Metal did not replace stone at once. Flint is cheap and cuts well. But metal has one advantage that no stone has. A broken axe can be melted and is an axe again. Metal also made possible a weapon with no other use: the sword, which stone cannot make. % ledger: anc:tin-bronze
+
+\textbf{Measuring.} Grain can be counted in baskets. Metal has to be weighed. Between \num{3000} and \bc{1000} balance weights spread from Mesopotamia as far as western Europe, and their units are so alike that a merchant could have crossed the whole distance with one set. No king ruled that space. The authors of a study of more than \num{2200} weights
+conclude that traders adjusted to one another. % ledger: anc:weights
+
+\textbf{Rank.} Metal is rare, it shines and it lasts. Did chiefs rise because they controlled it, or did they want it because they were already chiefs? Both have been argued. Graves such as those of Varna show that a few could gather it; mines and moulds show that many hands had to agree, or be made to agree, before it reached them. % ledger: anc:varna, anc:faynan, anc:tin-bronze
+
+\begin{definition}[Bronze Age]\label{def:anc:first-metals:bronze-age}
+The \emph{Bronze Age}\index{Bronze Age} is the period in which \omterm{def:anc:first-metals:bronze}{bronze} was the main metal for tools and weapons and iron was rare: from about \num{3000} to \bc{1200} in south-west Asia and the Aegean, later in northern Europe. Large parts of the world had none.
+\end{definition}
+% ledger: anc:tin-bronze, anc:thomsen
+
+\section{How do we know?}
+
+The words ``\omterm{def:anc:first-metals:bronze-age}{Bronze Age}'' come from a museum. From 1816 Christian Thomsen had to put the collection of antiquities in Copenhagen in order. He sorted them by material, and saw from the way they were made that stone, \omterm{def:anc:first-metals:bronze}{bronze} and iron had followed one another. His guide was printed in 1836. It gave an order; it gave no dates. % ledger: anc:thomsen
+
+\begin{method}[Finding the mine]
+\textbf{\omterm{def:anc:first-metals:slag}{Slag}} shows where ore was smelted, how hot the fire was, and what went into it. \textbf{Lead}, present as a trace in copper, has several forms, called isotopes, whose proportions depend on the age and history of the ore. If an axe and a mine agree, the metal \emph{may} come from there; if they differ, it does not. \textbf{Tin} has isotopes too, but they differ
+little from mine to mine. Two mines can look alike, and old metal was melted down and mixed. So these tests exclude more firmly than they prove. % ledger: anc:iceman, anc:israel-tin
+\end{method}
+
+Texts are few, and most were written by those who sent others to the mines.
+
+\begin{source}{A king reports on copper}{Papyrus Harris, written at the death of Ramesses~III of Egypt, 12th century BC; translated by James Henry Breasted, \work{Ancient Records of Egypt}, vol.~4 (Chicago, 1906), §408.}
+% rights: public domain (translation of 1906, author died 1935)
+``I sent forth my messengers to the country of the Atika, to the great copper mines which are in this place. Their galleys carried them; others on the land-journey were upon their asses. It has not been heard before, since kings reign. Their mines were found abounding in copper; it was loaded by ten-thousands into their galleys. They were sent forward to Egypt, and arrived safely. It was
+carried and made into a heap under the balcony, in many bars of copper, like hundred-thousands, being of the color of gold of three times. I allowed all the people to see them, like wonders.''
+\end{source}
+% ledger: anc:atika
+
+The papyrus was drawn up under the king's son, as a list of a father's good deeds for gods and people. Its ``hundred-thousands'' are praise, not a count. But some things in it are said in passing and are the more useful for that. Copper came in bars; the mines were reached both by ship and by donkey; and the metal was heaped where people could see it, so that the king might
+be admired for it. Where Atika lay is not stated; Breasted looked for it in Sinai. The text does not tell who dug, how many died, or whether anyone was paid. % ledger: anc:atika
+
+\begin{beforeafter}
+\textbf{Before:} villages had stone, clay, wood and bone, most of it from close by. \textbf{After:} the best tools and weapons depended on roads. Cities now needed merchants, ships and treaties for their metal. After about \bc{1200} smiths turned more and more to a metal whose ore is found almost everywhere, iron.
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:anc:first-metals:steps}
+Put these steps in the order in which they first appear, with a date for each: \omterm{def:anc:first-metals:bronze}{bronze} with tin, hammered native copper, smelted copper, copper with arsenic. Which of them needs a fire of about \num{1000}~°C or more?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:anc:first-metals:terms}
+Explain with one example each the difference between (a) melting and \omterm{def:anc:first-metals:smelting}{smelting}; (b) ore and \omterm{def:anc:first-metals:slag}{slag}; (c) copper and \omterm{def:anc:first-metals:bronze}{bronze}; (d) an open mould and a lost-wax mould.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:anc:first-metals:chart}
+Read the chart of hardness. (a) Which object is the hardest, and which is the softest? (b) What do the two softest have in common? (c) A museum label says: ``\omterm{def:anc:first-metals:bronze}{Bronze} replaced copper because it is harder.'' What does the chart say to this?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:anc:first-metals:uluburun}
+The ship of Uluburun carried 10~tonnes of copper and 1~tonne of tin. (a) How much \omterm{def:anc:first-metals:bronze}{bronze} could be made of it, and with what share of tin? (b) If a sword takes 0.8~kg of \omterm{def:anc:first-metals:bronze}{bronze} (an assumption), how many swords is that? (c) Why would it be wrong to say that the ship was carrying an army's weapons?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:anc:first-metals:donkeys}
+Use the box ``What did one donkey earn?''. (a) How many donkeys carry 4~tonnes of tin a year, and how many carry 200? (b) At 10 parts of copper to 1 of tin, how much \omterm{def:anc:first-metals:bronze}{bronze} can be made with each quantity? (c) What kind of find would help to choose between the two figures?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:anc:first-metals:iceman}
+The Iceman's copper came from Tuscany, although there was ore nearer to him. Give three explanations. For each, say what else one would expect to find if it were true.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:anc:first-metals:invented}
+``\omterm{def:anc:first-metals:smelting}{Smelting} was invented once and spread.'' ``\omterm{def:anc:first-metals:smelting}{Smelting} was invented several times.'' What finds would support the first claim, and what finds the second? What can Belovode show, and what can the Great Lakes show?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:anc:first-metals:ages}
+Thomsen's three ages are still used to divide the past. Discuss in about 200 words what the division shows well and what it hides. Think of regions without \omterm{def:anc:first-metals:bronze}{bronze}, of stone tools in the \omterm{def:anc:first-metals:bronze-age}{Bronze Age}, and of things that leave little trace.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Who brought the metal?]\label{pb:anc:first-metals:trade}
+Four documents on how metal reached those who used it: by a king's order, by a family firm, and by a chain of strangers.
+
+\begin{source}{Document A. An official in the mines of Sinai}{Stela of Harurre at Serabit el-Khadim, undated, Middle Kingdom (about 2055--\bc{1650}); translated by J.~H. Breasted, \work{Ancient Records of Egypt}, vol.~1 (Chicago, 1906), §§735--737.}
+% rights: public domain (translation of 1906, author died 1935)
+``The majesty of this god dispatched the treasurer of the god\,[\dots] Harurre\,[\dots] to this Mine-land; I arrived in this land in the third month of the second season, although it was not the season for going to this Mine-land. This treasurer of the god saith to the officials who shall come to this Mine-land at this season: Let not your faces flinch on that account; behold, Hathor will turn it to profit\,[\dots] The highlands are hot in summer, and the mountains brand the skin\,[\dots] I addressed the workmen concerning it: `How favored is he who is in this Mine-land!' They said: `There is malachite in this eternal mountain'\,[\dots]
+My army arrived in full quota, all of it, there was none that fell among them. My face flinched not before the work.''
+
+\smallskip{\footnotesize ``The god'' is the king; Hathor is the goddess of the place.}
+\end{source}
+% ledger: anc:harurre
+
+\begin{enumerate}
+  \item Who sent Harurre, who worked under him, and for whom did he write this text?
+  \item Which sentences show that the work was hard? Why does an official tell us so?
+  \item ``There was none that fell among them.'' Why is this worth writing on a stone? What may it tell us about other expeditions?
+  \item The workmen speak in the text. Do we hear their voice?
+\end{enumerate}
+
+\begin{source}{Document B. A letter from Assur to Kanesh}{Taram-Kubi to her husband Innaya, 19th century BC, clay tablet; translation as printed in \work{Archaeology} magazine, November 2023.} % after1991-ok: date of the translation
+% rights: one sentence of a modern translation, quoted for study
+``Do not be impatient; reinforce your witnesses, certify your tablets, and send them to me by the next caravan.''
+
+\smallskip{\footnotesize Innaya was charged in Assur over a sale of lapis lazuli. His wife kept him informed of the case and ran his house there.}
+\end{source}
+% ledger: anc:kanesh-women
+
+\begin{enumerate}[resume]
+  \item What does this one sentence show about writing, law and transport in the trade?
+  \item What was Taram-Kubi's part in the business? Which facts of the chapter fit with it?
+  \item The tablets of Kanesh survived because the town burned about \bc{1835}. How does this affect what we know about the trade?
+\end{enumerate}
+% ledger: anc:kanesh-women
+
+\textbf{Document C. The tin of two finds}
+\begin{center}\small
+\begin{tabular}{@{}lr>{\raggedright\arraybackslash}p{0.37\linewidth}@{}}
+\toprule
+Find & ingots studied & source proposed \\
+\midrule
+Ship of Uluburun, about \bc{1320}, first team & 68 & Taurus mountains, Turkey \\
+ & 35 & Central Asia \\
+ & 2 & uncertain \\
+\quad the same ingots, second team & & for some very likely south-west England, for others perhaps Afghanistan; not the Taurus \\
+Finds off Israel, 13th--12th centuries BC & several & Cornwall \\
+\bottomrule
+\end{tabular}
+
+\smallskip{\footnotesize First team: Powell and others (2022); second team: Berger and others (2023, and 2019 for Israel); from isotopes and trace elements.} % after1991-ok: dates of the studies
+\end{center}
+% ledger: anc:uluburun, anc:uluburun-reply, anc:israel-tin
+
+\begin{enumerate}[resume]
+  \item Calculate the shares of the first team's three groups among the tin of Uluburun, in per cent.
+  \item Both teams measured well and disagree. What can a measurement show, and where does the reading of it begin? If the first team is right, does it prove that merchants from Turkey went to Tajikistan?
+  \item Merchants of Assur brought tin \emph{into} Anatolia about \bc{1900}. How could this be reconciled with a source of tin in the Taurus, if the first team is right?
+\end{enumerate}
+
+\textbf{Document D. How much copper?}
+\begin{center}\small
+\begin{tabular}{@{}lrl@{}}
+\toprule
+Place & tonnes of copper & period \\
+\midrule
+Faynan, Jordan & several hundred & Early \omterm{def:anc:first-metals:bronze-age}{Bronze Age}, about 3600--\bc{2000} \\
+Great Orme, Wales & 232 to 830 & whole \omterm{def:anc:first-metals:bronze-age}{Bronze Age} \\
+\quad its best two centuries & 202 to 756 & about 1600--\bc{1400} \\
+Mitterberg, Austria & up to \num{20000} & 16th to 13th centuries BC \\
+\bottomrule
+\end{tabular}
+
+\smallskip{\footnotesize Estimates from the workings and the \omterm{def:anc:first-metals:slag}{slag}: Levy and others (2002), Williams and Le Carlier de Veslud (2019).} % after1991-ok: dates of the studies
+\end{center}
+% ledger: anc:faynan, anc:orme
+
+\begin{enumerate}[resume]
+  \item What was the yearly output of the Great Orme in its best two centuries? Compare it with the cargo of Uluburun.
+  \item Why are the ranges so wide? Name two quantities that must be guessed.
+  \item From the documents, compare a king's expedition with a family firm: who bears the risk, who gives orders, who gains, and what evidence each leaves.
+  \item Essay plan. ``The age of \omterm{def:anc:first-metals:bronze}{bronze} was an age of long roads.'' Discuss with the four documents, the Iceman and the balance weights. Say also what was \emph{not} moved far.
+\end{enumerate}
+\end{problem}

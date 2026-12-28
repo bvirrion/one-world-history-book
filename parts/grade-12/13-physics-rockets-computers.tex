@@ -1,0 +1,282 @@
+% Book 2C, main region W, main theme T.
+% Outline: the nucleus, radar, satellites, transistors, networks
+\chapter{Physics, rockets and computers}\label{ch:g12:physics-rockets-computers}\chaptermark{Physics, rockets, computers}
+
+In 1941 the American firm Raytheon made seventeen magnetrons a day. The magnetron was a copper block, small enough to hold in the hand, that sent out radio waves ten centimetres long, and the \omterm{def:g12:physics-rockets-computers:radar}{radar} sets of aircraft and warships depended on it. An engineer named Percy Spencer changed the way it was made, and soon the factory turned out \num{2600} a day. % ledger: g12:ph-spencer, war:rc-magnetron
+On 8~October 1945, five weeks after Japan's surrender, Spencer applied for a patent. The same waves, he wrote, could hard-boil an egg with one eighteenth of the usual energy. % ledger: g12:ph-patent
+Much of the new technology of the half-century went that way, from the laboratory to the war, and from the war to the kitchen; some of it went back again. This chapter follows five such journeys and asks who paid, who used the result, and for what.
+
+\begin{recall}
+The \emph{\omterm{def:g11:electricity-steel-chemistry:laboratory}{research laboratory}} in industry is told in \cref{ch:g11:electricity-steel-chemistry}, the bombing of Hiroshima and Nagasaki in \cref{ch:g12:second-world-war-1937}. \emph{\omterm{def:g12:cold-war:deterrence}{Deterrence}}, keeping an enemy from attacking by the threat of a terrible answer, belongs to \cref{ch:g12:cold-war}.
+\end{recall}
+
+\begin{chronology}{Five technologies, 1938--1991}
+  \event{December 1938}{Berlin chemists split uranium.}
+  \event{16 July 1945}{First atomic explosion, in New Mexico.}
+  \event{December 1947}{First \omterm{def:g12:physics-rockets-computers:transistor}{transistor}, at Bell Laboratories.}
+  \event{June 1948}{A computer in Manchester runs a program from its own memory.}
+  \event{1956}{Calder Hall sends electricity from uranium to the British network.}
+  \event{September 1957}{A tank of nuclear waste explodes in the Urals.}
+  \event{4 October 1957}{Sputnik.}
+  \event{September 1958}{First \omterm{def:g12:physics-rockets-computers:transistor}{integrated circuit}.}
+  \event{20 July 1969}{Two men walk on the Moon.}
+  \event{October 1969}{Two distant computers are joined in California.}
+  \event{26 April 1986}{A reactor explodes at Chernobyl.}
+  \event{August 1991}{The World Wide Web is offered to everybody on the networks.}
+\end{chronology}
+% ledger: war:fission-dates, war:rc-trinity, cwd:ce-transistor, cwd:ce-baby, cwd:en-calder, cwd:waste-1957, cwd:rk-sputnik, cwd:ce-kilby, cwd:rk-a11, cwd:ce-arpanet, cwd:en-cherntest, cwd:ce-web
+
+\begin{ommap}{States that had tested an atomic bomb by the end of 1991 (orange), with the year of the first test; behind it the year of the first satellite sent up on a rocket of their own. Japan (blue) sent up a satellite and built no bomb. Approximate borders of 1990.}{Arms Control Association; Siddiqi; Encyclopedia Astronautica; NASA; Cliopatria; Natural Earth}
+  \input{figdata/grade-12/13-physics-rockets-computers/out/bombs1991.tex}
+  \node[font=\scriptsize, align=center] at (-98,40) {United States\\1945 / 1958};
+  \node[font=\scriptsize, align=center] at (95,62) {Soviet Union\\1949 / 1957};
+  \node[font=\scriptsize, align=center] at (103,34) {China\\1964 / 1970};
+  \node[font=\scriptsize, align=center] at (79,21) {India\\1974 / 1980};
+  \node[font=\scriptsize, anchor=east] at (-10,55) {Britain 1952 / 1971};
+  \node[font=\scriptsize, anchor=east] at (-6,46.5) {France 1960 / 1965};
+  \node[font=\scriptsize, anchor=north, align=center] at (141,29) {Japan\\--- / 1970};
+\end{ommap}
+% ledger: cwd:first-tests, cwd:rk-sputnik, cwd:rk-others, cwd:rk-france, g12:ph-prospero, war:rc-trinity
+
+\section{The nucleus}\label{sec:g12:physics-rockets-computers:nucleus}
+
+In December 1938 Otto Hahn and Fritz Strassmann in Berlin fired neutrons at uranium and found barium, a metal hardly more than half as heavy. They could not explain it. Their former colleague Lise Meitner could. She had fled from Germany that summer because of the race laws, and worked it out in Sweden with her nephew Otto Frisch. % ledger: war:fission-dates, war:moves
+
+\begin{definition}[Nuclear fission]\label{def:g12:physics-rockets-computers:fission}
+\emph{Nuclear fission}\index{nuclear fission} is the splitting of a heavy nucleus, such as that of uranium, into two lighter ones. It sets free much energy and two or three neutrons, which may split further nuclei: a \emph{chain reaction}\index{chain reaction}.
+\end{definition}
+
+The result was printed in January 1939, and within months physicists everywhere could reckon that a bomb might be possible. Britain, the United States, Germany and the Soviet Union all looked into it. The Americans alone had the money, the power stations and no bombers overhead. By the end of 1945 the project had cost 1890~million dollars, and more than four fifths went into two factories that made uranium and plutonium; the laboratory that designed the bombs took four per cent. Two of its bombs were dropped on Japanese cities in August 1945, and by the end of the year between \num{100000} and \num{200000}~people had died of them (\cref{ch:g12:second-world-war-1937}). % ledger: war:fission-dates, war:chain-1939, war:rc-cost, war:rc-germany, war:rc-soviet, war:end-bomb-low, war:end-bomb-hiro
+
+The Soviet Union tested its own bomb in August 1949, helped by the reports of Klaus Fuchs and other spies in the American project. By the end of 1991 six states had tested bombs, more than two thousand times in all. The dust came down on people. In 1954 an American test in the Pacific poisoned the crew of a Japanese fishing boat. On the steppe near Semipalatinsk the Soviet army made 456~tests in forty years, 118 of them above ground or in the air. From 1963 the United States, the Soviet Union and Britain tested only underground. % ledger: war:rc-soviet, cwd:first-tests, cwd:tests-total, cwd:test-ban, cwd:bravo-japan, cwd:semipalatinsk
+
+Both sides also hid their accidents. In September 1957 a tank of waste blew up at the Soviet plutonium works in the Urals, and 87~villages lay under the cloud. Prisoners were left in their barracks near by; three villages were cleared within ten days, others a year later. Moscow kept silent. About 200~people died, by one estimate. The American secret service knew, and in 1958 asked that British ministers should not be told. In October 1957 a reactor that made plutonium burned at Windscale in England. Harold Macmillan, the prime minister, published a softened version of the report, and saw no evidence of significant harm to anybody. % ledger: cwd:waste-1957, cwd:waste-people, cwd:en-kyshtym, cwd:en-windscale
+
+The same reaction, held steady, boils water and drives a turbine. Calder Hall in England began in 1956, and made plutonium for bombs as well. After the oil shock France built nuclear stations in series. From the mid-1980s one sixth of the world's electricity came from uranium. % ledger: cwd:en-calder, cwd:en-france, cwd:en-share
+On 26~April 1986 a Soviet reactor at Chernobyl, badly designed for work at low power, burst during a test in which safety devices had been switched off. Two men died that night and 28 within months. About \num{116000} people had to leave their homes that year. How many cancers came later is reckoned, not counted, and the estimates differ: some \num{4000}~deaths among the \num{600000} people most exposed, or, in another study, \num{25000}~cases of cancer beside those of the thyroid in all Europe by the year 2065. % ledger: cwd:en-cherntest, cwd:en-insag, cwd:en-chern30, cwd:en-chernmove, cwd:en-chern2005, cwd:en-cardis
+Coal kills too, with fewer headlines. In 1970 it killed 260~miners in the United States alone, and in December 1952 its smoke killed some \num{4000}~people in London in a week or so. People who weighed the same facts came to opposite conclusions. Sweden decided in 1980 to give up nuclear power; France went on building. % ledger: cwd:en-mines, cwd:en-smogdead, cwd:en-share, cwd:en-france
+
+By then the harm done to air and water had become a matter of politics. In April 1970 some twenty million Americans went out for the first Earth Day. In June 1972 the United Nations met at Stockholm for the first world conference on the environment, and a report to the Club of Rome warned that the earth could probably not bear such growth much beyond the year 2100. % after1991-ok: date named in the report of 1972
+In West Germany the Greens entered parliament in 1983. Rules for cleaner air had a price and a gain. For the American law of 1970 the agency that enforced it reckoned, over twenty years, a cost of 523~thousand million dollars and a gain many times as large, mostly in lives not cut short; other offices of the same government doubted its assumptions. % ledger: cwd:en-movement, cwd:en-greens, cwd:en-uslaw, cwd:en-caacost
+
+\begin{omchart}{Nuclear tests a year, 1945--1991. In 1959 no state tested. The treaty of August 1963 forbade tests in the air, in space and under water.}{Arms Control Association}
+\begin{tikzpicture}
+\begin{axis}[omtime, ybar stacked, bar width=4pt, width=0.86\linewidth, height=0.36\linewidth, xmin=1944, xmax=1992, ymin=0, ymax=190, xtick={1945,1950,1955,1960,1965,1970,1975,1980,1985,1990}, ytick={0,50,100,150}, ylabel={tests}, xmajorgrids=false, area style, legend pos=north east, legend style={font=\scriptsize, draw=none}, legend cell align=left]
+\addplot[fill=omDef!80, draw=none] table[x=year, y=us] {figdata/grade-12/13-physics-rockets-computers/out/tests.csv};
+\addplot[fill=omThm!80, draw=none] table[x=year, y=ussr] {figdata/grade-12/13-physics-rockets-computers/out/tests.csv};
+\addplot[fill=omProp!80, draw=none] table[x=year, y=others] {figdata/grade-12/13-physics-rockets-computers/out/tests.csv};
+\legend{United States, Soviet Union, other states}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: cwd:tests-total, cwd:test-ban
+
+\section{Echoes and calculating machines}\label{sec:g12:physics-rockets-computers:radar}
+
+\begin{definition}[Radar]\label{def:g12:physics-rockets-computers:radar}
+\emph{Radar}\index{radar} finds distant objects by sending out short pulses of radio waves and timing the echo.
+\end{definition}
+
+On the first day of the war twenty stations with tall masts watched the coast of Britain. Germany had \omterm{def:g12:physics-rockets-computers:radar}{radar} as well. The British were ahead in its use: every report went by telephone to one map, and orders went back to the fighters. In 1940 two physicists in Birmingham built the cavity magnetron, which made sets small enough for aircraft. Britain could not produce it in numbers and gave the secret to the United States. After 1945 the Americans joined \omterm{def:g12:physics-rockets-computers:radar}{radar} to computers in order to watch for bombers day and night, at a cost of some eight thousand million dollars. % ledger: war:rc-chain, war:rc-ch, war:rc-magnetron, cwd:ce-sage
+
+War also needed calculation. The German forces wrote their messages with the Enigma machine, which could be set in more than a hundred million million ways. Three Polish mathematicians, Marian Rejewski, Jerzy R\'o\.zycki and Henryk Zygalski, had read some of its messages since 1932. In July 1939 they gave their methods to France and Britain. Alan Turing then designed a machine that searched for the setting of the day; it needed a guess at a word in the message, and weather reports, always alike, supplied it. How much this shortened the war is disputed. German code-breakers read British messages too, and early in the war they were ahead. % ledger: war:rc-enigma, war:rc-poles, war:rc-turing, war:rc-crib, war:rc-ferris
+
+At Bletchley Park, near London, the electronic machine Colossus, with \num{2500}~valves, helped to read the messages of the German high command from February 1944. It was kept secret until 1975. In Philadelphia the American army paid for ENIAC, which computed the path of a shell in half a minute; a trained person took twelve hours. % ledger: war:rc-colossus, cwd:ce-eniac
+
+ENIAC had to be wired anew for each problem. The better plan was to keep the instructions in the memory, as numbers among numbers. On 21~June 1948 a small machine in Manchester did so for the first time. One machine could now do any task that could be written down as steps. The first buyers were a census office, the air force and insurance companies. In London a firm that owned teashops built its own. % ledger: cwd:ce-stored, cwd:ce-baby, cwd:ce-univac, cwd:ce-leo
+
+\omphoto{images/book8/cwd-computers-electronics-eniac.jpg}{0.52\linewidth}{Betty Jennings and Frances Bilas, two of ENIAC's six programmers, before its demonstration in February 1946. The newspapers wrote about the engineers and did not mention them.}{United States Army. Public domain.}
+% ledger: cwd:ce-eniac-people
+
+\section{Rockets and satellites}\label{sec:g12:physics-rockets-computers:rockets}
+
+The V-2, the first rocket to carry a ton of explosive over 300~kilometres, was built by prisoners of a \omterm{def:g12:fascism-national-socialism:camp}{concentration camp}. More of them died in the tunnels than people under the rockets in Britain. Its designer, Wernher von Braun, a member of the Nazi party and an officer of the SS, went to work for the American army; about 150 of his colleagues were taken to the Soviet Union. There the leading man was Sergei Korolev, who had himself been a prisoner of the \omterm{def:g12:russian-revolution-stalins-state:gulag}{Gulag}. % ledger: war:rc-v2, war:rc-dora, cwd:rk-braun, cwd:rk-braun-ss, cwd:rk-germans, cwd:rk-korolev
+
+\begin{definition}[Orbit]\label{def:g12:physics-rockets-computers:orbit}
+An \emph{orbit}\index{orbit} is the closed path of a body that falls round a larger one without reaching it. Close above the earth it needs about eight kilometres a second.
+\end{definition}
+
+In August 1957 Korolev's missile, made to carry a hydrogen bomb to another continent, flew \num{6500}~kilometres. On 4~October the same rocket put a ball of 84~kilograms into \omterm{def:g12:physics-rockets-computers:orbit}{orbit}. Sputnik did nothing but beep. It showed that the ocean no longer protected the United States. Congress founded NASA the next year. % ledger: cwd:rk-r7, cwd:rk-sputnik
+In April 1961 Yuri Gagarin flew once round the earth. Six weeks later President Kennedy asked Congress for a landing on the Moon before the end of the decade. Such feats, he said, counted in ``the battle that is now going on around the world between freedom and tyranny''. NASA spent one dollar in twenty of the federal budget in 1965, and \num{376700}~people worked on its contracts. In July 1969 half a thousand million people watched the landing on television. In all, Apollo cost about 26~thousand million dollars. The Soviet Moon rocket failed four times, in secret. % ledger: cwd:rk-gagarin, cwd:rk-speech, cwd:rk-money, cwd:rk-cost, cwd:rk-n1, cwd:rk-secrecy, cwd:rk-tv
+
+Americans were not of one mind. In a poll of 1965, 45~per cent thought space worth four thousand million dollars a year, and 42~per cent did not. Jerome Wiesner, science adviser to Kennedy, had held in 1961 that instruments would bring more knowledge for less money. % ledger: cwd:rk-poll, cwd:rk-wiesner
+
+The satellites that changed daily life carried nobody. They photographed the weather from 1960 and passed on telephone calls from 1965, when a minute across the Atlantic fell from more than ten dollars to less than one. They found a ship's position. And they counted missiles. President Johnson said that the pictures of Soviet launching sites had alone been worth the whole price of space. % ledger: cwd:rk-tiros, cwd:rk-telstar, cwd:rk-gps, cwd:rk-spy
+
+\omphoto{images/book8/cwd-rockets-satellites-moon-earthrise.jpg}{0.44\linewidth}{The earth rising above the Moon, taken by William Anders from Apollo~8, 24~December 1968.}{NASA. Public domain.}
+
+\section{The transistor and the chip}\label{sec:g12:physics-rockets-computers:chip}
+
+A valve was a glass tube with a hot wire. It was large, thirsty and burnt out.
+
+\begin{definition}[Transistor, integrated circuit]\label{def:g12:physics-rockets-computers:transistor}
+A \emph{transistor}\index{transistor} is a small piece of a material such as silicon in which a weak electric signal controls a stronger one; it can serve as a switch. An \emph{integrated circuit}\index{integrated circuit}, or \emph{chip}\index{chip}, is a whole circuit of transistors on one piece of silicon or a similar material.
+\end{definition}
+
+John Bardeen, Walter Brattain and William Shockley made the \omterm{def:g12:physics-rockets-computers:transistor}{transistor} in 1947 at the laboratory of the American telephone company, which was looking for a better switch for its exchanges. In 1958 and 1959 Jack Kilby in Dallas and Robert Noyce in California, each working for a private firm, put several on one piece. % ledger: cwd:ce-transistor, cwd:ce-kilby, cwd:ce-noyce
+
+The first \omterm{def:g12:physics-rockets-computers:transistor}{chip} on sale cost 450~dollars and replaced a handful of parts. Nobody needed it at that price except those for whom weight mattered more than money. As late as 1962 every \omterm{def:g12:physics-rockets-computers:transistor}{chip} made in the United States was sold to the government. The computers of Apollo took \num{200000}, the Minuteman missile still more. As the number grew the price fell, and private buyers took over. A bit of memory cost one cent in 1970. % ledger: cwd:ce-kilby, cwd:ce-gov, cwd:ce-apollo, cwd:ce-memory
+
+In 1965 Gordon Moore, a chemist in the trade, saw that the number of parts on a \omterm{def:g12:physics-rockets-computers:transistor}{chip} had doubled every year. It went on doubling, a little more slowly. In 1971 a \omterm{def:g12:physics-rockets-computers:transistor}{chip} held a whole small processor. Ten years later IBM sold a computer for one person; in 1989 fifteen American households in a hundred had one. % ledger: cwd:ce-moore, cwd:ce-4004, cwd:ce-pc, cwd:ce-home
+
+The Soviet Union had first-rate mathematicians and led in rockets for a time. In computers it fell some ten years behind. Its planners decided in the mid-1960s to copy an IBM machine. Between 1971 and 1975 the allied countries made about 1700 of them, a tenth to a seventh of the plan. Japan, with private firms and a ministry that helped them, took most of the world market for memory \omterm{def:g12:physics-rockets-computers:transistor}{chips} in the 1980s. % ledger: cwd:ce-ryad, cwd:ce-japan
+
+\begin{omchart}{Parts on one chip, 1964--1989. Every line of the grid is ten times the one below. Squares: bits of a memory chip; dots: transistors of a processor by Intel.}{Computer History Museum}
+\begin{tikzpicture}
+\begin{semilogyaxis}[omtimesten, width=0.76\linewidth, height=0.38\linewidth, xmin=1962, xmax=1992, ymin=10, ymax=3000000, clip=false, xtick={1965,1970,1975,1980,1985,1990}, ylabel={parts per chip}]
+\addplot[omThm, thick, mark=square*, mark size=1.5pt] table[x=year, y=parts] {figdata/grade-12/13-physics-rockets-computers/out/memory.csv} node[left, font=\scriptsize, xshift=-4pt, yshift=2pt] {memory (bits)};
+\addplot[omDef, thick, mark=*, mark size=1.6pt] table[x=year, y=parts] {figdata/grade-12/13-physics-rockets-computers/out/processor.csv} node[left, font=\scriptsize, xshift=-4pt] {processors (transistors)};
+\end{semilogyaxis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: cwd:ce-memory, cwd:ce-4004, cwd:ce-386, cwd:ce-486
+
+\section{When the state decides what is true}\label{sec:g12:physics-rockets-computers:biology}
+
+Biology changed as much as physics. In April 1953 James Watson and Francis Crick in Cambridge described the substance of heredity, DNA, as a double helix. Watson had been shown, without her knowledge, an X-ray picture made by Rosalind Franklin in London; her own paper stood in the same number of \work{Nature}. The two strands can part and each be completed again, and so a cell can copy its plan. From 1982 bacteria given the human piece of the text made insulin for people with diabetes. % ledger: cwd:dna-nature, cwd:dna-photo51, cwd:dna-kings, cwd:dna-hawaii, cwd:dna-genentech
+In the Soviet Union this science was forbidden. Trofim Lysenko, a plant breeder, denied that there was any special substance of heredity. The geneticist Nikolai Vavilov, whom he had attacked, was arrested in 1940 and starved to death in prison in 1943. In August 1948 Lysenko told the academy of agriculture that the genetics of Mendel was ``reactionary'', and that the Central Committee of the Party had read his report and approved it. In the autumn 127~teachers were dismissed. Genetics was taught again only after October 1964. Hitler's government had driven out physicists for their descent; here the state chose which results were allowed. % ledger: cwd:dna-lysenko, cwd:dna-vavilov, cwd:dna-lysenko-end, war:moves
+
+\section{Networks}\label{sec:g12:physics-rockets-computers:networks}
+
+\begin{definition}[Packet switching]\label{def:g12:physics-rockets-computers:packet}
+In \emph{packet switching}\index{packet switching} a message is cut into small numbered parcels, each with its address. They travel by whichever line is free and are put in order on arrival.
+\end{definition}
+
+Two men had the idea separately in the 1960s. Paul Baran, who worked for the American air force, wanted a network that would still function after an attack. Donald Davies, at a British state laboratory, wanted computers to share lines without waste. An agency of the American defence department, ARPA, built the first large one. Its purpose was to share costly computers among universities. On 29~October 1969 a machine in Los Angeles tried to reach one at Stanford; the far one crashed, and the second attempt worked. People soon used the network mostly to write to each other. % ledger: cwd:ce-baran, cwd:ce-packet, cwd:ce-arpanet, cwd:ce-arpa, cwd:ce-mail
+
+In 1989 the English programmer Tim Berners-Lee, at a European laboratory for physics near Geneva, proposed to link notes on different computers so that anyone could follow them from one to the next. In August 1991 he offered the result to everybody without charge. By the end of that year one web server was running outside Europe. % ledger: cwd:ce-web, cwd:ce-tbl
+
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.17\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.27\linewidth}@{}}
+\toprule
+Technology & Who paid first & Use in war or \omterm{def:g12:cold-war:deterrence}{deterrence} & Use in peace\\
+\midrule
+Fission & universities; then states & bombs from 1945 & electricity from 1956\\
+\addlinespace
+Magnetron & a British university, for the armed forces & \omterm{def:g12:physics-rockets-computers:radar}{radar} in aircraft and ships & cooking\\
+\addlinespace
+Large rocket & German, then Soviet and American armies & V-2, missiles & weather, telephone, position\\
+\addlinespace
+\omterm{def:g12:physics-rockets-computers:transistor}{Transistor} and \omterm{def:g12:physics-rockets-computers:transistor}{chip} & private firms & guidance of missiles & computers at work and at home\\
+\addlinespace
+Packet network & American defence department, British state laboratory & orders that survive an attack (planned) & letters, shared machines, the web\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: war:fission-dates, war:rc-cost, cwd:en-calder, war:rc-magnetron, g12:ph-patent, war:rc-v2, cwd:rk-r7, cwd:rk-tiros, cwd:rk-telstar, cwd:rk-gps, cwd:ce-transistor, cwd:ce-kilby, cwd:ce-apollo, cwd:ce-baran, cwd:ce-packet, cwd:ce-web
+
+\begin{debate}[Who makes new technology, the state or the market?]
+\textbf{The state.} Mariana Mazzucato argues that private firms found the courage to invest only after the state had taken the great risks, and names satellite positioning and the Internet. In 1962 the American government still bought every \omterm{def:g12:physics-rockets-computers:transistor}{chip} made in the country. \emph{Objection}: the \omterm{def:g12:physics-rockets-computers:transistor}{transistor} and the \omterm{def:g12:physics-rockets-computers:transistor}{chip} were invented in private laboratories; and the Soviet state took great risks, spent a larger share of its income on space than the American one, and had poor computers. % ledger: g12:ph-mazz, cwd:ce-gov, cwd:ce-kilby, cwd:rk-sovmoney, cwd:ce-ryad
+\textbf{The market.} Terence Kealey holds that firms pay for science because it pays them, that public money drives private money out, and that in the figures of rich countries from 1971 to 1998 public research shows no effect on growth. Cheap \omterm{def:g12:physics-rockets-computers:transistor}{chips} came from competition for ordinary customers. \emph{Objection}: some work brings nobody a profit for decades. No firm would have paid for a network without customers or for the study of nuclei in 1930, and an average over whole economies may miss the few large successes. % ledger: g12:ph-kealey, cwd:ce-memory, cwd:ce-arpa, war:nucleus-dates ; after1991-ok: period of the study
+\end{debate}
+
+\section{How do we know?}
+
+Stories of inventions are told by the winners, years later, and get better with telling. A patent is written at the time, with a date, by somebody who must be exact.
+
+\begin{source}{``An egg may be rendered hard-boiled''}{Percy L.\ Spencer, ``Method of Treating Foodstuffs'', United States patent 2~495~429, filed 8~October 1945, granted 24~January 1950 to Raytheon Manufacturing Company.}
+% rights: public domain (United States patent)
+``My present invention relates to the treatment of foodstuffs, and more particularly to the cooking thereof through the use of electromagnetic energy. Such energy has been used before for this purpose, but the frequencies employed have been relatively low [\dots].
+
+With the system described, I have found that an egg may be rendered hard-boiled with the expenditure of 2~kw.-sec.\ [kilowatt-seconds]. This compares with an expenditure of 36~kw.-sec.\ to conventionally cook the same. I have also found that with my system a potato requires the expenditure of about 240~kw.-sec., which compares with \num{72000}~kw.-sec.\ necessary to bake the same in an electric oven.''
+\end{source}
+% ledger: g12:ph-patent
+
+\emph{Who writes, for whom?} An engineer for the patent office. He must say what is new, and so he admits what is old: others had cooked with radio waves of longer length. \emph{When?} Five weeks after the surrender. The factory needed new customers. \emph{What can we trust?} The date, the owner, the idea. The patent belongs to the firm and not to Spencer. \emph{What needs care?} The figures. He sets the energy that enters the potato against all that a large oven burns, and nobody checked it. \emph{What does it not say?} That the waves came from a \omterm{def:g12:physics-rockets-computers:radar}{radar} tube is in the drawing: the source is ``of the magnetron type''. That the tube was British and had been developed for war is not mentioned, since the law did not ask. % ledger: g12:ph-patent, war:rc-magnetron
+
+\begin{method}[Reading a patent]\label{met:g12:physics-rockets-computers:patent}
+(1) Compare the day of filing with the day of the grant; the first counts for the history of the idea. (2) Look for the sentence that says what was known before. (3) Read the numbered claims: only these are protected. (4) Ask who owns it and who paid the inventor. (5) A patent proves that somebody had the idea, not that it worked, sold or was the first.
+\end{method}
+
+\begin{beforeafter}
+\textbf{Before:} in 1938 ``computer'' was a person's job, no rocket had left the air, and the energy of the nucleus was a matter for a few laboratories. \textbf{After:} in 1991 satellites watched harvests and armies, computers stood in millions of homes and offices, and two states had tens of thousands of warheads between them. The knowledge was the same in both uses.
+\end{beforeafter}
+% ledger: cwd:ce-home, cwd:rk-landsat, cwd:rk-spy, cwd:ce-eniac-people, cwd:stock-1986, cwd:soviet-peak
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:g12:physics-rockets-computers:terms}
+Explain in one sentence each, with an example of use: fission; \omterm{def:g12:physics-rockets-computers:radar}{radar}; \omterm{def:g12:physics-rockets-computers:orbit}{orbit}; \omterm{def:g12:physics-rockets-computers:transistor}{transistor}; \omterm{def:g12:physics-rockets-computers:packet}{packet switching}.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g12:physics-rockets-computers:order}
+Sort into ``first paid for by a state'' and ``first paid for by a private firm'': the \omterm{def:g12:physics-rockets-computers:transistor}{transistor}, Colossus, ENIAC, the \omterm{def:g12:physics-rockets-computers:transistor}{chip}, Sputnik, the first link of the ARPANET, the microwave oven. Which one is hard to place, and why?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g12:physics-rockets-computers:map}
+Use the map and the text. (a)~Which came first, bomb or satellite, in the states that had both? (b)~How many years lay between them in China and in India? (c)~Why does the ability to launch a satellite matter to a state that has the bomb?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g12:physics-rockets-computers:tests}
+Use the chart of tests. (a)~In which year were most tests made? (b)~What happened in 1959? (c)~The treaty of 1963 did not reduce the number of tests. What did it change? (d)~From 1945 to 1991 the United States made 1024 tests, the Soviet Union 715 and the other states 286. Compute the shares.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g12:physics-rockets-computers:radar}
+Radio waves travel \num{300000}~kilometres a second. (a)~An echo returns after 0.0004~seconds. How far is the aircraft? (b)~It flies towards you at 400~kilometres an hour. How many minutes of warning do you have? (c)~A V-2 crossed 300~kilometres in about five minutes. What does that change for the defender?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g12:physics-rockets-computers:moore}
+A processor of 1971 had 2300~\omterm{def:g12:physics-rockets-computers:transistor}{transistors}, one of 1989 a million. (a)~How many doublings is that? (Hint: $2^{8}=256$, $2^{9}=512$.) (b)~How many years did one doubling take? (c)~Continue the line to 1991. (d)~Why is Moore's sentence not a \omterm{def:g10:birth-modern-science:law}{law of nature}?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g12:physics-rockets-computers:spencer}
+Use Spencer's patent. (a)~How many times less energy did he claim for the egg, and for the potato? (b)~Why is the second claim so much more striking? (c)~What experiment would you make to test it?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:g12:physics-rockets-computers:people}
+Compare Lise Meitner, Wernher von Braun, Sergei Korolev and Nikolai Vavilov. What did a dictatorship do to each, and what did each do for a state? Why did the Soviet state let physicists work and not geneticists? Can the history of a machine be told without the history of the people who made it?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:g12:physics-rockets-computers:soviet}
+Why did the Soviet Union lead in rockets in 1957 and lag in computers in 1977? Use the way each product was ordered, by whom, how many were needed and who had to be content with it. Compare your answer with \cref{ch:g12:planned-economies-soviet-collapse}.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:g12:physics-rockets-computers:chernobyl}
+``Nuclear power is too dangerous.'' ``Nuclear power is safer than coal.'' Find in the chapter two facts for each sentence, and one accident that was hidden on each side of the \omterm{def:g12:cold-war:cold-war}{cold war}. Which figures would you still need, and which part of the disagreement would remain when you had them?
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Who should pay for knowledge?, 1945--1970]\label{pb:g12:physics-rockets-computers:documents}
+\textbf{Document 1.} Vannevar Bush, director of American war research, \work{Science, the Endless Frontier}, report to the President, July 1945.
+\begin{quote}
+``To create more jobs we must make new and better and cheaper products. [\dots] But new products and processes are not born full-grown. They are founded on new principles and new conceptions which in turn result from basic scientific research. Basic scientific research is scientific capital. Moreover, we cannot any longer depend upon Europe as a major source of this scientific capital. [\dots] Industry is generally inhibited by preconceived goals, by its own clearly defined standards, and by the constant pressure of commercial necessity. Satisfactory progress in basic science seldom occurs under conditions prevailing in the normal industrial laboratory. There are some notable exceptions, it is true, but even in such cases it is rarely possible to match the universities in respect to the freedom which is so important to scientific discovery.''
+\end{quote}
+\textbf{Document 2.} \work{Pravda}, Moscow, 5~October 1957, on the first satellite.
+\begin{quote}
+``As a result of very intensive work by scientific research institutes and design bureaus the first artificial satellite in the world has been created. [\dots] According to preliminary data, the carrier rocket has imparted to the satellite the required orbital velocity of about 8000 meters per second. [\dots] The satellite has a spherical shape 58 centimeters in diameter and weighs 83.6 kilograms. [\dots] The power of the transmitters ensures reliable reception of the signals by a broad range of radio amateurs. [\dots] Artificial earth satellites will pave the way to interplanetary travel and, apparently our contemporaries will witness how the freed and conscientious labor of the people of the new socialist society makes the most daring dreams of mankind a reality.''
+\end{quote}
+\textbf{Document 3.} President Dwight D.\ Eisenhower, farewell address, 17~January 1961.
+\begin{quote}
+``Partly because of the huge costs involved, a government contract becomes virtually a substitute for intellectual curiosity. For every old blackboard there are now hundreds of new electronic computers. The prospect of domination of the nation's scholars by Federal employment, project allocations, and the power of money is ever present and is gravely to be regarded. Yet, in holding scientific research and discovery in respect, as we should, we must also be alert to the equal and opposite danger that public policy could itself become the captive of a scientific-technological elite.''
+\end{quote}
+\textbf{Document 4.} The \omterm{def:g12:physics-rockets-computers:transistor}{chip} and its first buyers.
+\begin{center}\small
+\begin{tabular}{@{}rp{0.76\linewidth}@{}}
+\toprule
+1958 & Kilby shows the first circuit on one piece at a private firm, without public money for the invention.\\
+1960 & First \omterm{def:g12:physics-rockets-computers:transistor}{chip} on sale: 450~dollars.\\
+1962 & The government of the United States buys all \omterm{def:g12:physics-rockets-computers:transistor}{chips} made in the country.\\
+1965 & Moon programme: \num{200000}~\omterm{def:g12:physics-rockets-computers:transistor}{chips} bought at 20 to 30~dollars each; the Minuteman missile becomes the largest buyer.\\
+1970 & A memory \omterm{def:g12:physics-rockets-computers:transistor}{chip} holds 1024~bits, at one cent a bit.\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: g12:ph-bush, g12:ph-tass, g12:ph-ike, cwd:ce-kilby, cwd:ce-gov, cwd:ce-apollo, cwd:ce-memory
+
+\begin{enumerate}
+\item Who speaks in Documents 1 to 3, to whom, and with what aim?
+\item Document 1: write the chain of steps from research to jobs in your own words. Which step does Bush leave to firms?
+\item Document 1: why could America no longer ``depend upon Europe''? Use \cref{ch:g12:second-world-war-1937} and section~\ref{sec:g12:physics-rockets-computers:nucleus}.
+\item What reason does Bush give for not leaving basic research to industry, and what does he admit? Which fact of section~\ref{sec:g12:physics-rockets-computers:chip} speaks against him?
+\item Document 2: list what is said about the satellite and what is not said about the rocket, the army and the builders. Why?
+\item To whom does \work{Pravda} give the credit? Compare with the way NASA's landing was shown.
+\item Document 3: which two opposite dangers does Eisenhower see?
+\item Eisenhower had himself signed the law that founded NASA. Is he inconsistent? Explain his position in two sentences.
+\item Document 4: what in the table supports the view that the state made the \omterm{def:g12:physics-rockets-computers:transistor}{chip}, and what the view that the market did?
+\item From 1960 to 1970 the price of one part on a \omterm{def:g12:physics-rockets-computers:transistor}{chip} fell from dollars to a cent. Name two causes, and say which of them needed the state.
+\item What could the Soviet leaders have answered to Bush, and to Eisenhower?
+\item Which kind of document is missing that would help to decide the debate of this chapter?
+\item Write a balanced paragraph of about 150~words: ``Who should pay for new knowledge?'' Use all four documents and end with the question that remains open.
+\end{enumerate}
+\end{problem}

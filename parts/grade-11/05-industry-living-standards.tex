@@ -1,0 +1,312 @@
+\chapter{Industry and living standards}\label{ch:g11:industry-living-standards}
+
+In 1786 a pound of fine cotton yarn cost 38~shillings in England. In 1832 the same yarn cost just under three. In between, machines had replaced a million spinning wheels. Great Britain had grown from about 11~million people in 1801 to more than 16~million in 1831. % ledger: nin:yarn-price, nin:hand-spinners, nin:population-gb
+
+People at the time did not agree on what this meant for ordinary families, and historians still argue about it. This chapter asks why the change began in Britain, who won and who lost, and how anyone can measure whether life became better.
+
+\begin{recall}
+In the eighteenth century British inventors built machines that spun cotton, and engines that burned coal. Work moved from the cottage to the mill. Towns such as Manchester grew fast. Children worked in mills and mines, and laws later limited their hours.
+\end{recall}
+
+\begin{chronology}{Machines, protests and laws}
+  \event{1764--67}{Hargreaves's spinning jenny.}
+  \event{1769}{Arkwright's patent for a spinning frame.}
+  \event{1779}{Crompton's mule.}
+  \event{1784}{Cort makes wrought iron with coal.}
+  \event{1802}{First British law on work in mills.}
+  \event{1811--13}{The Luddites break machines.}
+  \event{1824}{\omterm{def:g11:industry-living-standards:trade-union}{Trade unions} are no longer unlawful.}
+  \event{1833}{\omterm{def:g11:industry-living-standards:factory}{Factory} Act with four inspectors.}
+  \event{1834}{New poor law in England and Wales.}
+  \event{1842}{Women and boys under ten leave the mines.}
+  \event{1844}{A shop in Rochdale.}
+  \event{1845--49}{Potato blight and famine in Ireland.}
+  \event{1846}{Repeal of the Corn Laws.}
+  \event{1847}{Ten hours for women and the young.}
+\end{chronology}
+% ledger: nin:jenny, nin:arkwright, nin:mule, nin:cort, nin:law-1802, nin:luddites, nin:unions-law, nin:law-1833, nin:law-1842, nin:rochdale, nin:law-1844, g11:in-poorlaw, nin:irish-crop, nin:corn-1846
+
+\begin{ommap}{Britain about 1830. Dark areas: coalfields; approximate outlines.}{coalfields after J.~M.~D. Meiklejohn (1891) and Pitman's atlas (1898); Natural Earth}
+  \input{figdata/grade-11/05-industry-living-standards/out/britain.tex}
+  \place{-4.25}{55.86}{left}{Glasgow}
+  \place{-1.61}{54.97}{right}{Newcastle}
+  \place{-1.55}{53.8}{right}{Leeds}
+  \place{-2.24}{53.48}{right}{Manchester}
+  \place{-2.98}{53.41}{left}{Liverpool}
+  \place{-1.15}{52.95}{right}{Nottingham}
+  \place{-1.9}{52.48}{below right}{Birmingham}
+  \place{-0.12}{51.5}{above}{London}
+  \sea{0.6}{54.8}{North Sea}
+\end{ommap}
+% ledger: nin:coalfields
+
+\section{Cotton, coal and iron}\label{sec:g11:industry-living-standards:cotton}
+
+A spinning wheel draws one thread. James Hargreaves's jenny of the 1760s first drew eight at once and later as many as 120, and it was cheap enough for a cottage. Richard Arkwright's frame needed a horse or a water wheel. In 1771 he put it into a mill at Cromford. Samuel Crompton joined the two ideas in his mule of 1779, which made fine thread. British mills used 3.9~million pounds of raw cotton in 1764 and 304~million in 1833. Four fifths of the cotton spun in 1833 had been grown by slaves in the United States. % ledger: nin:jenny, nin:arkwright, nin:mule, nin:raw-cotton, nin:cotton-origin
+
+\begin{definition}[Factory]\label{def:g11:industry-living-standards:factory}
+A \emph{factory}\index{factory} is a building in which many workers, under one management and at fixed hours, tend machines driven by a common source of power.
+\end{definition}
+
+\omphoto{images/book6/nin-britains-industrial-revolution-water-frame.jpg}{0.36\linewidth}{A water frame. Rollers draw out the cotton; the spindles twist it.}{Morio, Wikimedia Commons, CC BY-SA 3.0.}
+
+Henry Cort's process of 1784 made wrought iron with coal instead of charcoal. The output of pig iron rose from about \num{68000}~tons in 1788 to \num{653000} in 1830. Steam engines at first pumped water out of mines; by 1835 they gave almost nine tenths of the power in the cotton mills of Lancashire. % ledger: nin:cort, nin:iron-output, nin:engines-1800, nin:lancashire-mills
+
+\begin{definition}[Organic and mineral energy]\label{def:g11:industry-living-standards:mineral-energy}
+\emph{Organic energy}\index{energy!organic} comes from what grows each year: food for people, fodder for animals, firewood. The area of land limits it. \emph{Mineral energy}\index{energy!mineral} comes from a stock in the ground, first of all coal.
+\end{definition}
+
+E.~A. Wrigley, who uses this distinction, reckons that coal already gave 61~per cent of the energy used in England and Wales in the 1750s, before the first cotton mill. To heat the homes of the 1860s with wood instead of coal would have taken almost all the farmland of England. % ledger: nin:energy-share, nin:coal-acre
+
+\begin{omchart}{Energy used per person and per year in England and Wales, in thousands of megajoules. Organic here includes a little wind and water.}{E.~A. Wrigley, table 3}
+\begin{tikzpicture}
+\begin{axis}[omrecord, omtime, width=0.82\linewidth, height=0.32\linewidth, ymin=0, ymax=98, xmin=1555, xmax=1855, ylabel={thousand megajoules}, xtick={1561,1600,1650,1700,1750,1800,1850}, legend pos=north west]
+\addplot[omThm, thick, mark=*, mark size=1.3pt] table[x=decade, y=coal] {figdata/grade-11/05-industry-living-standards/out/energy.csv}; % ledger: nin:energy-head
+\addplot[omProp, thick, dashed, mark=square*, mark size=1.2pt, mark options={solid}] table[x=decade, y=organic] {figdata/grade-11/05-industry-living-standards/out/energy.csv}; % ledger: nin:energy-head
+\legend{coal, organic}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+The change was slower than its fame. Output per worker grew by less than 0.4~per cent a year for sixty years after 1770, and textiles, metals and machines employed only 13~per cent of workers even in 1851. What was new was that growth went on, while the population grew three times as fast as before. % ledger: nin:tfp
+
+\section{Why Britain first?}\label{sec:g11:industry-living-standards:britain}
+
+About 1750 output per person in Britain was half as high again as in France, though still below that of the Dutch. It had coal near the sea, a large trade, and many people who no longer worked on farms (\cref{ch:g10:food-population-industry}). Which of its advantages decided? % ledger: nin:gdp-britain
+
+\begin{debate}[Why did it begin in Britain?]
+\textbf{Dear labour, cheap coal.} For Robert Allen British wages were high and coal was cheap, so that a jenny saved money in Lancashire and not in France. \emph{Objection}: Jane Humphries and Benjamin Schneider find that hand spinners were badly paid. Allen replies that their records do not show how many hours the women had worked.\par
+\textbf{Skilled hands.} Morgan Kelly, Joel Mokyr and Cormac Ó~Gráda compare English counties. Industry grew where wages were low and many men could work metal. \emph{Objection}: a comparison inside England cannot show why England came before Belgium.\par
+\textbf{Ideas and liberty.} For Mokyr people had come to expect that knowledge improves production. Deirdre McCloskey adds that merchants and inventors were respected and left free to try. \emph{Objection}: this is hard to measure, and learned societies met in Paris too.
+\end{debate}
+% ledger: nin:why-allen, nin:why-humsch, nin:why-allen-reply, nin:why-kmo, nin:why-ideas
+
+Did slavery pay for it? Stephan Heblich, Stephen Redding and Hans-Joachim Voth estimate that wealth from slavery made Britain's national income 3.5~per cent higher, as much as a decade of growth. David Eltis and Stanley Engerman answer that sugar and the slave trade were not particularly large beside other British industries. % ledger: nin:slavery-income, nin:slavery-eltis
+
+\section{Winners and losers}\label{sec:g11:industry-living-standards:losers}
+
+Over a million women and children may have spun by hand in 1750, and in poor families their pay was often more than a third of the income. That work vanished. Weavers at first gained, for cheap yarn needed weavers. A handloom weaver of cotton earned 276~pence a week in 1805. Then came more weavers and the power loom: in 1830 he earned 75. There were \num{240000} of them in 1820 and \num{43000} in 1850. Spinners in India lost as well. By 1812 an English mill spent less than a third of the Indian labour cost on a pound of ordinary yarn. % ledger: nin:hand-spinners, nin:weavers-wages, nin:yarn-india
+
+From 1811 bands of stocking knitters near Nottingham broke the frames of masters who paid below the agreed price. In Yorkshire the men who cropped cloth by hand attacked shearing machines. Both signed with the name of Ned Ludd, a leader whom nobody ever found. Two attackers died at a mill in April 1812; two weeks later a mill-owner, William Horsfall, was shot dead. Parliament made machine breaking a capital crime. In January 1813 seventeen men were hanged at York, three of them for the murder of Horsfall. % ledger: nin:luddites, nin:linthwaite, nin:rawfolds, nin:york-1813
+
+Many more gained, and left fewer records. Everyone who wore cotton paid less for it. \omterm{def:g11:industry-living-standards:real-wage}{Real wages} rose sharply in the industrial north, by the count of Kelly, Mokyr and Ó~Gráda, and collapsed in the south. Clerks, shopkeepers and other families of the lower middle class were 9~per cent of all families in 1798 and 15 in 1846. % ledger: nin:why-kmo-wages, nin:new-tasks
+
+\section{Did people live better?}\label{sec:g11:industry-living-standards:better}
+
+\begin{definition}[Real wage]\label{def:g11:industry-living-standards:real-wage}
+A \emph{real wage}\index{real wage} is a wage measured by what it can buy: the wage in money divided by the price of a fixed basket of goods.
+\end{definition}
+
+\begin{omchart}{Real wages in Britain by decade, the 1770s set at 100. Clark: building workers in England. Allen: all British workers.}{Clark, 2005, table 4 (craftsmen and helpers together); Allen, \emph{Pessimism Preserved}, appendix II}
+\begin{tikzpicture}
+\begin{axis}[omrecord, omtime, xmin=1770, xmax=1870, ymin=85, ymax=170, width=0.8\linewidth, height=0.35\linewidth, ylabel={1770s = 100}, xtick={1775,1795,1815,1835,1855}, xticklabels={1770s,1790s,1810s,1830s,1850s}, legend pos=north west]
+\addplot[omThm, thick, mark=*, mark size=1.4pt] table[x=mid, y=clark] {figdata/grade-11/05-industry-living-standards/out/wages.csv}; % ledger: nin:wages-clark
+\addplot[omDef, thick, densely dashed, mark=square*, mark size=1.3pt, mark options={solid}] table[x=mid, y=allen] {figdata/grade-11/05-industry-living-standards/out/wages.csv}; % ledger: nin:wages-allen
+\legend{Clark, Allen}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+Both lines stand still for decades and then climb. They differ about when. Did wages lag behind output? Output per worker grew by 38~per cent between 1780 and 1840. Over the same years real earnings grew by 12~per cent for Charles Feinstein, by 18 for Allen, by 35 for Jane Humphries and Jacob Weisdorf, and by 46 for Clark. If the low figures are right, who had the rest? Allen thinks that it went to the owners of capital: labour's share of national income fell from 56 to 44~per cent between 1800 and 1860. Nicholas Crafts answers that the share of labour hardly changed, at about 60. Profits grew at the expense of landowners' rents, and food became dearer against what workers made. % ledger: nin:wages-crafts, nin:labour-share, nin:profit-share
+
+\begin{measure}[Heights and lives]
+Children who are hungry, ill or overworked grow less. For Francesco Cinnirella British working men born in the late eighteenth century were about 172~cm tall, and those born between 1825 and 1850 were shorter. Roderick Floud, Kenneth Wachter and Annabel Gregory had put the men of 1800 at 167. But most of the men measured were volunteers for the army, and in good times tall, strong men have better things to do. \omterm{def:g10:food-population-industry:life}{Life expectancy} in England rose from about 35 to 40~years between 1781 and 1851. From about 1830 more children between one and five died, in the country as well as in towns. Romola Davenport puts it down to a more dangerous scarlet fever and not to the \omterm{def:g11:industry-living-standards:factory}{factory} towns; Simon Szreter and Graham Mooney had seen a crisis of the towns. By one estimate 8 to 30~per cent of a town wage only made up for dirt and danger. % ledger: nin:heights, nin:wages-nardinelli, nin:towns-health
+\end{measure}
+
+\begin{debate}[Optimists and pessimists]
+\textbf{Optimists: ordinary families gained early.} For Gregory Clark \omterm{def:g11:industry-living-standards:real-wage}{real wages} grew by one per cent a year from the 1820s, by 75~per cent in all from the 1770s to the 1860s (his own table gives about 60). Peter Lindert and Jeffrey Williamson had them double between 1819 and 1851. Clark Nardinelli reckons that the poorer two thirds gained more than 70~per cent in income in the century after 1760, though their share fell from 29 to 25~per cent. In earlier times, Crafts adds, such a growth of population would have cut wages by a quarter. \emph{Objection}: later series, Clark's among them, find half of Lindert and Williamson's gain, and a wage says nothing about fevers and hours.\par
+\textbf{Pessimists: they gained late or lost at first.} Charles Feinstein counted unemployment, children to feed and the cost of towns: an average family gained less than 15~per cent between the 1780s and the 1850s. For Allen wages stood still from the 1790s to the 1830s. Joel Mokyr notes that people did not drink more tea or eat more sugar. E.~P. Thompson called the work of small children in the mills ``one of the most shameful events in our history''. \emph{Objection}: output itself grew slowly before 1830, so there was little to share; and children had worked before.\par
+All the counts show wages rising after 1840.
+\end{debate}
+% ledger: nin:wages-clark, nin:wages-clark-words, nin:wages-nardinelli, nin:poorer-two-thirds, nin:population-pressure, nin:wages-feinstein, nin:wages-allen-words, nin:tea-sugar, nin:thompson-children, nin:wages-crafts, nin:tfp, nin:reed
+
+\section{Children, laws and clubs}\label{sec:g11:industry-living-standards:laws}
+
+Children had always worked on farms and at the family loom. The mill used them by the hundred, for twelve hours a day, at the speed of an engine. Its first child workers were often orphans bound to a distant owner by the officers of the poor; later most were sent by their parents. Jane Humphries read more than 600 lives written by working men. Fathers had died or could not earn enough, and the eldest child's wage fed the others. She finds child labour rising until 1850, in farms and workshops as well as in mills. % ledger: nin:reed, nin:commission-1833, nin:humphries
+
+\omphoto{images/book6/nin-standards-living-factory-work-hurrier.jpg}{0.5\linewidth}{A person in harness draws a tub of coal along a low gallery and two children push it. Engraving, printed in 1853.}{J Cobden, Wikimedia Commons, public domain}
+
+A law of 1802 covered only orphan apprentices, a law of 1819 all children in cotton, and nobody enforced them. In 1833 Parliament forbade textile mills, except for silk, to employ children under nine, limited the hours of the others, and named four inspectors. In 1842 women, girls and boys under ten had to leave the mines. In 1847, after fifteen years of campaign, women and the young got a day of ten hours. Tories such as Richard Oastler and Lord Ashley led the campaign together with the mill-owner John Fielden. Against them John Bright, a mill-owner and a Liberal, said that wages would fall with the hours and that masters and men should agree freely. % ledger: nin:law-1802, nin:law-1819, nin:law-1833, nin:law-1842, nin:law-1844, nin:tenhours-who, nin:bright
+
+\begin{debate}[What took children out of the mills?]
+\textbf{Incomes and machines.} For Nardinelli they left when fathers earned more and schooling became worth more; the share of the young was falling before 1833. Lawrence Reed adds that the law pushed some into smaller and worse places. \emph{Objection}: outside the mills it was still rising.\par
+\textbf{Laws.} For Humphries and Kaushik Basu every family needed its child's pay because the others sent theirs. No family could end that alone; a rule for all could. \emph{Objection}: Peter Kirby gives the credit to changes in machines and in the organisation of work, and none to the state.
+\end{debate}
+% ledger: nin:child-views, nin:galbi, nin:reed, nin:humphries
+
+Workers also helped themselves. Friendly societies paid their members in sickness and buried them decently; the law protected them from 1793. In 1844 twenty-eight men of Rochdale, with one pound each, opened a shop that sold sound flour for cash and shared the profit among its customers.
+
+\begin{definition}[Trade union]\label{def:g11:industry-living-standards:trade-union}
+A \emph{trade union}\index{trade union} is a lasting association of wage-earners formed to defend or improve their wages and conditions of work.
+\end{definition}
+
+Unions were unlawful until 1824, and Parliament restricted them again a year later. In 1834 six farm labourers of Dorset were still transported to Australia for taking an oath. Laws of the 1870s made unions safe, and in 1906 they had 2.1~million members. % ledger: nin:friendly, nin:rochdale, nin:unions-law, nin:unions-members
+
+\subsection{Answers to the factory}
+
+\begin{definition}[Socialism]\label{def:g11:industry-living-standards:socialism}
+\emph{Socialism}\index{socialism} is the view that factories, mines and land should belong to the whole of society, and not to private owners.
+\end{definition}
+
+By the end of the century there were five answers to the question of what should be done about \omterm{def:g11:industry-living-standards:factory}{factory} work. % ledger: nin:socialist-name
+
+\textbf{Liberals} trusted growth, free contracts and saving. Wages rise, Robert Peel told Parliament in 1846, ``with the increase of capital, with the prosperity of the country''. Workers should be free to save and to insure themselves. One friendly society, the Oddfellows of Manchester, had \num{800000} members in the 1890s. % ledger: nin:corn-words-jan, nin:friendly
+
+\textbf{\omterm{def:g11:industry-living-standards:trade-union}{Trade unions}} wanted to bargain with the employer as equals, over wages and the eight-hour day. When the London dockers struck in 1889 their union grew from 800 to \num{20000}~members. By 1907 Germany's largest unions had 1.9~million. % ledger: nin:strikes, nin:unions-members
+
+\textbf{Karl Marx} taught in \work{Capital} (1867) that all value comes from labour, so that profit is work not paid for. Capital would gather in ever fewer hands until the workers took it over. His critics answered that profit pays for waiting, risk and organisation, and Eduard Bernstein, himself a socialist, that the number of capitalists was growing. The German socialist party won 3~per cent of the votes in 1871 and 35 in 1912. % ledger: nin:marx-life, nin:marx-theory, nin:marx-critics, nin:spd-votes
+
+\textbf{The Catholic Church} spoke in 1891. In \work{Rerum novarum} Pope Leo~XIII called the misery of most workers undeserved, asked the state to protect the poor, and rejected \omterm{def:g11:industry-living-standards:socialism}{socialism}: private property was a natural right. ``Neither can there be capital without labour, nor labour without capital'' (\omourtranslation). % ledger: nin:rerum-words, nin:rerum-property
+
+\textbf{Bismarck}, the German chancellor and a conservative, banned the socialists' clubs and papers from 1878 to 1890. He also made insurance compulsory: against sickness in 1883, accidents in 1884 and old age in 1889. He hoped that it would tie workers to the state. By 1903 ten million Germans were in sick funds. % ledger: nin:spd-ban, nin:german-insurance, nin:german-insured
+
+\section{Ireland, corn and votes}\label{sec:g11:industry-living-standards:ireland}
+
+In the same years the British argued over two other questions: who was to be helped when food or work failed, and who was to vote.
+
+\textbf{The poor.} The poor of England had a right to help from their parish. Critics said that the system made people idle, above all where it topped up low wages. The law of 1834 passed with support from all sides. It ended the supplements and offered those who could work a place in a workhouse, where life was to be less attractive than that of the poorest labourer and where husbands and wives were separated. At Huddersfield thousands led by Oastler broke open the workhouse gates. In practice most of the poor were still helped at home: 1.3~million people received relief in 1841, \num{192000} of them in workhouses. % ledger: g11:in-poorlaw, g11:in-poorlaw-protest
+
+\textbf{The famine.} About three of Ireland's eight million people lived mainly on potatoes. In the autumn of 1845 a new disease rotted between a third and half of the crop, and in 1846 more than three quarters. Peel, the Conservative prime minister, bought maize and opened public works; in that first year few died of hunger. The Whig Lord John Russell, who followed him, had \num{734000} people at work on the roads in March 1847, for pay that could not feed a family, and people died there every day. Then soup kitchens fed three million a day, and deaths fell. They were closed in September. From then on each district had to feed its own poor out of its own taxes, and nobody with more than a tenth of a hectare was helped. The disease came back in 1848 and 1849. By 1851 about a million people had died, few of them of hunger alone, most of the diseases that hunger and crowding bring. Another million had emigrated. % ledger: nin:irish-potato, nin:irish-pop, nin:irish-crop, nin:irish-peel, nin:irish-works, nin:irish-soup, nin:irish-poorlaw, nin:irish-dead, nin:irish-causes
+
+The Irish rebel John Mitchel wrote that ``the English created the famine''. The historian Peter Gray finds no plan to destroy a people, but ``a dogmatic belief'' that the landowners should pay; Charles Read thinks that the government did a great deal and did it badly, and ran out of money in the crisis of 1847. % ledger: nin:irish-mitchel, nin:irish-gray, nin:irish-read
+
+\textbf{Corn.} Since 1815 the Corn Laws had kept foreign grain out when British grain was cheap. Richard Cobden's League of manufacturers called for cheap bread and free trade. Against it stood landowners and many farmers. Benjamin Disraeli warned of ``displacing the labour of England that produces corn'', and others of a country that depended on foreign food. The potato disease decided Peel. In May 1846 the Commons voted for repeal by 327 to 229. Two thirds of his own party were against him, and he fell a few weeks later. The ruin of farming did not come at once: the years from 1852 to 1875 were its best of the century. % ledger: nin:corn-1815, nin:corn-league, nin:corn-words-disraeli, nin:corn-case, nin:corn-1846, nin:corn-party, nin:corn-golden
+
+\textbf{Votes.} The Reform Act of 1832 had added about half as many voters again, most of them of the middle class. In 1838 working men drew up a People's Charter. It asked for a vote for every man, secret voting, equal districts, pay for members of Parliament, no property test for them and a new Parliament every year. ``We perform the duties of freemen; we must have the privileges of freemen.'' Huge petitions followed; opponents pointed to false signatures and to an armed attack on the town of Newport in 1839. A last great meeting in London in April 1848 moved nobody. The vote came later and in steps, to about three million more men in 1867 and 1884. % ledger: nin:vote-britain, g11:in-charter, nin:chart-petition, nin:chartists-1848
+
+\omphoto{images/book6/nin-congress-system-1848-kennington.jpg}{0.4\linewidth}{The Chartist meeting on Kennington Common, London, 10~April 1848. Daguerreotype by William Kilburn.}{Wikimedia Commons, Google Art Project, public domain}
+
+\section{How do we know?}\label{sec:g11:industry-living-standards:evidence}
+
+\begin{source}{Cottages and death rates, 1830}{Thomas Babington Macaulay in the \emph{Edinburgh Review}, January 1830, on a book by the poet Robert Southey.}
+% rights: public domain (Southey, 1829; Macaulay, 1830)
+\textbf{Southey, quoted by Macaulay:} ``The old cottages are such as the poet and the painter equally delight in beholding. [\dots] The rose-bushes beside the door, the little patch of flower-ground, [\dots] the bee-hives, and the orchard [\dots] indicate in the owners some portion of ease and leisure [\dots]. The new cottages of the manufacturers are upon the manufacturing pattern --- naked, and in a row.''
+
+\textbf{Macaulay:} ``There is the best reason to believe that the annual mortality of Manchester, about the middle of the last century, was one in twenty-eight. It is now reckoned at one in forty-five. [\dots] Mr.~Southey has found out a way, he tells us, in which the effects of manufactures and agriculture may be compared. And what is this way? To stand on a hill, to look at a cottage and a \omterm{def:g11:industry-living-standards:factory}{factory}, and to see which is the prettier. Does Mr.~Southey think that the body of the English peasantry live, or ever lived, in substantial or ornamented cottages?''
+\end{source}
+% ledger: g11:in-southey, g11:in-macaulay
+
+\textbf{Who speaks?} Southey was a Tory and a poet, Macaulay a Whig (the party that became the Liberals), later a minister and a historian. The pessimist of 1830 was the conservative, and he wanted the state to act. The sides in this quarrel do not follow the parties. % ledger: nin:sadler-man
+
+\textbf{What is each good for?} Southey tells us what he saw in one valley. His question is fair: is a garden part of the standard of living? But he picks the best old cottages. Macaulay asks for numbers that cover everybody, and he is right that one view proves little. His own number needs care. Young people move to a growing town, and the young die less often than the old. A low \omterm{def:g10:food-population-industry:rates}{death rate} can come from the ages of the people as well as from their health.
+
+\begin{beforeafter}
+\textbf{Before.} Farms that fed more people, and work at home for merchants (\cref{ch:g10:food-population-industry}).\\
+\textbf{After.} Engines on rails and at sea (\cref{ch:g11:steam-rail-telegraph}); clean water and the end of cholera in towns (\cref{ch:g11:medicine-public-health}); Indian spinners and weavers under British rule (\cref{ch:g11:india-company-crown}).
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:g11:industry-living-standards:map}
+Use the map. (a)~Which of the towns lie on or beside a coalfield, and which does not? (b)~Why did mills with water wheels not need coal nearby, and mills with engines did? (c)~London was far from any coalfield and burned much coal. How did it arrive?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g11:industry-living-standards:energy}
+Use the chart of energy. (a)~About when did coal overtake the organic sources? (b)~By what factor did coal per person grow between 1750 and 1850? (c)~What happened to organic energy per person, and why is this no sign of hunger by itself?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g11:industry-living-standards:weaver}
+A cotton weaver earned 276~pence a week in 1805 and 75 in 1830. (a)~By what percentage did his money wage fall? (b)~If the prices that he paid fell by a quarter, by what percentage did his \omterm{def:g11:industry-living-standards:real-wage}{real wage} fall? (c)~Why had the wage been so high in 1805?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g11:industry-living-standards:series}
+Use the chart of \omterm{def:g11:industry-living-standards:real-wage}{real wages}. (a)~Read both lines for the 1790s and the 1820s. In which decade do they differ most? (b)~By how much per cent did each rise from the 1770s to the 1860s? (c)~Name one difference in \emph{whom} the two historians measure, and one in \emph{how}, that could explain the gap.
+\end{exercise}
+
+\begin{omchart}{Workers under eighteen as a share of all cotton-mill workers in three English towns, 1816--1819 and 1835 (for exercise 5).}{Galbi, 1994, from the parliamentary and \omterm{def:g11:industry-living-standards:factory}{factory} reports}
+\begin{tikzpicture}
+\begin{axis}[omrecord, ybar, bar width=6mm, xmin=0.4, xmax=3.6, ymin=0, ymax=85, width=0.66\linewidth, height=0.3\linewidth, ylabel={per cent}, xtick={1,2,3}, xticklabels={Manchester, Stockport, Preston}, nodes near coords, legend style={at={(0.02,0.97)}, anchor=north west, legend columns=2}]
+\addplot[area legend, fill=omThm!70, draw=omThm] table[x=n, y=first] {figdata/grade-11/05-industry-living-standards/out/young.csv}; % ledger: nin:galbi
+\addplot[area legend, fill=omDef!35, draw=omDef] table[x=n, y=last] {figdata/grade-11/05-industry-living-standards/out/young.csv}; % ledger: nin:galbi
+\legend{1816--1819, 1835}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+\begin{exercise}[$\star\star$]\label{exo:g11:industry-living-standards:young}
+Use the chart of the young in cotton mills. (a)~Find the fall in each town in points and in per cent. (b)~The rules of 1833 were hardly in force by 1835. Which side of the debate on children does this support? (c)~What can the figures \emph{not} show about child labour in England?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g11:industry-living-standards:ludd}
+Write two short letters of 1812 to a newspaper: one by a cloth cropper who defends machine breaking, one by a mill-owner who condemns it. Each uses two facts from the chapter. Then say which point of each letter the other cannot answer.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g11:industry-living-standards:britain}
+For each explanation of Britain's lead (wages and coal, skills, ideas), name one fact that would speak against it if it were found in the archives. Then say why the three need not exclude one another.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:g11:industry-living-standards:basket}
+A family of 1800 spends 60~per cent of its income on food, 20 on clothes and fuel, 20 on rent. By 1830 food costs the same, clothes and fuel cost half, rent has doubled, and the family's money income is unchanged. (a)~How much does the old basket cost in 1830? (b)~How has the family's real income changed? (c)~A second family has no rent to pay and spends 60~per cent on food and 40 on clothes and fuel. Answer (a) and (b) for it. (d)~What does the comparison explain about the quarrel of the historians?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:g11:industry-living-standards:population}
+Britain's population grew by about half between 1801 and 1831. A pessimist says: ``Wages hardly rose for forty years; the revolution failed the workers.'' An optimist says: ``With so many more mouths, that wages did not fall is the miracle.'' Explain what each compares with what. Which comparison would you need in order to judge the effect of industry itself, and why can nobody observe it?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:g11:industry-living-standards:thirdside}
+Fielden owned mills and wanted a law on hours; Bright owned mills and fought it. (a)~Give the best argument of each in five lines. (b)~Explain why ``he only defends his interest'' is a weak answer to both. (c)~In 1846 Peel, who led the landowners' party, repealed the Corn Laws. Give one argument for repeal and one against it that does not rest on the speaker's own interest. (d)~Choose two of the five answers to the \omterm{def:g11:industry-living-standards:factory}{factory}. What does each see as the root of the trouble?
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[A child in the mill]\label{pb:g11:industry-living-standards:documents}
+Five documents on the same question, 1832 to 1845: what did mill work do to children, and what followed from it?
+
+\begin{source}{Document 1. Richard Oastler before a committee of Parliament}{Land steward and Tory, campaigner for ten hours; evidence of 1832.}
+% rights: public domain (Parliamentary Papers, 1832)
+``The immediate circumstance which led my attention to the facts, was a communication made to me by a very opulent spinner that it was the regular custom, to work children in factories 13 hours a day and only allow them half an hour for dinner. [\dots]
+I was in the company of a West India slave master and three Bradford spinners; they brought the two systems into fair comparison, and the spinners were obliged to be silent when the slave-owner said, `well, I have always thought myself disgraced by being the owner of black slaves, but we never, in the West Indies thought it was possible for any human being to be so cruel as to require a child of 9 years old to work 12\textonehalf{} hours a day; and that, you acknowledge, is your regular practice.'
+
+I have seen little boys and girls of 10 years old, one I have in my eye particularly now, whose forehead has been cut open by the thong; whose cheeks and lips have been laid open, and whose back has been almost covered with black stripes.''
+\end{source}
+% ledger: g11:in-oastler, nin:tenhours-who
+
+\begin{source}{Document 2. Elizabeth Bentley before the same committee}{Aged 23, from Leeds, 1832; questions in brackets are shortened.}
+% rights: public domain (Parliamentary Papers, 1832)
+``[When did you begin?] --- When I was six years old. [\dots] [Your hours?] --- From 5 in the morning till 9 at night, when they were thronged. [For how long?] --- For about half a year. [And usually?] --- From 6 in the morning till 7 at night. [For meals?] --- Forty minutes at noon. [\dots] Suppose you flagged a little, or were too late, what would they do? --- Strap us.''
+\end{source}
+% ledger: g11:in-bentley
+
+\begin{source}{Document 3. Andrew Ure, \emph{The Philosophy of Manufactures}, 1835}{Chemist, writer in favour of the \omterm{def:g11:industry-living-standards:factory}{factory} system.}
+% rights: public domain (1835)
+``I have visited many factories, both in Manchester and in the surrounding districts, during a period of several months, entering the spinning rooms, unexpectedly, and often alone, at different times of the day, and I never saw a single instance of corporal chastisement inflicted on a child [\dots]. The work of these lively elves seemed to resemble a sport. [\dots] It is moreover my firm conviction, that if children [\dots] receive in food and raiment the full benefit of what they earn, they would thrive better when employed in our modern factories, than if left at home in apartments too often ill-aired, damp, and cold.''
+\end{source}
+% ledger: g11:in-ure
+
+\begin{source}{Document 4. The Factory Act of 1833}{Extracts.}
+% rights: public domain (1833)
+``[N]o person under the age of eighteen shall be employed in any such mill [\dots] more than twelve hours in [\dots] one day [\dots]. It shall not be lawful [\dots] to employ in any \omterm{def:g11:industry-living-standards:factory}{factory} [\dots] except in mills for the manufacture of silk, any child who shall not have completed his or her ninth year. [\dots] It shall be lawful for His Majesty to appoint four Inspectors of factories [\dots] empowered to enter any [\dots] mill [\dots] at all times.''
+\end{source}
+% ledger: g11:in-act
+
+\begin{source}{Document 5. Children weighed in the Sunday schools of Manchester and Stockport, 1833}{Measured by J.~W. Cowell for the commission of 1833; all ages as printed by Baines, 1835; the youths of 17 as chosen by Friedrich Engels, 1845.}
+% rights: public domain (1833, 1835, 1845)
+\centering\small
+\begin{tabular}{@{}lcc@{}}
+\toprule
+ & in factories & not in factories \\
+\midrule
+Boys, 9 to 17 years, weight & 34.1 kg & 35.7 kg \\
+Boys, 9 to 17 years, height & 140.4 cm & 141.1 cm \\
+Girls, 9 to 17 years, weight & 33.9 kg & 34.0 kg \\
+Youths of 17 only (46 persons), weight & 47.4 kg & 53.4 kg \\
+\bottomrule
+\end{tabular}
+\end{source}
+% ledger: nin:cowell, nin:engels-cowell
+
+\begin{enumerate}
+  \item Document 1: from whom does Oastler have his facts? Which part did he see himself?
+  \item Why does Oastler bring in the slave-owner? Give one respect in which the comparison is fair and one in which it is not.
+  \item Document 2: how long was Bentley's ordinary day, meals not counted? And in the busy season?
+  \item Sadler, the chairman of the committee, chose the witnesses, and many questions were leading. What does this change in the value of document~2, and what does it leave? % ledger: nin:sadler-man, nin:sadler-note
+  \item Document 3: what has Ure done to make his observation trustworthy? Why may he still not have seen a beating?
+  \item With what does Ure compare the mill in his last sentence? Why is this a better question than ``Was mill work hard?''
+  \item Document 4: which children does the act protect, and which not? Name three groups left out.
+  \item Which clause makes this act different from the law of 1819? Explain.
+  \item Document 5: compute the difference in weight between the boys in per cent, for all ages and for the youths of 17.
+  \item Engels printed only the last line, Baines the averages of all. Each figure is true. What did each leave unsaid? % ledger: nin:engels-cowell, nin:cowell
+  \item Give one reason why the gap at 17 may show harm done by the mill, and one why it may not.
+  \item Write about fifteen lines: ``What did the mills do to children, and what could Parliament know about it in 1833?'' Use all five documents.
+\end{enumerate}
+\end{problem}

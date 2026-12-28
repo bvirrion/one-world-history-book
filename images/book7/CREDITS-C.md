@@ -1,0 +1,23 @@
+# Photograph credits, Book 7, third C (written by tools/commons_image.py)
+
+| file | title | author | licence | page | accessed |
+|---|---|---|---|---|---|
+| war-china-between-empire-communism-may-fourth.jpg | File:Beijing students protesting the Treaty of Versailles (May 4, 1919).jpg | unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Beijing_students_protesting_the_Treaty_of_Versailles_(May_4,_1919).jpg | 2026-12-24 |
+| war-japan-parliament-army-rule-february-1936.jpg | File:Troops occupying Nagata-cho 1.jpg | unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Troops_occupying_Nagata-cho_1.jpg | 2026-12-24 |
+| war-japans-war-asia-chongqing.jpg | File:轟炸重慶.jpg | Asahi Shimbun | Public domain | https://commons.wikimedia.org/wiki/File:%E8%BD%9F%E7%82%B8%E9%87%8D%E6%85%B6.jpg | 2026-12-24 |
+| war-war-europe-1939-1945-stalingrad.jpg | File:RIAN archive 602161 Center of Stalingrad after liberation.jpg | Georgy Zelma, RIA Novosti archive | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:RIAN_archive_602161_Center_of_Stalingrad_after_liberation.jpg | 2026-12-24 |
+| war-war-sea-africa-pacific-convoy.jpg | File:USS Neville (AP-16) underway in a convoy in the Atlantic Ocean in February 1942 (80-G-2408).jpg | unknown author | Public domain | https://commons.wikimedia.org/wiki/File:USS_Neville_(AP-16)_underway_in_a_convoy_in_the_Atlantic_Ocean_in_February_1942_(80-G-2408).jpg | 2026-12-24 |
+| war-war-europe-1939-1945-hamburg.jpg | File:Royal Air Force Bomber Command, 1942-1945. CL3400.jpg | Dowd J (Fg Off), Royal Air Force official photographer | Public domain | https://commons.wikimedia.org/wiki/File:Royal_Air_Force_Bomber_Command,_1942-1945._CL3400.jpg | 2026-12-24 |
+| war-war-sea-africa-pacific-indian-division.jpg | File:IWM-E-003660-4700-32.jpg | Vanderson, William George, No. 1 Army Film and Photo Section, Army | Public domain | https://commons.wikimedia.org/wiki/File:IWM-E-003660-4700-32.jpg | 2026-12-24 |
+| war-war-economies-willow-run.jpg | File:Production. Willow Run bomber plant. 8e11142v.jpg | Ann Rosener, US Office of War Information | Public domain | https://commons.wikimedia.org/wiki/File:Production._Willow_Run_bomber_plant._8e11142v.jpg | 2026-12-24 |
+| war-war-economies-ration-book.jpg | File:WWII Food Rationing.jpg | United States Office of War Information, Overseas Picture Division | Public domain | https://commons.wikimedia.org/wiki/File:WWII_Food_Rationing.jpg | 2026-12-24 |
+| war-radar-codes-rockets-atomic-colossus.jpg | File:Colossus.jpg | unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Colossus.jpg | 2026-12-24 |
+| war-radar-codes-rockets-atomic-trinity.jpg | File:Trinity Test Fireball 16ms.jpg | Berlyn Brixner / Los Alamos National Laboratory | Public domain | https://commons.wikimedia.org/wiki/File:Trinity_Test_Fireball_16ms.jpg | 2026-12-24 |
+| war-occupation-collaboration-resistance-avis.jpg | File:Avis d'exécution de Samuel Tyszelman et d'Henri Gautherot.jpg | Aquilae | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Avis_d'ex%C3%A9cution_de_Samuel_Tyszelman_et_d'Henri_Gautherot.jpg | 2026-12-24 |
+| war-hunger-civilians-war-leningrad-water.jpg | File:RIAN archive 35 Leningradians taking water.jpg | Vsevolod Tarasevich, RIA Novosti archive | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:RIAN_archive_35_Leningradians_taking_water.jpg | 2026-12-24 |
+| war-holocaust-nazi-mass-murder-hoefle.jpg | File:The Hoefle Telegram.jpg | SS | Public domain | https://commons.wikimedia.org/wiki/File:The_Hoefle_Telegram.jpg | 2026-12-24 |
+| war-holocaust-nazi-mass-murder-ringelblum.jpg | File:Skrzynki i bańki po mleku Archiwum Ringelbluma.jpg | nieznany/unknown | Public domain | https://commons.wikimedia.org/wiki/File:Skrzynki_i_ba%C5%84ki_po_mleku_Archiwum_Ringelbluma.jpg | 2026-12-24 |
+| war-holocaust-nazi-mass-murder-birkenau.jpg | File:Auschwitz-Birkenau 25 August 1944.jpg | 60 Squadron, South African Air Force | Public domain | https://commons.wikimedia.org/wiki/File:Auschwitz-Birkenau_25_August_1944.jpg | 2026-12-24 |
+| war-end-war-aftermath-hiroshima.jpg | File:Hiroshima aftermath.jpg | U.S. Navy Public Affairs Resources Website | Public domain | https://commons.wikimedia.org/wiki/File:Hiroshima_aftermath.jpg | 2026-12-24 |
+| war-end-war-aftermath-dock.jpg | File:Defendants in the dock at nuremberg trials.jpg | Raymond D'Addario | Public domain | https://commons.wikimedia.org/wiki/File:Defendants_in_the_dock_at_nuremberg_trials.jpg | 2026-12-24 |
+| war-end-war-aftermath-missouri.jpg | File:Surrender of Japan - USS Missouri.jpg | Army Signal Corps | Public domain | https://commons.wikimedia.org/wiki/File:Surrender_of_Japan_-_USS_Missouri.jpg | 2026-12-24 |

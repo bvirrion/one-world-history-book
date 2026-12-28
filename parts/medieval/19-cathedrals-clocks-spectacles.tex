@@ -1,0 +1,322 @@
+% Book 4B, chapter 19. Ledger: sources/ledger/book4B.md
+\chapter{Cathedrals, clocks and spectacles}\label{ch:med:cathedrals-clocks-spectacles}
+
+In 1225 a fire damaged the old cathedral of Beauvais, north of Paris, and work on a new one began, with the choir. At Amiens, some sixty kilometres away, a vault was rising more than 42~metres above its floor. The one at Beauvais went four or five metres higher. By 1272 the choir was finished. On a Friday in November 1284 part of the vault fell. The masons then put more columns between the old ones, so that every arch had half the distance to cross, and raised the stone again to the same height. The repairs took more than forty years. That vault is still there. % ledger: med:beauvais, med:h-beauvais, med:h-amiens
+
+Nobody at Beauvais could calculate a vault. They built, watched, and corrected. This chapter follows that way of working from the twelfth century to the fourteenth: in stone, in gears, in glass, at sea, and at last in the schools, where some masters began to doubt what Aristotle had said about motion.
+
+\begin{recall}
+Farming fed more people after 1000, and mills ground, fulled and hammered (\cref{ch:med:farming-mills-population}). Towns had money and craftsmen (\cref{ch:med:towns-trade-banking}). Ibn al-Haytham had explained sight by light that enters the eye (\cref{ch:med:medicine-optics-philosophy-arabic}). Song China had the magnetic needle and an astronomical clock driven by water (\cref{ch:med:chinese-science-technology}). The universities taught Aristotle by question and answer (\cref{ch:med:universities-scholasticism-literature}).
+\end{recall}
+
+\begin{timebars}{1130}{1400}{50}{Seven churches and six machines or ideas. Orange: from the first work to the end of the main work, or of the part named. Blue: a single date, as the first clear witness gives it.}
+\timebar[omProp]{1140}{1144}{Saint-Denis, choir}
+\timebar[omProp]{1143}{1168}{Sens}
+\timebar[omProp]{1174}{1184}{Canterbury, choir}
+\timebar[omProp]{1194}{1212}{Chartres}
+\timebar[omProp]{1220}{1236}{Amiens, nave}
+\timebar[omProp]{1220}{1266}{Salisbury}
+\timebar[omProp]{1248}{1322}{Cologne, choir}
+\timebar[omDef]{1186}{1188}{sailors' needle}
+\timebar[omDef]{1268}{1270}{needle on a pivot}
+\timebar[omDef]{1285}{1287}{spectacles}
+\timebar[omDef]{1287}{1289}{clock at Westminster}
+\timebar[omDef]{1363}{1365}{Dondi's clock}
+\timebar[omDef]{1376}{1378}{Oresme on the Earth}
+\end{timebars} % ledger: med:stdenis, med:sites, med:cant-years, med:h-chartres, med:h-amiens, med:h-salisbury, med:neckam, med:peregrinus, med:giordano, med:clocks, med:dondi, med:oresme-earth
+
+\section{A church of stone and glass}
+
+\textbf{The problem.} A church roof of timber burns. A vault of stone does not, but it is heavy, and an arch pushes outwards as well as down. The older answer was thick walls with small windows. Around 1140 builders near Paris joined the pointed arch to the stone rib, so that the weight ran along a few thin lines to a few points. Then they held up those points from outside the building. Abbot Suger's new choir at Saint-Denis was built in three years and three months and consecrated in 1144. The cathedral of Sens may be as old. % ledger: med:stdenis, med:flyer
+
+\begin{definition}[Gothic]
+\emph{Gothic}\index{Gothic architecture} is the style of building that began near Paris about 1140, with pointed arches, ribbed vaults and large windows. The word was coined later as an insult, by admirers of ancient Rome who blamed the Goths. % ledger: med:gothic-name, med:stdenis
+\end{definition}
+
+\begin{definition}[Flying buttress]
+A \emph{flying buttress}\index{flying buttress} is a half-arch in the open air. It leans against the high wall, crosses over the aisle, and carries the push of the vault to a heavy pier outside. % ledger: med:flyer
+\end{definition}
+
+\begin{omfigure}
+\begin{tikzpicture}[scale=0.74, font=\footnotesize, >={Stealth[length=2.2mm]}]
+  \foreach \s in {-1,1} {
+    \begin{scope}[xscale=\s]
+      \fill[omProp!18] (2.2,0) rectangle (2.65,8.1);
+      \fill[omProp!18] (4.8,0) -- (6.1,0) -- (6.1,2.6) -- (5.8,2.8) -- (5.8,5.2) -- (5.45,6.1) -- (5.1,5.2) -- (4.8,5.2) -- cycle;
+      \draw[black!70] (2.2,0) -- (2.2,8.1) -- (2.65,8.1) -- (2.65,0);
+      \draw[black!70] (4.8,0) -- (4.8,5.2) -- (5.1,5.2) -- (5.45,6.1) -- (5.8,5.2) -- (5.8,2.8) -- (6.1,2.6) -- (6.1,0);
+      \fill[omProp!18] (2.65,7.1) -- (4.8,5.2) -- (4.8,4.5) .. controls (4.3,5.7) and (3.4,6.3) .. (2.65,6.35) -- cycle;
+      \draw[black!70] (2.65,7.1) -- (4.8,5.2); \draw[black!70] (4.8,4.5) .. controls (4.3,5.7) and (3.4,6.3) .. (2.65,6.35);
+      \draw[black!70, line width=1.6pt] (2.2,5.9) .. controls (2.1,7.0) and (1.0,7.7) .. (0,7.95);
+      \draw[black!70, line width=1.6pt] (2.65,2.5) .. controls (2.7,3.2) and (3.2,3.6) .. (3.72,3.75);
+      \draw[black!70, line width=1.6pt] (4.8,2.5) .. controls (4.75,3.2) and (4.3,3.6) .. (3.72,3.75);
+      \draw[black!55] (2.2,8.1) -- (0,10.3); \draw[black!55] (2.65,4.7) -- (4.8,3.9);
+    \end{scope}}
+  \draw[black!55] (-2.65,8.1) -- (2.65,8.1);
+  \draw[black!70, thick] (-6.9,0) -- (6.9,0);
+  \draw[->, omThm!85!black, very thick] (0.75,7.5) -- (2.35,6.75);
+  \draw[->, omThm!85!black, very thick] (2.5,6.7) -- (4.95,4.75);
+  \draw[->, omThm!85!black, very thick] (5.1,4.6) -- (5.55,0.15);
+  \draw[->, omDef!85!black, very thick] (2.42,6.0) -- (2.42,0.15);
+  \node at (0,1.1) {nave}; \node at (3.72,1.1) {aisle}; \node at (-3.72,1.1) {aisle};
+  \node[anchor=south] at (0,6.6) {vault}; \node at (0,8.9) {timber roof};
+  \node[anchor=west] at (4.2,7.2) {flying buttress}; \draw[black!50] (4.25,7.0) -- (3.75,6.3);
+  \node[anchor=west] at (6.25,3.9) {outer pier}; \draw[black!50] (6.25,3.9) -- (5.6,3.9);
+  \node[anchor=east] at (-4.0,7.2) {upper window}; \draw[black!50] (-4.0,7.1) -- (-2.5,6.9);
+\end{tikzpicture}\par\smallskip
+{\small Cross-section of a Gothic church, simplified. Blue: the weight, which goes down the inner pier. Red: the sideways push of the vault, carried over the aisle and into the ground.}
+\end{omfigure} % ledger: med:flyer
+
+With the push led away, the wall between the piers had little left to carry. It could become a window. Suger had his windows painted ``by the skilled hands of many masters from different nations'', and a verse on his doors tells the visitor what the brightness was for: through material things the dull mind rises to the truth (both translated for this book). % ledger: med:suger-glass
+
+\textbf{The style travels.} Masters carried it. A Frenchman from Sens brought it to Canterbury in 1175 (his story ends this chapter). By 1230 it had crossed the Pyrenees to Le\'on, Burgos and Toledo, and in 1248 Cologne began a cathedral modelled on Amiens. Italy took it late, and in its own way. Along the road each country changed it. The English preferred length to height. Salisbury is 144~metres long, but the vault of Amiens, begun in the same year, is more than half as high again. In France each of the great churches rose above the last. Paris passed Laon, Chartres passed Paris, then came Reims, then Amiens, until Beauvais found the limit. % ledger: med:style-travels, med:salis-length, med:sites, med:cant-master, med:h-salisbury, med:h-amiens, med:h-laon, med:h-paris, med:h-chartres, med:h-reims, med:h-beauvais
+
+\begin{ommap}{Places where a great Gothic church was begun or rebuilt between 1140 and 1386, with the year of the start; the frame at the left enlarges northern France. Paris stands for Notre-Dame and, just to its north, Saint-Denis (1140). Only churches named in this chapter's sources are shown.}{Jackson, \emph{Gothic Architecture}, 1915; Street, \emph{Gothic Architecture in Spain}; Encyclopaedia Britannica, 1911}
+  \input{figdata/medieval/19-cathedrals-clocks-spectacles/out/gothic.tex}
+  \draw[black!70] (1.2,48.0) rectangle (4.3,50.1); \draw[black!45] (1.2,48.0) -- (-2.7,43.95) (1.2,50.1) -- (-2.7,47.75);
+  \filldraw[fill=white, draw=black!70] (-12.8,43.95) rectangle (-2.7,47.75);
+  \foreach \x/\y in {2.35/48.88, 3.28/48.2, 3.0/49.58, 3.62/49.56, 1.49/48.45, 4.03/49.25, 2.3/49.89, 2.08/49.43} \fill[omThm!85!black] (\x,\y) circle[radius=1.3pt];
+  \foreach \x/\y/\s/\n in {-8.22/45.54/right/{Paris 1163}, -6.45/44.25/right/{Sens 1143}, -6.98/46.87/above/{Noyon 1150}, -5.80/46.83/right/{Laon 1160}, -9.85/44.73/right/{Chartres 1194}, -5.02/46.24/below/{Reims 1213}, -8.31/47.46/left/{Amiens 1220}, -8.73/46.59/left/{Beauvais 1225}, 0.34/46.58/below/{Poitiers 1160}, 1.08/51.28/{below right}/{Canterbury 1174}, -0.54/53.23/right/{Lincoln 1192}, -5.57/42.6/above/{Le\'on 1199}, -1.8/51.06/left/{Salisbury 1220}, -3.7/42.34/right/{Burgos 1221}, -4.02/39.86/right/{Toledo 1227}, -0.13/51.5/above/{Westminster 1245}, 6.96/50.94/right/{Cologne 1248}, 3.0/43.18/{above right}/{Narbonne 1272}, 9.19/45.46/above/{Milan 1386}} {
+    \fill[omThm!85!black] (\x,\y) circle[radius=1.9pt];
+    \node[\s, inner sep=2.4pt, font=\scriptsize] at (\x,\y) {\n};}
+\end{ommap} % ledger: med:sites, med:stdenis, med:h-laon, med:h-paris, med:h-chartres, med:h-reims, med:h-amiens, med:h-salisbury, med:h-westminster, med:h-beauvais, med:h-narbonne, med:cant-fire
+
+\begin{omchart}{Height of the vault, by the year in which the building was begun. The two English churches stand apart from the French ones.}{Baedeker, \emph{Northern France} and \emph{Paris}; Jackson, 1915; Encyclopaedia Britannica, 1911; feet converted}
+\begin{tikzpicture}
+\begin{axis}[omrecord, width=0.9\linewidth, height=6.4cm, xmin=1150, xmax=1285, ymin=0, ymax=54, xtick={1160,1180,1200,1220,1240,1260,1280}, xticklabel style={/pgf/number format/1000 sep={}}, ylabel={metres above the floor}]
+\addplot[only marks, mark=*, mark size=2.4pt, omProp!85!black] table[col sep=comma, x=year, y=metres] {figdata/medieval/19-cathedrals-clocks-spectacles/out/vaults.csv};
+\node[anchor=north, font=\scriptsize] at (axis cs:1160,23) {Laon};
+\node[anchor=south, font=\scriptsize] at (axis cs:1163,34.5) {Paris};
+\node[anchor=south, font=\scriptsize] at (axis cs:1194,37.6) {Chartres};
+\node[anchor=south, font=\scriptsize] at (axis cs:1212,39.1) {Reims};
+\node[anchor=west, font=\scriptsize] at (axis cs:1221.5,42.2) {Amiens};
+\node[anchor=north, font=\scriptsize] at (axis cs:1220,24.6) {Salisbury};
+\node[anchor=north, font=\scriptsize] at (axis cs:1245,29.5) {Westminster};
+\node[anchor=south, font=\scriptsize] at (axis cs:1225,47.9) {Beauvais};
+\node[anchor=north, font=\scriptsize] at (axis cs:1272,38.9) {Narbonne};
+\end{axis}
+\end{tikzpicture}
+\end{omchart} % ledger: med:h-laon, med:h-paris, med:h-chartres, med:h-reims, med:h-amiens, med:h-salisbury, med:h-westminster, med:h-beauvais, med:h-narbonne
+
+\section{Masters, masons and money}
+
+\textbf{The master.} The man who designed a church had learned with a chisel in his hand. The English king's master masons were laymen, with wives, houses and seats on juries. John of Beverley earned 12~pence a day in 1275, and 16 when he travelled; the king added a tun of wine. At Amiens the names of three masters were set in the floor beside the bishop's. % ledger: med:masons
+
+One such expert, Villard de Honnecourt, left a book of drawings from the first half of the thirteenth century. It shows the towers of Laon and the walls of Reims, roof frames, machines, wild animals, and figures built up from triangles. He copied what he saw on his travels, and noted what he would do better. % ledger: med:villard
+
+\omrecon{images/book4/ai/med-cathedrals-clocks-spectacles-site.jpg}{0.84\linewidth}{A building site of about 1220. A man walks inside a wheel to raise a stone; others cut blocks to the shape of a wooden pattern.}
+
+\textbf{The hands.} Stone is slow to move, so a near quarry was good luck. Suger found one by Pontoise. He says that nobles and common people tied themselves to the ropes ``like draught animals'' and dragged his columns up the slope. They did it, he writes, to help God and the holy martyrs as far as they could, and other writers of the time describe the same in other places. The masons themselves worked for pay, by the day or the piece. % ledger: med:suger-columns, med:masons
+
+\textbf{The money.} A cathedral is the church of a bishop. People gave for the good of their souls, and to honour the saint whose relics lay there and whose help they asked. At the old Saint-Denis, says Suger, thousands pressed in on feast days to kiss the relics. Nobody could move a foot, and women cried out in the crush; that was why he built. The bishop and his chapter gave most at the start. In the long run the faithful of the diocese paid: in collecting boxes, for \omterm{def:med:crusades:crusade}{indulgences}, at the shrines of saints. When giving fell, work stopped, sometimes for decades. At Utrecht, over 132~years, a year's spending came on average to the wages of 81~unskilled workers. The historian Wim Vroom, as reported by A.~M. Hein, worked this out, and found the same order of size at Exeter, Sens, Troyes and Segovia, and far more spent on palaces and forts. An older view held that cathedrals drained the northern towns of money. Vroom takes his figures as an argument against it. % ledger: med:church-money, med:suger-crowd, med:utrecht
+
+\section{Hours by machine}
+
+\textbf{Hours that stretch.} The Church prayed at fixed times, day and night, so somebody had to wake the others. The day from sunrise to sunset had twelve hours, and so had the night. A summer hour of daylight was therefore longer than a winter one. Monks used water clocks. On slates of 1267 or 1268 from the abbey of Villers, near Brussels, the sacristan is told to pour water up to the mark in the evening, ``so that you may sleep soundly''. % ledger: med:hours, med:villers
+
+\textbf{Almost there.} In 1271 an Englishman, Robert, wrote that clockmakers were trying to build a wheel that would turn exactly once with the heavens, pulled by a lead weight, ``but they cannot quite perfect their work''. The trouble was not the weight. A falling weight goes faster and faster. Something must stop it and let it go, again and again, at an even beat. % ledger: med:robertus
+
+\begin{definition}[Escapement]
+The \emph{escapement}\index{escapement} is the part of a clock that stops and releases the wheels in turn, so that the weight sinks in small equal steps.
+\end{definition}
+
+\begin{omfigure}
+\begin{tikzpicture}[scale=0.95, font=\footnotesize, >={Stealth[length=2mm]}]
+  \draw[thick, black!70] (-4.6,0) -- (-0.25,0);
+  \draw[fill=omProp!25, draw=black!70] (-4.2,-0.65) rectangle (-2.4,0.65);
+  \foreach \x in {-3.7,-3.55,...,-2.9} \draw[black!60] (\x,-0.65) -- (\x+0.08,0.65);
+  \draw[thick, black!70] (-3.7,-0.65) -- (-3.7,-2.0);
+  \draw[fill=black!35, draw=black!70] (-4.05,-2.9) rectangle (-3.35,-2.0);
+  \draw[->, omThm!85!black, very thick] (-3.0,-1.5) -- (-3.0,-2.7);
+  \draw[fill=omDef!22, draw=black!70] (-0.25,-1.6) rectangle (0,1.6);
+  \foreach \y in {-1.6,-1.2,-0.8,-0.4,0,0.4,0.8,1.2} \draw[fill=omDef!22, draw=black!70] (0,\y) -- (0.36,\y+0.06) -- (0,\y+0.4);
+  \draw[line width=1.6pt, black!75] (0.62,-2.2) -- (0.62,2.5);
+  \draw[fill=omThm!45, draw=black!70] (0.62,1.18) rectangle (0.22,1.42);
+  \draw[fill=omThm!15, draw=black!70] (0.62,-1.42) rectangle (0.98,-1.18);
+  \draw[line width=2pt, black!75] (-1.5,2.5) -- (2.74,2.5);
+  \foreach \x in {-1.2,2.44} {\draw[black!70] (\x,2.5) -- (\x,2.2); \draw[fill=black!35, draw=black!70] (\x-0.17,1.8) rectangle (\x+0.17,2.2);}
+  \draw[<->, omMeth!80!black, thick] (0.12,2.86) arc[start angle=200, end angle=-20, x radius=0.53, y radius=0.2];
+  \node[anchor=east] at (-4.2,-2.45) {weight}; \node[anchor=south] at (-3.3,0.7) {drum and rope};
+  \node[anchor=west] at (1.4,0.3) {crown wheel}; \draw[black!50] (1.4,0.3) -- (0.4,0.25);
+  \node[anchor=west] at (1.4,1.15) {upper pallet: holds a tooth}; \draw[black!50] (1.4,1.15) -- (0.55,1.3);
+  \node[anchor=west] at (1.4,-1.3) {lower pallet: turned away}; \draw[black!50] (1.4,-1.3) -- (1.0,-1.3);
+  \node[anchor=west] at (1.4,-2.0) {verge (a rod that turns to and fro)}; \draw[black!50] (1.4,-2.0) -- (0.7,-2.0);
+  \node[anchor=west] at (2.9,2.5) {foliot (a swinging bar)};
+\end{tikzpicture}\par\smallskip
+{\small The verge and foliot escapement, seen from the side; the wheels between drum and crown wheel are left out. A tooth pushes the upper pallet aside and swings the bar. The lower pallet then catches a tooth on the other side of the wheel and swings the bar back.}
+\end{omfigure} % ledger: med:verge
+
+\textbf{From towers to towns.} In 1288 a clock was put up at Westminster, paid from the fine of a dishonest judge. Canterbury had one in 1292 that cost 30~pounds. Records like these leave a doubt, because the Latin word \emph{horologium} means any device that tells the time, even a sundial. The doubt ends in 1364, when Giovanni de Dondi of Padua described his own machine wheel by wheel. It showed the paths of the sun, the moon and the planets, and it was far more complicated than the plain clocks that came after it. % ledger: med:clocks, med:dondi
+
+The verge clock kept poor time, for its beat changed with the oil and the friction. But its hours were equal, in July and in December, and with a bell the whole town heard them. Dante, who died in 1321, already knew a clock in which ``one part the other draws and urges, / Ting! ting! resounding with so sweet a note''. % ledger: med:verge, med:dante-clock, med:dante
+
+In China an astronomical clock had been driven by water, with a device that stopped its wheel at each step, from 725. Su Song's tower of about 1090 was the greatest of the kind. No document shows how the idea could have reached Europe, and the parts are different. The historian of science Derek Price suggested that a vague idea of it had travelled from the East. He offered no proof. % ledger: med:china-escapement, med:china-guess
+
+\omphoto{images/book4/med-cathedrals-clocks-spectacles-clock.jpg}{0.52\linewidth}{The clock of Salisbury Cathedral, dated 1386 by the cathedral. It has no face and only strikes the hours. The ropes on the wooden barrels carried the weights.}{Immanuel Giel; public domain, Wikimedia Commons.} % ledger: med:saliclock
+
+\section{Eyes of glass}
+
+From about the age of forty the eye slowly loses the power to focus on a page at reading distance. For a copyist, a lawyer or a goldsmith that was the end of his best work. In 1267 the Franciscan Roger Bacon wrote to the pope that a piece of a glass ball, laid flat on the page, makes letters look larger, and that it is ``useful to the aged and to those with weak eyes''. He knew the optics of Ibn al-Haytham in Latin. % ledger: med:bacon-lens, med:bacon-optics, med:presbyopia
+
+Some twenty years later somebody in Italy put two thinner lenses in a frame and set them on the nose. The earliest witnesses are two Dominicans. \omterm{def:med:church-medieval-europe:friar}{Friar} Giordano told a crowd in Florence in February 1306 that the art was not yet twenty years old. The chronicle of the \omterm{def:med:church-medieval-europe:friar}{friars} in Pisa says that the first maker would not share it. Brother Alessandro della Spina then worked it out by himself, ``and shared it with a cheerful and willing heart''. Neither gives the inventor's name. In 1684 a writer from Florence claimed him for his own city as one Salvino degli Armati. His proof was a tomb which, he said, had been lost when a church was restored. The claim is now rejected. % ledger: med:giordano, med:spina, med:armati
+
+\omphoto{images/book4/med-cathedrals-clocks-spectacles-hugh.jpg}{0.44\linewidth}{Hugh of Saint-Cher at his desk, in spectacles held by a rivet. Fresco by Tommaso da Modena in the Dominican house at Treviso, 1352. Hugh died in 1263, before such spectacles were made.}{Tommaso da Modena; public domain, Wikimedia Commons.} % ledger: med:hugh-glasses, med:giordano
+
+\section{Needle, chart and rudder}
+
+\textbf{The needle.} About 1187 Alexander Neckam described what sailors did when cloud hid the sun or the pole star: they touched a needle with a magnet, and it turned until its point looked north. Chinese texts speak of the magnetic needle a century earlier. In August 1269 Peter Peregrinus, an engineer in an army besieging Lucera in Italy, wrote a long letter about magnets from the camp. He found their poles, broke a magnet and saw that each half was a whole one, and set a needle on a pivot in a box with a graduated circle. The story that one Flavio Gioia of Amalfi invented the compass in 1302 took shape in the seventeenth century. % ledger: med:neckam, med:china-compass, med:peregrinus, med:gioia
+
+\begin{definition}[Portolan chart]
+A \emph{portolan chart}\index{portolan chart} is a chart of the sea and its harbours, made for sailors. It has a scale of miles and is crossed by lines of direction that spread out from common centres. % ledger: med:portolan
+\end{definition}
+
+\textbf{The chart.} The oldest that survives, the Pisan chart, is from the thirteenth century. These charts have no parallels and no meridians. They may have been drawn at first without the compass, from distances alone. And they are good. From Gibraltar to Beirut they give a distance equal to 40.9~degrees of longitude; the true figure is 41.2. Ptolemy, the greatest geographer of antiquity, had made it 61. Yet the whole sea is tilted on them, so that Gibraltar and Alexandria lie on one level. The draughtsmen worked at Genoa, Venice, Ancona and in the Catalan lands. The great Catalan map of the world of 1375 is thought to be the work of a Jewish chart maker, Cresques. % ledger: med:portolan, med:cresques, med:chart-towns
+
+\textbf{The ship.} In the north the round-bellied cog carried the bulk trade (\cref{ch:med:towns-trade-banking}). The one found in the river at Bremen was built of oak cut in 1378 or 1379 and is almost 8~metres wide. On such ships the steering oar at the side gave way to a rudder hung at the stern. % ledger: med:rudder, med:cog1380
+
+\section{Questions about nature}
+
+\textbf{Light and experience.} Robert Grosseteste, an English scholar who became bishop of Lincoln in 1235, held that light was the first form of all bodies: from a point it spreads at once into a sphere, and so matter gets its size. Whoever studies light with geometry then studies how the world was made. Roger Bacon wrote that there are two ways to knowledge, reasoning and experience. A man who has never seen fire may prove that it burns; he will only be sure when he has put his hand in it. By experience he also meant a light that God gives to the mind, so he was not an experimenter in the modern sense. % ledger: med:grosseteste, med:grosseteste-bp, med:bacon-exp, med:bacon-notmodern
+
+\textbf{The bishop's list.} In March 1277 the bishop of Paris condemned 219~statements that were being discussed among the masters of arts. Some touched physics. Aristotle had reasoned that empty space is impossible, and that there can be only one world. The bishop condemned the claim that God \emph{could not} move the heavens in a straight line, since this would leave a void behind, and the claim that he could not make several worlds. Teachers who held such views had seven days to report themselves, or be excommunicated. Scholars could still say that there was no void. They could no longer say that there could not be one, and some began to ask what would happen in it. % ledger: med:condemn1277, med:prop1277
+
+\begin{definition}[Impetus]
+\emph{Impetus}\index{impetus} is the name given at Paris to the force that a thrower leaves in the thing thrown. It is greater when the thing is heavier or faster, and the resistance of the air and the weight of the thing use it up. % ledger: med:impetus
+\end{definition}
+
+\textbf{Why does a stone fly?} Aristotle taught that whatever moves is being pushed at that moment, so the air had to push the stone. John Buridan, twice rector at Paris in the fourteenth century, thought this could not be right, and used impetus instead, an idea with older roots. Without resistance, he said, the motion would last for ever. God might have given the heavens their impetus at the creation, and nothing had slowed them since. Buridan did not build a new physics on this. In most things he stayed with Aristotle. % ledger: med:impetus, med:buridan-rector
+
+\textbf{Does the Earth turn?} In 1377 Nicole Oresme, soon to be a bishop, wrote in French for King Charles~V that no experience and no argument can show whether the heavens turn each day or the Earth turns. He answered the objections one by one, those from the Bible too. Then he said that he himself believed, as everyone did, that the Earth stands still. He also drew speed as a height above a line that stands for time. A steadily growing speed gives a triangle. From the drawing he proved a rule found at Oxford in the 1330s: such a body goes as far as if it had moved all the time at its middle speed. % ledger: med:oresme-earth, med:oresme-graph, med:oresme-charles
+
+\begin{omfigure}
+\begin{tikzpicture}[scale=0.8, font=\footnotesize, >={Stealth[length=2mm]}]
+  \fill[omDef!16] (0,0) rectangle (6,1.5);
+  \draw[omDef!80!black, thick] (0,0) rectangle (6,1.5);
+  \fill[omProp!40, opacity=0.55] (0,0) -- (6,0) -- (6,3) -- cycle;
+  \draw[omProp!85!black, thick] (0,0) -- (6,0) -- (6,3) -- cycle;
+  \draw[->] (0,0) -- (7,0) node[right] {time}; \draw[->] (0,0) -- (0,3.4) node[above] {speed};
+  \draw[dashed, black!60] (3,0) -- (3,1.5);
+  \node[below] at (3,0) {half-way}; \node[right] at (6.05,3) {final speed}; \node[right] at (6.05,1.5) {middle speed};
+\end{tikzpicture}\par\smallskip
+{\small Oresme's proof, redrawn. The triangle (growing speed) and the rectangle (steady middle speed) have the same area, and the area stands for the distance.}
+\end{omfigure} % ledger: med:oresme-graph
+
+\begin{debate}[Did the Church hold science back?]
+\textbf{It did.} In 1896 the American Andrew White, a founder of Cornell \omterm{def:med:universities-scholasticism-literature:university}{University}, described a long war between theology and science. For twelve hundred years, he wrote, ``the minds in control of Europe regarded all real science as futile''. Roger Bacon was his chief witness: a man of experiment whom his own order condemned and locked up. % ledger: med:white, med:bacon-prison, med:white-who
+
+\textbf{It helped.} The French physicist Pierre Duhem, one of the first historians of medieval science, wrote for the \emph{Catholic Encyclopedia}. In 1911 he argued there that the bishop's list of 1277 freed them from Aristotle, and that within a century ``all the essential principles of Aristotle's physics were undermined''. By then, for him, the great ideas of modern science had been stated. % ledger: med:duhem, med:duhem-who
+
+\textbf{Since then.} Specialists have cut back both claims. The condemnation of Bacon is now called a ``purported'' one, and he had written his great work at a pope's request. The masters and students who worked on nature counted as clerics. On the other side, it is ``too much to claim'' that Buridan was a forerunner of Galileo, and scholars judge the effect of 1277 in very different ways. The ban was real, and so were the questions that it opened. % ledger: med:duhem-now, med:bacon-prison
+\end{debate}
+
+\section{How do we know?}
+
+A cathedral is its own first document: joints, tool marks and changes of plan can be read in the stone. Accounts of money survive for some. A witness who tells how the work went, year by year, is very rare. The monk Gervase saw the choir of Canterbury burn on 5~September 1174 and saw the new one rise. After hearing masters from France and England, the monks had chosen one William of Sens. % ledger: med:gervase, med:cant-fire, med:cant-master
+
+\begin{source}{The fall of William of Sens, 1178}{Gervase of Canterbury, \emph{On the burning and repair of the church of Canterbury}; trans. Robert Willis, 1845; shortened.}
+% rights: public domain (Willis d. 1875)
+``And having, in the next place, completed on both sides the triforia and upper windows, he was, at the beginning of the fifth year, in the act of preparing with machines for the turning of the great vault, when suddenly the beams broke under his feet, and he fell to the ground, stones and timbers accompanying his fall, from the height of the capitals of the upper vault, that is to say, of fifty feet. [\dots] Against the master only was this vengeance of God or spite of the devil directed.
+
+The master, thus hurt, remained in his bed for some time [\dots]. Nevertheless, as the winter approached, and it was necessary to finish the upper vault, he gave charge of the work to a certain ingenious and industrious monk, who was the overseer of the masons; an appointment whence much envy and malice arose [\dots]. But the master reclining in bed commanded all things that should be done in order. [\dots]
+
+And the master, perceiving that he derived no benefit from the physicians, gave up the work, and crossing the sea, returned to his home in France. And another succeeded him in the charge of the works; William by name, English by nation, small in body, but in workmanship of many kinds acute and honest.''
+\end{source} % ledger: med:cant-fall
+
+\textbf{Reading the source.} A \emph{triforium} is the gallery above the side arches. ``Turning'' a vault means closing its curves of stone over a wooden frame. The master was on the scaffold himself, fifteen metres up, at the most dangerous moment of the work. % ledger: med:cant-fall
+
+Gervase says when things happened, and in what order: pillars, arches, gallery, windows, vault, always from below upwards, with a stop when the rains came. He explains the fall in two ways and does not choose. He speaks of envy among the monks. He does not say what anything cost, who the workmen were, or whether anyone else was ever hurt. He says that ``no other person'' was injured that day, and leaves it there. % ledger: med:cant-years, med:cant-fall
+
+He can be checked. In 1845 the engineer Robert Willis walked through the choir with this text in his hand. Pillar by pillar he found what Gervase describes: 28 where there had been 22, almost twelve feet longer, carved with the chisel and no longer with the axe, and over them a vault of stone with keystones where there had been a painted ceiling. % ledger: med:cant-compare, med:gervase
+
+\omphoto{images/book4/med-cathedrals-clocks-spectacles-canterbury.jpg}{0.86\linewidth}{The choir of Canterbury, rebuilt from 1175 to 1184, looking towards the high altar. The leaf capitals, the shafts of dark marble and the ribs that meet at keystones are those that Gervase saw go up. The stalls and benches are later.}{Michael D. Beckwith; CC0, Wikimedia Commons.} % ledger: med:cant-years, med:cant-compare
+
+\begin{method}[Reading a building with its text]\label{met:med:cathedrals-clocks-spectacles:building}
+\begin{enumerate}
+\item Date the text and the witness. Did the author see the work?
+\item List what the text says in order, with dates and numbers.
+\item Look for the same things in the building: number, height, material, tools.
+\item Look for what the text leaves out: joints, repairs, changes of plan.
+\item Where the two differ, ask which could have changed later. Stone is repaired; texts are copied.
+\item Say what neither can tell you, such as cost, wages and accidents.
+\end{enumerate}
+\end{method}
+
+\begin{beforeafter}
+\textbf{Before:} mills and new fields (\cref{ch:med:farming-mills-population}); the optics of Ibn al-Haytham (\cref{ch:med:medicine-optics-philosophy-arabic}). \textbf{After:} plague reaches the towns that built these churches (\cref{ch:med:black-death}); ocean voyages, printing and Copernicus belong to the next volume. \textbf{Elsewhere:} blast furnaces, printed books and gunpowder in Song China (\cref{ch:med:song-china-economic-revolution,ch:med:chinese-science-technology}); the observatory of Maragha under the Mongols (\cref{ch:med:mathematics-astronomy-arabic}).
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:med:cathedrals-clocks-spectacles:words}
+Match each word with its meaning: escapement, flying buttress, foliot, impetus, portolan chart, triforium. Meanings: a half-arch that carries a push over an aisle; the gallery above the side arches; the force left in a thrown thing; the part that stops and releases the wheels; a sailor's map with a scale and lines of direction; a swinging bar with a weight at each end.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:med:cathedrals-clocks-spectacles:chart}
+Use the chart and the map. (a) How much higher is Beauvais than Laon, and how many years lie between their beginnings? (b) Salisbury and Amiens were begun in the same year. Compare their heights. (c) Which places on the map are not in the north of France or in England? What does the order of the dates suggest?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:med:cathedrals-clocks-spectacles:hugh}
+Look at the portrait of Hugh of Saint-Cher. (a) How are the lenses held together and kept on the face? (b) Which other objects of a scholar's work do you see? (c) Why can the picture not show what Hugh really looked like at work? What is it good evidence for?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:med:cathedrals-clocks-spectacles:hours}
+(a) In a town the longest day of the year has 16~hours of daylight by the clock, and the shortest has 8. How many modern minutes did a daytime hour of the old kind last on each? (b) A clock has a drum that turns once an hour and lets out 1.2~metres of rope at each turn. How far does the weight sink in a day? (c) The tower has room for 12~metres. Give two things that the clockmaker can do. (d) Who gains from equal hours, and who from the old ones?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:med:cathedrals-clocks-spectacles:canterbury}
+Gervase gives the pillars set up at Canterbury: six in 1175--1176, four in 1176--1177, ten in the summer of 1178, and eight in 1182. In 1183 nothing was done ``for want of funds''. (a) Check the total against his own count in the section ``How do we know?''. Gervase also records that in the first year the ruins were cleared and stone was fetched from over the sea, and that from 1179 foundations and a crypt were laid at the east end for a new chapel, for the tomb of Thomas Becket. (b) Where are the gaps, and what explains each? Use the source and these facts. (c) The monks moved into the unfinished choir at Easter 1180. Why did builders begin with the choir, and what did that change for the monks' income?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:med:cathedrals-clocks-spectacles:oresme}
+A cart starts from rest, and its speed grows steadily to 8~metres a second in 12~seconds. (a) Draw Oresme's triangle and find the distance by the rule of the middle speed. (b) How far has the cart gone after the first six seconds? And in the last six? (c) Oresme had no clock that could measure seconds. What does this say about the kind of truth that he was after?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:med:cathedrals-clocks-spectacles:cost}
+An older historian claimed that cathedrals made the towns north of the Alps poorer than those of Italy. (a) Using the Utrecht figures, compute how many years of unskilled work went into the cathedral between 1395 and 1527. (b) Why does this large number not prove the claim? What would one have to compare it with? (c) What does an average over 132~years hide? (d) In about fifteen lines, say what a town could have gained from its building site.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:med:cathedrals-clocks-spectacles:debate}
+White (1896) and Duhem (1911) use the same century to prove opposite things. In about twenty lines: name the facts on which each relies, the facts each leaves out, and one kind of evidence that could decide between them. Then say why the date 1277 can serve both.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[It cannot be done]\label{pb:med:cathedrals-clocks-spectacles:makers}
+An abbot, a Franciscan, an astronomer and a preacher speak about what is known and what can still be found.
+
+\begin{source}{Document A: twelve beams for Saint-Denis, about 1143}{Suger, \emph{On the consecration of the church of Saint-Denis} (\omourtranslation).}
+% rights: public domain (Suger d. 1151; ed. Lecoy de la Marche 1867); translation ours
+``One night, back from matins, I began to think in my bed that I ought to go myself through all the woods of those parts [\dots]. Early in the morning, with our carpenters and the measures of the beams, we hurried to the forest called Iveline. [\dots] We sent for our foresters [\dots] and asked them on their oath whether we could find there, with any amount of trouble, beams of that size. They smiled, and would have laughed at us if they had dared. Did we really not know that nothing of the kind could be found in the whole land? [\dots] But we [\dots] began to search the wood with the boldness of our faith, and towards the first hour we found one beam of the right size. What more? By the ninth hour or sooner, through thickets, dark woods and dense thorns, we had marked twelve beams (for so many were needed), to the wonder of all.''
+\end{source} % ledger: med:suger-beams
+
+\begin{source}{Document B: the diamond and the goat, 1267}{Roger Bacon, \emph{Opus majus}, part six; trans. R.~B. Burke, 1928; shortened.}
+% rights: public domain (Burke d. 1944)
+``For authors write many statements, and people believe them through reasoning which they formulate without experience. [\dots] For it is generally believed that the diamond cannot be broken except by goat's blood, and philosophers and theologians misuse this idea. But fracture by means of blood of this kind has never been verified, although the effort has been made; and without that blood it can be broken easily. For I have seen this with my own eyes, and this is necessary, because gems cannot be carved except by fragments of this stone. [\dots] Therefore all things must be verified by experience.''
+\end{source} % ledger: med:bacon-diamond
+
+\begin{source}{Document C: the wheel that is not yet made, 1271}{Robertus Anglicus, commentary on the \emph{Sphere}; quoted in D.~J. de Solla Price, \emph{On the Origin of Clockwork}, 1959.}
+% rights: short quotation (from a publication of the Smithsonian Institution)
+``Nor it is possible for any clock to follow the judgment of astronomy with complete accuracy. Yet clockmakers are trying to make a wheel which will make one complete revolution for every one of the equinoctial circle, but they cannot quite perfect their work. But if they could, it would be a really accurate clock and worth more than an \omterm{def:med:mathematics-astronomy-arabic:astrolabe}{astrolabe} or other astronomical instrument for reckoning the hours [\dots].''
+\end{source} % ledger: med:robertus
+
+\begin{source}{Document D: a new art, 23 February 1306}{Giordano da Rivalto, sermon in Florence, as written down by a listener (\omourtranslation).}
+% rights: public domain (Giordano d. 1311; printed by D. M. Manni, 1738); translation ours
+``There would never be an end to finding arts. Every day one could find a new one. [\dots] Not all have been found. [\dots] It is not yet twenty years since the art was found of making spectacles, which make people see well. It is one of the best arts, and one of the most needed, that the world has. And it is so short a time since it was found: a new art, that never was before. And the lector said: I saw the man who first found it and made it, and I talked with him.''
+\end{source} % ledger: med:giordano
+
+\begin{enumerate}
+\item In Document~A, what do the foresters know that Suger does not, and the reverse?
+\item To whom does Suger give the credit? Find two words or phrases. What practical steps did he take before he trusted to faith?
+\item Suger wrote this himself, about his own church. Which parts of the story would you believe most easily, and which least?
+\item What is Bacon's argument against the goat's blood? Separate what he has seen, what he has heard, and what he concludes.
+\item Why do the gem cutters matter in Document~B? Who, in Bacon's day, would not have thought of asking them?
+\item Bacon also taught that God can light up the mind from within. Does this contradict ``all things must be verified by experience''? Give both sides.
+\item In Document~C, what exactly is missing? Name the part, in the words of this chapter.
+\item For what use does Robertus want his clock? Compare it with the use of the clock in the lines of Dante and with that of the clock of Salisbury.
+\item What date for the first spectacles follows from Document~D? How exact is it?
+\item The preacher's words were noted by a listener. Who speaks in the last sentence? What does ``I saw the man'' add, and what is still missing?
+\item Compare Document~D with the chronicle of Pisa on Alessandro della Spina. What do the two agree on? What reason for the inventor's silence does the chronicle suggest?
+\item All four men belonged to the Church. Which of them speak as churchmen in these lines, and which could have been laymen? What can this tell us, and what can it not, about the debate in this chapter?
+\item Write an essay plan (three parts, with an introduction and a conclusion): ``How were new things found between 1140 and 1377?'' Use the four documents, the vaults of Beauvais, the letter of Peter Peregrinus and the rule of Oxford and Oresme.
+\end{enumerate}
+\end{problem}

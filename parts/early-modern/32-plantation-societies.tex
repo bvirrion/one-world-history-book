@@ -1,0 +1,418 @@
+% Book 5, chapter 32. Written by 5A, third stint.
+\chapter{Plantation societies}\label{ch:emo:plantation-societies}
+
+In 1647 an English gentleman without money, Richard Ligon, landed in Barbados and helped a friend to buy half of an estate. The whole had 500 acres, of which more than 200 were under sugar cane. It had a mill, a boiling house and a still. With the land went 45 cattle, 28 English servants, 96 African slaves and three Indian women with their children. The price of the half was £\num{7000}. Twenty years before there had been no English settlement on the island and no sugar.
+% ledger: emo:pla-modyford, emo:pla-barb-pop
+
+Estates of this kind spread from the islands off Africa to Brazil, the Caribbean and the coast of North America. Most of the 10.7 million Africans who reached the Americas alive were brought to work on them. This chapter asks how such an estate worked, what the law said, how people lived and died there, how they resisted, and who gained.
+% ledger: emo:ast-landed, emo:pla-tadman
+
+\begin{recall}
+Chapter~\ref{ch:emo:atlantic-slave-trade} followed the ships from Africa. Chapter~\ref{ch:emo:colonial-society-spanish-america} described the mixed society of Spanish America, where slaves were one group among several. Slavery itself is far older. Book~3 described the slaves of Greek workshops and Roman estates, and Book~4 the trade across the Sahara. Slaves had also dug the salt marshes of southern Iraq, where they rose in the ninth century.
+\end{recall}
+
+\begin{chronology}{The plantation colonies}
+  \event{1470s}{sugar from Madeira on the markets of Europe}
+  \event{1517}{two sugar mills on São Tomé; sixty by 1541}
+  \event{1560--1620}{Africans replace Indians in the mills of Brazil}
+  \event{1640s}{sugar in Barbados}
+  \event{1662}{Virginia: a child is slave or free like its mother}
+  \event{1685}{the French \emph{Code noir}}
+  \event{1694}{Palmares destroyed}
+  \event{1739}{treaty with the \omterm{def:emo:plantation-societies:maroon}{maroons} of Jamaica; rising at Stono}
+  \event{1760}{Tacky's revolt in Jamaica}
+  \event{1789}{434,000 slaves in Saint-Domingue}
+\end{chronology}
+% ledger: emo:pla-madeira, emo:pla-saotome, emo:pla-brazil-indians, emo:ast-sugar, emo:pla-va1662, emo:pla-codenoir, emo:pla-palmares, emo:pla-maroons, emo:pla-stono, emo:pla-tacky, emo:pla-saintdomingue
+
+\section{The road of sugar}
+
+\subsection{From Madeira to Brazil}
+
+\begin{definition}[Plantation]\label{def:emo:plantation-societies:plantation}
+A \emph{plantation}\index{plantation} is a large estate that grows one main crop for sale far away, with many workers under one command. In the Americas of this period most of these workers were slaves.
+\end{definition}
+% ledger: emo:pla-saotome, emo:pla-barb1679
+
+Sugar had been grown around the Mediterranean for centuries, and it was dear. In the fifteenth century the Portuguese planted it on Madeira. Slaves from the Canary Islands and Africa worked there, but the land had been given out in small and middling plots, and there were no \omterm{def:emo:plantation-societies:plantation}{plantations}. Output rose tenfold in thirty years and then fell as the soil tired. On São Tomé, near the equator, the crown settled convicts and gave each of them a slave. By 1541 sixty water mills stood on the island. Here sugar and slavery were joined for the first time on a large scale.
+% ledger: emo:pla-madeira, emo:pla-saotome
+
+Then came Brazil. The first mills worked with Indians, many of them enslaved. Between 1560 and 1620 Africans took their place. By 1600 Brazil sent five times as much sugar to Europe as Madeira had made in its best year.
+% ledger: emo:pla-brazil-indians, emo:pla-b1600, emo:pla-madeira
+
+\begin{omchart}{Sugar made on Madeira (blue), on São Tomé in 1541 (orange) and in Brazil about 1600 (red), in thousands of arrobas. An arroba is about 15 kilograms. Estimates and royal accounts, not all of one kind.}{J. Romero Magalhães, 2009}
+\begin{tikzpicture}
+\begin{axis}[omrecord, ybar, bar width=20pt, ymin=0, ymax=1350, xmin=0.4, xmax=8.6, width=0.9\linewidth, height=0.36\linewidth, ylabel={thousand arrobas}, xtick={1,2,3,4,5,6,7,8}, xticklabels={1470, 1504, 1506, 1518, 1521, 1537, 1541, 1600}, nodes near coords, nodes near coords style={font=\scriptsize}, every axis plot/.append style={bar shift=0pt}]
+\addplot[fill=omDef, draw=none, restrict expr to domain={\thisrow{i}}{1:6}] table[x=i, y=thousand] {figdata/early-modern/32-plantation-societies/out/sugar.csv};
+\addplot[fill=omProp, draw=none, restrict expr to domain={\thisrow{i}}{7:7}] table[x=i, y=thousand] {figdata/early-modern/32-plantation-societies/out/sugar.csv};
+\addplot[fill=omThm, draw=none, restrict expr to domain={\thisrow{i}}{8:8}] table[x=i, y=thousand] {figdata/early-modern/32-plantation-societies/out/sugar.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: emo:pla-m1470, emo:pla-m1504, emo:pla-m1506, emo:pla-m1518, emo:pla-m1521, emo:pla-m1537, emo:pla-s1541, emo:pla-b1600
+
+\subsection{From servants to slaves}
+
+The English colonies began with another kind of worker.
+
+\begin{definition}[Indentured servant]\label{def:emo:plantation-societies:servant}
+An \emph{indentured servant}\index{indentured servant} was a person bound by a written contract, the indenture, to work for a master for some years in return for the passage to a colony, food, clothing and shelter. The contract could be sold. At its end the servant was free.
+\end{definition}
+% ledger: emo:pla-va-servants
+
+In Virginia an adult usually served four to seven years. Between 1630 and 1680 about \num{50000} servants came to the Chesapeake, three quarters of all arrivals. Most were poor and young and chose to go; some were convicts. Many died in their first summer. In Barbados servants cleared the land for tobacco and cotton, and the first slaves worked beside them.
+% ledger: emo:pla-va-servants, emo:pla-barb-pop
+
+After sugar came, the island filled with people: about \num{14000} in 1640, perhaps \num{53000} in 1660. There had been a few hundred slaves in 1641. There were \num{40000} in 1672. In Virginia the change came later. Black people were 7 per cent of the population in 1680 and 30 per cent in 1720.
+% ledger: emo:pla-barb-pop, emo:pla-barb-slaves, emo:pla-virginia-pop
+
+Why did planters change over? Economic historians give three reasons. Fewer English people offered themselves as servants when wages at home rose. Africans lived longer in the colonies than before, so that it paid to buy a worker for life. And demand for sugar and tobacco was growing. A slave could not leave after five years, and the planter also owned the slave's children. To this must be added the point of Chapter~\ref{ch:emo:atlantic-slave-trade}: nobody thought of selling Europeans for life, and African merchants had captives to sell.
+% ledger: emo:pla-virginia-pop, emo:ast-eligible, emo:pla-va1662
+
+\begin{ommap}{The plantation colonies about 1750: sugar (orange), tobacco (green), rice (yellow) and the gold district of Minas Gerais (violet). The areas are approximate.}{Natural Earth; areas drawn for this book after the sources of the chapter}
+  \input{figdata/early-modern/32-plantation-societies/out/plantations.tex}
+  \place{-76.4}{37.2}{right}{Virginia}
+  \place{-79.93}{32.78}{right}{Stono}
+  \place{-77.7}{18.4}{above left}{Trelawny Town}
+  \place{-72.3}{18.6}{above right}{Saint-Domingue}
+  \place{-59.55}{13.15}{right}{Barbados}
+  \place{-55.2}{5.8}{above right}{Surinam}
+  \place{-34.9}{-8.05}{above left}{Pernambuco}
+  \place{-36.1}{-9.2}{left}{Palmares}
+  \place{-38.5}{-12.97}{left}{Bahia}
+  \place{-43.8}{-19.9}{left}{Sabará}
+  \place{-43.2}{-22.9}{below left}{Rio de Janeiro}
+  \sea{-52}{27}{Atlantic Ocean}
+\end{ommap}
+% ledger: emo:pla-madeira, emo:pla-coffee, emo:pla-tobacco, emo:pla-lower-south, emo:pla-freed, emo:pla-stono, emo:pla-maroons, emo:pla-palmares
+
+\section{The mill and the field}
+
+\subsection{A factory in the fields}
+
+\begin{definition}[Engenho]\label{def:emo:plantation-societies:engenho}
+\emph{Engenho}\index{engenho} was the Portuguese word for a sugar mill, and for the whole estate around it: fields, woods, mill, boiling house, slave huts, chapel and great house.
+\end{definition}
+% ledger: emo:pla-antonil-hands, emo:pla-antonil-mill
+
+The Jesuit known as Antonil, who described Brazil in 1711, wrote that ``the slaves are the hands and the feet of the lord of the mill''. The largest estates had more than 150 or 200. A planter also paid a sugar master, overseers, a clerk and a chaplain, and bought copper kettles, oxen, boats and endless firewood.
+% ledger: emo:pla-antonil-hands
+
+Cut cane spoils within two days, and its juice within one. So the mill set the pace, and at harvest it did not stop. In Brazil it ran day and night for seven or eight months of the year. In Barbados it started on Monday at one in the morning and stopped on Saturday night.
+% ledger: emo:pla-ligon-work, emo:pla-antonil-mill
+
+The mill was run by women, seven or eight at a time, relieved after half a day and half a night. One pushed the cane between the rollers. If she was tired and put her hand too far, Antonil says, it was pulled in, and the arm had to be cut off at once to save her. A big knife was kept beside the rollers for this. Next door men skimmed and ladled the boiling juice from one copper to the next. The man who judged when the sugar was ready was a skilled worker, and often a slave. So were carpenters, caulkers, coopers and boatmen.
+% ledger: emo:pla-antonil-mill, emo:pla-ligon-work, emo:pla-antonil-ppp, emo:pla-gangs
+
+\begin{omfigure}
+\begin{tikzpicture}[every node/.style={font=\footnotesize}, st/.style={draw=omDef, thick, rounded corners=2pt, fill=omDef!8, text width=2.25cm, align=center, minimum height=1.5cm}, ar/.style={-Stealth, thick, omProp}]
+\node[st] (a) at (0,0) {\textbf{Field}\\ cut by hand};
+\node[st] (b) at (3.35,0) {\textbf{Mill}\\ three rollers, fed by hand};
+\node[st] (c) at (6.7,0) {\textbf{Boiling house}\\ five or more coppers};
+\node[st] (d) at (10.05,0) {\textbf{Pots}\\ sugar cools and hardens};
+\node[st] (e) at (13.4,0) {\textbf{Curing house}\\ syrup drains off};
+\draw[ar] (a)--(b); \draw[ar] (b)--(c); \draw[ar] (c)--(d); \draw[ar] (d)--(e);
+\node[align=center, text width=2.6cm] at (1.68,-1.35) {within two days};
+\node[align=center, text width=2.6cm] at (5.03,-1.35) {within one day};
+\node[align=center, text width=2.6cm] at (8.38,-1.35) {boiled day and night};
+\node[align=center, text width=2.6cm] at (11.73,-1.35) {two days and nights};
+\end{tikzpicture}
+\par\smallskip{\small From cane to sugar on an estate of the seventeenth or eighteenth century. The times are those given by Ligon.}\par{\footnotesize\color{black!65}Drawn for this book after R.~Ligon, 1657}\end{omfigure}
+% ledger: emo:pla-ligon-work, emo:pla-ligon-pots
+
+\omrecon{images/book5/ai/emo-plantation-societies-boiling-house.jpg}{0.54\linewidth}{the boiling house of a sugar estate in the Caribbean about 1750. The juice moves from the largest copper to the smallest, over fires that are fed from outside.}
+% ledger: emo:pla-ligon-work
+
+On São Tomé archaeologists have measured the ruins of such a place. The estate house of Praia Melão was 23 metres long and 16 wide. The mill and the boiling room, its walls still scorched, filled the ground floor. The owner lived above them, with windows and balconies from which he could watch the work.
+% ledger: emo:pla-praia
+
+\omphoto{images/book5/emo-plantation-societies-post.jpg}{0.52\linewidth}{A sugar mill in Pernambuco, painted by Frans Post. Post lived in Dutch Brazil from 1637 to 1644 and went on painting it for the rest of his life in Haarlem.}{Wikimedia Commons, public domain}
+% ledger: emo:pla-post
+
+\subsection{Gangs}
+
+\begin{definition}[Gang labour]\label{def:emo:plantation-societies:gang}
+\emph{Gang labour}\index{gang labour} was the division of field slaves by strength into groups that worked in line and at one pace, each under a driver. The driver was often a slave himself.
+\end{definition}
+% ledger: emo:pla-gangs, emo:pla-driver
+
+Bryan Edwards, who owned \omterm{def:emo:plantation-societies:plantation}{plantations} in Jamaica, described the system in 1793. The first gang, about a third of the slaves, was made up of the strongest men and women. They dug the holes, planted, cut the cane and fed the mill. Boys, girls and women late in pregnancy formed the second gang. The third was of children, who weeded. The day in the field was about ten hours long by his account. During the harvest the men and women at the mill and the coppers often worked far into the night as well.
+% ledger: emo:pla-gangs, emo:pla-gangs3
+
+Tobacco was different. It needed no mill, but steady care: planting out, topping, picking off worms leaf by leaf. A man could look after \num{6000} to \num{10000} plants. A farmer with two sons could grow it, and so could a planter with fifty slaves. Rice, in the swamps of South Carolina, was heavier and more unhealthy work. By 1730 two people in three in that colony were black. Neighbouring Georgia was founded without slaves, and the law forbade them until 1750.
+% ledger: emo:pla-tobacco, emo:pla-lower-south
+
+\section{The law}
+
+\subsection{A person and a thing}
+
+\begin{definition}[Chattel slavery]\label{def:emo:plantation-societies:chattel}
+\emph{Chattel slavery}\index{chattel slavery} is slavery in which a person is movable property in law. The owner can sell, lend, mortgage and leave the slave to heirs, and the slave's children are slaves too.
+\end{definition}
+% ledger: emo:pla-codenoir
+
+Spain and Portugal had old laws on slavery that went back to Rome. The English had no such law, and each colony had to make its own. In 1662 Virginia settled a doubt. Under English law a child followed its father. The colony now laid down that children ``shalbe held bond or free only according to the condition of the mother''. A planter's child by a slave woman was therefore his slave. Baptism had also raised a doubt. Ligon knew a slave, Sambo, who asked to be made a Christian. The master refused: a Christian could not be kept as a slave, he thought, and all the planters of the island would curse him. Later laws removed this fear. Baptism, Virginia declared, did not free anyone.
+% ledger: emo:pla-va1662, emo:pla-ligon-christian, emo:pla-va1705, emo:pla-old-law
+
+The law of 1705 shows the difference between a servant and a slave. A white servant could complain to the court of his county, and was not to be whipped naked without a judge's order. If a slave resisted a whipping and was killed, the owner was ``free and acquit of all punishment'', ``as if such incident had never happened''. A black person, free or slave, who raised a hand against a Christian received thirty lashes.
+% ledger: emo:pla-va1705
+
+France made one law for all its islands in 1685, the \emph{Code noir}\index{Code noir}. Slaves were to be baptised and taught the Catholic faith. Husband, wife and young children were not to be sold apart. Each adult was to have a fixed ration of cassava and salt meat or fish every week. The old and the sick were to be kept. The master could chain and whip, but not torture or maim. A slave who struck him in the face was to die. One who ran away for a month lost his ears, the second time he was lamed, and the third time killed. Article 44 declared slaves ``to be movable goods''. Yet a freed slave was to have the same rights as a person born free.
+% ledger: emo:pla-codenoir
+
+\subsection{What the courts did}
+
+A law on paper is not proof of what happened. One historian looked in the archives of Saint-Domingue, the French part of Hispaniola, for owners and drivers prosecuted under the articles that protected slaves. He found very few. In 1724 an owner who had burned a woman, so that she died, paid a fine and spent three months in prison. In 1726 a driver went to the galleys for three years. In 1780 a planter who had cut the throats of two captured fugitives was whipped, branded and sent to the galleys for life. In 1788 the governor and the \omterm{def:emo:absolutism-limits:intendant}{intendant} had a planter, Nicolas Lejeune, tried for torturing two women. They called it a ``unique opportunity to arrest, by means of a single example, the course of so many cruelties''.
+% ledger: emo:pla-prosecutions, emo:pla-lejeune
+
+In the British islands Edwards copied similar cases from the records of Jamaica. George Geddes was fined and sent to prison for six months in 1786 for beating and maiming two of his slaves. In Grenada a white man was executed in 1776 for the murder of his slave. Edwards wished to show that the law worked. He also named its ``great, and I fear incurable, defect'': no slave could give evidence against a white person.
+% ledger: emo:pla-jamaica-courts
+
+\section{Lives and numbers}
+
+\subsection{More deaths than births}
+
+On the sugar islands more slaves died than were born, year after year. The planters bought new ones to fill the gap. Jamaica took in some \num{750000} Africans. When slavery ended there in 1838, just over \num{300000} black people were alive on the island. North America took in about \num{427000}, and in 1865 its black population was more than ten times as large. In Virginia and Maryland births had passed deaths by about 1710. In Barbados this happened about 1810, in Jamaica about 1840.
+% ledger: emo:pla-tadman
+
+\begin{measure}[A slave owner counts the dead]
+Edward Long, a planter, made this calculation for Jamaica in 1774. There were \num{146000} slaves on the island at the end of 1761 and \num{166904} in 1768. The increase was \num{20904}. But in those seven years about \num{42000} new slaves had been brought in, \num{6000} a year. So \num{21096} people were missing, some \num{3000} a year. That is a loss of about 2 in every 100 each year. In Barbados, he adds, planters had once reckoned that they must buy 6 new slaves a year for every 100.
+% ledger: emo:pla-long
+
+Long wrote in defence of the planters and had a low opinion of Africans. What he regretted was the loss of money. His figures come from tax lists, in which some owners and slaves were left out, and the number brought in is a round guess, which he thought too low. If it was, the loss was greater still.
+% ledger: emo:pla-long, emo:pla-long-tax
+
+The rate also hides something. Long says that on old estates births and deaths were nearly equal, and that most of the dead were newly arrived Africans.
+% ledger: emo:pla-long
+\end{measure}
+
+Owners, their sons and overseers took slave women as they wished, and offered them to guests. A woman who belonged to a man was in no position to refuse him. The usual word at the time was concubinage. The historian Trevor Burnard finds it ``too benign a word for what was often sexual exploitation''.
+% ledger: emo:pla-women
+
+One Jamaican overseer, Thomas Thistlewood, noted births and deaths among the slaves in his diary for 37 years. Of 121 children born alive, at least 51 were dead before they were seven. Mothers in Ligon's Barbados were back in the field a fortnight after the birth, with the child on their backs.
+% ledger: emo:pla-paton, emo:pla-ligon-slaves
+
+\begin{debate}[Why did the slaves of the sugar islands not increase?]
+\emph{The crop.} Michael Tadman compared the regions of the Americas. Wherever sugar was grown, deaths exceeded births, even in Louisiana, in a country where slaves otherwise increased. Cane cutting and the night shifts at the mill wore people out. The planters bought two men for one woman, and could do so as long as ships came.
+% ledger: emo:pla-tadman, emo:pla-edw-population
+
+\emph{Births rather than deaths.} Robert Fogel and Stanley Engerman argued that slaves in the Caribbean did not die much sooner than those in North America. They had fewer children. African women nursed a child for two years or more, and this delays the next one. North American slaves ate well, as their height shows, and owners there favoured families. Both authors called slavery indefensible, and held that it was nevertheless efficient. Tadman answers that the people who were measured are not a fair sample.
+% ledger: emo:pla-fogel
+
+\emph{Disease.} Newcomers died of fevers that they had not met at home, in the first years above all. This was true of Europeans as well. Where few newcomers came, and more were born on the spot, the deaths fell.
+% ledger: emo:pla-curtin
+
+\emph{Slavery itself.} Edwards blamed the shortage of women and the slaves' morals. But he also wrote that ``slavery itself, in its mildest form, is unfriendly to population''.
+% ledger: emo:pla-edw-population
+
+The explanations can be combined, and most historians do so. The comparison of crops shows that sugar made the greatest difference.
+% ledger: emo:pla-tadman
+\end{debate}
+
+\subsection{Huts, gardens, families, faith}
+
+Most slaves in Jamaica fed themselves. They had plots in the hills, which they worked on Sundays and on one other day a fortnight. What they did not eat they sold. Every Sunday, Edwards says, more than \num{10000} people came to the market of Kingston with fruit, vegetables, pigs and poultry. They bought salt meat, linen and ornaments, and left their goods and gardens by will. The law gave them no right to this property, but owners respected it. On other islands and in the French colonies the owner gave out food, and where he gave too little, people were hungry.
+% ledger: emo:pla-grounds, emo:pla-codenoir
+
+Husbands and wives might belong to different owners. In Brazil the Church married slaves. Yet Antonil reproaches some owners with forbidding marriage, and others with parting a married couple for years, ``which they cannot do in conscience''. He also wanted the slaves to keep their feasts of Our Lady of the Rosary, to choose their kings, and to sing and dance on those days. In the English colonies few planters wanted their slaves baptised. On Sundays drums were beaten and people danced. On Ligon's estate the musician Macow, who had looked at the strings of a lute, built an instrument of six wooden bars, each tuned to a different note.
+% ledger: emo:pla-antonil-angola, emo:pla-antonil-feasts, emo:pla-ligon-christian, emo:pla-macow
+
+\subsection{Free people of African descent}
+
+In every colony some slaves were set free: the children or mistresses of owners, faithful servants, and people who had saved the price. In Brazil this was common. In the gold town of Sabará about 2 per cent of the slaves were freed each year, and most of the African women among them had bought their freedom, often in instalments. In the English colonies it was rarer. By 1789 there were some \num{25000} free people of African descent in Saint-Domingue, nearly as many as the whites, and by 1791 about \num{10000} in Jamaica.
+% ledger: emo:pla-freed, emo:pla-saintdomingue, emo:pla-jamaica1791
+
+Freed people bought slaves too. In the parish of São José, in the gold district, more than a quarter of the slave owners of 1795 had themselves been slaves. Most of them owned between one and five people. Inácia Pacheca, a freed woman from the Mina coast, promised her slave Antônia freedom for a payment in gold over three years, and freed Antônia's daughter for nothing. To own a slave was the usual way to have property and an income, for black people as for white.
+% ledger: emo:pla-freed, emo:pla-inacia, emo:pla-jamaica-courts
+
+\section{Resistance}
+
+\subsection{Every day, and flight}
+
+Edwards complained that slaves stole, and that they never gave a straight answer. Antonil warned mill owners what hard treatment led to: flight to the forest, suicide, poison. In Barbados some hanged themselves in the belief that they would wake in their own country. Then an owner set a dead man's head on a pole to show that he had not left. Others warned their masters. When hungry men planned to burn Ligon's boiling house, their fellow slaves told the owner, and refused a reward.
+% ledger: emo:pla-edw-character, emo:pla-ligon-slaves, emo:pla-ligon-fire, emo:pla-antonil-ppp
+
+\begin{definition}[Maroon]\label{def:emo:plantation-societies:maroon}
+A \emph{maroon}\index{maroon} was a slave who had run away and lived free in the forest or the mountains; also a member of a community of such people and their descendants. In Brazil such a camp was called a \emph{mocambo}\index{mocambo}, later a \emph{quilombo}\index{quilombo}.
+\end{definition}
+% ledger: emo:pla-palmares, emo:pla-maroons
+
+The largest was Palmares, a group of villages in the hills behind Pernambuco. It lasted for most of the seventeenth century and is said to have had \num{20000} people, though nobody counted them. Its people grew crops, and fought off Dutch and Portuguese troops. In 1678 one leader, Gana Zumba, made peace and moved to land granted by the governor. Within two years he was murdered and his people were slaves again. Those who had refused followed Zumbi. Their stronghold fell in 1694, and Zumbi was killed the next year.
+% ledger: emo:pla-palmares
+
+In Jamaica the \omterm{def:emo:plantation-societies:maroon}{maroons} under Cudjoe could not be defeated either, and in 1739 the governor made a treaty with them. They received freedom for ever and \num{1500} acres. In return they promised to hunt down rebels and to send back every new fugitive, for a reward. They kept the promise. It was a \omterm{def:emo:plantation-societies:maroon}{maroon}, Davy, who shot Tacky in 1760.
+% ledger: emo:pla-maroons, emo:pla-tacky
+
+\subsection{Risings}
+
+Open revolt was rare, for it was nearly hopeless. The planters had the weapons. Slaves came from many countries and spoke many languages. Yet revolts came again and again, and servants rose as well. In Barbados, before the great days of sugar, servants plotted to kill their masters and ``make themselves not only freemen, but Masters of the Island''. One of them told, and eighteen were put to death.
+% ledger: emo:pla-ligon-slaves, emo:pla-ligon-plot
+
+In September 1739 some twenty Angolans near the river Stono in South Carolina broke into a store, took guns and marched south with drums and a flag, calling out ``Liberty''. Spain had promised freedom to fugitives who reached Florida. They killed the white people whom they met, men, women and children, but spared an innkeeper who was ``a good Man and kind to his Slaves''. A slave hid his owner from them. The militia caught up with them the same day. About twenty whites and forty blacks died.
+% ledger: emo:pla-stono
+
+A far larger rising began in Jamaica at Easter 1760. Its leaders, Tacky among them, came from the Gold Coast. According to Long they meant to kill the whites, enslave the black people who would not join them, and divide the island into small states of the African kind. About sixty whites were killed. Between 300 and 400 rebels fell or took their own lives. With those executed or shipped away the total was at least a thousand. Two leaders were hung up alive in irons until they died. The rising that ended slavery, in Saint-Domingue from 1791, belongs to Book~6.
+% ledger: emo:pla-tacky, emo:pla-revolt1791
+
+\section{Who gained?}
+
+An estate cost a fortune, and could earn one. Ligon reckoned that 500 acres bought for £\num{14000} would bring in £\num{8866} a year and cost £\num{1349}, and added that no one believed him. In 1793 Edwards put the clear profit at about 7 per cent of the capital, not counting the slaves who had to be replaced. Edwards spoke for the planters and complained of the duties on sugar; Ligon hoped to draw new settlers. In good years with high prices men returned to England very rich. In bad ones hurricanes, war and debt ruined others.
+% ledger: emo:pla-ligon-gain, emo:pla-edw-profit
+
+The owners were not all great men. In Barbados in 1679, 181 people, one property holder in sixteen, owned more than half of the slaves. The others had fewer than sixty each, about six on average. British planters also gained from a tariff that kept foreign sugar out, and British buyers paid for it. Dutch planters without such a wall earned little. The crowns took their duties, and refiners, shippers and shopkeepers their share. In 1775 an English person ate about twenty times as much sugar as in 1663. How much all this mattered to the industrial growth of Britain is the subject of a debate in Chapter~\ref{ch:emo:why-growth-began-north}.
+% ledger: emo:pla-barb1679, emo:pla-profits, emo:sugar-england
+
+The slaves who made the sugar had no share in it. They received their keep, and what they could earn in their own gardens on Sundays.
+% ledger: emo:pla-grounds, emo:pla-antonil-ppp
+
+\section{How do we know?}
+
+Slaves wrote few of the papers from which this chapter is made. Most were written by people who owned them. Such papers must be read for what they want to prove, and for what they let slip.
+% ledger: emo:pla-ligon-three
+
+\begin{source}{``Masters, servants and slaves''}{Richard Ligon, \emph{A True and Exact History of the Island of Barbados}, London, 1657; spelling modernised}
+% rights: public domain
+``The Island is divided into three sorts of men, viz.\ Masters, Servants, and slaves. The slaves and their posterity, being subject to their Masters for ever, are kept and preserved with greater care than the servants, who are theirs but for five years, according to the law of the Island. So that for the time, the servants have the worser lives, for they are put to very hard labour, ill lodging, and their diet very slight.''
+\end{source}
+% ledger: emo:pla-ligon-three
+
+Ligon was there for three years at the start of the sugar boom, and finished his book in a London prison. His sentence is often quoted to show that servants suffered more than slaves. What does it say? ``For the time'': he compares the treatment of the two while the contract lasts. His reason is an owner's reason. A careful man spares the horse that he owns more than the horse that he has hired. He does not say that a slave was better off. Slaves and ``their posterity'' were bound ``for ever'', and the servant went free. On other pages he shows overseers beating servants bloody, and says that things improved later. He also describes slaves who hanged themselves.
+% ledger: emo:pla-ligon-three, emo:pla-ligon-servants, emo:pla-ligon-slaves, emo:pla-ligon-life
+
+Can he be checked? In part. The laws confirm the five years and more of service, and the rights that servants had and slaves had not. The census of 1679 confirms the growth of large estates. No servant or slave of the island has left an account from these years. Other sources help: lists of slaves in wills, with ages and prices; parish registers; court records; bones and teeth from burial grounds; the ruins of mills and huts.
+% ledger: emo:pla-va-servants, emo:pla-va1705, emo:pla-barb1679, emo:pla-praia
+
+\begin{beforeafter}
+\textbf{Before (about 1500):} sugar comes to Europe from the Mediterranean and Madeira, and few can buy it. Slaves exist in many countries, on most continents, and seldom form the bulk of a people.\par
+\textbf{After (about 1790):} sugar, coffee and tobacco are everyday goods. In Jamaica 86 people in 100 are slaves, in Saint-Domingue 89, nearly all of African descent, and the law ties slavery to colour.\par
+\textbf{What had not changed:} slavery was lawful in most of the world, and no European power had ended it in its colonies.
+\end{beforeafter}
+% ledger: emo:pla-madeira, emo:pla-jamaica1791, emo:pla-saintdomingue, emo:pla-va1705, emo:pla-tobacco, emo:pla-revolt1791
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:emo:plantation-societies:words}
+Explain in one or two sentences each: \emph{\omterm{def:emo:plantation-societies:plantation}{plantation}}, \emph{\omterm{def:emo:plantation-societies:engenho}{engenho}}, \emph{\omterm{def:emo:plantation-societies:servant}{indentured servant}}, \emph{\omterm{def:emo:plantation-societies:gang}{gang labour}}, \emph{\omterm{def:emo:plantation-societies:maroon}{maroon}}.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:emo:plantation-societies:sugar}
+Use the chart of sugar output and the map.
+\begin{enumerate}
+\item In which year of the chart was output on Madeira highest? By what factor had it fallen by 1537?
+\item How many kilograms were 1.2 million arrobas? Give the answer in tonnes.
+\item Name a colony of the map for each of the crops sugar, tobacco and rice.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:emo:plantation-societies:day}
+Describe the work of these people at harvest time, with one fact from the chapter for each: a woman at the mill in Brazil; a man at the coppers; a member of the first gang; a child of eight.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:emo:plantation-societies:census}
+In Barbados in 1679 there were \num{37700} slaves and \num{2943} property holders. Of these, 181 owned \num{20572} slaves.
+\begin{enumerate}
+\item What share of the slaves did the 181 own? How many each, on average?
+\item How many slaves were left for each of the other property holders, on average?
+\item Why does this average say little about a typical small owner?
+\end{enumerate}
+\end{exercise}
+% ledger: emo:pla-barb1679
+
+\begin{exercise}[$\star\star$]\label{exo:emo:plantation-societies:brazil}
+Antonil added up what Brazil sent to Portugal in an ordinary year about 1710, in thousands of \emph{réis}: sugar \num{2535142}; gold \num{614400}; tobacco \num{344650}; hides \num{201800}; brazilwood \num{48000}.
+\begin{enumerate}
+\item Find the total and the share of each product.
+\item The gold is counted as 100 arrobas, the amount that passed through the mint and customs. In which direction is his picture probably wrong?
+\item Which of these products needed the labour of slaves?
+\end{enumerate}
+\end{exercise}
+% ledger: emo:pla-antonil-value
+
+\begin{exercise}[$\star\star$]\label{exo:emo:plantation-societies:servant}
+Compare a servant and a slave in Virginia in 1705 under these headings: length of service, status of the children, complaint in court, punishment by the master, killing by the master. Then explain why the word ``white'' appears in the law.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:emo:plantation-societies:increase}
+Read the debate on the numbers of slaves again.
+\begin{enumerate}
+\item What does the case of sugar in Louisiana test? Why is it a good test?
+\item Which facts of the chapter support Fogel and Engerman, and which speak against them?
+\item In 1789 there were in Jamaica \num{30000} more men than women among the slaves. Which of the explanations does this support?
+\end{enumerate}
+\end{exercise}
+% ledger: emo:pla-edw-population
+
+\begin{exercise}[$\star\star\star$]\label{exo:emo:plantation-societies:courts}
+``The law protected slaves in the French and British islands.'' Discuss, using the text of the laws, the cases that historians and Edwards found, and what these sources cannot show.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Hands and feet]\label{pb:emo:plantation-societies:hands}
+What was a slave in the \omterm{def:emo:plantation-societies:plantation}{plantation} colonies: a person, a thing, or both? Read the five documents and the table, then answer the questions.
+
+\begin{source}{Document 1. Advice to a mill owner in Brazil}{A.~J.~Antonil, \emph{Cultura e opulência do Brasil}, 1711; our translation}
+% rights: public domain
+``In Brazil they say that three P's are needed for the slave: \emph{pão}, \emph{pau} and \emph{pano} [bread, stick and cloth]. And though they begin badly, starting with the punishment, which is the stick, would to God that the food and the clothing were as plentiful as the punishment often is, given for any small thing hardly proved. \dots\ What is certain is this: if the owner behaves to the slaves as a father, giving them what they need for food and clothing, and some rest from work, he can also behave afterwards as a master, and they will not wonder that they receive, once convicted of their faults, a just and merited punishment.''
+\end{source}
+% ledger: emo:pla-antonil-ppp
+
+\begin{source}{Document 2. A law of Virginia, December 1662}{\emph{Statutes at Large}, volume 2}
+% rights: public domain
+``Whereas some doubts have arrisen whether children got by any Englishman upon a negro woman should be slave or ffree, Be it therefore enacted and declared by this present grand assembly, that all children borne in this country shalbe held bond or free only according to the condition of the mother.''
+\end{source}
+% ledger: emo:pla-va1662
+
+\begin{source}{Document 3. From the \emph{Code noir}, March 1685}{Edict of Louis XIV for the French islands; our translation}
+% rights: public domain
+``12. Children born of marriages between slaves shall be slaves, and shall belong to the masters of the women slaves. \dots\ 42. Masters may, when they believe that their slaves have deserved it, have them chained and have them beaten with rods or cords; we forbid them to put them to torture or to mutilate any limb, on pain of confiscation of the slaves. \dots\ 44. We declare slaves to be movable goods. \dots\ 59. We grant to the freed the same rights, privileges and immunities as are enjoyed by persons born free.''
+\end{source}
+% ledger: emo:pla-codenoir
+
+\begin{source}{Document 4. A slave asks for baptism}{Richard Ligon, \emph{History of Barbados}, 1657; spelling modernised}
+% rights: public domain
+``His answer was, That the people of that Island were governed by the Laws of England, and by those Laws, we could not make a Christian a Slave. I told him, my request was far different from that, for I desired him to make a Slave a Christian. His answer was, That it was true, there was a great difference in that: But, being once a Christian, he could no more account him a Slave, and so lose the hold they had of them as Slaves.''
+\end{source}
+% ledger: emo:pla-ligon-christian
+
+\begin{source}{Document 5. From the treaty with the maroons of Jamaica, 1739}{R.~C.~Dallas, \emph{The History of the \omterm{def:emo:plantation-societies:maroon}{Maroons}}, 1803}
+% rights: public domain
+``Third, That they shall enjoy and possess, for themselves and posterity for ever, all the lands situate and lying between Trelawny Town and the Cockpits, to the amount of fifteen hundred acres. \dots\ Ninth, That if any negroes shall hereafter run away from their masters or owners, and fall into Captain Cudjoe's hands, they shall immediately be sent back to the chief magistrate of the next parish where they are taken; and those that bring them are to be satisfied for their trouble.''
+\end{source}
+% ledger: emo:pla-maroons
+
+\begin{center}\small
+\begin{tabular}{lrr}
+\toprule
+ & Jamaica, 1791 & Saint-Domingue, 1789\\
+\midrule
+Slaves & \num{250000} & \num{434429}\\
+Free, of African descent & \num{10000} & \num{24848}\\
+\omterm{def:emo:plantation-societies:maroon}{Maroons} & \num{1400} & not counted\\
+Whites & \num{30000} & \num{30831}\\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\emph{Document 6.} People of two colonies, after Edwards (Jamaica) and the census used by D.~Geggus (Saint-Domingue).
+\end{center}
+% ledger: emo:pla-jamaica1791, emo:pla-saintdomingue
+
+\begin{enumerate}
+\item What are the three P's? Which of them does Antonil think too plentiful, and which too scarce?
+\item To whom does Antonil speak, and what does he promise him?
+\item Does Antonil condemn slavery? Quote the words on which you rely.
+\item What doubt does Document~2 mention? What had been the English rule?
+\item Who gained from the new rule? Think of the father, the owner and the mother.
+\item Which articles of Document~3 treat the slave as a thing, and which as a person?
+\item Article 42 forbids torture. Who can report a breach of it, and who can prove it?
+\item Compare article 12 with Document~2. What is alike, and what does the \emph{Code noir} take for granted that Virginia does not mention?
+\item In Document~4, what is the difference between ``to make a Christian a Slave'' and ``to make a Slave a Christian''? Why does the owner still refuse?
+\item How did Virginia later remove the owner's fear?
+\item What did each side give and receive in Document~5? What did the treaty mean for a slave who ran away in 1745?
+\item Compute from Document~6 the share of slaves in each colony. How many slaves were there for one white person?
+\item What do these figures suggest about the severity of the laws? What do they not prove?
+\item Which voice is missing from all six documents? Name two kinds of sources in which it might be heard.
+\item Plan an essay in three parts: ``Person or property? Slaves in the \omterm{def:emo:plantation-societies:plantation}{plantation} colonies, 1650--1790''. Give two pieces of evidence for each part.
+\end{enumerate}
+\end{problem}

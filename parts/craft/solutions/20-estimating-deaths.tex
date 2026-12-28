@@ -1,0 +1,102 @@
+% Solutions of Book 9C, chapter 20. Ledger: sources/ledger/book9C.md
+\section*{Chapter \ref{ch:crf:estimating-deaths} --- Estimating deaths}
+
+\begin{solution}{exo:crf:estimating-deaths:sort}
+(a)~\omterm{def:crf:estimating-deaths:registered}{Registered deaths}; the causes are not given, and prisoners who died elsewhere are missing. (b)~\omterm{def:crf:estimating-deaths:loss}{Population loss}: it contains deaths, emigrants and \omterm{def:crf:estimating-deaths:loss}{averted births}. (c)~A comparison that yields excess deaths, \num{31000} less \num{19000}, that is, \num{12000}, if both registers worked equally well. (d)~Killings, those with a court record; shootings without a trial are not in it. (e)~None of these. The children may have died, moved away or been kept at home. It is a trace that sends us to other sources. % no-ledger: invented
+\end{solution}
+
+\begin{solution}{exo:crf:estimating-deaths:county}
+\textbf{1.} Average of 1908 to 1910: $(9600+\num{10000}+9800)/3=9800$. Excess of 1911: 4900. Excess of 1912: 3300. Together 8200.
+
+\textbf{2.} In 1913 there are 1600 deaths fewer than the \omterm{def:crf:estimating-deaths:baseline}{baseline}. Some of those who died in the drought were old or ill, and would have died a year or two later. Over three years the excess is $8200-1600=6600$. Both numbers are correct; they answer different questions, so give the years.
+
+\textbf{3.} If one death in five is missing, the \num{14700} are 80 in 100 of the truth: $\num{14700}/0.8=\num{18375}$. The excess of 1911 becomes 8575 in place of 4900. A gap of a fifth in the register has raised the excess by three quarters, because the whole gap falls on the excess. (This holds if no deaths were missed in ordinary years.) % no-ledger: invented
+\end{solution}
+
+\begin{solution}{exo:crf:estimating-deaths:mexico}
+Two thirds of \num{2100} thousand are \num{1400} thousand excess deaths. A quarter is 525 thousand \omterm{def:crf:estimating-deaths:loss}{averted births}. The rest is 175 thousand emigrants, about 8 in 100, which agrees with ``less than a tenth''. % ledger: nin:mx-deaths
+
+A correct sentence: ``Between 1910 and 1921 Mexico lost about 2.1~million people, by McCaa's estimate: 1.4~million excess deaths, mostly from hunger and disease, and the rest unborn children and emigrants.'' If ``killed'' is to stay, the number must be another one, that of deaths by violence, and this calculation does not give it. % ledger: nin:mx-deaths
+\end{solution}
+
+\begin{solution}{exo:crf:estimating-deaths:germans}
+\textbf{1.} The first is the remainder of a population balance: people before, less those found afterwards, less known deaths. The second is a list: deaths registered, or made probable one by one. % ledger: war:end-expel-58, war:end-expel-500
+
+\textbf{2.} For example: people who stayed and later counted as Poles or Czechs; people living in East Germany or abroad who were never reported to the office; soldiers whose death was not known; children never born whom the balance expected; people who had been counted twice, or as Germans by one census and not by the other. Any four will do.
+
+\textbf{3.} A list needs a witness, a paper or a grave. Where a whole family died on the road, or a village was scattered over three countries, nobody may have reported the death. The camps and the winter flight are such places.
+
+\textbf{4.} Case: flight and expulsion of Germans, from 1944. Counted: deaths shown one by one, or unexplained cases of a balance. Range: about \num{500000} (researchers after a case by case search) against about 2.2~million unexplained cases (statistical office, 1958). Weakest number: how many of the missing were alive. The two are printed side by side and not as the ends of one range, since they do not measure the same thing. % ledger: war:end-expel-58, war:end-expel-500
+\end{solution}
+
+\begin{solution}{exo:crf:estimating-deaths:ayacucho}
+\textbf{1.} Expected: $\num{503392}+\num{182420}-\num{47136}-12\times 9500=\num{524676}$. Found: \num{492507}. Missing: \num{32169}. % ledger: crf:peru-ayac
+
+\textbf{2.} With 8000 a year, \num{96000} emigrants: \num{50169} missing. With \num{11000}, \num{132000} emigrants: \num{14169}. A change of about a sixth in one guessed number moves the result by more than half.
+
+\textbf{3.} The emigrants would have to be $\num{503392}+\num{182420}-\num{47136}-\num{492507}-\num{26259}=\num{119910}$, or 9993 a year. That is only five in 100 more than the authors assumed. So the two methods do not contradict each other. This is weaker than a proof: many pairs of values would agree. % ledger: crf:peru-ayac
+
+\textbf{4.} More people left than in a time of peace. Then fewer of the missing are dead, and \num{32169} is too high. The authors say so themselves. They also think that the normal deaths may be set too high, which pushes the other way. % ledger: crf:peru-ayac
+\end{solution}
+
+\begin{solution}{exo:crf:estimating-deaths:bangladesh}
+\textbf{1.} \num{26000}: killings by one side only, the army, as reported by the state to which that army belonged. \num{269000}: violent deaths by any hand, from a sample survey of brothers and sisters, with a margin. \num{500000}: excess deaths of every cause, from one well registered district carried over to the country. \num{562915}: excess deaths among refugees in another country, in the camps. Three million: a total by the victorious government; neither the definition nor the method is given here. % ledger: cwd:sasia-1971-deaths, cwd:sasia-1971-refugee-deaths
+
+\textbf{2.} $\num{500000}/868\approx 576$. The step requires that Matlab was like the average of the country in 1971. If fighting, flight or hunger were lighter or heavier there, the error is multiplied by 576 as well.
+
+\textbf{3.} To the \num{500000} only after a check: did the study apply its rate to all inhabitants, including the ten million who had left? If so, some would be counted twice. To the \num{269000} the refugees' deaths could be added without counting anyone twice as far as they were not violent. But the sum would mix violent deaths and deaths by disease, and would need a new name. % ledger: cwd:sasia-1971-refugees
+
+\textbf{4.} The inquiry's and the government's. One would ask both for the lists, the districts covered, the dates, the meaning of ``killed'', and the way from single reports to a total. An official number at either end gets the same question.
+\end{solution}
+
+\begin{solution}{exo:crf:estimating-deaths:pairs}
+\textbf{1.} Commission and organisations: $\num{18397}\times 6552/1980=\num{60877}$. Commission and ombudsman: $\num{18397}\times 4778/1837=\num{47850}$. Organisations and ombudsman: $6552\times 4778/2432=\num{12872}$. % ledger: crf:peru-pairs
+
+\textbf{2.} The third. There cannot be \num{12872} victims if \num{24692} are known by name. The number of common names, 2432, is far too large for two independent lists: half of the ombudsman's cases are also with the organisations. % ledger: crf:peru-pairs, crf:peru-reports
+
+\textbf{3.} Both followed abuses by the state, in the same years and places, and people who complained to one were likely to go to the other, or to have their case passed on. The passing on is a guess; the shared field is in the report's figures. % ledger: crf:peru-only
+
+\textbf{4.} Being on one list must not make it likelier to be on the other. When it does, $m$ is too large, and $a\times b/m$ too small. So for lists that depend on one another in this way the result is a floor. The first two are not safe either, and may be wrong in the other direction. The commission's list is full of victims of the Shining Path, whom the two others hardly looked for. Lists that look in different places share too few names, and the result is too high. Try it with the table for Peru: the first two columns put together give $\num{15208}\times 8151/2552=\num{48574}$; taken one by one they give \num{43042}. A calculation with three lists can measure the dependence and allow for it. % ledger: crf:peru-pooled, crf:peru-only
+\end{solution}
+
+\begin{solution}{exo:crf:estimating-deaths:rewrite}
+\textbf{1.} The gap between two registers is taken for deaths. ``Between 755 and 760 the Tang registers lost 36~million people, because the offices broke down and people fled as well as because many died; how many died is not known.'' % ledger: med:lushan-deaths, med:tang-registered
+
+\textbf{2.} A floor is taken for a total. ``At least \num{14154} black inmates died; most records are lost, and the number may have been \num{20000} or more.'' % ledger: nin:boer-camps
+
+\textbf{3.} The whole loss is given to one cause, and those who fled are counted as dead. ``North Korea had 1.9~million fewer people in 1953 than in 1948 by its own count; some \num{796000} of them had fled or were missing, and a Soviet report puts those killed in air raids at \num{282000}.'' % ledger: crf:kor-calc
+
+\textbf{4.} The middle of two rival results is taken for a finding. ``Between \num{70000} and \num{140000} people had died in Hiroshima by the end of 1945; the two figures rest on different estimates of the people in the city that day.'' % ledger: war:end-bomb-hiro, war:end-bomb-why
+\end{solution}
+
+\begin{solution}{pb:crf:estimating-deaths:bengal}
+\textbf{1.} $\num{1873749}-\num{1184903}=\num{688846}$, or 58~per cent of the average. % ledger: crf:ben-calc
+
+\textbf{2.} The second half of 1943 has an excess of $\num{1304323}-\num{626048}=\num{678275}$. For the first six months \num{10571} are left, less than two in 100 of the excess. By the register the dying began in summer. Prices had risen months earlier: a famine starts before its deaths. % ledger: crf:ben-year
+
+\textbf{3.} $\num{688846}+\num{422371}=\num{1111217}$. It contains \omterm{def:crf:estimating-deaths:registered}{registered deaths} only. It stops in June 1944, when 106 thousand deaths were still recorded against 75 thousand in an ordinary June. And the \omterm{def:crf:estimating-deaths:baseline}{baseline} comes from the same imperfect register. % ledger: crf:ben-calc, crf:ben-m12
+
+\textbf{4.} September 2.0 times the average, October 2.2, November 2.3, December 2.3, January 2.0. December stands highest, by a hair before November. In proportion the disaster is as bad in November as in December; the peak of deaths in December owes something to the ordinary winter peak. % ledger: crf:ben-m03, crf:ben-m04, crf:ben-m05, crf:ben-m06, crf:ben-m07
+
+\textbf{5.} An ordinary December has 142 thousand deaths, an ordinary June 75. Set against one average for the whole year, about 99 thousand a month, December would show \num{43000} excess deaths in a year without any famine. % ledger: crf:ben-m06, crf:ben-m12, crf:ben-year
+
+\textbf{6.} Watchmen unpaid, who left; watchmen who died; posts that stayed empty; families who wandered off, so that no relation was there to report; deaths by the road-side. (Illiteracy is a standing weakness, and does not explain a change.) All but the first grow with the famine: the register fails most in the villages and months where it is needed most. % ledger: crf:ben-watch
+
+\textbf{7.} Fewer children were born, so fewer could die in their first month: then the fall is real. Or babies died, and births as well as deaths went unreported: then the fall is an error, and shows how much else was missed. The commission held that both were at work. % ledger: crf:ben-infant
+
+\textbf{8.} $\num{688846}\times 1.4=\num{964384}$, about a million. So the 40~per cent have been added to the recorded \emph{excess}, although the sentence says ``mortality''. The correction is about \num{311000} deaths, or 17 for every 100 registered in the year. In other words, the commission believed that some 86 in 100 deaths of 1943 had been recorded. % ledger: crf:ben-calc
+
+\textbf{9.} If half was registered in December, \num{658000} people died; in January, with all registered, \num{228000}. That is a fall of 65~per cent in one month. In ordinary years the fall from December to January is 21~per cent. Food had begun to arrive and the harvest was in, so a steep fall is possible, but this one is hard to believe. The test speaks against ``half''. It does not speak against smaller gaps: with three quarters registered in December the fall would be 48~per cent. % ledger: crf:ben-calc, crf:ben-m06, crf:ben-m07
+
+\textbf{10.} That the improvement was made at once, by the first days of January, and everywhere. If it came slowly, village by village, the better registers would have pushed the January figure up only a little, and a gross gap in December could go unseen. The report calls the figures of early 1944 only ``reasonably accurate''.
+
+\textbf{11.} Two thirds of \num{61460377} are 41.0~million; a tenth of them 4.1~million. That is already more than 3.5~million for the whole province, and the last third had its deaths too. So the professor must have used a lower rate or a smaller population somewhere. One would ask him for the villages, the way they were chosen, the number of people questioned, the period, and the arithmetic. Of his 3.5~million, 1.2 would have died in any year; compared with the commission's million his excess is 2.3. % ledger: crf:ben-calc, crf:ben-chatt, crf:ben-year
+
+\textbf{12.} The villages were chosen because they were the worst, so they cannot stand for the others. The sample is still useful. It gives the death rate where the famine was at its height, from people's own answers and not from the watchman. Set beside the register of the same villages it would have measured the gap that everybody was guessing at.
+
+\textbf{13.} $28.0-18.8=9.2$ in 1000; times 61.46~million, \num{565000} births. The commission says \num{500000} to \num{600000}. They are \omterm{def:crf:estimating-deaths:loss}{averted births}, or births not registered, and belong to the \omterm{def:crf:estimating-deaths:loss}{population loss}. They are not deaths. % ledger: crf:ben-infant, crf:ben-census
+
+\textbf{14.} Case: Bengal, 1943 to 1944 and after. Counted: excess deaths, from registers corrected for gaps. Range: 1.5~million (Famine Inquiry Commission, 1945) to about 3~million (Mukerjee); Maharatna 2.1, Sen 2 to 3. Weakest number: the share of deaths registered in the second half of 1943. Note also the end date: a later end gives a higher total, since epidemics went on. % ledger: war:hu-be-dead, crf:ben-judge
+
+\textbf{15.} One plan. \emph{First part, the end of an inquiry:} the number sums up long work: definitions, a \omterm{def:crf:estimating-deaths:baseline}{baseline}, corrections (Bengal, China). \emph{Second part, how it can mislead:} false precision, one cause for all deaths, a middle of nothing (North Korea, Hiroshima, Tang China). \emph{Third part, what it opens:} why some districts lost more than others, who was missed by the lists and why (Peru, the camps of the South African War), what was known and decided at the time. The conclusion may ask which question the number cannot answer: what those in power intended. That is looked for in other papers. % no-ledger: plan
+\end{solution}

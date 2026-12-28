@@ -1,0 +1,11 @@
+label,shekels,percent,permonth,ledger
+Mesopotamia silver,,20,,anc:coin-rates
+Mesopotamia barley,,33.3,,anc:coin-rates
+Babylon 611 BC a field pledged,7,,,anc:coin-loans
+Babylon 598 BC all goods pledged,8,,,anc:coin-loans
+Babylon 551 BC no pledge,12,,,anc:coin-loans
+Athens usual rate,,12,,anc:coin-athens
+India just,,,1.25,anc:coin-artharates
+India ordinary trade,,,5,anc:coin-artharates
+India forest traders,,,10,anc:coin-artharates
+India sea traders,,,20,anc:coin-artharates

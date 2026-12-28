@@ -1,0 +1,9 @@
+kind,year,parts,ledger
+memory,1964,64,cwd:ce-memory
+memory,1968,256,cwd:ce-memory
+memory,1970,1024,cwd:ce-memory
+memory,1973,4096,cwd:ce-memory
+memory,1976,16384,cwd:ce-memory
+processor,1971,2300,cwd:ce-4004
+processor,1986,275000,cwd:ce-386
+processor,1989,1000000,cwd:ce-486

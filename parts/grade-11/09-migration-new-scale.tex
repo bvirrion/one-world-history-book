@@ -1,0 +1,274 @@
+\chapter{Migration on a new scale}\label{ch:g11:migration-new-scale}
+
+On 8~October 1888 the steamship \emph{Belgic} from Hong Kong anchored in San Francisco. On board was Chae Chan Ping, a labourer who had lived in the city for twelve years. He had been on a visit home and showed the paper that the American customs had given him for his return. It was worth nothing. A law signed a week earlier, when he was at sea, had cancelled all such papers. He was not let ashore. % ledger: g11:mi-chae
+
+Never had so many people travelled so far to live and work. Why did they go, and on what terms? Why did so many go back? What became of those whose land they came to? And why did countries that had called for people begin to turn some away?
+
+\begin{recall}
+Until about 1800 most people who crossed the Atlantic had been carried over as slaves (\cref{ch:g10:africa-slave-trades}). Steamships and railways then made a long journey short and cheap (\cref{ch:g11:steam-rail-telegraph}). In many countries more children lived to grow up (\cref{ch:g11:medicine-public-health}).
+\end{recall}
+
+\begin{chronology}{People on the move}
+  \event{1834}{Indian labourers under contract sail to Mauritius.}
+  \event{1840}{Treaty of Waitangi in New Zealand.}
+  \event{1848}{Gold is found in California.}
+  \event{1864}{The Circassians leave the Caucasus.}
+  \event{1874}{The trade in Chinese labourers from Macao stops.}
+  \event{1879}{Argentina conquers the pampas.}
+  \event{1882}{The United States bars Chinese labourers.}
+  \event{1901}{Australia tests newcomers by dictation.}
+  \event{1904}{Chinese miners go to the Transvaal.}
+  \event{1917}{Indian contract emigration ends.}
+\end{chronology}
+% ledger: nin:gm-indstart, nin:nz-treaty, g11:mi-chae, nin:ru-circ-order, nin:gm-macao, nin:la-desert, nin:gm-exclact, nin:aus-ira, g11:mi-rand, nin:gm-natalban
+
+\section{Three great streams}\label{sec:g11:migration-new-scale:streams}
+
+The best-known stream crossed the Atlantic. Between 1870 and 1930 some 39~million people landed in the United States. A second was almost as large and is less often told: 35~million Indians and Chinese landed in South-East Asia. A third went by land, from Russia to Siberia and from northern China to Manchuria. In only ten years from 1905 some three million Russians settled beyond the Urals. % ledger: nin:gm-mckeown, nin:gm-siberia, nin:gm-manchuria
+
+\begin{ommap}{The three great streams (thick arrows, with arrivals in millions, 1870--1930) and six lands that settlers or soldiers took from earlier inhabitants (squares). Arrows show directions, not routes.}{Natural Earth; McKeown (2007)}
+  \input{figdata/grade-11/09-migration-new-scale/out/streams.tex}
+  \draw[omDef!75, line width=3.2pt, -{Stealth[length=3.4mm,width=4mm]}] plot[smooth, tension=0.5] coordinates {(2,49) (-25,50) (-50,46) (-70,41)};
+  \draw[omDef!75, line width=1.6pt, -{Stealth[length=2.6mm,width=3mm]}] plot[smooth, tension=0.5] coordinates {(-9,38) (-26,12) (-36,-15) (-54,-34)};
+  \draw[omThm!75, line width=2.4pt, -{Stealth[length=3mm,width=3.6mm]}] plot[smooth, tension=0.5] coordinates {(82,14) (90,8) (99,5)};
+  \draw[omThm!75, line width=2.4pt, -{Stealth[length=3mm,width=3.6mm]}] plot[smooth, tension=0.5] coordinates {(115,22) (111,13) (105,4)};
+  \draw[omMeth!80, line width=1.8pt, -{Stealth[length=2.8mm,width=3.2mm]}] plot[smooth, tension=0.5] coordinates {(40,55) (62,57) (88,56)};
+  \draw[omMeth!80, line width=1.8pt, -{Stealth[length=2.8mm,width=3.2mm]}] plot[smooth, tension=0.5] coordinates {(117,37) (121,41) (126,46)};
+  \foreach \x/\y in {-65/-37, 40/44, 5/36, 146.5/-42, 145/-23, 176/-38} \node[draw=black, fill=omProp!80, inner sep=1.7pt] at (\x,\y) {};
+  \node[font=\scriptsize, anchor=south] at (-34,51) {39};
+  \node[font=\scriptsize, anchor=north] at (100,2) {35};
+  \node[font=\scriptsize, anchor=east] at (-67,-37) {Pampas};
+  \node[font=\scriptsize, anchor=north west] at (40,44) {Circassia};
+  \node[font=\scriptsize, anchor=north] at (5,35) {Algeria};
+  \node[font=\scriptsize, anchor=east] at (145,-42) {Tasmania};
+  \node[font=\scriptsize, anchor=east] at (143.5,-23) {Queensland};
+  \node[font=\scriptsize, anchor=south east] at (182,-36) {New Zealand};
+  \region{98}{61}{Siberia}
+  \region{136}{49}{Manchuria}
+\end{ommap}
+% ledger: nin:gm-mckeown, nin:gm-siberia, nin:gm-manchuria
+
+Not all of them were free to choose. Slave ships still ran, against the law, to Brazil until the early 1850s. Britain sent more than \num{160000}~convicts to Australia. Whole peoples were driven out. But most of those on the move had decided to go, alone or in a family council. % ledger: nin:brazil-slaves, nin:aus-convicts
+
+\begin{omchart}{People arriving from overseas each year in the United States, Canada, Brazil and Argentina together, and in the United States alone; averages of five years, 1856--60 to 1911--15.}{Ferenczi and Willcox (1929)}
+\begin{tikzpicture}
+\begin{axis}[omrecord, omtime, xmin=1855, xmax=1916, ymin=0, ymax=1500, /pgf/number format/1000 sep=, width=0.78\linewidth, height=0.32\linewidth, ylabel={thousands a year}, xtick={1860,1870,1880,1890,1900,1910}, legend pos=north west]
+\addplot[omDef, thick, mark=*, mark size=1.3pt] table[x=year, y=all] {figdata/grade-11/09-migration-new-scale/out/arrivals.csv}; % ledger: nin:gm-arrivals
+\addplot[omThm, thick, densely dashed, mark=square*, mark size=1.2pt] table[x=year, y=usa] {figdata/grade-11/09-migration-new-scale/out/arrivals.csv}; % ledger: nin:gm-arrivals
+\legend{four countries, United States}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+\section{Leaving, and coming back}\label{sec:g11:migration-new-scale:why}
+
+A day's work was worth far more overseas. In 1901 a passage from Naples to New York cost 28~dollars. A labourer in inner Sicily had to work eighty days for that. In America he could earn it in nineteen. A man from the villages near Guangzhou paid about 70~dollars for the voyage to British Columbia, and he earned less than three dollars a month. That was two years' pay. He could not save it. Somebody had to lend it. % ledger: g11:mi-days
+
+So the poorest of all seldom went. Persecution drove some, such as the Jews of Russia, and famine others, such as the Irish of the 1840s (\cref{ch:g11:industry-living-standards}). In Russia mobs attacked Jews in some 250~places in 1881 and 1882, and again and far worse in 1905 and 1906, when more than 3000 were killed. Contemporaries accused the ministers of having planned it. Historians have found no proof of a plan, but officials and police who looked away or took part. Most people went from places where wages were low but news and credit were at hand. In 1900 about half of those who landed in New York had a ticket that a relative or friend had sent or helped to pay. % ledger: nin:gm-hallmoney, nin:gm-hatwil, nin:ru-pogroms, nin:ru-pog-state
+
+\begin{definition}[Chain migration and remittance]\label{def:g11:migration-new-scale:chain}
+In \emph{chain migration}\index{chain migration} the first to go bring others after them, with news, tickets and a bed for the first weeks. A \emph{remittance}\index{remittance} is money that a migrant sends home.
+\end{definition}
+
+\omphoto{images/book6/nin-great-migrations-steerage.jpg}{0.56\linewidth}{``Welcome to the land of freedom'': passengers in the cheapest class pass the new Statue of Liberty. The artist drew for an American paper, 2~July 1887.}{\emph{Frank Leslie's Illustrated Newspaper}; Wikimedia Commons, public domain.}
+% ledger: nin:photo-steerage
+
+The picture shows an arrival. It does not show the return, and yet returns were common in every stream.
+
+\begin{omchart}{Of a hundred people who arrived, how many went away again. South-East Asia: 1870--1930. One person may count more than once.}{McKeown (2007); \emph{Encyclopaedia Britannica} (1911)}
+\begin{tikzpicture}
+\begin{axis}[omrecord, xbar, bar width=8pt, xmin=0, xmax=100, ymin=0.4, ymax=5.6, width=0.62\linewidth, height=0.32\linewidth, xlabel={of a hundred arrivals}, ytick={1,2,3,4,5}, yticklabels={{United States, early 1880s}, {Argentina, 1857--1903}, {United States, 1910s}, {Chinese, South-East Asia}, {Indians, South-East Asia}}, yticklabel style={font=\scriptsize}, nodes near coords, nodes near coords style={font=\scriptsize}]
+\addplot[fill=omDef!40, draw=omDef] table[x=share, y=rank] {figdata/grade-11/09-migration-new-scale/out/returns.csv}; % ledger: g11:mi-returns
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+Some had failed or were homesick. Many had never meant to stay. They came for a harvest or for five years, to buy a field at home. In 1907 emigrants in the United States sent about 85~million dollars to Italy. Landowners there grumbled that labour had grown dear. In the South more than one recruit in ten was missing when the army called. % ledger: nin:gm-remit, nin:gm-italyeffects
+
+\section{Contracts}\label{sec:g11:migration-new-scale:contracts}
+
+When Britain ended slavery in its colonies in the 1830s, sugar planters wanted workers who could not leave when they liked. They found them in India.
+
+\begin{definition}[Indenture]\label{def:g11:migration-new-scale:indenture}
+\emph{Indenture}\index{indenture} is a written contract by which a labourer goes to work for one employer for some years, in return for the passage, a wage and lodging. Whoever left the work could be fined or sent to prison.
+\end{definition}
+
+Between 1831 and 1920 some 1.3~million Indians went overseas in this way, from Mauritius to Fiji. They were only about one in ten of all who left India. Officials wrote down the name of each recruit and asked if they had understood. Some recruiters lied all the same, and courts in the colonies punished workers far more often than overseers. On twelve ships of 1856--57 one in six died, and stricter rules followed. Some came home with savings, about 19~pounds a head in 1901. Many stayed for good. % ledger: nin:gm-indenture, nin:gm-davis, nin:gm-indreg, nin:gm-indpay, nin:gm-indsave, nin:gm-indreturn, nin:gm-voyage
+
+Chinese merchants and captains lent the fare to those who went to California or Singapore, and the men worked off the debt. The trade to Cuba and Peru was of another kind. In the river at Guangzhou in 1859 men were lured on to boats by people they knew. Some were tied up by the thumbs until they agreed. ``The punishment was more than I could endure'', one said, ``so I cried out that I was willing.'' Crowds rose in the city against the kidnappers. The traffic moved to Portuguese Macao, sent \num{142422}~men to Cuba in all, and was stopped in 1874. A Chinese commission found that eight or nine in ten had been taken against their will. By the ships' papers one in ten had died at sea, and only about \num{60000} were still alive in Cuba. % ledger: nin:gm-credit, g11:mi-crimp, nin:gm-cuba, nin:gm-macao
+
+\subsection{The Rand, 1904}\label{sec:g11:migration-new-scale:rand}
+
+After the South African War the gold mines of the Transvaal were short of African workers. Lord Milner, who governed for Britain, let them bring in Chinese on contracts of three years. The men were to live in compounds, take up no other trade and go home at the end. In 1905--06 there were \num{47600} of them on average. In that year \num{13532} were convicted of some offence, nearly nine in ten under the labour law itself, for instance for desertion. Twenty-six were convicted of murder. % ledger: g11:mi-rand
+
+Everybody had an opinion. Milner said that cheap labour underground would make work for ``well-paid whites''. White \omterm{def:g11:industry-living-standards:trade-union}{trade unions} and many Boers did not believe him and wanted the Chinese out. Inspectors praised the food and the hospitals. In Britain the news that men had been flogged helped to win the election of 1906 for the Liberals. Recruiting stopped that year. Botha, the Boer general who became prime minister, let the contracts run out, and the men were shipped home. What they wished is hardly recorded. % ledger: g11:mi-rand
+
+\begin{debate}[Was indenture a new slavery?]
+\textbf{Yes.} The historian Hugh Tinker used the phrase in 1974. Planters wanted the slave without the word: a man tied to one estate, locked up if he left. \emph{Objection}: the contract ended after some years, it paid a wage, and nobody inherited it. % ledger: nin:gm-tinker, nin:gm-indterms
+
+\textbf{No.} For I.~M. Cumpston in 1953 it offered free passage, a sure wage, doctors and officials to complain to, and a way out of poverty at home. \emph{Objection}: many doubted, even among officials, that most recruits knew what awaited them. % ledger: nin:gm-cumpston, nin:gm-sanderson
+
+\textbf{It depends on the place.} Brij Lal studied those who went to Fiji. He found from the registers that most recruits had left their village before they met a recruiter. He thought the lies overstated and the life degrading, and the question itself beyond an answer. % ledger: nin:gm-lal, nin:gm-moved
+\end{debate}
+
+\section{Whose land?}\label{sec:g11:migration-new-scale:displaced}
+
+The newcomers often settled where others lived already.
+
+\begin{definition}[Settler frontier]\label{def:g11:migration-new-scale:frontier}
+A \emph{settler frontier}\index{settler frontier} is a zone where newcomers move on to land that earlier inhabitants use, and where neither side's law yet holds.
+\end{definition}
+
+\begin{definition}[Reserve]\label{def:g11:migration-new-scale:reserve}
+A \emph{reserve}\index{reserve}, in the United States \emph{reservation}\index{reservation}, is land that a state leaves to the earlier inhabitants after it has taken or bought the rest.
+\end{definition}
+
+The Circassians, Muslim farmers of the Caucasus, had fought Russia for decades. The Russian command feared them on a coast where foreign ships could land arms, and where people were sold as slaves. In the early 1860s it gave them the choice: the plain under Russian officers, or the Ottoman Empire. In April 1864 their leaders wrote to Queen Victoria. If she could not mediate, would she help to bring the women and children to safety? No help came. British consuls reckoned that \num{220000}~people landed at two Ottoman ports within a year, and that \num{100000} of them died there, mostly of disease. About \num{10000} were sold as slaves, many by their own families. % ledger: nin:ru-circ-order, g11:mi-circpet, nin:ru-circ-dead, nin:ru-caucasus
+
+On the pampas of Argentina mounted peoples lived by herds, trade and raids, and the farmers to the north had buried the victims of these raids for generations. In 1879 General Roca swept the plain with his columns. In Algeria, which France conquered from 1830 on, settlers got land that the state had taken from tribes in revolt (\cref{ch:g11:africa-trade-partition}). In New Zealand Māori chiefs had signed a treaty with Britain in 1840. It let them sell land to the crown only. By the 1850s many wished to sell no more. The Christian chief Wiremu Tamihana helped to choose a king who should keep the tribes and their land together. He asked the governor for a talk and for a loan to build a flour mill, and was refused both. In 1863 he warned that an attack on Auckland would not spare the unarmed. The army marched first. % ledger: nin:la-desert-raids, nin:la-desert, nin:dz-land, nin:nz-treaty, g11:mi-tamihana
+
+\begin{center}\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}p{0.25\linewidth}>{\raggedright\arraybackslash}p{0.2\linewidth}>{\raggedright\arraybackslash}p{0.2\linewidth}@{}}
+\toprule
+\textbf{Where and when} & \textbf{Earlier inhabitants} & \textbf{Newcomers} & \textbf{Who counted}\\
+\midrule
+Queensland, Hornet Bank, 1857 & hundreds killed in revenge & 20 killed & state archive\\[2pt]
+Australia, 1788--1930, killings of six or more & \num{10468} killed, a minimum & 160 in killings of this size; most died singly and are not counted here & historians at Newcastle\\[2pt]
+New Zealand, 1860--1871 & about \num{1800} killed & about 800, Māori allies among them & a former minister, 1898\\[2pt]
+Algeria, revolt of 1871 & no sure count; land seized & many massacred & no sure count\\[2pt]
+Pampas, 1878--1879 & over \num{14000} dead \emph{and} prisoners & not given & the army's own report\\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: nin:aus-hornet, nin:aus-massacres, nin:nz-wardead, nin:nz-wars, nin:dz-kabylia, nin:la-desert
+
+In the United States even the \omterm{def:g11:migration-new-scale:reserve}{reservations} were cut, from 63~million hectares in 1881 to 32~million in 1900. % ledger: nin:ue-indian-land
+The gun was not the only cause of death, nor the first. New diseases, hunger and lost water-holes killed more people in Australia, most historians think. Māori had also fought one another. In the wars of 1818 to 1838, with muskets bought from traders, perhaps a fourth of them died. In the 1830s some 800~Māori also conquered the Chatham Islands, whose own people, the Moriori, they almost exterminated. Influenza killed half of those who remained: of about 1200 Moriori 90 were left. % ledger: nin:aus-maincause, nin:nz-musketdead, nin:nz-moriori
+
+\begin{measure}[How many were killed in Tasmania?]
+How many people lived on the island before the settlers came is itself disputed: 5000 by an old estimate, fewer than 2000 for Keith Windschuttle. In 1830 and after, 203 were brought to a small island, and most died there. Windschuttle accepted in 2002 only killings that a document proves, and found 118. More settlers than that had been killed, he wrote, by men who were robbing them. His critics answer that nobody had reason to report shooting a camp in the bush. By his own figures, Mark Finnane reckoned, the people lost a larger share than Australia did in the First World War. A count of documents gives the least possible number. An estimate gives a likely one, with a wide margin. Say which of the two you are using. % ledger: nin:aus-tas, nin:aus-wind, nin:aus-windcase, nin:aus-windpop
+\end{measure}
+
+\section{Doors close}\label{sec:g11:migration-new-scale:doors}
+
+A country that wants settlers pays for them. São Paulo in Brazil paid the passage of half a million Italians, and Canada gave land away. But workers already there feared for their wages, and voters for their way of life. The Chinese met this first. In 1885 white miners at Rock Springs in Wyoming killed 28 of them, and nobody was tried. In 1893 French workers killed Italians at the salt pans of Aigues-Mortes. % ledger: nin:gm-saopaulo, nin:gm-canada, nin:gm-rocksprings, nin:gm-attacks
+
+\begin{definition}[Immigration restriction]\label{def:g11:migration-new-scale:restriction}
+\emph{Immigration restriction}\index{immigration restriction} is a law that sets who may enter a country to live there, and refuses the others by origin, health, schooling or number.
+\end{definition}
+
+The United States barred Chinese labourers in 1882, but not merchants or students. Canada taxed every Chinese arrival. From 1901 an Australian officer could dictate fifty words in any European language to a newcomer. In 1902 and 1903 there were 805~tests, and 46~people passed. Japan promised in 1907 to hold back its labourers itself. By then nearly all Chinese emigrants stayed within Asia. In 1917 the American Congress closed the door on those who could not read as well. % ledger: nin:gm-exclact, nin:gm-excl2, nin:gm-cantax, nin:aus-ira, nin:gm-act17, nin:gm-segment
+
+\section{How do we know?}\label{sec:g11:migration-new-scale:sources}
+
+Migrants wrote letters, and most are lost. Two sociologists in Chicago collected letters from Polish families and printed them in 1918. Here Jan Stelmach, a farmer in Austrian Poland, and his wife Ewa write to their son Józef in America.
+
+\begin{source}{``Send a ship-ticket''}{Jan and Ewa Stelmach to their son, 30~January 1910 and 28~March 1911; English translation by W.~I. Thomas and F.~Znaniecki, 1918}
+% rights: public domain (published 1918 in the United States)
+(1910)~``If you think that it is good there and if you have a little money, you may send a ship-ticket at least to one of them \dots\ If he came there to you he could work back for the ship-ticket, in the same way as you worked back for the ticket which your aunt sent you \dots\ Gud Baj.''
+
+(1911)~``There in Pittsburgh, people say, the dear sun never shines brightly, the air is saturated with stench and gas \dots\ Even if you wanted to come back to our country there is no goodness here, because, as you know, those who were with you returned to our country and then went to America again, because it is strait here.'' % ledger: g11:mi-stelmach
+\end{source}
+
+\textbf{What it shows.} A chain of three links: the aunt sent for Józef, and Józef is to send for a brother. The ticket is a debt, worked off within the family. For the same parents Prussia, a train ride away, is the other choice, but ``sometimes one succeeds in Prussia and sometimes not''. Men have come back, looked round and left again. English has reached the village: ``Gud Baj''. % ledger: g11:mi-stelmach
+
+\textbf{What it does not show.} We have the parents' letters and not the son's. They write of Pittsburgh from hearsay. The letter was chosen, translated and printed by scholars who wanted to study families. And it comes from a son who answered. Those who fell silent, and there were many, left no such file. % ledger: g11:mi-polpeas
+
+\textbf{A check.} An American inquiry found that 40 to 55 of every hundred arrivals had a passage paid for by relatives or friends already there. The Stelmachs were no exception. % ledger: nin:gm-hallmoney
+
+\begin{beforeafter}
+\textbf{Before.} Around 1800 a labourer rarely saw another continent, unless he was a slave, a soldier, a sailor or a convict.
+
+\textbf{After.} By 1914 cities from Buenos Aires to Singapore were full of people born elsewhere. Some earlier peoples had lost nearly all their land. States had begun to decide by law who might come. The American plains, where settlers, soldiers and Indian nations met, are told in \cref{ch:g11:american-civil-war-westward}.
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:g11:migration-new-scale:terms}
+Which term fits? (a)~A sister in Chicago sends five dollars a month to Kraków. (b)~A man signs for five years on a sugar estate in Trinidad. (c)~Three cousins follow a fourth to the same street. (d)~A state refuses people who cannot read. (e)~A state leaves a tribe a tenth of its former land.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g11:migration-new-scale:map}
+Use the map. (a)~Name the three streams and say which two carried similar numbers. (b)~Which two squares lie on the shores of the Mediterranean and the Black Sea? Who took the land in each case? (c)~What does the thickness of an arrow not tell you?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:g11:migration-new-scale:arrivals}
+Use the chart of arrivals. (a)~About how many people a year landed in the four countries around 1858, and how many around 1908? (b)~When were there clear falls? (c)~What does the gap between the two lines show, and when does it grow?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g11:migration-new-scale:fare}
+The voyage from the villages near Guangzhou to British Columbia cost 70~dollars. A labourer at home earned at most 3~dollars a month. In Canada, say, he could put aside 10~dollars a month. (a)~How many months of pay was the fare at home? (b)~In how many months could he repay it in Canada? (c)~Why does this explain both who went and who lent? % ledger: nin:gm-chinafare, nin:gm-credit
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g11:migration-new-scale:returns}
+From 1857 to 1903 some 2.87~million people arrived in Argentina, and 1.07~million left. (a)~Check the bar of the chart. (b)~An Italian harvester came four times and went home four times. How does he appear in these figures? (c)~A paper writes in 1903: ``Every third immigrant has failed here.'' Answer it. % ledger: nin:gm-argentina
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g11:migration-new-scale:rand}
+Sum up the quarrel about the Chinese miners of the Rand. Make a table for Lord Milner, a white trade unionist, a British Liberal and a mine inspector: what did each want or say, and what reason did each give? Whose view is missing?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:g11:migration-new-scale:choice}
+Compare the choice of three people: Józef Stelmach, a man on a boat in Guangzhou in 1859, and a Circassian farmer in 1864. How free was each? Use the words \emph{debt}, \emph{force} and \emph{alternative}.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:g11:migration-new-scale:table}
+Study the table of the frontiers. (a)~In which rows did one side do the counting? (b)~Why may ``dead and prisoners'' not be set beside ``killed''? (c)~One pupil says: ``Both sides killed, so both are the same.'' Another says: ``The settlers killed, the others defended themselves.'' What does the table, with the text, say against each?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:g11:migration-new-scale:tamihana}
+Wiremu Tamihana wanted peace, and he warned of war. (a)~What did he do to keep the land? (b)~Give the case that the governor could make against a king within a British colony. (c)~Give the case that a Māori farmer could make for him. (d)~Which decision in the text might have led to another outcome, and why can we not be sure?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:g11:migration-new-scale:essay}
+Write a plan with three parts and a conclusion: ``Migration between 1840 and 1914: a gain for whom?'' Consider migrants, the places they left, the places they came to, and the people who lived there before.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Who may come in?]\label{pb:g11:migration-new-scale:door}
+Five voices on one question, from the United States and Australia between 1869 and 1901.
+
+\begin{source}{Document 1. A right}{Frederick Douglass, born a slave, lecture in Boston, 1869}
+% rights: public domain (author died 1895)
+``There are such things in the world as human rights \dots\ Among these is the right of locomotion; the right of migration; the right which belongs to no particular race, but belongs alike to all and to all alike.'' He had first set out the other side: ``Are not the white people the owners of this continent? Have they not the right to say what kind of people shall be allowed to come here and settle?'' % ledger: g11:mi-douglass
+\end{source}
+
+\begin{source}{Document 2. A power}{Justice Field for the Supreme Court of the United States, \emph{Chae Chan Ping v. United States}, May 1889}
+% rights: public domain (US court decision)
+The Chinese were ``industrious and frugal'', content with ``the simplest fare, such as would not suffice for our laborers and artisans''. But ``they remained strangers in the land, residing apart by themselves, and adhering to the customs and usages of their own country \dots\ To preserve its independence, and give security against foreign aggression and encroachment, is the highest duty of every nation'', whether the danger came ``from the foreign nation acting in its national character, or from vast hordes of its people crowding in upon us''. Whether Congress ought to have spared those who had left before the law was passed, and shown more respect to China, were ``not questions for judicial determination''. % ledger: g11:mi-chae
+\end{source}
+
+\begin{source}{Document 3. An answer}{Yan Phou Lee, a Chinese writer, \emph{The Chinese Must Stay}, April 1889}
+% rights: public domain (published 1889)
+``Opposition to the Chinese is identical with the opposition to the free immigration of Europeans, and especially of the Irish.'' On the charge that the Chinese will not mix: ``A big crowd gathers at the wharf to receive him with shouts of joy (and showers of stones).'' The Irish, he adds, are ``industrially inferior to their competitors''. % ledger: g11:mi-yanphou
+\end{source}
+
+\begin{source}{Document 4. The good qualities}{Alfred Deakin, attorney-general, in the Australian parliament, 12~September 1901}
+% rights: public domain (author died 1919)
+``Unity of race is an absolute essential to the unity of Australia. It is more, actually more in the last resort, than any other unity. [\dots]
+
+It is not the bad qualities, but the good qualities of these alien races that make them dangerous to us. It is their inexhaustible energy, their power of applying themselves to new tasks, their endurance, and low standard of living that make them such competitors.'' The effect would be ``to drag our labouring population down to theirs''. % ledger: g11:mi-deakin
+\end{source}
+
+\begin{source}{Document 5. A vote}{California, 1879: the voters are asked about Chinese immigration}
+% rights: our summary of an official result
+Against: \num{154638}. For: 883. The Chinese who lived in California had no vote. % ledger: nin:gm-exclvote, g11:mi-yanphou
+\end{source}
+
+\begin{enumerate}
+\item Document~1: on what does Douglass found the right to migrate? Why does he set out the other side first?
+\item Tell the case of Chae Chan Ping in three sentences, from the opening of the chapter and document~2.
+\item Document~2: list what Field says for the Chinese and what he says against them.
+\item Field speaks of what a court may decide. What exactly does he refuse to judge?
+\item Document~3: how does Lee answer the charge that the Chinese keep to themselves? What is the tone?
+\item Lee defends one group and insults another. What does this tell you, and does it weaken his argument?
+\item Document~4: Deakin gives two reasons for closing the door. Which? Why does he praise those whom he wants to keep out? Compare with document~2.
+\item Whose interest does Deakin name? Whom does he leave out?
+\item Document~5: what does the vote prove, and what does it not prove?
+\item Three countries used three means: a ban by origin, a tax, a test. What is the advantage of a test for a government that wishes not to offend Japan?
+\item ``Every nation may choose its members.'' ``Everyone may seek a better life.'' State the best case for each with one document, and one difficulty for each.
+\item Write about fifteen lines on the reasons for closing the door around 1900. Keep apart wages, fear for a way of life, and ideas about race. Show with the documents that they were often mixed.
+\end{enumerate}
+\end{problem}

@@ -1,0 +1,338 @@
+\chapter{Greek science and mathematics}\label{ch:anc:greek-science-mathematics}
+
+In 1901 divers working on an ancient wreck off the small island of Antikythera brought up, among statues and jars, a lump of corroded \omterm{def:anc:first-metals:bronze}{bronze}. It turned out to contain gearwheels. X-rays taken since show at least thirty of them, in a box no larger than a big book, which turned pointers for the moon, the calendar and the eclipses to come. % ledger: anc:antikythera
+Nobody had expected such a machine in the last centuries before our era. It joined two things that Greeks had learnt to do between 450~BC and \ad{200}: to calculate with nature, and to prove what they calculated. This chapter asks how they did it, what they owed to others, and who paid.
+
+\begin{recall}
+\omterm{def:anc:writing-number-measurement:scribe}{Scribes} of Babylon had counted in sixties since the third millennium BC and kept dated records of the sky (\cref{ch:anc:writing-number-measurement}). From the sixth century BC Greeks argued in public about what things are made of, and Aristotle wrote rules for valid reasoning (\cref{ch:anc:greek-thought-theatre-history}).
+\end{recall}
+
+\begin{timebars}{-500}{300}{100}{Lives, approximate, of some of the people in this chapter.}
+  \timebar{-460}{-370}{\tiny Hippocrates}
+  \timebar[omMeth]{-325}{-265}{Euclid}
+  \timebar[omThm]{-310}{-230}{\tiny Aristarchos}
+  \timebar[omMeth]{-287}{-212}{\tiny Archimedes}
+  \timebar[omThm]{-276}{-195}{\tiny Eratosthenes}
+  \timebar[omThm]{-190}{-120}{\tiny Hipparchos}
+  \timebar[omMeth]{20}{80}{Heron}
+  \timebar[omThm]{100}{170}{Ptolemy}
+  \timebar{129}{216}{Galen}
+\end{timebars}
+% ledger: anc:science-lives
+
+\section{What was borrowed}\label{sec:anc:greek-science-mathematics:borrowed}
+
+Greek writers said that geometry came from Egypt and star lore from Babylon. For Babylon we can check. A tablet from the Babylon of 1900 to 1600~BC shows a square with its diagonal and gives the ratio of the two correct to about one part in two million, more than a thousand years before any Greek mathematician. Other tablets use the rule that we call after Pythagoras. % ledger: anc:ybc7289
+Later tablets list eclipses and the cycles by which they return. Hipparchos and Ptolemy used these records and the Babylonian way of dividing a circle into 360 parts, and each part into sixty. % ledger: anc:hipparchos
+
+What the tablets do not contain is an argument that the rule must always hold. They give the problem, the steps and the answer. A \omterm{def:anc:writing-number-measurement:scribe}{scribe} who followed the steps got a good result, which was what a school of \omterm{def:anc:writing-number-measurement:scribe}{scribes} needed. Greek mathematicians served no office, and wrote for one another. They asked a new question: how do you know?
+
+\section{Proof}\label{sec:anc:greek-science-mathematics:proof}
+
+\begin{definition}[Proof]\label{def:anc:greek-science-mathematics:proof}
+A \emph{proof}\index{proof (mathematics)} is a chain of steps, each following from earlier ones by reasoning, that begins from statements accepted at the start. Those accepted without proof are \emph{axioms}\index{axiom} or \emph{postulates}\index{postulate}.
+\end{definition}
+
+The \emph{Elements} of Euclid, written at Alexandria about 300~BC, were not the first book of their kind. Euclid arranged the results of two centuries, among them the theory of proportion of Eudoxos, which could deal with lengths that have no common measure, such as the side and the diagonal of a square. Thirteen books begin from definitions, five
+\omterm{def:anc:greek-science-mathematics:proof}{postulates} and a few common notions, and climb from the triangle to the five regular solids. % ledger: anc:euclid, anc:eudoxos
+
+\begin{method}[A proof in Euclid's manner: there is no last prime number]\label{met:anc:greek-science-mathematics:primes}
+A prime is a whole number greater than 1 that only 1 and itself divide. Euclid shows that ``prime numbers are more than any assigned multitude of prime numbers''.
+\begin{enumerate}
+\item Take any list of primes, for example 2, 3 and 5.
+\item Multiply them together and add one: $2\times 3\times 5+1=31$.
+\item If the result is prime, it is a prime that was not in the list.
+\item If it is not prime, some prime divides it. That prime cannot be in the list, since every prime of the list divides the product and so leaves a remainder of 1.
+\item Either way there is a prime outside the list. The same steps work for any list, so no list is complete.
+\end{enumerate}
+\end{method}
+% ledger: anc:euclid-primes
+
+No amount of calculation could have given that result. Three thousand primes found one by one do not show that there is another. The \omterm{def:anc:greek-science-mathematics:proof}{proof} does, in five lines, and it cannot go out of date.
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\footnotesize, >=stealth]
+% sphere in cylinder
+\begin{scope}
+\draw[omDef, thick, fill=omDef!7] (-1.3,-1.3) rectangle (1.3,1.3);
+\draw[omDef, thick, fill=omDef!7] (0,1.3) ellipse[x radius=1.3, y radius=0.28];
+\draw[omDef, thick] (-1.3,-1.3) arc[start angle=180, end angle=360, x radius=1.3, y radius=0.28];
+\draw[omThm, thick, fill=omThm!18] (0,0) circle[radius=1.3];
+\draw[omThm, dashed] (-1.3,0) arc[start angle=180, end angle=0, x radius=1.3, y radius=0.28];
+\draw[omThm] (-1.3,0) arc[start angle=180, end angle=360, x radius=1.3, y radius=0.28];
+\node[align=center] at (0,-2.2) {sphere : cylinder $=2:3$\\in volume and in surface};
+\end{scope}
+% parabola and triangle
+\begin{scope}[xshift=5.2cm, yshift=-1.3cm]
+\fill[omThm!18] plot[domain=-1.6:1.6, samples=40] (\x,{2.6-2.6*\x*\x/2.56}) -- cycle;
+\draw[omThm, thick] plot[domain=-1.6:1.6, samples=40] (\x,{2.6-2.6*\x*\x/2.56});
+\draw[omDef, thick, fill=omDef!12] (-1.6,0) -- (0,2.6) -- (1.6,0) -- cycle;
+\node[align=center] at (0,-0.9) {area under the curve $=\tfrac43$\\of the triangle inside it};
+\end{scope}
+% lever
+\begin{scope}[xshift=10.2cm, yshift=-0.3cm]
+\draw[thick] (-1.0,0) -- (2.0,0);
+\draw[fill=black!15] (0,0) -- (-0.25,-0.5) -- (0.25,-0.5) -- cycle;
+\draw[fill=omMeth!30, draw=omMeth] (-1.4,0.03) rectangle (-0.6,0.83);
+\draw[fill=omMeth!30, draw=omMeth] (1.8,0.03) rectangle (2.2,0.43);
+\node at (-1.0,0.43) {2};\node at (2.0,0.23) {1};
+\node[below] at (-0.6,-0.02) {1};\node[below] at (1.1,-0.02) {2};
+\node[align=center] at (0.5,-1.9) {weights balance when\\weight $\times$ distance is equal};
+\end{scope}
+\end{tikzpicture}
+\par\smallskip{\small Three results of Archimedes. He asked for the sphere and cylinder to be carved on his tomb, where Cicero found them in 75~BC.}
+\end{omfigure}
+% ledger: anc:archimedes-results, anc:archimedes-tomb
+
+Archimedes of Syracuse (about \bcrange{287}{212}) went furthest. He shut the ratio of a circle's circumference to its diameter between $3\tfrac{10}{71}$ and $3\tfrac17$ by comparing the circle with polygons of 96 sides. He found the area under a curve and the volume of a sphere, stated the law of the lever, and showed why some bodies float. % ledger: anc:archimedes-pi, anc:archimedes-results
+How can one add up a curved figure? Archimedes placed a triangle inside the piece of parabola in the figure. In each of the two gaps he placed a smaller triangle, and proved that the two together have a quarter of the area of the first. In the four new gaps the next triangles add a quarter of that, and so on:
+\[ 1+\tfrac14+\tfrac1{16}+\tfrac1{64}+\cdots . \]
+After four steps the sum is $1.328$, after six $1.3330$. He did not speak of an endless sum. He showed that the area cannot be more than $\tfrac43$ of the triangle, because the triangles would then pass it, nor less, because they come as near to $\tfrac43$ as anyone may ask. Eudoxos had invented this way of closing in from both sides, and it is the ancestor of the integral calculus. % ledger: anc:parabola-sum, anc:eudoxos
+
+He also built machines. When the Romans besieged his city, his catapults and cranes held them off for months. A soldier killed him when the city fell in 212~BC. Plutarch gives three versions of how. % ledger: anc:archimedes-death
+
+\section{Measuring the Earth and the sky}\label{sec:anc:greek-science-mathematics:sky}
+
+Eratosthenes of Cyrene, librarian at Alexandria, measured a planet with a shadow. At noon on the longest day the sun stood straight above Syene, in the south of Egypt. At Alexandria at the same moment it stood away from the vertical by a fiftieth of a circle. If the sun's rays are parallel, that angle is also the angle at the Earth's centre between the
+two cities, so the distance between them is a fiftieth of the circumference. It was taken to be \num{5000} stades. The whole is then \num{250000} stades, which he or a later writer rounded to \num{252000}. % ledger: anc:eratosthenes-method, anc:eratosthenes-252
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\footnotesize, >=stealth, scale=1.0]
+\draw[thick, omDef, fill=omDef!8] (55:4) arc[start angle=55, end angle=125, radius=4] -- (0,0) -- cycle;
+\draw (0,0) -- (90:4.0); \draw (0,0) -- (112:4.0);
+\fill (0,0) circle[radius=0.05] node[below] {centre of the Earth};
+\draw[line width=1.6pt] (112:4.0) -- (112:4.75); \node[left] at (112:4.55) {rod at Alexandria\,};
+\fill (90:4) circle[radius=0.06]; \node[below right] at (90:3.98) {Syene};
+\foreach \x in {-2.6,-1.779,-1.0,0,1.0,2.0} \draw[->, omProp] (\x,6.1) -- (\x,{\x==0?4.06:(\x==-1.779?4.45:4.7)});
+\draw[omProp, dashed] (-1.779,4.45) -- (-1.779,3.58);
+\draw (0,1.1) arc[start angle=90, end angle=112, radius=1.1]; \node at (102:1.4) {$\alpha$};
+\draw (-1.779,3.75) arc[start angle=270, end angle=292, radius=0.65]; 
+\node at (-1.66,3.45) {$\alpha$};
+\node[right, align=left] at (2.6,5.6) {rays of the sun,\\parallel};
+\node[right, align=left] at (2.6,2.0) {$\alpha=\dfrac{1}{50}$ of a circle $=7.2^\circ$\\[4pt] Earth $=50\times\num{5000}$ stades};
+\end{tikzpicture}
+\par\smallskip{\small Eratosthenes' measurement. The angle is drawn three times too large.}
+\end{omfigure}
+
+\begin{measure}[How good was the result?]
+It depends on the length of his stade, which he does not give. Modern scholars have proposed values from about 157 to 185 metres. With the shortest, his circumference is 1~\% too small; with the longest, 17~\% too large. Two of his starting points were also slightly wrong: Syene is not due south of Alexandria, and lies a little off the tropic. What stands beyond doubt is the method,
+and the order of size: a globe much larger than the lands that Greeks knew. % ledger: anc:stade-157, anc:stade-167, anc:stade-185
+\end{measure}
+
+\begin{omchart}{The Earth's circumference according to Eratosthenes, for three proposed lengths of his stade. The dashed line is the modern value, \num{40008}~km through the poles.}{computed from \num{252000} stades; stade lengths from J. J. O'Connor and E. F. Robertson (1999) and Strabo 7.7.4}
+\begin{tikzpicture}
+\begin{axis}[omrecord, xbar, bar width=11pt, xmin=0, xmax=55, ymin=0.4, ymax=3.6, y dir=reverse, width=0.8\linewidth, height=0.27\linewidth,
+  xlabel={thousand km}, ytick={1,2,3}, yticklabels={157.2 m, 166.7 m, 185 m}, nodes near coords={\pgfmathprintnumber[fixed, fixed zerofill, precision=1]{\pgfplotspointmeta}}]
+\addplot[fill=omDef!55, draw=omDef] table[y=row, x expr=\thisrow{km}/1000] {figdata/ancient/24-greek-science-mathematics/out/stades.csv};
+\draw[dashed, thick] (axis cs:40.008,0.4) -- (axis cs:40.008,3.6);
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+
+Aristarchos of Samos went on to the sun. He argued, from the angle between sun and half-moon, that it is many times larger than the Earth, and then proposed that the Earth goes round the sun. We know it from a short passage of Archimedes. % ledger: anc:aristarchos
+Few astronomers followed him, and there were good arguments against him. If the Earth moved along a huge circle, the fixed stars should shift against one another through the year, and no shift could be seen. A moving Earth should also leave clouds and birds behind. The first objection was only met in the nineteenth century, with better telescopes: the shift exists and is
+minute.
+
+\begin{definition}[Geocentric model, epicycle]\label{def:anc:greek-science-mathematics:geocentric}
+A \emph{geocentric model}\index{geocentric model} places the Earth at rest at the centre of the world. In such a model a planet moves on a small circle, the \emph{epicycle}\index{epicycle}, whose centre moves on a large circle about the Earth. The combination makes the planet stop and turn back now and then, as the real ones seem to do.
+\end{definition}
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\footnotesize, >=stealth]
+\draw[omDef, thick] (0,0) circle[radius=2.1];
+\fill[omDef] (0,0) circle[radius=0.12] node[below=2pt] {Earth};
+\coordinate (C) at (50:2.1);
+\draw[omThm, thick] (C) circle[radius=0.75];
+\fill (C) circle[radius=0.04];
+\draw (0,0) -- (C) -- ++(140:0.75) coordinate (P);
+\fill[omThm] (P) circle[radius=0.09] node[above left] {planet};
+\draw[->, omDef, thick] (100:2.3) arc[start angle=100, end angle=130, radius=2.3];
+\draw[->, omThm, thick] ($(C)+(10:0.93)$) arc[start angle=10, end angle=70, radius=0.93];
+\node[omDef, left] at (180:2.15) {large circle};
+\node[omThm, right] at ($(C)+(-20:0.8)$) {epicycle};
+\begin{scope}[xshift=7.2cm]
+\draw[omThm, thick] plot[domain=0:360, samples=240, smooth] ({1.55*cos(\x)+0.62*cos(6*\x)},{1.55*sin(\x)+0.62*sin(6*\x)});
+\fill[omDef] (0,0) circle[radius=0.12] node[below=2pt] {Earth};
+\node[align=left, right] at (2.4,0) {path seen from\\the Earth: five\\loops, in which the\\planet turns back};
+\end{scope}
+\end{tikzpicture}
+\par\smallskip{\small Left: how an \omterm{def:anc:greek-science-mathematics:geocentric}{epicycle} works. Right: the path it produces when the small circle turns six times while the large one turns once.}
+\end{omfigure}
+
+Hipparchos, working on Rhodes in the second century BC, fitted such circles to numbers. He compared his own observations with Babylonian ones several centuries old, catalogued hundreds of stars, and found that the sky as a whole turns slowly, by about a degree in a century or a little less time. % ledger: anc:hipparchos
+Claudius Ptolemy, who observed at Alexandria between \ad{127} and 141, completed the work in a book that Arabic translators later called the \emph{Almagest}. Its tables allowed anyone who could calculate to say where a planet would stand on any date. They were used for \num{1400} years. 
+
+\begin{center}\small
+\begin{tabular}{@{}p{0.34\linewidth}p{0.24\linewidth}p{0.18\linewidth}p{0.14\linewidth}@{}}
+\toprule
+\textbf{Quantity} & \textbf{Greek value} & \textbf{By} & \textbf{Today}\\
+\midrule
+Length of the year & $365\tfrac14-\tfrac1{300}$ days & Hipparchos & 365.2422\\
+Moon's distance, in radii of the Earth & 59 to 67 & Hipparchos & 60\\
+Sun's distance, in distances of the moon & 18 to 20 & Aristarchos & about 390\\
+Yearly shift of the equinoxes & 46 seconds of arc & Hipparchos & 50.3\\
+\bottomrule
+\end{tabular}
+\par\smallskip Good and bad results. The method for the sun was sound, but the angle it needs, only a sixth of a degree short of a right angle, could not be measured.
+\end{center}
+% ledger: anc:greek-values
+
+The model was wrong about what stands still, and yet it predicted well,
+which is worth remembering whenever a model is judged by its predictions alone. % ledger: anc:ptolemy
+
+\section{The body}\label{sec:anc:greek-science-mathematics:body}
+
+A large collection of medical works passes under the name of Hippocrates of Kos. Many hands wrote them, and no one can say which, if any, are his. One attacks the belief that epilepsy, the ``sacred disease'', is sent by a god, and says that healers who call it holy do so to hide that they have no treatment. % ledger: anc:sacred-disease
+The \emph{Epidemics} do something rarer. They record forty-two patients day by day, with name or address, and in twenty-five cases the patient dies. % ledger: anc:epidemics-42
+
+\begin{definition}[Humours]\label{def:anc:greek-science-mathematics:humours}
+The \emph{humours}\index{humours} were the fluids whose balance, in the view of many Greek physicians, made health: in the version that lasted, blood, phlegm, yellow bile and black bile. Illness was an excess or a lack, to be corrected by diet, rest, bleeding or purging.
+\end{definition}
+
+The theory was wrong and the treatments seldom helped, but advice on diet, wounds and broken bones rested on experience. Knowledge of the inside of the body came from Alexandria. In the third century BC Herophilos and Erasistratos were allowed to open human bodies, and described the valves of the heart and showed that nerves carry sensation. Celsus, a Roman of the first century AD, reports that the kings gave them criminals from the
+prisons and that they opened them alive. He adds that he thinks this useless as well as wrong. No earlier text confirms it, and historians are divided. % ledger: anc:celsus-herophilos, anc:herophilos
+
+Galen of Pergamon (\ad{129} to about 216) treated gladiators, then emperors. He dissected monkeys and domestic animals, and he made experiments. To show that urine comes from the kidneys, against a rival school, he tied the ureters of a living animal and let the public see the bladder stay empty and the ureters swell. % ledger: anc:galen-life, anc:galen-ureter
+Because he could seldom see a human body opened, he gave man some parts that belong to animals. His books ruled medicine in Greek, Syriac, Arabic and Latin until the sixteenth century.
+
+\section{Machines, and who paid}\label{sec:anc:greek-science-mathematics:machines}
+
+\omphoto{book3/anc-greek-science-mathematics-antikythera.jpg}{0.44\linewidth}{The largest fragment of the Antikythera mechanism. Holes and flattened places on the four spokes of the main wheel held parts that are lost. National Archaeological Museum, Athens.}{Marsyas, Wikimedia Commons, CC BY-SA 3.0.}
+
+The Antikythera mechanism had dials for a calendar of 19 years, in which 235 lunar months fit almost exactly, and for the eclipse cycle of 223 months, both of them known in Babylon. To make a pointer turn 235 times while another turns 19 times, the maker had to find wheels whose numbers of teeth, multiplied and divided, give exactly that ratio. Since teeth come in whole numbers, gearing is arithmetic in \omterm{def:anc:first-metals:bronze}{bronze}. A small wheel fixed off centre on a larger one even made the moon speed up and slow down, as
+Hipparchos' \omterm{def:anc:greek-science-mathematics:geocentric}{epicycles} say it should. Inscriptions on the box described the sun, moon and five planets. The missing two thirds are being argued over: one recent model fills the front with rings for each
+planet. % ledger: anc:antikythera, anc:antikythera-cycles, anc:antikythera-2021, anc:antikythera-moon
+
+Heron of Alexandria, in the first century AD, described a sphere spun by steam and a puppet theatre worked by cords and weights. Vitruvius describes the water-screw and a \omterm{def:anc:first-metals:bronze}{bronze} pump as working equipment. % ledger: anc:heron, anc:water-screw
+Why did steam stay a toy? The jet of a small sphere has almost no force; a useful engine needed large, tight cylinders that no smith could then make, and cheap fuel, and a job that muscles or water could not do more cheaply. Mills and pumps, which did pay, spread (\cref{ch:anc:roman-engineering}).
+
+\begin{ommap}{Places of Greek science between 450~BC and \ad{200}. After 300~BC Alexandria drew people from everywhere.}{Natural Earth; places after Heath, Berry and the texts quoted}
+  \input{figdata/ancient/24-greek-science-mathematics/out/places.tex}
+  \place{15.29}{37.07}{below}{Syracuse: Archimedes}
+  \place{27.29}{36.89}{left}{Kos: Hippocrates}
+  \place{27.18}{39.12}{right}{Pergamon: Galen}
+  \place{29.9}{31.2}{above}{Alexandria: Euclid, Ptolemy, Heron}
+  \place{32.9}{24.09}{left}{Syene}
+  \place{28.22}{36.44}{below right}{Rhodes: Hipparchos}
+  \place{26.98}{37.76}{above right}{Samos: Aristarchos}
+  \place{21.86}{32.82}{below}{Cyrene: Eratosthenes}
+  \place{23.3}{35.87}{below left}{Antikythera}
+  \place{23.72}{37.97}{left}{Athens}
+  \sea{20}{34.6}{Mediterranean Sea}
+\end{ommap}
+% ledger: anc:science-lives
+
+Kings paid for some of this. The Ptolemies kept a community of scholars, the Museum, with a common hall, meals and a great library. % ledger: anc:museum
+Hieron of Syracuse paid for war machines. Doctors lived from patients and cities. Archimedes wrote of his results by letter to scholars across the sea, Eratosthenes among them; how many could follow him is not known. When three or four links in such a chain broke, a subject could stop.
+
+Did Greek science decline? After \ad{200} original work becomes rarer, though Diophantos, who solved equations in whole numbers and fractions, probably wrote about 250. Commentators such as Theon and his daughter Hypatia explained the old books. She was killed at Alexandria in 415 by a Christian crowd in a quarrel between the governor and the bishop, a murder that the church historian Socrates condemned. Commentary kept them alive: the texts that Arabic translators
+found were those that teachers had gone on using. % ledger: anc:diophantos, anc:hypatia, anc:hypatia-socrates
+
+\section{How do we know?}\label{sec:anc:greek-science-mathematics:how}
+
+\begin{source}{Archimedes explains how he found his theorems}{Archimedes, \work{The Method}, letter to Eratosthenes (third century BC); trans. T.~L. Heath, 1912.}
+% rights: public domain (T. L. Heath, d. 1940)
+``Certain things first became clear to me by a mechanical method, although they had to be demonstrated by geometry afterwards because their investigation by the said method did not furnish an actual demonstration. But it is of course easier, when we have previously acquired, by the method, some knowledge of the questions, to supply the \omterm{def:anc:greek-science-mathematics:proof}{proof} than it is to find it
+without any previous knowledge.''
+\end{source}
+% ledger: anc:method-letter
+
+\begin{method}[Reading a scientific text of the past]\label{met:anc:greek-science-mathematics:reading}
+\begin{enumerate}
+\item What question does the author ask? It may not be ours.
+\item What does he observe, what does he suppose, and what does he deduce? Mark the three in different colours.
+\item Which rival does he argue against? The strength of a claim shows best beside the claim it replaced.
+\item Judge the reasoning by the instruments and facts of its time, then the result by ours. Keep the two marks apart: a sound method may give a poor number, and a wrong model a good one.
+\item Ask how the text reached us, and what its copyists may have cared about.
+\end{enumerate}
+\end{method}
+
+The published \omterm{def:anc:greek-science-mathematics:proof}{proofs} of Archimedes are so smooth that readers in the seventeenth century suspected him of hiding how he had found his results. This letter answers them. He had imagined his figures cut in thin slices and hung on a balance, guessed the result, and only then looked for a \omterm{def:anc:greek-science-mathematics:proof}{proof}.
+
+The text survived in one copy, and barely. It was written on parchment in Constantinople in the tenth century. In 1229 a \omterm{def:anc:writing-number-measurement:scribe}{scribe} who needed parchment for a prayer book reused its leaves and wrote across the washed-out text. The Danish scholar Heiberg recognised Archimedes under the prayers in 1906 and read a large part of it. The book then disappeared, and was sold at
+auction in New York in 1998 for two million dollars. % after1991-ok: how the text was recovered
+Its owner let scientists photograph it in many colours of light. % ledger: anc:palimpsest
+
+\begin{definition}[Palimpsest]\label{def:anc:greek-science-mathematics:palimpsest}
+A \emph{palimpsest}\index{palimpsest} is a manuscript whose first text was washed or scraped off so that the parchment could be used again.
+\end{definition}
+
+One erased book tells us how Archimedes thought, and one wreck tells us what a Greek mechanic could do. Two finds of this kind should make us careful with every sentence that begins ``the Greeks never''. % ledger: anc:palimpsest, anc:antikythera
+
+\omphoto{book3/anc-greek-science-mathematics-euclid-papyrus.jpg}{0.56\linewidth}{Euclid on papyrus, found at Oxyrhynchus in Egypt: the statement of \emph{Elements} 2.5, about a line cut into equal and unequal parts, with its figure and without its \omterm{def:anc:greek-science-mathematics:proof}{proof}.}{Wikimedia Commons, public domain.}
+
+\begin{beforeafter}
+\textbf{Before:} Babylonian \omterm{def:anc:writing-number-measurement:scribe}{scribes} gave numbers and rules without general \omterm{def:anc:greek-science-mathematics:proof}{proofs}. \textbf{After:} scholars in Baghdad translated, corrected and extended Euclid, Ptolemy and Galen (the volume on the medieval world), and Copernicus began from Ptolemy's own numbers. Indian astronomers met Greek methods and went their own way in arithmetic (\cref{ch:anc:indian-mathematics-astronomy-medicine}); China worked with other
+tools (\cref{ch:anc:science-technology-early-china}).
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:anc:greek-science-mathematics:map}
+Use the map and the time bars. (a) Which places on the map lie outside present-day Greece? (b) Who could have met Archimedes? (c) How many years separate Hipparchos' death from Ptolemy's first dated observation, in \ad{127}?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:anc:greek-science-mathematics:primes}
+(a) Carry out Euclid's steps for the list 2, 7. (b) Do the same for 2, 3, 5, 7, 11, 13, knowing that $\num{30031}=59\times 509$. (c) Which step of the \omterm{def:anc:greek-science-mathematics:proof}{proof} does (b) illustrate?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:anc:greek-science-mathematics:pi}
+Archimedes showed that the ratio of circumference to diameter lies between $3\tfrac{10}{71}$ and $3\tfrac17$. (a) Write both as decimals, to four places. (b) By how much at most is $3\tfrac17$ wrong for a wheel one metre across? (c) Why is a pair of limits more useful than one approximate number?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:anc:greek-science-mathematics:earth}
+The straight distance from Alexandria to Syene is about 840~km, and the difference of latitude $7.1^\circ$. (a) What circumference does a pupil find who combines \num{840}~km with a fiftieth of a circle? (b) Which of Eratosthenes' assumptions causes the error, and in which direction? (c) What would he have needed for a better result?
+\end{exercise}
+% ledger: anc:alexandria-syene
+
+\begin{exercise}[$\star\star$]\label{exo:anc:greek-science-mathematics:metonic}
+A lunar month lasts 29.5306 days and a year 365.2422 days. (a) Compare 235 months with 19 years. (b) What is the error of the cycle after a century? (c) A calendar of 12 lunar months falls behind the sun by how much each year? How many extra months must be added in 19 years?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:anc:greek-science-mathematics:epidemics}
+In the \emph{Epidemics} 25 of 42 patients die. (a) What share is that? (b) A pupil concludes that Greek doctors killed three patients out of five. Give two reasons why the figure cannot show it. (c) What is the use of a record that reports failures?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:anc:greek-science-mathematics:helio}
+Write, in ten lines, the case that a good astronomer of 150~BC could make against Aristarchos. Then say which of his arguments could be answered at the time, and which only later.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:anc:greek-science-mathematics:essay}
+Plan an answer in three parts to the question: \emph{Was Alexandria the cause of Greek science, or only its meeting place?}
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[How Greeks argued about nature]\label{pb:anc:greek-science-mathematics:documents}
+% rights: public domain (F. Adams, d. 1861; A. J. Brock, d. 1947; T. L. Heath, d. 1940; H. C. Hamilton and W. Falconer, 1854-57; A. H. Clough, d. 1861)
+\textbf{Document 1.} \emph{On the Sacred Disease} (about 400~BC), Hippocratic collection; trans. F.~Adams. ``It appears to me to be nowise more divine nor more sacred than other diseases, but has a natural cause\dots\ Men regard its nature and cause as divine from ignorance and wonder, because it is not at all like to other diseases.''
+
+\textbf{Document 2.} \emph{Epidemics} 1, first case (late fifth century BC); trans. F.~Adams. ``Philiscus, who lived by the Wall, took to bed on the first day of acute fever; he sweated; towards night was uneasy. On the second day all the symptoms were exacerbated\dots\ About the middle of the sixth day he died.''
+
+\textbf{Document 3.} Archimedes, \emph{The Sand-Reckoner} (before 216~BC); trans. T.~L. Heath. ``Aristarchus of Samos brought out a book consisting of some hypotheses\dots\ His hypotheses are that the fixed stars and the sun remain unmoved, that the earth revolves about the sun in the circumference of a circle.''
+
+\textbf{Document 4.} Galen, \emph{On the Natural Faculties} 1.13 (second century AD); trans. A.~J. Brock. ``One has to divide the peritoneum in front of the ureters, then secure these with ligatures, and next, having bandaged up the animal, let him go\dots\ After this one loosens the external bandages and shows the bladder empty and the ureters quite full and distended.''
+
+\textbf{Document 5.} Strabo, \emph{Geography} 17.1.8 (about \ad{20}), on Alexandria; trans. H.~C. Hamilton and W.~Falconer. ``The Museum is a part of the palaces. It has a public walk and a place furnished with seats, and a large hall, in which the men of learning, who belong to the Museum, take their common meal. This community possesses also property in common.''
+
+\textbf{Document 6.} Plutarch, \emph{Marcellus} (about \ad{100}), on Archimedes; Dryden's translation revised by A.~H. Clough. ``These machines he had designed and contrived, not as matters of any importance, but as mere amusements in geometry; in compliance with king Hiero's desire and request.''
+% ledger: anc:sacred-disease, anc:philiscus, anc:aristarchos, anc:galen-ureter, anc:museum, anc:archimedes-machines
+
+\begin{enumerate}
+\item Sort the six documents into scientific texts and texts about scientists. Which are closest in time to what they describe?
+\item Document 1: which explanation does the author reject, and which does he put in its place? Has he proved it?
+\item According to him, why do people call the disease divine? What kind of argument is that?
+\item Document 2: what does the writer record, and what does he leave out? Why might a doctor write in this way?
+\item The author gives the patient's name and where he lived. What does that add?
+\item Compare documents 1 and 2: what does each contribute to medicine?
+\item Document 3: how do we know of Aristarchos' idea? What does that say about the works that we do not have?
+\item Archimedes calls it ``hypotheses''. Explain the word, and compare it with a \omterm{def:anc:greek-science-mathematics:proof}{postulate}.
+\item Document 4: state the question, the experiment, the observation and the conclusion.
+\item What control does Galen need in order to exclude another explanation, for example that the animal had nothing to drink?
+\item Document 5: what do the kings give to scholars, and what might they expect from them?
+\item Document 6: Plutarch wrote three centuries after Archimedes and admired Plato. How might that colour what he says about machines? Which facts in the chapter speak against him?
+\item Which of the documents could the author of the Antikythera mechanism have used as evidence that mechanics was held in low esteem? Does the machine agree?
+\item Find in the documents one example each of observation, experiment, hypothesis and argument from the weakness of an opponent.
+\item Plan an essay of three parts: \emph{What was new in Greek science, and what was not?} Use at least four documents and the Babylonian tablet of the first section.
+\end{enumerate}
+\end{problem}

@@ -1,0 +1,336 @@
+% Book 3A, main region ME, main theme P.
+% Outline: kingship, administration, how the pyramids were built
+\chapter{Old and Middle Kingdom Egypt}\label{ch:anc:old-middle-kingdom-egypt}
+
+In 2013 French archaeologists found scraps of papyrus between the stone blocks that closed an old storage cave on the shore of the Red Sea. They were the working diary of a boat crew. Its leader, an inspector called Merer, noted day by day how about forty men fetched white limestone for the Great Pyramid of Khufu. % after1991-ok: date of a find % ledger: anc:merer
+It is the oldest archive on papyrus ever found, and the only known account of a pyramid by someone who was building it. How could a kingdom without iron, money or wheeled transport raise such a mountain, and why did it fall apart and come together again?
+
+\begin{recall}
+Kings in Egypt wrote with \omterm{def:anc:writing-number-measurement:hieroglyph}{hieroglyphs} from about \bc{3300}. A chief who feeds his guests can call up labour; unpaid work owed to a lord or a state is called \omterm{def:anc:first-villages-chiefs:corvee}{corvée}. The Egyptian civil year always had 365 days.
+\end{recall}
+
+\begin{timebars}{-3200}{-1500}{200}{Egypt from the first kings to the end of the Middle Kingdom, after the dates of the \emph{Oxford History of Ancient Egypt}. Published lists disagree on the end of the Old Kingdom: \num{2181} (Egypt's antiquities ministry), \num{2160} (New York University) or \num{2125} (Art Institute of Chicago). For the kings after Pepi II the records are too thin to decide. Before \bc{664} every Egyptian date is ``about''.}
+  \timemark{-3150}{Narmer}
+  \timebar[omMeth]{-3000}{-2686}{Early Dynastic}
+  \timebar{-2686}{-2160}{Old Kingdom}
+  \timemark{-2589}{Khufu becomes king}
+  \timebar[omDebate]{-2160}{-2055}{First Intermediate Period}
+  \timebar[omThm]{-2055}{-1650}{Middle Kingdom}
+  \timemark{-1870}{Senwosret III}
+\end{timebars}
+% ledger: anc:eg-dates, anc:khufu, anc:narmer, anc:step
+
+\begin{ommap}{Egypt and Lower Nubia. Shaded: the Middle Kingdom about \bc{1800}, approximate borders. The lakes near Memphis and the coast of the Delta are those of today; Lake Nasser, which now covers most of the forts, is modern too.}{Natural Earth; \emph{Cliopatria} (approximate borders)}
+  \input{figdata/ancient/08-old-middle-kingdom-egypt/out/nile.tex}
+  \place{31.13}{29.98}{left}{Giza}
+  \place{31.25}{29.85}{right}{Memphis}
+  \place{31.82}{30.79}{right}{Avaris}
+  \place{32.67}{28.89}{right}{Wadi el-Jarf}
+  \place{30.88}{27.93}{left}{Beni Hasan}
+  \place{31.92}{26.18}{left}{Abydos}
+  \place{32.64}{25.70}{right}{Thebes}
+  \place{32.78}{25.10}{left}{Hierakonpolis}
+  \place{32.89}{24.09}{right}{Elephantine}
+  \place{31.24}{21.89}{left}{Buhen}
+  \place{30.96}{21.50}{below right}{Semna and Uronarti}
+  \region{35.2}{22.0}{Nubia}
+\end{ommap}
+% ledger: anc:semna, anc:merer
+
+\section{The river and the two lands}
+
+Every summer, rain falling far to the south made the Nile rise by about 7~metres. It spread over the fields, soaked them, left a film of black mud and withdrew in time for sowing. Unlike the farmer on the Euphrates, the Egyptian got water at the right moment and hardly had to fear salt. % ledger: anc:khufu-branch, anc:euphrates
+Beyond the wet strip, often only a few kilometres wide, the desert began at one step. The river was also the road: the current carries boats north, and the wind, which mostly blows from the north, carries them back.
+
+From about \num{3600} chiefs in the south, at Naqada, Hierakonpolis and Abydos, grew rich on crafts and trade. Breweries at Hierakonpolis turned out hundreds of litres of beer a day. A carved palette of about \bc{3150} shows King Narmer with the crowns of south and north, clubbing an enemy. It was long read as the picture of a single conquest which made Egypt one. Excavation has since shown that southern customs
+had spread down the river for generations before. The palette may celebrate the last step, or simply what a king had to do. % ledger: anc:narmer
+
+\begin{definition}[Dynasty and regnal year]\label{def:anc:old-middle-kingdom-egypt:dynasty}
+A \emph{dynasty}\index{dynasty} is a series of rulers who follow each other, usually from one family. The numbering of Egypt's dynasties goes back to Manetho, an Egyptian priest who wrote in Greek. A \emph{regnal year}\index{regnal year} counts from a king's accession: ``year 8 of Senwosret III''.
+\end{definition}
+% ledger: anc:manetho
+
+The state soon learnt to count. A broken slab, the Palermo Stone, lists year by year what the kings of the first five dynasties thought worth recording: feasts, statues, buildings, raids, and almost always one number, the height of the flood. Every second year there was a ``numbering'' of cattle, later also of gold and fields. The flood and the count together told officials what the harvest could bear in taxes. % ledger: anc:palermo
+
+\begin{omchart}{The height of the Nile flood in the 49 years that can still be read on the Palermo Stone, by dynasty. Bars: the mean of each group. The zero point of the gauge is unknown, and nobody can say whether it was ever moved.}{Breasted, \work{Ancient Records of Egypt} 1 (1906), §§93--159; means by the authors}
+\begin{tikzpicture}
+\begin{axis}[omrecord, width=0.86\linewidth, height=0.34\linewidth, xmin=0, xmax=58, ymin=0, ymax=9, ylabel={cubits}, xtick={4,16,31,44.5,54.5}, xticklabels={Dyn. 1,Dyn. 1,Dyn. 2,Dyn. 2,Dyn. 3--5}, x tick label style={font=\scriptsize}, xmajorgrids=false]
+  \addplot[only marks, mark=*, mark size=1.5pt, omDef] table[x=x, y=height, col sep=comma] {figdata/ancient/08-old-middle-kingdom-egypt/out/floods.csv};
+  \addplot[omThm, line width=1.6pt, unbounded coords=jump] table[x=x, y=mean, col sep=comma] {figdata/ancient/08-old-middle-kingdom-egypt/out/meanlines.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: anc:palermo-floods
+
+How many people lived from this land no source says. From the area of the fields and their likely yield, estimates for the age of the pyramids come to between 1.6 and a little over 2~million. % ledger: anc:eg-pop
+
+\section{A king and his officials}
+
+\begin{definition}[Pharaoh and vizier]\label{def:anc:old-middle-kingdom-egypt:pharaoh}
+\emph{Pharaoh}\index{pharaoh}, from the Egyptian for ``great house'', is the word later used for the king of Egypt; the kings of this chapter did not yet use it as a title. The \emph{vizier}\index{vizier} was the head of the whole administration under the king, chief judge and master of the royal works.
+\end{definition}
+
+The king was more than the first man of the land. He stood between gods and people. If he did what was right, and the temples received their offerings, the river would rise and the sun return. In death he joined the gods, and his tomb needed a temple, priests and daily bread for ever. This belief explains the pyramid better than vanity does. It also explains why building was a task for all.
+
+Under Khufu the \omterm{def:anc:old-middle-kingdom-egypt:pharaoh}{vizier} Ankhhaf, the king's half-brother, ran the works at Giza. % ledger: anc:merer
+In the early days such posts went to princes. Later able men could rise. By his inscription the official Metjen became lord of twelve new estates, with land and people, and drew a hundred loaves a day from a royal temple. That is how the state paid: in fields, in the labour of their tillers, and in bread. % ledger: anc:metjen
+
+\begin{definition}[Nome and nomarch]\label{def:anc:old-middle-kingdom-egypt:nome}
+A \emph{nome}\index{nome} was one of the districts into which Egypt was divided, each with its own emblem. Its governor is called a \emph{nomarch}\index{nomarch}.
+\end{definition}
+
+The career of one man shows how the parts fitted together. Weni began as a boy looking after a storehouse. The king made him a judge, and let him hear a case against a queen alone, with one \omterm{def:anc:writing-number-measurement:scribe}{scribe}. Then came war against the ``sand-dwellers'' of the north-east. There was no standing army. Every governor, temple and frontier post had to send men, Nubian allies among them, and an official who had never been a soldier was put in charge. % ledger: anc:uni
+
+\begin{source}{How to lead an army, about \bc{2300}}{Weni's (Uni's) tomb chapel, Abydos; from J.~H.~Breasted, \work{Ancient Records of Egypt} 1 (1906), §312.}
+% rights: public domain (published 1906)
+``I was the one who made for them the plan while my office was (only) that of superior custodian of the domain of \omterm{def:anc:old-middle-kingdom-egypt:pharaoh}{Pharaoh} [\dots] not one thereof plundered dough (or) sandals from the wayfarer; not one thereof took bread from any city; not one thereof took any goat from any people.''
+\end{source}
+% ledger: anc:uni
+
+Weni is proud of supply and discipline, not of blows. Later he fetched granite for the king's pyramid and had five canals dug through the rapids of the First Cataract within one year. War, stone and grain were the same task to such a man: gather people, feed them, bring them home, keep the list. % ledger: anc:uni
+
+How deep did this state reach? At court it looks all-powerful. Out in the provinces archaeologists find very little of it before about \bc{2350}: small mud-brick shrines without a king's name, village cemeteries of no great wealth. Barry Kemp has called Old Kingdom Egypt a country of two cultures. The capital ordered grain, stone and men from the villages. What went on in the villages it perhaps hardly knew. % ledger: anc:nomes
+
+\section{How the pyramids were built}
+
+About \bc{2660} King Djoser's builders at Saqqara enlarged a flat tomb and set five more, each smaller than the last, on top of it: the Step Pyramid, the first of all. Two generations later King Sneferu tried a smooth slope. His second pyramid was begun at about 55~degrees, showed signs of giving way, and was finished at 43; it is still called the Bent Pyramid. The third, at 43~degrees throughout, succeeded. % ledger: anc:bent, anc:step, anc:djoser-date
+His son Khufu built the largest of all.
+
+\begin{omchart}{Volume of twelve royal pyramids in the order in which they were built, in millions of cubic metres. The first eight belong to the third to fifth dynasties; Unas and Pepi II close the Old Kingdom; the last two are of the Middle Kingdom, with cores of rubble or mud brick.}{after Lehner, \work{The Complete Pyramids} (1997)}
+\begin{tikzpicture}
+\begin{axis}[omrecord, ybar, bar width=13pt, width=0.9\linewidth, height=0.36\linewidth, ymin=0, ymax=2.8, xmin=0.4, xmax=12.6, ylabel={million m$^3$}, xtick={1,2,3,4,5,6,7,8,9,10,11,12}, xticklabels={Djoser,Meidum,Bent,Red,Khufu,Khafre,Menkaure,Sahure,Unas,Pepi II,Senwosret I,Senwosret III}, x tick label style={font=\scriptsize, rotate=35, anchor=north east}, xmajorgrids=false]
+  \addplot[fill=omThm!30, draw=omThm] table[x=row, y=volume, col sep=comma] {figdata/ancient/08-old-middle-kingdom-egypt/out/pyramids.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: anc:pyr-volumes
+
+The chart holds a puzzle. Five pyramids of less than a hundred years, three of Sneferu and those of Khufu and Khafre, contain 8.4~million cubic metres. All the other pyramids of the Old Kingdom after Khufu, down to Pepi~II, hold less than two million together. Whatever the later kings did with their power, they did not spend it in this way. They put more into temples, painted reliefs and gifts of land for the cult. % ledger: anc:pyr-volumes
+
+Khufu's pyramid was 146.5~m high. Its sides, each of more than 230~m, differ by less than 5~cm, and its base is level to within about two. It holds an estimated 2.3~million blocks. % ledger: anc:khufu
+Most came from a quarry a few hundred metres away. The white casing was shipped from Tura across the river, the granite from Aswan, at the other end of the country. In flood time the water filled an arm of the Nile, long since silted up, and basins dug at the foot of the plateau, so that barges could unload almost at the building site. % ledger: anc:khufu-branch, anc:bent, anc:aswan
+
+\begin{omfigure}
+\begin{tikzpicture}[x=1cm, y=1cm, font=\scriptsize]
+  \fill[omExo!12] (0,0) -- (0,1.1) -- (1.7,1.1) -- (2.2,0.25) -- (2.2,0) -- cycle;
+  \fill[omDef!20] (2.2,0) rectangle (7.2,0.22);
+  \fill[omExo!12] (7.2,0) -- (7.2,0.3) -- (8.2,0.75) -- (13.6,0.75) -- (13.6,0) -- cycle;
+  \draw (0,1.1) -- (1.7,1.1) -- (2.2,0.25); \draw[omDef] (2.2,0.22) -- (7.2,0.22); \draw (7.2,0.3) -- (8.2,0.75) -- (13.6,0.75);
+  \draw[thick] (2.9,0.25) .. controls (3.1,0.1) and (3.9,0.1) .. (4.15,0.32); \draw (3.5,0.2) -- (3.5,1.0); \draw (3.5,0.95) -- (4.0,0.5) -- (3.5,0.45);
+  \draw[fill=white] (3.1,0.24) rectangle (3.35,0.4);
+  \draw[fill=omThm!15] (10.2,0.75) -- (11.8,2.75) -- (13.4,0.75) -- cycle;
+  \foreach \y/\a/\b in {1.15/10.52/13.08, 1.55/10.84/12.76, 1.95/11.16/12.44, 2.35/11.48/12.12} \draw[omThm!60] (\a,\y) -- (\b,\y);
+  \draw[thick, omMeth] (8.3,0.77) -- (10.75,1.42);
+  \draw[fill=white] (9.2,1.03) -- (9.5,1.11) -- (9.45,1.31) -- (9.15,1.23) -- cycle;
+  \draw[->] (4.6,0.55) -- (6.6,0.55);
+  \node[align=center] at (0.9,1.5) {quarry of Tura}; \node at (5.6,1.35) {17 km by boat in the flood};
+  \node[align=center] at (7.0,-0.35) {basin and landing place}; \node[align=center] at (9.3,1.75) {ramp and sledge};
+\end{tikzpicture}
+
+\smallskip{\small The way of a casing stone, drawn schematically and not to scale. The shape of the ramps on the pyramid itself is not known; several types have been proposed.}
+\end{omfigure}
+% ledger: anc:khufu-branch, anc:hatnub
+
+The tools were copper chisels, stone hammers, wooden levers, ropes and sledges. In the alabaster quarry of Hatnub, from Khufu's time, a steep ramp survives between two flights of steps with holes for posts. Ropes slung around the posts let men pull downhill or sideways while the block went up. % ledger: anc:hatnub
+No text and no picture explains the ramps of the pyramid. How they ran is an open question.
+
+\begin{omfigure}
+\omrecon{images/book3/ai/anc-old-middle-kingdom-egypt-giza-basin.jpg}{0.72\linewidth}{unloading white limestone at the basin below Giza, about \bc{2565}. The barge follows the size that Tallet estimates for Merer's boat; the people, the ramp and the wetted track are imagined.}
+\end{omfigure}
+% ledger: anc:merer
+
+\begin{measure}[One block every two minutes?]
+Suppose 2.3~million blocks were laid in 20~years, on every day of the year, ten hours a day:
+\[ \frac{\num{2300000}}{20 \times 365 \times 10} \approx 32 \text{ blocks an hour,} \]
+one every two minutes. It sounds impossible until one remembers that many teams worked at once and that most blocks lie in the lower half. If a team of 20 men brought up ten blocks a day, 32 teams, or about 630~men, could do the hauling. The assumptions are ours, and none is certain: the number of blocks is an estimate, the 20~years come from Herodotus, the working day is a guess. The sum shows which question matters more: how to feed, house and direct
+them. % ledger: anc:khufu, anc:pyr-workers
+\end{measure}
+
+South of the Sphinx lies the town in which the builders lived, seven hectares of it dug so far. There are bakeries with moulds for loaves of up to twelve kilograms, stores, a copper workshop, houses of officials and forty long galleries. A gallery could sleep about fifty. In the time of Menkaure some eleven cattle and 37 sheep or goats a day were eaten here, the beef mainly by the overseers. % ledger: anc:pyr-status, anc:pyr-food, anc:bread-moulds
+Gangs painted their names on hidden blocks: Friends of Khufu, Drunkards of Menkaure. % ledger: anc:pyr-status
+
+\begin{debate}[Who built the pyramids, and were they free?]
+\textbf{How many?} Herodotus was told that \num{100000} men worked at a time, in shifts of three months. That was two thousand years after the event. Most Egyptologists reckon with \num{20000} to \num{30000}, a permanent core and men called up in turn. Mark Lehner thinks \num{5000} or fewer were enough for quarrying, hauling and laying on the spot; an engineering firm came to 4000--5000 for 20 to 40 years. The
+low figures leave out those who baked, brewed, sailed, made tools and cut granite. % ledger: anc:pyr-workers
+
+\textbf{Slaves?} The picture of slaves under the whip comes from later stories. The builders had meat, their broken bones were set, and some were buried beside the king's pyramid. Egypt did have unfree people: under Sneferu a raid on Nubia is said to have brought back \num{7000} prisoners. But nothing shows that such men built the pyramids. % ledger: anc:pyr-status, anc:snefru-raid
+
+\textbf{Free workers, then?} Nor does the evidence show hired men who could stay at home. Lehner speaks of a labour tax. From the farmer to the high official, everybody owed service to someone above, and the Egyptian word for it, \emph{bak}, covered all of them. How much was force, how much faith, fellowship and good food, the bones and the bakeries cannot say. % ledger: anc:pyr-status
+\end{debate}
+
+\begin{omfigure}
+\omphoto{images/book3/anc-old-middle-kingdom-egypt-granary.jpg}{0.6\linewidth}{A model granary of painted wood, about 1981--\bc{1975}, from the tomb of the official Meketre. On the left men carry sacks to the bins, where real grain still lies; on the right \omterm{def:anc:writing-number-measurement:scribe}{scribes} sit with their writing boards and rolls. Such models were to go on feeding the dead.}{Photograph: The Metropolitan Museum of Art, CC0.}
+\end{omfigure} % ledger: anc:meketre
+
+\section{Why did it break up?}
+
+Pepi II became king as a child and, by the lists, reigned for more than ninety years. After him come many names in a few decades. By some date between \num{2181} and \bc{2125} the kings at Memphis no longer ruled the south, and two lines of kings, at Herakleopolis and at Thebes, fought for the land. Historians call the following century the First Intermediate Period. % ledger: anc:eg-dates
+
+For some time power had been moving outwards. Governors who once were buried beside the king now lay in fine tombs at home, where they were honoured as the first men of the place. From about \num{2300} on such tombs stand in one \omterm{def:anc:old-middle-kingdom-egypt:nome}{nome} capital after another. % ledger: anc:nomes
+
+\begin{debate}[Drought, or a change of power?]
+\textbf{A failing river.} Off the Delta, cores from the sea bed show that less river mud arrived in the last centuries of the third millennium. Egypt lay in the same dry spell that some connect with the end of Akkad. Local rulers of the time boast that they fed their people when others starved. On this view low floods broke a state that lived on grain. % ledger: anc:ok-end
+
+\textbf{A shift of power.} Juan Carlos Moreno García finds ``no trace of climatic or subsistence crisis'' in recent excavations. Others, such as Nadine Moeller, accept a drier climate as one cause among several, and point out that a governor who claims to have fed the hungry is praising himself. Towns in the south grew in these very years. % ledger: anc:ok-end, anc:yale-towns
+
+\textbf{Not even an end?} Richard Bussmann turns the question round. When governors all over the land ruled in the style of the court, the state for the first time reached the villages. What broke was the monarchy of Memphis; what was born was a larger Egypt, which the Middle Kingdom put together again. % ledger: anc:nomes
+
+The dates are too loose to settle the matter. The end of the Old Kingdom itself is uncertain by more than fifty years, and the dry spell by more. % ledger: anc:eg-dates, anc:step
+\end{debate}
+
+\section{The Middle Kingdom}
+
+About \bc{2055} Mentuhotep, king at Thebes, defeated the north and ruled the whole country. His successors moved the court back to the north, near the old capital, and the state was built up again. It had learnt from the breakdown. For a time the great families kept their \omterm{def:anc:old-middle-kingdom-egypt:nome}{nomes}, and served the king. % ledger: anc:eg-dates, anc:mentuhotep
+
+What the new kings could move is shown by inscriptions in a desert valley, the Wadi Hammamat, on the way to the Red Sea. An official called Henu led \num{3000} men through it and gave each of them two jars of water and twenty small loaves a day. A few years later a \omterm{def:anc:old-middle-kingdom-egypt:pharaoh}{vizier} brought \num{10000} to fetch a block for the king's coffin. % ledger: anc:quarry-exp
+Ameni, governor at Beni Hasan about \bc{1930}, wrote on the door of his tomb what a good governor is supposed to be: % ledger: anc:ameni
+
+\begin{source}{A governor praises himself, about \bc{1930}}{Inscription of Ameni at Beni Hasan; from J.~H.~Breasted, \work{Ancient Records of Egypt} 1 (Chicago, 1906), §523.}
+% rights: public domain (published 1906; translator died 1935)
+``There was no citizen's daughter whom I misused, there was no widow whom I oppressed, there was no peasant whom I repulsed, there was no shepherd whom I repelled, there was no overseer of serf-laborers whose people I took for (unpaid) imposts, there was none wretched in my community, there was none hungry in my time.''
+\end{source}
+% ledger: anc:ameni
+
+This does not prove that nobody in the \omterm{def:anc:old-middle-kingdom-egypt:nome}{nome} was hungry. It proves what could be held against a governor: rape, robbing widows, taking away workers to cover a debt of taxes. Praise like this lists the common sins of office, one by one, and denies them.
+
+It was also the classical age of Egyptian writing. One tale became a school text for centuries. The courtier Sinuhe hears that the old king has died, is seized by fear, and runs away to Syria. There he becomes a chief, wins a duel and grows rich. But he cannot bear to be buried abroad, and the new king lets the old man come home. % ledger: anc:sinuhe
+
+
+\section{A border of forts}
+
+South of the First Cataract lay Nubia, with cattle, gold, and the roads to ivory, ebony and incense. The Old Kingdom had raided and traded there. Harkhuf, an official from Elephantine, travelled four times to a country named Yam. The Middle Kingdom came to stay. From about \num{1950} on it built a chain of mud-brick fortresses with thick walls and dry ditches, over some 320~km along the river. % ledger: anc:harkhuf, anc:semna
+
+At Semna, where the Nile squeezes through a gap in the rock, King Senwosret III drew his line. A stone of his eighth year forbids any Nubian to pass north by water or land with boat or herds, ``except'' one ``who shall come to do trading in Iken, or with a commission. Every good thing shall be done with them''. The border was a lock with a door in it: no migration, controlled trade, tolls and gold for the king. % ledger: anc:semna
+It also shows respect. Nobody builds such walls against the weak, and beyond this border a strong kingdom was growing at Kerma, which a later chapter describes. % ledger: anc:semna, anc:kerma-power
+
+The Middle Kingdom lasted four centuries, as long as the time from Shakespeare to us. About \num{1650} the country was divided once more, this time between Thebes and foreign rulers in the Delta. Chapter~\ref{ch:anc:late-bronze-age-collapse} takes up the story. % ledger: anc:eg-dates
+
+\section{How do we know?}
+
+\begin{source}{Three days of Inspector Merer, about \bc{2565}}{Papyrus Jarf B, translated by C.~Clement in P.~Tallet, \work{Les papyrus de la mer Rouge I} (Cairo, 2017), annex I. Square brackets: restored text.}
+% rights: short quotation from a copyright translation, for criticism
+``[Day 26]: Inspector Merer casts off with his phyle from Tura [South], loaded with stone, for Akhet-Khufu; spends the night at She-Khufu. Day 27: sets sail from She-Khufu, sails towards Akhet-Khufu, loaded with stone, spends the night at Akhet-Khufu. Day 28: casts off from Akhet-Khufu in the morning; sails upriver towards Tura South.''
+\end{source}
+% ledger: anc:merer
+
+A phyle was a division of a gang; Akhet-Khufu, ``horizon of Khufu'', is the name of the Great Pyramid; She-Khufu, ``basin of Khufu'', the waters before it. The text says nothing about the pyramid itself. Merer wrote for the store, which had to know how many days' bread his men had earned. For that very reason we can trust the plain facts: where the boat was, how long a trip took, who was in charge. Two or three round trips in ten days, with
+one boat or several: from this the flow of casing stone can be estimated. % ledger: anc:merer
+
+What it cannot tell us matters as much. It covers a few months at the end of a long reign. The number of men is worked out from \omterm{def:anc:sumer-akkad:ration}{rations} and boat sizes, not stated. And Merer's crew were seasoned sailors. Nothing in the diary speaks for the farm boy at the rope.
+
+\begin{evidence}[Dating a pyramid without a date]
+\begin{enumerate}
+  \item King lists give the order and the lengths of reigns, with gaps and slips.
+  \item Radiocarbon dates plants. In 1984 charcoal from mortar made the pyramids 374~years too old on average, because the builders burnt old wood. % ledger: anc:djoser-c14
+  \item In 2010 a study used 211 samples of short-lived plants, such as baskets and seeds, together with the reign lengths. It put Djoser's accession between \num{2691} and \bc{2625}. % after1991-ok: date of a study % ledger: anc:djoser-c14
+  \item The historians' date, \num{2667}, lies inside the range. Two methods that can fail in different ways agree. % ledger: anc:djoser-date
+\end{enumerate}
+\end{evidence}
+
+\begin{beforeafter}
+\textbf{Before:} chiefs along the river, each with his own valley cemetery. \textbf{After:} the idea that Egypt is one land under one king outlived every breakdown. The New Kingdom, with \omterm{def:anc:first-metals:bronze}{bronze} weapons and chariots, will carry it to the Euphrates and deep into Nubia.
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:anc:old-middle-kingdom-egypt:order}
+Put in order, with a date or a period: Bent Pyramid; Narmer's palette; forts at Semna; Merer's diary; victory of Mentuhotep; Step Pyramid; reign of Pepi II.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:anc:old-middle-kingdom-egypt:nile}
+Name three things that the Nile did for the Egyptian state, and one danger that it held. Compare with the Euphrates in the chapter on Sumer.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:anc:old-middle-kingdom-egypt:words}
+Explain in one sentence each: \omterm{def:anc:old-middle-kingdom-egypt:pharaoh}{vizier}, \omterm{def:anc:old-middle-kingdom-egypt:nome}{nome}, \omterm{def:anc:old-middle-kingdom-egypt:nome}{nomarch}, \omterm{def:anc:old-middle-kingdom-egypt:dynasty}{dynasty}, \omterm{def:anc:old-middle-kingdom-egypt:dynasty}{regnal year}. Which of these words did the Egyptians of the time not use themselves?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:anc:old-middle-kingdom-egypt:floods}
+Study the chart of floods. (a) One cubit was about 0.52~m. How far did the mean fall from the first group to the third? (b) Give two explanations, one of nature and one of measurement. (c) Why might a year of 8~cubits have been as bad as one of 1~cubit?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:anc:old-middle-kingdom-egypt:volume}
+(a) Check Khufu's volume from a base of 230~m and a height of 146.5~m. (b) By how many times is it larger than that of Pepi II? (c) ``Smaller pyramids prove weaker kings.'' Give one argument for this and two against.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:anc:old-middle-kingdom-egypt:bread}
+Suppose that \num{25000} people are fed for the pyramid and that each needs 0.7~kg of grain a day. (a) How much is that in a year? (b) If a farming family can spare 300~kg a year, how many families feed the site? (c) Compare with a population of 1.6~million, at five to a family. The 0.7~kg and the 300~kg are assumptions.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:anc:old-middle-kingdom-egypt:ameni}
+``Inscriptions of praise are worthless as sources.'' Answer in about 150 words, using Ameni, Merer and a source of your choice from an earlier chapter.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:anc:old-middle-kingdom-egypt:collapse}
+Which finds, if they were made tomorrow, would strengthen (a) the drought thesis, (b) the thesis of a shift of power, (c) Bussmann's view? Name one for each, and say why it would not be decisive alone.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Moving men and stone]\label{pb:anc:old-middle-kingdom-egypt:stone}
+How does a state without money get things done? Four documents, from four points of view.
+
+\textbf{Document A. Merer's log, simplified.} Papyrus Jarf~B; damaged lines are left out.
+\begin{center}\small
+\begin{tabular}{@{}lp{10.2cm}@{}}
+\toprule
+days 25, 29, 30 & hauling stones at Tura South \\
+day 26 & leaves Tura loaded, night at the basin of Khufu \\
+day 27 & arrives at the pyramid, loaded \\
+day 28 & sails back upriver \\
+day 1 & another official leaves for Heliopolis to fetch food \\
+day 2 & hauling stones at Tura North \\
+day 3 & leaves Tura North loaded \\
+day 4 & the official returns with 40 sacks and a large measure of bread \\
+day 5 & loading stones onto boats at Tura North \\
+\bottomrule
+\end{tabular}
+\end{center}
+% ledger: anc:merer
+
+\begin{enumerate}
+  \item How long does one round trip take, from the first day of hauling to the return? How many days of it are spent under sail?
+  \item Why is bread brought from Heliopolis, and not baked by the crew? What does that show about the organisation?
+  \item Tallet compares Merer's boat with Nile boats of later times. Assume a load of 70~tonnes; it is an assumption, for no document gives it. Three trips in ten days, for the months of high water, say 120 days: how many tonnes a year? How many blocks of 2.5~t?
+  \item What would you most like to ask Merer that his log does not tell?
+\end{enumerate}
+
+\begin{source}{Document B. What Herodotus was told, about \bc{440}}{Herodotus, 2.124, translated by G.~C.~Macaulay (London, 1890). Cheops is the Greek form of Khufu.}
+% rights: public domain (translator died 1915)
+``Cheops became king over them and brought them to every kind of evil: for he shut up all the temples, and having first kept them from sacrifices there, he then bade all the Egyptians work for him. So some were appointed to draw stones from the stone-quarries in the Arabian mountains to the Nile, and others he ordered to receive the stones after they had been carried over the river in boats [\dots] and they worked by a hundred thousand men at
+a time, for each three months continually.''
+\end{source}
+% ledger: anc:pyr-workers
+
+\begin{enumerate}[resume]
+  \item Which statements of Herodotus does Merer's log confirm? Which does it neither confirm nor refute?
+  \item How many years lie between Khufu and Herodotus? Name an event as far away from you.
+  \item Why might guides in his time have described Khufu as a tyrant?
+  \item Three months of work a year for \num{100000} men, or \num{25000} all year: compare the two in man-months. Can Herodotus and the Egyptologists both be partly right?
+\end{enumerate}
+
+\begin{source}{Document C. King Pepi II, still a boy, to Harkhuf, about \bc{2275}}{Copied on Harkhuf's tomb at Aswan; from J.~H.~Breasted, \work{Ancient Records of Egypt} 1 (Chicago, 1906), §§351, 353. Harkhuf was on his way home from Yam with a dancer of very small stature.}
+% rights: public domain (published 1906)
+``Come northward to the court immediately; thou shalt bring this dwarf with thee, which thou bringest living, prosperous and healthy from the land of spirits [\dots] take care lest he fall into the water. When he sleeps at night appoint excellent people, who shall sleep beside him in his tent; inspect ten times a night. My majesty desires to see this dwarf more than the gifts of Sinai and of Punt.''
+\end{source}
+% ledger: anc:harkhuf
+
+\begin{enumerate}[resume]
+  \item What does the letter show about the king, and what about how he could command over a thousand kilometres?
+  \item Nobody asks what the small man wanted. What can be said about his situation, and what cannot?
+  \item Why did Harkhuf have this letter, of all things, cut into his tomb?
+\end{enumerate}
+
+\begin{source}{Document D. The boundary stone of year 8 at Semna, about \bc{1862}}{From J.~H.~Breasted, \work{Ancient Records of Egypt} 1 (Chicago, 1906), §652. Where Breasted wrote ``Negro'' for the Egyptian word for the people of the south, we print [Nubian].}
+% rights: public domain (published 1906); one word replaced and marked
+``Southern boundary, made in the year 8, under the majesty of the King of Upper and Lower Egypt [\dots] in order to prevent that any [Nubian] should cross it, by water or by land, with a ship, (or) any herds of the [Nubians]; except a [Nubian] who shall come to do trading in Iken, or with a commission. Every good thing shall be done with them, but without allowing a ship of the [Nubians] to pass by Heh, going downstream, forever.''
+\end{source}
+% ledger: anc:semna
+
+\begin{enumerate}[resume]
+  \item Who may pass, and who may not? What did Egypt gain from each rule?
+  \item Does the stone describe what happened, or what the king wanted to happen? What evidence could tell?
+  \item The four documents name bread, orders, fear, reward and curiosity. Assign to each document the means by which the state moves people.
+  \item Essay plan. ``The strength of the Egyptian state lay in its clerks, not in its kings.'' Discuss for the Old and the Middle Kingdom.
+\end{enumerate}
+\end{problem}

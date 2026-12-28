@@ -1,0 +1,303 @@
+% Book 6C, main region AF, main theme S.
+\chapter{Slavery in Africa and the Indian Ocean after 1800}\label{ch:nin:slavery-africa-indian-ocean}
+
+In 1851 the German traveller Heinrich Barth estimated that the province of Kano, in the north of today's Nigeria, had more than \num{200000} free people and at least as many slaves. % ledger: nin:kano-share
+On the clove island of Zanzibar a few decades later, a British officer in the sultan's service thought that over 60~per cent of the people were slaves. % ledger: nin:zanz-share
+While slavery was ending in the Americas, it was growing in much of Africa. This chapter asks why, who gained from it, and how it ended.
+
+\begin{recall}
+\Cref{ch:nin:ending-atlantic-slave-trade} followed the end of the Atlantic trade: Britain's ban in 1807, the patrols, and freedom in the colonies from 1834 to 1888. Slavery inside Africa, and the trades across the Sahara, the Red Sea and the Indian Ocean, were older than the Atlantic trade; the volumes on
+the medieval and the early modern worlds described them. Islamic law allowed slavery, forbade the enslaving of free Muslims and praised the freeing of slaves.
+\end{recall}
+
+\begin{ommap}{Slavery and trade about 1850 (approximate borders). Orange-brown: the Sokoto Caliphate. Green: lands of the Ottoman sultan; Egypt and the Sudan, governed in his name by a viceroy, are not coloured. Thick line: the coast under the ruler of Zanzibar. Dashed: some routes by which slaves were
+taken, in outline.}{Natural Earth; borders after Cliopatria (Seshat); coast of Zanzibar after Sheriff}
+  \input{figdata/nineteenth/29-slavery-africa-indian-ocean/out/slavery1850.tex}
+  \route[omProp]{(8.5,12.0) (8.0,17) (10.2,25) (13.9,25.9) (13.2,32.6)}
+  \route[omProp]{(14.4,13) (13.2,19) (14,25.6)}
+  \route[omProp]{(30,8) (31.5,12) (32.5,15.4) (32,24) (31.2,29.8)}
+  \route[omProp]{(36.5,8.5) (39.4,15.6) (39.2,21.3)}
+  \route[omProp]{(30,-5) (33,-5.1) (38.7,-6.4)}
+  \route[omProp]{(35,-12) (39.5,-8.9) (39.3,-6.3)}
+  \route[omProp]{(39.4,-5.9) (46,1.5) (53,13) (59.2,21.8) (58.7,23.4)}
+  \place{8.5}{12}{below}{Kano}
+  \place{5.2}{13.1}{left}{Sokoto}
+  \place{13.9}{25.9}{right}{Murzuk}
+  \place{13.2}{32.9}{above right}{Tripoli}
+  \place{32.5}{15.6}{left}{Khartoum}
+  \place{39.45}{15.6}{right}{Massawa}
+  \place{39.8}{21.4}{right}{Mecca}
+  \place{31.2}{30}{left}{Cairo}
+  \place{39.2}{-6.2}{right}{Zanzibar}
+  \place{39.5}{-8.9}{right}{Kilwa}
+  \place{32.8}{-5}{above}{Tabora}
+  \place{26}{-4.2}{left}{Nyangwe}
+  \place{58.5}{23.6}{above left}{Muscat}
+  \place{-7.45}{13.5}{below}{Banamba}
+  \place{-1.6}{6.7}{below}{Kumasi}
+\end{ommap}
+
+\begin{chronology}{Treaties and decrees}
+  \event{1822}{Zanzibar's ruler gives up selling slaves to Christians.}
+  \event{1845}{He forbids the export of slaves beyond his African coast.}
+  \event{1846}{The bey of Tunis frees the slaves of his country.}
+  \event{1857}{The Ottoman sultan bans the trade in African slaves.}
+  \event{1873}{Zanzibar bans all transport of slaves by sea and closes its market.}
+  \event{1874}{The Gold Coast colony ends the legal status of slavery.}
+  \event{1890}{A decree of Zanzibar forbids all sale of slaves.}
+  \event{1897}{Slaves in Zanzibar may ask a court for freedom.}
+  \event{1900--1905}{Northern Nigeria and French West Africa end the legal status.}
+  \event{1905--1908}{Slaves leave Banamba and the French Sudan.}
+  \event{1935--1936}{The Italian conquest ends legal slavery in Ethiopia.}
+\end{chronology}
+
+\section{More slaves inside Africa}
+
+The Sahara trade reached its height in the nineteenth century, and the trades of East Africa grew. But the largest change was inside the continent. As buyers left the Atlantic coast, the price of slaves in West Africa fell, and African rulers, merchants and heads of households bought more of them.
+% ledger: nin:slave-prices-africa
+
+\begin{omchart}{Slaves taken out of Africa in the nineteenth century, by route, in thousands: rounded estimates, not counts. The Atlantic figure stops in 1875, the figures for the Red Sea and East Africa in 1896.}{Boston University tables, after the Trans-Atlantic Slave Trade
+Database, Lovejoy (2012) and Allen (2014)}
+\begin{tikzpicture}
+\begin{axis}[omrecord, xbar, bar width=10pt, xmin=0, xmax=4400, ymin=0.4, ymax=5.6, width=0.74\linewidth, height=0.32\linewidth, xlabel={thousand people}, ymajorgrids=false,
+  ytick={1,2,3,4,5}, yticklabels={Europeans in the Indian Ocean, Red Sea, East Africa, Sahara, Atlantic}, y tick label style={font=\footnotesize},
+  nodes near coords, every node near coord/.append style={font=\scriptsize, /pgf/number format/.cd, fixed, precision=0, 1000 sep={\,}}]
+\addplot[fill=omProp!55, draw=omProp] table[x=thousand, y=row] {figdata/nineteenth/29-slavery-africa-indian-ocean/out/routes.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: nin:routes-atlantic, nin:routes-19c
+
+They did so because labour was scarce and land was not. Where any family can clear a field of its own, few will work for another at a wage that the employer can afford. The economist Gareth Austin concludes that in much of precolonial West Africa the alternative to slave labour was not hired labour but
+no labour market at all. % ledger: nin:slave-prices-africa
+The same reasoning has been applied to Russia's serfs and to the Americas.
+
+\begin{definition}[Legitimate commerce]\label{def:nin:slavery-africa-indian-ocean:legitimate}
+\emph{Legitimate commerce}\index{legitimate commerce} was the British name for trade in African goods other than slaves, above all palm oil, groundnuts, ivory and later rubber. Its promoters expected it to replace the slave trade.
+\end{definition}
+
+It replaced only the export of people. Palm oil greased machines and made soap in Europe, and palm oil, grain and cotton were produced partly by slaves in Africa. Part of the groundnuts and oil came from small free farmers, so that the balance differed from one region to the next.
+% ledger: nin:slave-prices-africa, nin:cloves
+Later in the century war leaders who bought guns and horses, such as Samori Ture in the upper Niger, paid for them with captives (\cref{ch:nin:african-states-partition}).
+
+\section{Zanzibar: cloves, ivory and captives}
+
+Sayyid Said, ruler of Oman, moved his capital to the island of Zanzibar about 1840. He controlled the ports of the coast, closed them to foreign traders, and leased the customs to Indian merchants for a yearly sum: \num{150000} dollars in 1837, \num{220000} in 1856, more than 70~per cent of his revenue.
+% ledger: nin:zanz-trade
+In 1859 ivory made 41~per cent of the exports of Zanzibar, cloves 15; cotton cloth, much of it American, made 58~per cent of the imports. % ledger: nin:zanz-trade
+
+\begin{definition}[Clove plantation economy]\label{def:nin:slavery-africa-indian-ocean:clove}
+The \emph{clove plantation economy}\index{clove plantation economy} of Zanzibar and Pemba was a system of estates, owned mostly by Omani Arabs, financed by Indian lenders and worked by slaves from the mainland, that grew one spice for export.
+\end{definition}
+
+Clove trees came to the island about 1812. High prices from 1835 to 1845 led to planting everywhere; the trees took more than six years to bear fully, and by the late 1840s there were too many cloves on the world market. % ledger: nin:cloves
+Treaties had an effect that their authors had not intended. When Said promised Britain in 1845 to stop sending slaves to Arabia, captives became cheaper on the island, and planters bought more of them. % ledger: nin:cloves
+The trade of the coast rose from about \num{6000} slaves a year in the 1830s to \num{15000}, or by another estimate \num{23000}, in the 1860s. % ledger: nin:east-numbers
+
+Slaves on the estates usually worked five days a week and had a plot of their own. At the two harvests they worked seven days, with pay for the two extra ones. The historian Frederick Cooper found nothing in the reports like the work of a Caribbean sugar estate, and gives reasons: cloves
+are not sugar, and masters had no police to call on. He adds that slaves had few means to hold a master to custom. % ledger: nin:cloves
+
+The captives came from the south, through Kilwa, and later from the lakes and the upper Congo. Hamed bin Muhammad, called Tippu Tip, dictated his memoirs in old age. For one journey he borrowed goods worth \num{30000} dollars from some twenty Indian merchants and hired 700 porters. When these deserted, he seized 800 people of their
+country and put the porters in chains. Later he ruled a large region west of Lake Tanganyika, and governed it for the king of the Belgians. % ledger: nin:tippu
+The caravans bought ivory first of all; captives carried it, or were taken in the raids that opened a district to trade.
+
+\omrecon{images/book6/ai/nin-slavery-africa-indian-ocean-caravan.jpg}{0.72\linewidth}{Evening camp of an ivory caravan in Unyamwezi, on the road to the coast, in the 1860s. Most porters were hired men; others were slaves of the merchants.}
+
+Slaves in the town lived differently from those on the estates. They were sailors, porters, soldiers, cooks, messengers and concubines, and were often freed when the owner died, as Islamic law recommends. Sultan Barghash freed more than \num{3000} town slaves by his will. Freeing a field worker was rarer, because the estate lived on his work. % ledger: nin:zanz-town
+Europeans bought on the same coast. Between 1801 and 1896 European dealers took \num{125000} to \num{150000} people from East Africa and Madagascar, above all to the sugar islands of Mauritius and Réunion. % ledger: nin:routes-19c
+
+\omphoto{images/book6/nin-slavery-africa-indian-ocean-tippu.jpg}{0.34\linewidth}{Hamed bin Muhammad, called Tippu Tip, about 1890, when he was back in Zanzibar from the Congo. He sat for the photographer with his sword; the picture was sold as a postcard in 1907.}{Coutinho brothers, Zanzibar, Wikimedia Commons, public domain}
+% ledger: nin:photo-tippu
+
+\section{Sokoto, the Sahara and the Nile}
+
+The Sokoto Caliphate, founded after 1804 by a holy war, was the largest state of West Africa (\cref{ch:nin:african-states-partition}). Its wars and raids against non-Muslim neighbours brought captives every year. Many were settled in farming villages round Kano and other towns, where they grew the grain and the
+cotton for the city's weavers and dyers. % ledger: nin:slave-prices-africa
+Barth reckoned that no more than \num{5000} were exported from Kano in a year, and that most of these went by small caravans to Bornu and the south, not across the desert. % ledger: nin:kano-export
+At the time of the colonial conquest slaves made between a quarter and a half of the caliphate's people, who were perhaps 10~million. % ledger: nin:shares-1900
+
+\begin{definition}[Royal slave]\label{def:nin:slavery-africa-indian-ocean:royalslave}
+A \emph{royal slave}\index{royal slave} was a slave of a ruler who served as guard, messenger, tax collector or commander. Without a family of his own in the state, he depended on the ruler alone. Some royal slaves commanded free men and owned slaves themselves.
+\end{definition}
+
+Such men show why slavery in Africa cannot be described by one condition. In Kano the emir's slaves built up families, wealth and a rank of their own, and still remained slaves. % ledger: nin:royal-slaves
+Barth noted a difference between owners. Arab merchants generally sold their slaves again as soon as an occasion came, and runaways were a daily sight; among the people of the country such scenes were rare. He also asked why he met so few slaves born in their owner's house. % ledger: nin:barth-domestic
+
+\begin{source}{Mild treatment and constant raids}{H.~Barth, \work{Travels and Discoveries in North and Central Africa}, vol.~2, London, 1857, on leaving Kano in 1851.}
+% rights: public domain (Barth d. 1865)
+``The quiet course of domestic slavery has very little to offend the mind of the traveller; the slave is generally well treated, is not over worked, and is very often considered as a member of the family. \dots\ [But] a slave is very rarely allowed to marry. This is an important circumstance \dots; for if these domestic slaves do not of themselves maintain their numbers, then the
+deficiency arising from ordinary mortality must constantly be kept up by a new supply, which can only be obtained by kidnapping or, more generally, by predatory incursions, and it is this necessity which makes even domestic slavery appear so baneful and pernicious. The motive for making these observations in this place was the sight of a band of slaves, whom we met this morning, led on in two files, and fastened one to the other by a strong rope round the neck.''
+\end{source}
+
+The passage holds two observations that later writers have often used apart. One is of daily life in a rich town, seen by a guest of its merchants. The other is an inference from numbers: if few slaves were born, the system lived on raids, however mild the masters. Barth could see the first and had to reason out the second; he had no figures of births, and says so by the words ``if'' and ``appear''. % ledger: nin:barth-domestic
+
+The desert caravans went from Kano and Bornu through Murzuk to Tripoli and Benghazi, and from Wadai to the coast. Women and girls for \omterm{def:nin:womens-lives-work-vote:domestic-service}{domestic service} were more in demand than men. Boys were castrated to be sold as eunuchs, who fetched the highest prices. Barth knew one such man in Bornu and wrote that ``scarcely one in ten survives it''. % ledger: nin:sahara-women, nin:barth-eunuch
+The Ottoman sultan banned the trade in African slaves in 1857, soon after the Crimean War had brought him into the diplomatic system of the European powers. % ledger: nin:ottoman-ban
+The ban concerned the trade. Slavery itself stayed lawful.
+
+On the upper Nile, Egyptian rule reached Khartoum in the 1820s. The British traveller Samuel Baker described its expeditions about 1862. A trader without capital borrowed at 100~per cent, hired 100 to 300 armed men and sailed south. They allied themselves with one chief to raid the next; they exchanged the captured cattle for ivory and paid
+their men partly in slaves. % ledger: nin:khartoum
+Ethiopian merchants sold captives from the south-west of the highlands to Arabia through Massawa. Later the Ethiopian empire itself grew southwards, and in the borderlands its officers took tribute in slaves, ivory and gold. % ledger: nin:ethiopia-slaves
+
+\begin{omchart}{Slaves as a share of the people, estimates. The light part of the bar for Sokoto shows the range. For Zanzibar, Kano and French West Africa the sources say ``more than'' or ``at least''. Brazil's figure alone comes from a census.}{Austin (2009), after Klein, Lovejoy and Hogendorn; Barth (1857);
+Tominaga (1996); census of Brazil}
+\begin{tikzpicture}
+\begin{axis}[omrecord, xbar stacked, bar width=10pt, xmin=0, xmax=70, ymin=0.4, ymax=5.6, width=0.74\linewidth, height=0.32\linewidth, xlabel={per cent of the people}, ymajorgrids=false,
+  ytick={1,2,3,4,5}, yticklabels={Brazil 1872, French West Africa about 1900, Sokoto Caliphate about 1900, Kano province 1851, Zanzibar}, y tick label style={font=\footnotesize}]
+\addplot[fill=omDef!65, draw=omDef] table[x=low, y=row] {figdata/nineteenth/29-slavery-africa-indian-ocean/out/shares.csv};
+\addplot[fill=omDef!18, draw=omDef] table[x=extra, y=row] {figdata/nineteenth/29-slavery-africa-indian-ocean/out/shares.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: nin:zanz-share, nin:kano-share, nin:shares-1900, nin:brazil-1872
+
+\section{Slow abolition}
+
+Pressure came mainly from Britain, whose consuls and warships had been in the region since the treaties of the 1820s. In June 1873 the British consul told Zanzibar to sign or be blockaded. % ledger: nin:blockade1873
+Sultan Barghash asked for time: ``A spear is held at each of my eyes. With which shall I choose to be pierced?'' He meant the British navy and his own planters. He signed, and closed the slave market. % ledger: nin:zanz-treaties
+His brother Ali went further on 1~August 1890: a decree forbade all sale of slaves. It was not simply forced on him: he had proposed measures that London refused, such as a lower clove tax to help planters pay wages. % ledger: nin:zanz-1890
+But within three weeks two proclamations took back much of it, and masters could refuse a slave's money for his freedom. % ledger: nin:zanz-1890
+
+The colonial powers justified their conquests in Africa partly by the fight against the slave trade (\cref{ch:nin:partition-africa}). Once they governed, they stopped the raids and the open markets within some years. Slavery was another matter. Officials were few, their allies were slave owners, and their armies had been paid partly in captives; they feared that the farms would
+be left. They chose a middle way.
+
+\begin{definition}[Legal-status abolition]\label{def:nin:slavery-africa-indian-ocean:legalstatus}
+\emph{Legal-status abolition}\index{legal-status abolition}, a method taken from British India, forbade courts to recognise slavery. A master could no longer have a runaway brought back by law. But no slave was declared free, and no owner was paid.
+\end{definition}
+
+The Gold Coast colony did this in 1874, Northern Nigeria in 1900--1903, French West Africa in 1905. % ledger: nin:legal-status
+In Zanzibar from 1897 a slave could ask a court for freedom, and owners of slaves lawfully held were paid; concubines could do so only from 1909. % ledger: nin:zanz-1890
+The courts of the two islands freed \num{2735} people in 1898, \num{4263} in 1899 and \num{1685} in 1900. In 1901 the British consul put those still in slavery at about \num{50000}, half as many as had been supposed in 1897; the rest had died, been freed privately or gone. In Pemba the court at first freed a slave only with a contract, three days' work a week for a landowner in return for a plot, until London stopped the practice.
+For the coast opposite, the government reckoned in 1907 with \num{10000} slaves at £4 each. % ledger: nin:zanz-freed
+
+Then the slaves decided. In the spring of 1905, before any decree, those of Banamba, a market and farming town of the French Sudan, began to walk away to the villages from which they had been taken. The French persuaded most to stay one more season; in 1906 they left. % ledger: nin:banamba
+Hundreds of thousands followed in the neighbouring districts. The historian Martin Klein puts the departures in French West Africa between 1905 and 1913 at probably over a million. % ledger: nin:banamba
+Many others stayed and bargained for a share of the harvest or for days of their own. Railways, cocoa and groundnuts offered wages or land to those who left (\cref{ch:nin:colonial-rule-africa}). In Northern Nigeria the government tried to slow the movement: a slave was to buy himself out, and some \num{200000} women were still legally bound as
+concubines in 1934. % ledger: nin:legal-status
+
+Practice often fell short of the law. In Southern Nigeria a British proclamation of 1901 forbade ``members of a House'' to leave its head, which, as the governor Frederick Lugard later wrote, legalised the institution ``under some other name''. By 1912 regular raids had been stopped in most of West Africa. But on the border of Cameroon, under German and then French rule, the emir of Madagali noted in his diary more than \num{2000} captives taken in raids between 1912 and 1920. In Sierra Leone,
+a colony founded for freed slaves, masters in the inland protectorate could still use ``reasonable force'' to bring back runaways in 1927; an outcry in Britain ended this the next year. % ledger: nin:law-gaps
+
+\begin{debate}[Did colonial governments end slavery in Africa?]
+\textbf{They did.} They closed markets that had been open for centuries, stopped the raids, and made ownership impossible to enforce. African states that kept their independence kept slavery longer: Ethiopia until 1935. In 1939 Reginald Coupland called the work in East Africa a ``revival of the British humanitarian tradition'', and R.~W.~Beachey judged it much the same in 1976. For West Africa Gareth Austin sees an ``enormous gain'' in the end of the raids, which had kept whole regions thinly peopled. % ledger: nin:austin-gain
+ Against this: in Northern Nigeria some \num{200000} women were still legally bound in 1934.
+\textbf{They tolerated it.} Later historians, Frederick Cooper, Paul Lovejoy and Martin Klein among them, read the officials' own letters: many feared that freedom would ruin farming, and delayed it. In their view slavery ended because the slaves left. Against this: they could leave because raids had been stopped and courts no longer sent them back. % ledger: nin:zanz-1890, nin:legal-status
+\textbf{Africans' own decisions counted.} The bey of Tunis acted in 1846 before any conquest, and Michelle Liebst argues that the sultans of Zanzibar were more than signatories.
+The accounts agree on one mechanism: once courts and soldiers no longer brought runaways back, the institution could not last. They differ on who deserves to be named first.
+\end{debate}
+
+\section{How do we know?}
+
+Africa has nothing like the customs books of Liverpool. For the desert and the interior, we depend on travellers, consuls, and memories collected later. Livingstone's diary for 15~July 1871 is among the most quoted. He was at Nyangwe, a market town on the Lualaba, among traders from Zanzibar. % ledger: nin:nyangwe
+
+\begin{source}{A market day at Nyangwe}{D.~Livingstone, diary for 15 and 16~July 1871, in H.~Waller (ed.), \work{The Last Journals of David Livingstone}, vol.~2, London, 1874.}
+% rights: public domain (Livingstone d. 1873, Waller d. 1896)
+``Shot after shot continued to be fired on the helpless and perishing. Some of the long line of heads disappeared quietly; whilst other poor creatures threw their arms high, as if appealing to the great Father above, and sank. \dots\ Dugumbé put people into one of the deserted vessels to save those in the water, and saved twenty-one, but one woman refused to be taken on board from thinking that she was to be
+made a slave of; she preferred the chance of life by swimming, to the lot of a slave \dots\ the Arabs themselves estimated the loss of life at between 330 and 400 souls. \dots
+
+I asked the question of Dugumbé and others, `Now for what is all this murder?' All blamed Manilla as its cause, and in one sense he was the cause; but it is hardly credible that they repeat it is in order to be avenged on Manilla for making friends with headmen, he being a slave. \dots\ The wish to make an impression in the country as to the importance and greatness of the new comers was
+the most potent motive \dots''
+\end{source}
+
+Livingstone saw the event. He separates what he saw from what he was told: the number comes from ``the Arabs themselves'', who had a reason to give a low one. He names people on several sides. Dugumbé, a slave trader, saves twenty-one people and lets them go. Manilla, whose alliances started the quarrel, is a slave, and leads a trading party. The passage also shows
+the limits of the witness. He gives the killers' motive as his own guess. He was an opponent of the slave trade and wrote for readers in Britain, where the news from Nyangwe helped to prepare opinion for the treaty of 1873. % ledger: nin:nyangwe, nin:nyangwe-press
+
+The printed text is also not what he wrote that day. Out of paper, he had kept his notes on old newspaper, in ink made from berries, and copied them into a journal the next year; his editor worked from the copy. In 2011 a team read the faded notes with special cameras. They differ in places. Adrian Wisnicki, who led the work, suspects that Livingstone's own armed men,
+freed slaves sent to him from the coast, had a part in the violence, and that he left it out. Livingstone had denied it, and his biographer Tim Jeal finds it unlikely. % ledger: nin:nyangwe-press
+
+\begin{measure}[How many crossed the Sahara?]
+Nobody counted. Raymond Mauny supposed \num{20000} a year; Ralph Austen collected every figure given by a consul or a traveller, multiplied by years and added a fifth for deaths on the way. For 1800--1880 the first method gives 1.6~million, the second 1.2~million at departure. Austen later counted 0.58~million landed in the Maghreb. Paul Lovejoy prints 1.2~million for the whole
+century. % ledger: nin:sahara-estimates
+The later figures look close partly because they rest on the same reports.
+\end{measure}
+
+\begin{beforeafter}
+\textbf{Before.} The Saharan and Indian Ocean trades of earlier centuries are in the volumes on the medieval and the early modern worlds. \textbf{After.} \Cref{ch:nin:partition-africa} shows how the campaign against the slave trade served in the partition of Africa, and \cref{ch:nin:colonial-rule-africa} how colonial governments used forced labour of their own.
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:nin:slavery-africa-indian-ocean:order}
+Put in order and date: the Ottoman ban on the African slave trade; the departures from Banamba; the closing of Zanzibar's slave market; the decree of Sultan Ali; the end of the legal status of slavery in the Gold Coast. Which of them ended slavery itself?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:nin:slavery-africa-indian-ocean:routes}
+Use the chart of routes. (a)~Add up the four routes other than the Atlantic. (b)~What share of the total did the Atlantic carry? (c)~Which large movement of slaves does the chart leave out altogether?
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:nin:slavery-africa-indian-ocean:map}
+On the map, follow the route from Nyangwe to Muscat. Name the places on the way and the means of transport on each stage. Who earned something at each?
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:nin:slavery-africa-indian-ocean:treaty}
+A treaty in force from 1847 forbade the export of slaves from Zanzibar's coast to Arabia. (a)~Explain with supply and demand why the price of slaves fell on the island. (b)~What did the fall do for clove planters, whose own price was falling? (c)~Compare with the effect of the British ban of 1807 on West Africa.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:nin:slavery-africa-indian-ocean:numbers}
+Suppose, with the estimates of the chapter, that the Sokoto Caliphate had 10~million people about 1900, of whom a quarter to a half were slaves. (a)~How many slaves is that? (b)~Compare with the 3.95~million of the United States in 1860. (c)~Name two reasons to treat the comparison with care.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:nin:slavery-africa-indian-ocean:sahara}
+Take Austen's figure of \num{1165000} slaves who left for the Sahara in 1800--1880. (a)~Compute the yearly average. (b)~If 20~per cent died on the way, how many arrived each year? (c)~Barth allowed at most \num{5000} exports a year from Kano, most of them not across the desert. Do the two figures contradict each other?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:nin:slavery-africa-indian-ocean:status}
+A student sums up the French decree of 1905: ``The government did not free the slaves; it only stopped being their masters' policeman.'' (a)~Explain it with the definition of \omterm{def:nin:slavery-africa-indian-ocean:legalstatus}{legal-status abolition}. (b)~Why did an official choose this policy? (c)~Why did it have a large effect at Banamba and a slower one in Northern Nigeria?
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:nin:slavery-africa-indian-ocean:essay}
+Plan an answer to: ``Slavery expanded in Africa in the nineteenth century because of the world market, not in spite of it.'' Discuss, with one example each from Zanzibar, the Sokoto Caliphate and the upper Nile.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Reading a decree, and what was done with it]\label{pb:nin:slavery-africa-indian-ocean:decree}
+Four documents on slavery in Kano and Zanzibar, from a traveller, a consul and a sultan.
+
+\begin{source}{A. A traveller at Kano, 1851}{H.~Barth, \work{Travels and Discoveries in North and Central Africa}, vol.~2, London, 1857.}
+% rights: public domain (Barth d. 1865)
+``\dots\ I was surprised at observing so few home-born slaves in Negroland \dots\ and I have come to the conclusion, that marriage among domestic slaves is very little encouraged by the natives; indeed I think myself justified in
+supposing that a slave is very rarely allowed to marry. This is an important circumstance in considering domestic slavery in Central Africa \dots''
+\end{source}
+
+\begin{source}{B. An ultimatum, June 1873}{Dr~John Kirk, British consul at Zanzibar, to Earl Granville, foreign secretary, 5~June 1873.}
+% rights: public domain (British official paper, 1873)
+``I explained to the Sultan and his advisers what a blockade implied \dots\ His Highness objected that this was not the way to make a Treaty --- by force. I explained that many Treaties were only signed when one of the parties concerned had been subdued, but none the less was a Treaty under such circumstances considered binding \dots\ I must assure His Highness that I had not come to discuss but to dictate \dots''
+\end{source}
+
+\begin{source}{C. A decree, 1~August 1890}{Decree of Sultan Ali bin Said of Zanzibar, official English version, articles 2, 3, 8 and 9, in part; UK National Archives, FO~93/116/7, printed by M.~Liebst (2024).}
+% rights: public domain (official act of 1890, English version of the time)
+``2. We declare that, subject to the conditions stated below, all slaves lawfully possessed on this date by our subjects shall remain with their owners as at present. Their status shall be unchanged.
+
+3. We absolutely prohibit, from this date, all exchange, sale, or purchase of slaves, domestic or otherwise. \dots
+
+8. Every slave shall be entitled, as a right, at any time henceforth to purchase his freedom at a just and reasonable \omterm{def:nin:free-trade-gold-finance:tariff}{tariff} to be fixed by ourselves and our Arab subjects. \dots
+
+9. From the date of this Decree every slave shall have the same rights as any of our other subjects who are not slaves, to bring and prosecute any complaints or claims before our Kadis.''
+\end{source}
+
+\begin{source}{D. Two later proclamations, August 1890}{(1)~Proclamation of the sultan, 9~August 1890. (2)~Proclamation read at Mombasa by his envoy, 21~August 1890. Both in the English of the time, printed by M.~Liebst (2024).}
+% rights: public domain (official acts of 1890, English versions of the time)
+(1)~``Be it known to all our subjects that our decree \dots\ which is now in force and must remain in force, shall not be the cause of bad behaviour or disobedience on the part of lawful slaves towards their masters. Be it known to all that slaves who shall run away without just cause or otherwise behave badly shall be punished as before according to justice \dots''
+
+(2)~``If any slave runs away from his master, or does anything wrong, punish him as before. \dots\ If any slave brings money to the Kadi to purchase his freedom, his master will not be forced to take the money.''
+\end{source}
+
+\begin{enumerate}
+  \item Present the four documents: author, date, kind of text, first reader.
+  \item In A, and in the passage from the same page in the chapter, what does Barth see, and what does he conclude? Mark the words that show the difference.
+  \item What was he able to observe of slavery on farms far from the road? Who was his host in the towns?
+  \item Why is it an ``important circumstance'' that few slaves were born in the house? What must follow for the supply?
+  \item Barth's remark on good treatment and his remark on marriage point in two directions. Explain.
+  \item In B, what is Kirk's argument in favour of a treaty signed under threat? Which principle does the sultan oppose to it?
+  \item Kirk wrote this report himself. What impression did he want to give to London? Is it likely to be false?
+  \item In C, which articles limit slavery and which protect the owners?
+  \item Article 2 seems to say that nothing changes. In 1897 it proved useful to the owners. How?
+  \item The Arabic text uses a word nearer to ``servant'' than to ``slave'' in articles 2 and 8. What might plantation owners have argued from that?
+  \item What does D(1) add to C, and what does D(2) take away? Quote.
+  \item Suggest two reasons for the retreat between 1 and 21~August.
+  \item Historians used to write that the sultans signed only under pressure. Which of the documents and facts of the chapter support this, and which do not?
+  \item What could be done, by a slave in Pemba in September 1890, with article 3, with article 8, with article 9?
+  \item Using the documents and the chapter, plan an answer in three parts to: ``Between 1873 and 1909, was slavery in Zanzibar ended by a treaty, by decrees, or by something else?''
+\end{enumerate}
+\end{problem}

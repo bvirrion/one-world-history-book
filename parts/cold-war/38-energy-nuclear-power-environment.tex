@@ -1,0 +1,335 @@
+\chapter{Energy, nuclear power and the environment}\label{ch:cwd:energy-nuclear-power-environment}
+
+On Friday 5~December 1952 the air over London stood still. It was cold, and in some millions of rooms people put more coal on the fire. The smoke rose a little way, met a layer of warmer air that lay over the city like a lid, and stayed. By night one could see a few metres. On the Isle of Dogs, beside the docks, people could not see their own feet. The fog lifted on Tuesday 9~December. Nobody had noticed a disaster. Then the registrars added up the certificates: in the week to 13~December \num{4703} people had died in Greater London, against \num{1852} in the same week of 1951. This chapter is about the fuels that warmed, moved and lit the world after 1945, about what they did to air, water and people, and about how the harm was measured and in part undone. % ledger: cwd:en-smog, cwd:en-smogdead
+
+\begin{recall}
+Coal drove the factories, railways and ships of the nineteenth century, and oil the engines of the twentieth (Books 6 and 7). The fission of uranium was found in Berlin in 1938 and first used in bombs (\cref{ch:cwd:nuclear-weapons-arms-race}). The \emph{half-life} of a radioactive substance is the time in which half of its atoms decay. The oil states and the price rises of 1973 and 1979 are told in \cref{ch:cwd:oil-gulf}.
+\end{recall}
+
+\begin{chronology}{Fuel, smoke and accidents, 1952--1991}
+  \event{Dec.\ 1952}{Five days of \omterm{def:cwd:energy-nuclear-power-environment:smog}{smog} in London.}
+  \event{1956}{Britain passes the Clean Air Act and opens a nuclear power station at Calder Hall. At Minamata, in Japan, the first patient of an unknown disease is reported.}
+  \event{1970}{The United States sets national limits for dirty air.}
+  \event{1974}{France decides to build nuclear power stations fast. Two chemists warn about the ozone layer.}
+  \event{28 March 1979}{A reactor is wrecked at Three Mile Island, Pennsylvania.}
+  \event{2--3 Dec.\ 1984}{Poisonous gas escapes from a pesticide factory at Bhopal, India.}
+  \event{1985}{The ozone hole over Antarctica is reported.}
+  \event{26 April 1986}{A reactor explodes at Chernobyl, Ukraine.}
+  \event{1987}{The Montreal Protocol limits the gases that destroy ozone.}
+\end{chronology}
+% ledger: cwd:en-smog, cwd:en-caa56, cwd:en-calder, cwd:en-minamata, cwd:en-uslaw, cwd:en-france, cwd:en-ozone, cwd:en-tmi, cwd:en-bhopal, cwd:en-cherntest, cwd:en-montreal
+
+\section{From coal to oil and gas}
+
+\subsection*{Four times as much}
+
+In forty years the world's use of energy grew almost fourfold. In 1950 the largest source was still coal, with some 43 per cent. Wood, straw and dung, on which most of the world's kitchens ran, gave a quarter, as much as oil. By 1970 oil stood first, with 43 per cent. It is a liquid: it flows through a pipe, needs no stoker, and takes up less room than coal for the same heat. Natural gas, once burnt off at the oil well as waste, travelled through pipelines into cookers and boilers. % ledger: cwd:en-1950, cwd:en-1970, cwd:en-1990
+
+\begin{definition}[Primary energy]\label{def:cwd:energy-nuclear-power-environment:primary}
+\emph{Primary energy}\index{primary energy} is energy in the form in which it is taken from nature: coal, crude oil, gas, wood, falling water, uranium. Electricity made in a coal-fired station is not primary energy, for the coal has been counted already. To add up unlike sources, they are all turned into the tonnes of oil that would give the same heat.
+\end{definition}
+
+\begin{omchart}{The world's use of primary energy, 1950--1990, by source, in thousand million tonnes of oil equivalent. No source fell: oil and gas came on top of coal, and coal more than doubled.}{Encyclopédie de l'énergie, from historical statistics}
+\begin{tikzpicture}
+\begin{axis}[ybar stacked, bar width=22pt, width=0.8\linewidth, height=0.42\linewidth, symbolic x coords={1950,1960,1970,1980,1990}, xtick=data, ymin=0, ymax=9000, ytick={0,2000,4000,6000,8000}, yticklabels={0,2,4,6,8}, scaled y ticks=false, axis lines=left, enlarge x limits=0.15, legend style={at={(1.02,0.5)}, anchor=west, draw=none, font=\footnotesize}, legend cell align=left, reverse legend]
+\addplot[fill=omProp!60, draw=none] table[x=year, y=wood] {figdata/cold-war/38-energy-nuclear-power-environment/out/energy.csv};
+\addplot[fill=black!75, draw=none] table[x=year, y=coal] {figdata/cold-war/38-energy-nuclear-power-environment/out/energy.csv};
+\addplot[fill=omThm!80, draw=none] table[x=year, y=oil] {figdata/cold-war/38-energy-nuclear-power-environment/out/energy.csv};
+\addplot[fill=omDef!55, draw=none] table[x=year, y=gas] {figdata/cold-war/38-energy-nuclear-power-environment/out/energy.csv};
+\addplot[fill=black!25, draw=none] table[x=year, y=electricity] {figdata/cold-war/38-energy-nuclear-power-environment/out/energy.csv};
+\legend{wood and other plants, coal, oil, natural gas, water and nuclear power}
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: cwd:en-1950, cwd:en-1960, cwd:en-1970, cwd:en-1980, cwd:en-1990
+
+\subsection*{What it cost, what it gave}
+
+The figures stand for things people did. A lorry carried food to a town before it spoiled. A pump raised water. An oil stove replaced a morning's search for firewood. A refrigerator kept milk. Every one of these used fuel, and no country has grown rich without using much more of it.
+
+Getting the fuel was dangerous too. In the coal mines of the United States 643 men were killed at work in 1950, 260 in 1970 and 66 in 1990. Machines and open pits had replaced men underground, and the rules had grown stricter. % ledger: cwd:en-mines
+
+And what is burnt goes somewhere. Coal and oil give off soot, sulphur dioxide and, in a car engine, carbon monoxide and other gases. All of them give off carbon dioxide. It has no smell and harms nobody who breathes it in the open air, but it holds back heat that the Earth would send into space. From the end of the 1950s Charles Keeling measured it far from any chimney and found that it rose from year to year. World emissions from fuels and industry went from about 5.8 thousand million tonnes in 1950 to 22.9 in 1990. By the end of the 1970s the computer models agreed that a doubling of the gas would warm the Earth by a few degrees. How fast, and what ought to be done, was only beginning to be discussed between governments when this book ends. % ledger: cwd:en-co2, cwd:en-keeling
+
+\section{Power from the atom}
+
+\subsection*{A new kind of boiler}
+
+A nuclear power station boils water to turn a turbine, as a coal-fired one does. Only the fire is different.
+
+\begin{definition}[Nuclear reactor]\label{def:cwd:energy-nuclear-power-environment:reactor}
+A \emph{nuclear reactor}\index{nuclear reactor} is a device in which the splitting of uranium or plutonium atoms goes on at a steady rate. Each splitting atom sends out neutrons, which split others. \emph{Control rods}\index{control rod}, made of a substance that swallows neutrons, are lowered to slow the reaction and raised to quicken it. The heat is carried away by water or gas. When the reaction is stopped, the used fuel still gives off heat for a long time and has to be cooled.
+\end{definition}
+
+Calder Hall in Britain began to supply electricity in 1956. It also made plutonium for bombs. Shippingport in Pennsylvania followed in 1957. The great orders came in the 1960s and 1970s. A little uranium gives so much heat that the fuel is a small part of the cost. That is why France, which had few fuels of its own, decided in 1974 to build a whole series of stations on one American design. Most of them were at work by 1991. % ledger: cwd:en-calder, cwd:en-france
+
+Elsewhere the wave broke. Many American orders were cancelled in the 1970s and after, and what the delays cost was put on the customers' bills. From the middle of the 1980s nuclear power gave 16 to 17 per cent of the world's electricity, and the share stayed there. % ledger: cwd:en-share, cwd:en-usorders
+
+\subsection*{Three Mile Island}
+
+On 28~March 1979, at four in the morning, a pump failed at Three Mile Island in Pennsylvania. The reactor shut itself down within a second. Then a valve opened to let out pressure, and did not close again. The panel did not show it. The operators believed that there was too much water, and cut back the emergency supply while the reactor was boiling dry. Part of the core was wrecked. The thick building around it held, and little radiation came out. % ledger: cwd:en-tmi
+
+A commission named by President Carter studied the plant, the company and the authority that was meant to watch over it. The number of later deaths from cancer, it wrote, would be so small that it could never be detected, and perhaps none. The main harm to health was fear: severe for a time, and soon over. Several countries drew a stronger conclusion. Sweden decided in 1980 to give up nuclear power step by step. % ledger: cwd:en-tmi, cwd:en-share
+
+Plants that made plutonium for bombs had had accidents before, and their states had not told all. In 1957 there was a big explosion at such a plant near Kyshtym in the Urals, with some 200 deaths by one estimate. The Soviet Union kept silent, and by the account of a British minister of energy the American secret service knew and asked that London should not be told. In October of the same year a reactor burned at Windscale in England. The government published ``a less technical version'' of the report, and the prime minister saw no evidence of ``significant harm to any person''. % ledger: cwd:en-kyshtym, cwd:en-windscale
+
+\section{Chernobyl}
+
+\subsection*{The night of the test}
+
+The reactors at Chernobyl, north of Kiev, were of a large type designed and built in the Soviet Union. They had a fault: when the cooling water turned to steam, the reaction quickened instead of slowing down, and at low power the reactor was hard to hold. % ledger: cwd:en-cherntest
+
+In the night of 25 to 26~April 1986 the crew of the fourth reactor carried out a test. If the current failed, would the turbine, as it ran down, still drive the pumps for a short time? Some automatic protections had been switched off for it. The power had sunk far below the level planned, and to raise it again nearly all the \omterm{def:cwd:energy-nuclear-power-environment:reactor}{control rods} had been drawn out. At the end of the test the crew pressed the button that lowered them. The rods had tips of graphite. For the first seconds they drove water out of their channels and made the reaction faster. The power shot up and the reactor burst. Its cover, a plate of \num{2000}~tonnes, was thrown off, and the graphite burned. No strong building stood around it to hold the dust and gases. % ledger: cwd:en-cherntest, cwd:en-insag
+
+\subsection*{Firemen, evacuees, clean-up workers}
+
+\omphoto{images/book8/cwd-energy-nuclear-power-environment-unit4.jpg}{0.36\linewidth}{The wrecked fourth reactor at Chernobyl, photographed from a helicopter some months after the explosion.}{USFCRFC / IAEA Imagebank, CC BY-SA 2.0.}
+
+Two men died in the night. Of the staff and firemen, 134 fell ill with radiation sickness, and 28 of them died within a few months. Pripyat, the plant workers' town, stood three kilometres away. Its people, more than \num{40000}, went about an ordinary Saturday. On Sunday the buses came. By the end of the year about \num{116000} people had been moved from the zone of thirty kilometres around the plant, and some \num{220000} followed in later years. They left houses, animals and graves, and most never went back. % ledger: cwd:en-chern30, cwd:en-chernmove
+
+\begin{ommap}{The land most heavily marked by Chernobyl. Hatched: the three main areas where caesium-137 came down, approximate, drawn around the places named by the United Nations committee. Circle: the zone emptied in 1986, with a radius of 30 kilometres. Rain, and not distance, made the pattern.}{Areas after UNSCEAR, 2008}
+\input{figdata/cold-war/38-energy-nuclear-power-environment/out/chernobyl.tex}
+\place{30.1}{51.39}{right}{\ Chernobyl}
+\place{30.52}{50.45}{below}{Kiev}
+\place{27.57}{53.9}{above}{Minsk}
+\place{37.62}{55.75}{above}{Moscow}
+\place{31.0}{52.43}{right}{Gomel}
+\place{34.37}{53.25}{below}{Bryansk}
+\place{30.33}{53.9}{above}{Mogilev}
+\place{37.6}{54.2}{right}{Tula}
+\place{25.28}{54.69}{above}{Vilnius}
+\end{ommap}
+% ledger: cwd:en-cherncs, cwd:en-chernmove
+
+The wind blew first to the west and north-west, and then turned. Instruments at a Swedish plant gave the alarm before Moscow said a word; the admission took about three days. In the countryside around, children went on drinking milk from cows that had grazed under the dust. In it was radioactive iodine, which the body stores in the thyroid gland, in the neck. Iodine-131 has a half-life of eight days: a few weeks without fresh milk would have spared most of the children. Caesium-137 has one of thirty years. It lay on fields and forests in Belarus, Ukraine and Russia, where more than five million people lived. In 1986 and 1987 some \num{440000} workers cleaned up the site and the land around it, and a shell of concrete was built over the ruin. What the accident did to the Soviet state is told in \cref{ch:cwd:gorbachevs-soviet-union}. % ledger: cwd:en-chernmove, cwd:en-cherncs, cwd:en-chernthy, cwd:en-swedalarm
+
+\begin{measure}[How many died of Chernobyl?]
+\textbf{Counted.} Two dead in the explosion and 28 of radiation sickness in 1986. By 2005, \num{6848} cases of thyroid cancer had been found among those who were under 18 in 1986, and 15 of these patients had died. The disease can usually be cured. The UN's scientific committee later put about a quarter of the cases down to radiation; the rest would have come in any case, or would not have been found without the search.\par
+\textbf{Reckoned.} Nobody can recognise a cancer caused by radiation among the others. One can only multiply small doses by millions of people, on the assumption that the harm falls in step with the dose down to zero. In 2005 the World Health Organization, with other agencies of the UN, reckoned with about \num{4000} deaths in all, the counted ones included, among the \num{600000} people most exposed. In 2006 Elisabeth Cardis and others looked at the whole of Europe. By 2065 they expected \num{16000} cases of thyroid cancer, between \num{3400} and \num{72000}, and \num{25000} of other cancers, between \num{11000} and \num{59000}: cases, not deaths. Other reports of those years went as high as \num{60000} deaths. The UN's scientific committee gives no such figure, ``because of unacceptable uncertainties in the predictions''.\par
+\textbf{Not in either.} The distress of people moved from their homes, or left in doubt about every glass of milk, does not appear in a count of deaths. The committee names it among the main effects. % ledger: cwd:en-chern30, cwd:en-chernthy, cwd:en-chernlate, cwd:en-chernsoc, cwd:en-chern2005, cwd:en-cardis
+\end{measure}
+
+\subsection*{Two ways of judging nuclear power}
+
+Chernobyl divided opinion about nuclear power, and it still does. The two sides mostly accept the same facts and weigh them differently.
+
+Hannah Ritchie, who writes for the site Our World in Data, counts the dead for each unit of electricity. Coal kills every year, without an accident, through dust and gases that go up the chimney. The chart below puts coal at 25 deaths for each terawatt-hour, about what \num{150000} Europeans use in a year, and nuclear power at 0.03, with the great accidents included. A reactor gives off almost no carbon dioxide. Of the sources that can replace coal, she writes, nuclear power is among the safest and cleanest. % ledger: cwd:en-rates
+
+Tony Benn, a Labour politician, had been the British minister in charge of nuclear power for eight years. In May 1986 he told Parliament why he had slowly turned against it. It had been called peaceful, cheap and safe, and in his experience it was none of these. It had grown out of the bomb and still fed it. To take down an old station would cost hundreds of millions of pounds. ``We have no answer to the waste problem'': in 1991 no country had a final store for used fuel. And one could not ``exclude human error''. Others who think like him add that an average is the wrong measure when one night can empty towns for generations. % ledger: cwd:en-benn, cwd:en-chernmove, cwd:en-waste
+
+\begin{omchart}{Deaths for each terawatt-hour of electricity, from accidents and dirty air. The scale is logarithmic: each line is ten times the one before. Coal, oil and gas are figures for European stations; nuclear power includes estimates for Chernobyl (433 dead) and Fukushima in 2011 (\num{2314}). The author favours nuclear power. Almost all of the figure for water power is one event, the burst of the Banqiao dam in China in 1975, which killed some \num{171000}.}{Our World in Data, after Markandya and Wilkinson}% after1991-ok: evidence for the comparison
+\begin{tikzpicture}
+\begin{axis}[xmode=log, width=0.72\linewidth, height=0.36\linewidth, xmin=0.01, xmax=100, ymin=0.4, ymax=6.6, ytick={1,2,3,4,5,6}, yticklabels={nuclear, wind, water, natural gas, oil, coal}, xtick={0.01,0.1,1,10,100}, xticklabels={0.01,0.1,1,10,100}, xmajorgrids, axis x line*=bottom, axis y line*=left, point meta=explicit symbolic]
+\addplot[only marks, mark=*, mark size=2.6pt, omThm, nodes near coords, every node near coord/.append style={anchor=west, xshift=3pt, font=\footnotesize, black}] table[x=rate, y=pos, meta=rate] {figdata/cold-war/38-energy-nuclear-power-environment/out/deaths.csv};
+\end{axis}
+\end{tikzpicture}
+\end{omchart}
+% ledger: cwd:en-rates
+
+\section{Dirty air, poisoned water}
+
+\subsection*{After the great smog}
+
+\begin{definition}[Smog]\label{def:cwd:energy-nuclear-power-environment:smog}
+\emph{Smog}\index{smog} is fog mixed with smoke, or more widely any thick cloud of dirty air over a town. London's was made of coal smoke and sulphur. That of Los Angeles comes from the exhaust gases of cars, changed by sunlight.
+\end{definition}
+
+\omphoto{images/book8/cwd-energy-nuclear-power-environment-smog.jpg}{0.42\linewidth}{Nelson's Column in Trafalgar Square, London, in the \omterm{def:cwd:energy-nuclear-power-environment:smog}{smog} of December 1952.}{N.~T.~Stobbs, CC BY-SA 2.0.}
+
+The five days of December 1952 were bad weather to most Londoners. The government spoke at first of influenza, and about \num{4000} deaths became the usual number. In May 1953 Norman Dodds, a Labour member of Parliament, asked why there had been no public inquiry when the dead were many times those of any railway accident. A committee was named. The Clean Air Act of 1956 forbade dark smoke from chimneys. Towns could declare whole districts smokeless, and there a coal fire in the grate became an offence. Critics objected that the state was reaching into the citizen's own hearth. % ledger: cwd:en-smogdead, cwd:en-hansard, cwd:en-caa56
+
+In the United States a first law of 1955 paid for research. That of 1970 set limits for the whole country, gave each state the duty to reach them, and made car builders cut their exhaust gases. A new agency, the EPA, watched over it. Japan had its own shock. In 1956 a first patient at Minamata, a town on the sea, was reported with damage to the nerves that nobody could explain. By November doctors of the nearest university suspected a heavy metal, eaten with fish. The fish carried mercury from a chemical factory. The government named the factory's waste as the cause only in 1968. % ledger: cwd:en-uslaw, cwd:en-minamata
+
+\subsection*{A silent spring?}
+
+DDT, an insect poison of the 1940s, was cheap. Sprayed inside houses against mosquitoes it helped to free Europe and the United States from malaria, and cut the cases in India and Ceylon by 99 per cent. American farmers put it on their fields as well, nearly 80 million pounds in 1959. In 1962 Rachel Carson, a biologist, described in \emph{Silent Spring} what such poisons did to wild animals. DDT gathers in fat, and the eggs of some birds became too thin to hatch. Use in America had already fallen to 13 million pounds, partly because insects had grown resistant, when the EPA forbade nearly all of it in June 1972. The order held for the United States. It left public health and export open. % ledger: cwd:en-ddt, cwd:en-ddtban, cwd:en-ddtmal
+
+What the ban did elsewhere is disputed. Amir Attaran and Rajendra Maharaj, two specialists in malaria, wrote in 2000 that a ban would take one of the best tools against it from poor countries. Under pressure from environmental groups South Africa had given DDT up in 1996. In one province the cases rose from \num{4117} in 1995 to \num{27238} in 1999, and DDT came back. No study, they said, had shown harm to people. Richard Liroff of the World Wildlife Fund answered in the same journal that the treaty then being written left DDT open for malaria, that in Brazil cases had risen while more was sprayed and fallen after other methods came in, and that studies of animals and mothers gave reason to replace it with care. % after1991-ok: the debate on the ban of 1972 % ledger: cwd:en-ddtdeb
+
+\begin{definition}[Externality]\label{def:cwd:energy-nuclear-power-environment:externality}
+An \emph{externality}\index{externality} is an effect of making or using something that falls on people who take no part in the bargain. Smoke is one: the factory sells its steel, the customer pays for it, and the neighbour coughs. As the harm costs the maker nothing, he has no reason to avoid it. A rule, a tax on smoke, or a neighbour with a right that courts protect can give him one.
+\end{definition}
+
+\begin{debate}[What cleaned the air?]
+This book has put the two cases together; the American Indur Goklany made the second at length in 1999. % after1991-ok: date of the book named % ledger: cwd:en-goklany
+\par\textbf{Laws did.} No single household gains by giving up its own coal fire; all gain if all do so, and only a rule brings that about. The same holds for a factory that would have to buy filters while its rival did not. A fog of 1962 still killed 750 Londoners, but none like that of 1952 came back after the act of 1956.\par
+\textbf{Wealth and better machines did.} London's air was at its worst about 1890, and had been growing cleaner for sixty years before the act of 1956. People moved to the suburbs; in 1892 two homes in a hundred cooked with gas, in 1911 sixty-nine. A family that can afford gas or electric heating does not miss the coal scuttle.\par
+\textbf{What remains.} Both sides agree that the air grew cleaner in rich countries while they went on growing, and that dirty air kills: when factories closed in the American recession of 1981--1982, fewer infants died in the counties around them. How much each cause did differs from place to place and from gas to gas. London already had a law against factory smoke in 1891. % ledger: cwd:en-londonold, cwd:en-caa56, cwd:en-uslaw, cwd:en-infant
+\end{debate}
+
+\subsection*{A movement and its critics}
+
+In April 1970 some twenty million Americans went out for the first Earth Day. In 1972 the United Nations held at Stockholm the first world conference on the environment. In the same year a team at the Massachusetts Institute of Technology, in a report to a private circle called the Club of Rome, warned that the Earth could probably not bear the growth of people and production much beyond the year 2100. The economist Julian Simon answered such forecasts by saying that more people are also more ideas (\cref{ch:cwd:growth-population}). In West Germany the Greens, a party founded in 1980, entered parliament in 1983. % ledger: cwd:en-movement, cwd:en-greens
+
+What did the new rules cost, and what did they bring? The EPA, ordered by Congress to judge its own chief law, reckoned the cost of clean air from 1970 to 1990 at 523 thousand million dollars. It put the gain, most of it lives not cut short, at \num{22200}, or somewhere between \num{5600} and \num{49400}. Without the law the national product of 1990 would have been one per cent larger. Other ministries did not accept all the assumptions: how dirty the air would have grown without the law, how many deaths were avoided, and what a life is worth in money. % ledger: cwd:en-caacost
+
+\subsection*{Smoke without owners}
+
+Where the state owned the factories, one might expect it to count the neighbour's cough as its own loss. It did not work out so. Managers were judged by tonnes, fuel was cheap, and the ministry that ran the mill was stronger than the office that measured its smoke. Nobody could sue it or vote it out, and little was printed. In 1990 about two thirds of the water in Poland's rivers was so foul that it damaged the machines of the factories that used it. Smoke from the nickel smelters of the Kola peninsula drifted across northern Scandinavia. The Aral Sea shrank. When people in the Soviet Union were at last allowed to speak, a broad movement against such damage arose within a few years, and part of it went on to demand rights and self-rule. % ledger: cwd:en-poland, cwd:en-ussr, cwd:en-ecoprotest
+
+\subsection*{Bhopal}
+
+In the night of 2 to 3~December 1984 water ran into a tank at a pesticide factory in Bhopal, in central India. In the tank were about forty tonnes of methyl isocyanate, a liquid that reacts violently with water. The tank overheated, and a heavy cloud of gas drifted over the sleeping city. Hundreds of thousands breathed it. Thousands died before morning or in the next days, and many more were left with damaged lungs and eyes. The factory belonged to the Indian company of an American firm, Union Carbide. % ledger: cwd:en-bhopal, cwd:en-bhopdead, cwd:en-bhopco
+
+\begin{measure}[How many died at Bhopal?]
+\textbf{The first days.} An early official figure was \num{1754}. The American safety board says \num{3800}. Groups that work for the survivors say \num{8000} to \num{10000}. Amnesty International found no sign that the state had kept a steady record of the deaths.\par
+\textbf{In all.} The state government's report of 2003 counted \num{15248} dead over the years; campaigners say more than \num{25000}. Here the difficulty is that of Chernobyl: who among the sick would have fallen ill anyway?\par
+\textbf{Why it happened.} Indian investigators blamed the design and the poor upkeep of the works. In 2010 an Indian court found eight Indian managers guilty of causing death by negligence. They appealed, and one of them, through his lawyer, called it sabotage: someone had let the water in on purpose. By a settlement reached through the Supreme Court of India the American firm paid the government 470 million dollars. The head of the firm died in 2014 without having stood trial. % ledger: cwd:en-bhopdead, cwd:en-bhopcause, cwd:en-bhopsettle
+\end{measure}
+
+Two years later the American Congress passed a law that obliged factories to tell their neighbours what poisons they stored. % ledger: cwd:en-bhoplaw
+
+\section{The hole in the sky}
+
+In 1974 two chemists in California, Mario Molina and Sherwood Rowland, published a short article about spray cans. % ledger: cwd:en-ozone
+
+\begin{definition}[Chlorofluorocarbon]\label{def:cwd:energy-nuclear-power-environment:cfc}
+A \emph{chlorofluorocarbon}\index{chlorofluorocarbon}, or CFC, is a man-made gas of carbon, chlorine and fluorine. CFCs do not burn, smell or poison, and served in refrigerators, foams and spray cans. High in the air, sunlight breaks them up, and the chlorine set free destroys \emph{ozone}, a form of oxygen that holds back harmful rays of the Sun.
+\end{definition}
+
+The reasoning was sound, but nobody had seen the damage. Some countries limited spray cans, and the matter rested. In 1985 Joseph Farman and two colleagues published what a British station in Antarctica had measured since 1957: each spring the ozone overhead grew far thinner than before. It was far more than anyone had reckoned. Two years later, in Montreal, governments agreed to hold the use of CFCs at the level of 1986 and then to cut it. The cuts were later made deeper and faster. Poorer countries had ten years more. The treaty bound states that agreed on little else, and it worked: emissions of these gases have fallen since by more than 99 per cent. % ledger: cwd:en-ozone, cwd:en-montreal, cwd:en-halley
+
+Why was it so much easier than other bargains? The makers found other gases that did the same work, so that nobody had to give up a refrigerator. Carbon dioxide comes from every fire, engine and boiler in the world. % ledger: cwd:en-montreal, cwd:en-co2
+
+\section{How do we know?}
+
+\begin{source}{Who was to blame?}{International Nuclear Safety Advisory Group, \emph{The Chernobyl Accident: Updating of INSAG-1}, INSAG-7, International Atomic Energy Agency, Vienna, 1992}
+% rights: one sentence of an IAEA report quoted
+``The accident can be said to have flowed from deficient safety culture, not only at the Chernobyl plant, but throughout the Soviet design, operating and regulatory organizations for nuclear power that existed at the time.''
+\end{source}
+% ledger: cwd:en-insag
+
+This sentence corrects its own authors. The same group of experts had written a first report in 1986, from what Soviet scientists had come to Vienna to tell. The Soviet account put the blame almost wholly on the operators, who had broken the rules. Several of them were dead by then. % ledger: cwd:en-insag, cwd:en-chern30
+
+What had changed by 1992? A new Soviet commission had gone through the designers' papers. It found that the effect of the rods, which speeded up the reactor when it had to be stopped, had been noticed in 1983 at a similar plant in Lithuania. The chief designer had told the other plants and announced a remedy. Nothing was done, and ``apparently the matter was forgotten''. Some acts called violations in 1986 had broken no rule. The experts did not clear the crew: they still called some of its actions ``most ill judged'' and the human factor ``a major element in causing the accident''. But they moved the weight. % ledger: cwd:en-insag
+
+A historian learns three things from the pair of reports. The first witness may be the one with something to hide: the fault of the rods had been known at home, and the first account did not mention it. The word of experts depends on the papers they are given. And a report that says openly where the former one was wrong deserves more trust, not less. It does not follow that the later one is the last. This one says so itself: its data may change again.
+
+\begin{method}[Comparing two estimates of deaths]
+\begin{enumerate}
+\item Ask what is counted: bodies, or a difference from an expected number?
+\item Ask for whom and until when: one town in one week, or a continent over a lifetime?
+\item Ask on what assumption the smallest doses are added up.
+\item Ask who made the estimate, and what each side gains from a high or a low figure.
+\item Give the range with its reasons. Do not take the middle: it has no author.
+\end{enumerate}
+\end{method}
+
+For the \omterm{def:cwd:energy-nuclear-power-environment:smog}{smog} the second question settles most of the dispute. The \num{4000} are for the days of the fog and shortly after. Two American scholars who added the months to February 1953 found some \num{12000}. The difference turns on whether an influenza epidemic, as the ministry believed, explains the later deaths. They found that it could explain only a part. % ledger: cwd:en-smogdead
+
+\begin{beforeafter}
+\textbf{Before.} Londoners complained of coal smoke for centuries, and the nineteenth century made it worse (Book 6). \textbf{After.} A great wave wrecked the nuclear station at Fukushima, in Japan, in 2011. Around 2010 the air of Delhi was as thick as London's had been at the end of the nineteenth century. In October 2026 Finland allowed the first deep store for used fuel to open. % after1991-ok: the closing box % ledger: cwd:en-after
+\end{beforeafter}
+
+\section*{Exercises}
+
+\begin{exercise}[$\star$]\label{exo:cwd:energy-nuclear-power-environment:order}
+Put in order, with the year: Chernobyl; the Clean Air Act; Three Mile Island; the Montreal Protocol; Bhopal; the great \omterm{def:cwd:energy-nuclear-power-environment:smog}{smog} of London.
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:cwd:energy-nuclear-power-environment:chart}
+Use the chart of the world's energy.
+\begin{enumerate}
+\item Which source was the largest in 1950? In 1970?
+\item Did the use of coal fall when oil took the first place?
+\item Why do the shares of a source tell less than its height?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star$]\label{exo:cwd:energy-nuclear-power-environment:words}
+Explain in one or two sentences each: \omterm{def:cwd:energy-nuclear-power-environment:reactor}{control rod}; half-life; \omterm{def:cwd:energy-nuclear-power-environment:smog}{smog}; \omterm{def:cwd:energy-nuclear-power-environment:externality}{externality}; CFC.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:cwd:energy-nuclear-power-environment:map}
+Look at the map of the land marked by Chernobyl.
+\begin{enumerate}
+\item Which capital city lies closest to the reactor? Is it in a hatched area?
+\item About how far is Tula from Chernobyl? Use the scale.
+\item What does the caption give as the reason for the pattern?
+\item Why could a circle around the plant not be a complete answer to the danger?
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:cwd:energy-nuclear-power-environment:iodine}
+Iodine-131 has a half-life of eight days, caesium-137 one of thirty years.
+\begin{enumerate}
+\item What part of the iodine is left after 40 days? After 80 days?
+\item What part of the caesium of 1986 is left in 2046?
+\item Which of the two called for a quick warning, and which for a long evacuation? Explain.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star$]\label{exo:cwd:energy-nuclear-power-environment:rates}
+Use the chart of deaths for each terawatt-hour.
+\begin{enumerate}
+\item How many times higher is the figure for coal than that for gas?
+\item What would the figure for water power be without the Banqiao dam, if it is then about the same as for wind?
+\item The chart assumes 433 dead for Chernobyl. If one took \num{60000} instead, would nuclear power still lie below coal? World nuclear output from 1965 to 2021 was about \num{97000}~terawatt-hours. % after1991-ok: the data behind the chart; ledger: cwd:en-rates
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:cwd:energy-nuclear-power-environment:laws}
+``The Clean Air Act cleaned London's air.'' Write a paragraph for this sentence, a paragraph against it, and say what evidence would help to decide.
+\end{exercise}
+
+\begin{exercise}[$\star\star\star$]\label{exo:cwd:energy-nuclear-power-environment:owners}
+Factories with private owners and factories owned by the state both poisoned their neighbours. For each case explain why, and name what could stop it. Use Minamata, Bhopal, Upper Silesia or the Kola peninsula.
+\end{exercise}
+
+\section*{Weekend problem}
+
+\begin{problem}[Who counts the harm?]\label{pb:cwd:energy-nuclear-power-environment:harm}
+Five documents. The last is of 2008. % after1991-ok: a later judgement
+
+\begin{source}{Document 1. A question in Parliament}{Norman Dodds, Labour member for Dartford, House of Commons, 8 May 1953}
+% rights: Hansard, UK Parliament, two sentences quoted
+``In the case of air and rail disasters, where the death roll may amount to tens and not thousands, as in this case, public inquiries are held because the public wish to be assured that every care is taken to prevent a repetition. Yet there has been no public inquiry at all into the heavy death roll in the December fogs.''
+\end{source}
+
+\begin{source}{Document 2. An answer}{Ernest Marples, for the Conservative government, in the same debate, on the dust of the cement works in Dodds's constituency; ``precipitators'' are filters}
+% rights: Hansard, UK Parliament, two sentences quoted
+``In 1946, they asked for steel so that their electrical precipitators should be put in a good state of repair and they were unable to get it from the Government of the day, which was a Socialist Government. It is only since 1952 that they have been able to get the steel required to put the precipitators in order.''
+\end{source}
+
+\begin{source}{Document 3. After Three Mile Island}{Report of the President's Commission on the Accident at Three Mile Island, October 1979}
+% rights: US federal document, public domain
+``The equipment was sufficiently good that, except for human failures, the major accident at Three Mile Island would have been a minor incident. But, wherever we looked, we found problems with the human beings who operate the plant, with the management that runs the key organization, and with the agency that is charged with assuring the safety of nuclear power plants.''
+\end{source}
+
+\begin{source}{Document 4. A treaty}{Montreal Protocol on Substances that Deplete the Ozone Layer, article 5, as amended}
+% rights: United Nations treaty text, official document
+``Any Party that is a developing country and whose annual calculated level of consumption of the controlled substances in Annex~A is less than 0.3~kilograms per capita [\dots] shall, in order to meet its basic domestic needs, be entitled to delay for ten years its compliance with the control measures [\dots]''
+\end{source}
+
+\begin{source}{Document 5. Twenty years after}{United Nations Scientific Committee on the Effects of Atomic Radiation, report of 2008, on Chernobyl}
+% rights: one sentence of a UN report quoted
+``[A]lthough those exposed to radioiodine as children or adolescents and the emergency and recovery operation workers who received high doses are at increased risk of radiation-induced effects, the vast majority of the population need not live in fear of serious health consequences from the Chernobyl accident.'' % after1991-ok: a later judgement on 1986
+\end{source}
+% ledger: cwd:en-hansard, cwd:en-tmi, cwd:en-montreal, cwd:en-chernsoc
+
+\textbf{Part A. Reading.}
+\begin{enumerate}[beginpenalty=10000]
+\item With what does Dodds compare the fog, and what does he ask for?
+\item Whom does Marples hold responsible for the dust? What does the date 1952 have to do with it?
+\item According to Document 3, was the equipment or were people the main cause?
+\item Which three groups of people does Document 3 name?
+\item What does Document 4 allow, to whom, and why?
+\item Which two groups does Document 5 except from its good news?
+\end{enumerate}
+
+\textbf{Part B. Judging.}
+\begin{enumerate}[resume, beginpenalty=10000]
+\item Documents 1 and 2 come from one debate. How does each speaker turn a question of dust into one of party?
+\item Compare Document 3 with the experts' sentence in ``How do we know?''. What is alike in the two accidents, and what is different?
+\item The commission of 1979 was named by the president of the country where the accident happened. The Soviet account of 1986 also came from the state concerned. Why could the two differ so much?
+\item Is Document 4 fair? Give a reason for the ten years and a reason against them.
+\item Document 5 speaks of the vast majority. What might one of the \num{116000} people moved in 1986 reply?
+\item Which of the five documents counts something, and which only judges?
+\end{enumerate}
+
+\textbf{Part C. Writing.}
+\begin{enumerate}[resume, beginpenalty=10000]
+\item Explain in ten lines why the dead of a train crash are counted at once and those of a fog or a cloud of dust are not.
+\item Draw up the plan of an essay: ``How did governments deal with the harm done by energy and industry between 1945 and 1991?'' Three parts, with two examples in each.
+\end{enumerate}
+\end{problem}
