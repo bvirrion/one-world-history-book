@@ -1,5 +1,5 @@
 name: Erratum
-description: Report a mistake in one of the books — a wrong formula, statement, solution, figure or typo.
+description: Report a mistake in one of the books — a wrong date, number, name, map, source, answer or typo.
 title: "[Erratum] "
 labels: ["erratum"]
 body:
@@ -13,11 +13,15 @@ body:
     attributes:
       label: Book
       options:
-        - "1 — Middle School (Grades 6–9)"
-        - "2 — High School (Grades 10–12)"
-        - "3 — University — Year 1"
-        - "4 — University — Year 2"
-        - "5 — University — Year 3"
+        - "1 — The Story of the World (Grades 1–9)"
+        - "2 — The Making of the Modern World (Grades 10–12)"
+        - "3 — The Ancient World (University, Year 1)"
+        - "4 — The Medieval World (University, Year 1)"
+        - "5 — The Early Modern World (University, Year 2)"
+        - "6 — The Long Nineteenth Century (University, Year 2)"
+        - "7 — The World Wars, 1914–1945 (University, Year 3)"
+        - "8 — The Cold War World, 1945–1991 (University, Year 3)"
+        - "9 — The Historian's Craft (University, Year 3)"
     validations:
       required: true
   - type: dropdown
@@ -34,8 +38,7 @@ body:
     attributes:
       label: Where
       description: >
-        Chapter and page, plus the version from the title page (e.g. v0.0.7) —
-        or the URL of the online chapter.
+        Chapter and page, plus the version from the title page (e.g. v0.0.7).
       placeholder: "Chapter 12, page 143, v0.0.7"
     validations:
       required: true
